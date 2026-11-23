@@ -876,6 +876,31 @@
   border-style: dashed;
 }
 
+/* « Passer l'intro », sous l'accueil du prof, calé à droite : discret, un lien plutôt qu'un bouton plein (cf.
+   TaskLayout, demande explicite du user). */
+.ra-skip-intro {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+  animation: ra-hint-fade-in 0.4s ease-out both;
+}
+
+.ra-skip-intro button {
+  padding: 4px 12px;
+  border: 1px solid var(--cardBorder);
+  border-radius: 999px;
+  background: var(--cardBg);
+  color: var(--textSecondary);
+  font: inherit;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+
+.ra-skip-intro button:hover {
+  color: var(--textPrimary);
+  border-color: var(--textSecondary);
+}
+
 .ra-zone-conversation .ra-label,
 .revision-agent-title {
   color: var(--textSecondary);
@@ -1118,7 +1143,9 @@
 .ra-answer-error.ra-error-truth,
 .ra-legend-swatch.ra-error-truth,
 .ra-answer-error.ra-error-sense,
-.ra-legend-swatch.ra-error-sense {
+.ra-legend-swatch.ra-error-sense,
+.ra-answer-error.ra-error-constraint,
+.ra-legend-swatch.ra-error-constraint {
   background: rgba(124, 77, 255, 0.16);
   color: #6a3fe0;
   box-shadow: inset 0 -2px 0 #6a3fe0;
@@ -2361,7 +2388,8 @@
 }
 
 :is(.ra-answer, .ra-declension-sentence) .ra-highlighter.ra-error-truth,
-:is(.ra-answer, .ra-declension-sentence) .ra-highlighter.ra-error-sense {
+:is(.ra-answer, .ra-declension-sentence) .ra-highlighter.ra-error-sense,
+:is(.ra-answer, .ra-declension-sentence) .ra-highlighter.ra-error-constraint {
   --hl-fill: rgba(124, 77, 255, 0.22);
   --hl-line: #6a3fe0;
   --hl-text: #6a3fe0;
@@ -2635,6 +2663,11 @@
   color: var(--textPrimary);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* La contrainte en train de s'écrire : ce qui reste garde sa place, sans se voir (ni son soulignement). */
+.ra-completion-unwritten {
+  visibility: hidden;
 }
 
 /* Les indices, surlignés comme l'extrait à lire de la lecture (cf.
@@ -3520,4 +3553,159 @@
   color: var(--textPrimary);
   font: inherit;
   font-size: 1.1em;
+}
+
+/* Sous le champ du crayon : l'interrupteur « Clavier hébreu », calé à droite sous le champ, et le clavier virtuel qui
+   se déroule dessous (cf. CorrectionField, HebrewKeyboard). */
+.ra-correction {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ra-correction-toggle {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8em;
+  color: var(--textSecondary);
+}
+
+/* Expression libre, page texte : la consigne et, à droite, le bouton « ? »,
+   qui déroule sous la question le cours de chacun de ses sujets (même volet
+   que le programme, cf. .ra-course-fold), l'un sous l'autre. */
+.ra-expression-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ra-help-button {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--textPrimary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.25s, filter 0.15s;
+}
+
+.ra-help-button:hover,
+.ra-help-button:focus-visible {
+  filter: brightness(1.35);
+}
+
+.ra-help-button-open {
+  transform: rotate(-12deg) scale(1.08);
+}
+
+.ra-expression-course + .ra-expression-course {
+  margin-top: 10px;
+}
+
+.ra-expression-course-title {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+/* Tâche « Mot », page texte : la consigne, la pastille de l'indice à sa gauche ; les contraintes en liste calée à
+   gauche, la pastille « ? » d'un concept au bout de sa ligne, sa fiche dessous ; après une phrase réussie, la phrase du
+   cours. */
+.ra-word-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ra-word-constraints {
+  margin: 10px 0 0;
+  padding: 0 0 0 4px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.ra-word-constraint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.ra-word-constraint::before {
+  content: "•";
+  color: var(--textSecondary);
+}
+
+.ra-word-constraint-name {
+  font-weight: 700;
+}
+
+.ra-word-constraint-value {
+  font-size: 1.35em;
+}
+
+.ra-word-constraint-note {
+  color: var(--textSecondary);
+  font-size: 0.9em;
+}
+
+.ra-word-constraints .ra-course-fold {
+  margin: 6px 0 0 14px;
+}
+
+.ra-word-example {
+  margin-top: 14px;
+  animation: ra-hint-fade-in 0.6s ease both;
+}
+
+.ra-word-example-he {
+  margin: 2px 0 0;
+  font-size: 1.35em;
+  text-align: right;
+}
+
+.ra-word-example-fr {
+  margin: 2px 0 0;
+  color: var(--textSecondary);
+  font-style: italic;
+}
+
+/* La fenêtre « Vérification » (cf. Verification) : discrète, petit texte gris ; un concept pas encore vu à la leçon
+   choisie, plus pâle. Colonne de droite étroite (compactSide) : une largeur fixe, sans quoi elle n'en aurait aucune. */
+.ra-zone-check {
+  font-size: 0.85em;
+  color: var(--textSecondary);
+}
+
+.ra-layout-compact-side .ra-layout-side > .ra-volet.ra-volet-check {
+  width: 260px;
+  min-width: 0;
+}
+
+.ra-check-line {
+  margin: 0;
+}
+
+.ra-check-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.ra-check-list li + li {
+  margin-top: 3px;
+}
+
+.ra-check-unseen {
+  opacity: 0.55;
 }

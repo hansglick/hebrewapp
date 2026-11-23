@@ -24,6 +24,7 @@ from app.revision_agent import prompts
 from app.revision_agent.correction import CLEAR_ANSWER, CORRECTION_TOOL, answer_message
 from app.revision_agent.gemini_live import GeminiLive
 from app.revision_agent.material import vocabulary
+from app.revision_agent.draws import recency
 from app.revision_agent.passages import lesson_number
 from app.revision_agent.session import TeacherSession
 from app.revision_agent.utterances import word_span
@@ -107,12 +108,13 @@ class WordSession(TeacherSession):
         log.info("Séance « mot » lancée · voix %s · leçon %s · %d énoncés", self.live.voice, self.lesson, len(self.pool))
 
     def draw(self) -> Exercise | None:
-        """Un couple (phrase, mot) pas encore proposé dans la séance (sinon, on recommence le tour)."""
+        """Un couple (phrase, mot) pas encore proposé dans la séance (sinon, on recommence le tour), tiré selon la
+        récence de sa leçon (cf. draws.recency, demande explicite du user)."""
         options = [e for code, u in self.pool for e in exercises_for(code, u, self.max_level)]
         fresh = [e for e in options if (e.sentence, e.word) not in self.used] or options
         if not fresh:
             return None
-        exercise = random.choice(fresh)
+        exercise = random.choices(fresh, weights=[recency(e.lesson, self.max_level) for e in fresh])[0]
         self.used.add((exercise.sentence, exercise.word))
         return exercise
 

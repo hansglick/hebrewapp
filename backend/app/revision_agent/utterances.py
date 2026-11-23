@@ -11,7 +11,7 @@ import re
 from functools import lru_cache
 
 from app.config import DATA_DIR
-from app.revision_agent.passages import is_previous, lesson_number
+from app.revision_agent.passages import lesson_number
 
 
 @lru_cache(maxsize=1)
@@ -23,13 +23,13 @@ def utterances() -> list[tuple[str, dict]]:
             for phrase_id, p in phrases.items() for u in p["utterances"]]
 
 
-def lesson_utterances(lesson: str, current: bool, previous: bool) -> list[tuple[str, dict]]:
-    """Énoncés de la leçon choisie et/ou des leçons antérieures (cf. passages.is_previous), selon les cases cochées."""
+def lesson_utterances(lesson: str) -> list[tuple[str, dict]]:
+    """Énoncés de la leçon choisie et de toutes les leçons antérieures, sans cases à cocher (cf. draws : le tirage les
+    pondère par leur récence, demande explicite du user)."""
     selected = lesson_number(lesson)
     if selected is None:
         return []
-    return [(code, u) for code, u in utterances()
-            if (n := lesson_number(code)) is not None and ((current and n == selected) or (previous and is_previous(n, selected)))]
+    return [(code, u) for code, u in utterances() if (n := lesson_number(code)) is not None and n <= selected]
 
 
 # Mots qui ne font pas d'une phrase un autre exercice : « יש לרוני ספר », « אין לרוני ספר », « לרוני יש ספר »… sont

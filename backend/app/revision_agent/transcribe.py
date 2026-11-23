@@ -1,6 +1,7 @@
 """Mode texte : la réponse enregistrée de l'élève, transcrite par un modèle de transcription (cf. demande explicite du
 user) avant d'aller au prof comme une réponse écrite."""
 
+import json
 import logging
 import re
 
@@ -79,9 +80,79 @@ Hana, David), avec l'orthographe hébraïque usuelle du mot prononcé, sans nikk
 l'accord, ni le choix des mots, ni leur ordre, n'ajoute ni ne retire aucun mot, et ne traduis jamais. Garde la
 ponctuation. Les mots français restent tels quels ; une phrase en français reste entièrement identique, noms propres
 compris (« Ils habitent à Tel Aviv. » reste « Ils habitent à Tel Aviv. »).
+Un préfixe collé par un tiret s'écrit collé au mot, sans tiret (« le-Israel » → « לישראל »).
 Réponds uniquement par la transcription réécrite, sans guillemets ni commentaire."""
 HEBREW_LETTER = re.compile("[א-ת]")
 LATIN_LETTER = re.compile("[A-Za-zÀ-ÿ]")
+# Le modèle supprime parfois le français d'une question mêlée d'hébreu, ou la traduit (« Comment tu dirais je n'ai pas
+# froid ? Lo karli ou ein karli ? » → « Lo karli. », vérifié), et le tri la prend alors pour un essai (cf. demande
+# explicite du user) : une réécriture qui n'a pas à peu près autant de mots est redemandée une fois, puis écartée (la
+# transcription reste en lettres latines).
+SCRIPT_WORDS_SLACK = 0.2  # écart de mots toléré (un nom composé écrit autrement…), au moins un mot
+SCRIPT_RETRIES = 1
+
+
+# Une phrase en français (une question au prof) ne passe pas par la réécriture : le modèle y traduit le français qu'il
+# cite (« comment on dirait je n'ai pas froid ? » → « … אני לא קר ? », vérifié) ou répond à la question. Elle est
+# reconnue à FRENCH_MIN de ces mots, qu'aucun mot hébreu transcrit ne donne (pas « et », את, ni « en », אין, ni « le »,
+# « la », ל, לה).
+FRENCH_WORDS = {"je", "j'ai", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles", "ne", "n'ai", "n'est", "pas",
+                "que", "qu'on", "qu'il", "est-ce", "c'est", "comment", "pourquoi", "quoi", "quel", "quelle", "dit",
+                "dire", "dis", "dirais", "dirait", "peut", "peux", "faut", "mot", "phrase", "hébreu", "français",
+                "veut", "dans", "pour", "avec", "une", "des", "les", "du", "est", "sais", "comprends", "répéter"}
+FRENCH_MIN = 2
+
+
+def french_words(text: str) -> int:
+    return sum(word in FRENCH_WORDS for word in re.findall(r"[a-zà-ÿ][a-zà-ÿ'-]*", text.lower().replace("’", "'")))
+
+
+# Imposé en hébreu (cf. CONFIG), Transcribe traduit parfois en hébreu une phrase dite en français (« je ne comprends
+# pas, je pense qu'il faudrait le mettre au féminin… » → « אני לא מבין פשוט, אני חושב שהיה צריך שזה יהיה בנקבה… »,
+# vérifié) : la question au prof passe alors pour une réponse (cf. demande explicite du user). Un modèle Flash-Lite écoute
+# la même réponse, en même temps : s'il l'entend en français, sa transcription remplace celle de Transcribe ; seulement
+# si elle a au moins FRENCH_MIN mots français (il prend parfois une courte phrase hébraïque pour du français : « לא, לא
+# קר לי » → « Lo, lo karli », vérifié).
+LANGUAGE_PROMPT = """Tu entends la réponse enregistrée d'un élève francophone qui apprend l'hébreu. Soit il répond à
+l'exercice en hébreu, soit il parle à son professeur en français (une question, une remarque), en citant parfois des
+mots hébreux.
+- langue : « fr » s'il parle surtout français, « he » s'il parle hébreu (même avec un mot français isolé) ;
+- transcription : seulement si langue est « fr » : ce qu'il dit, mot pour mot, sans rien corriger ni traduire, les mots
+  français en français, les mots hébreux en lettres hébraïques sans nikkoud ; vide si langue est « he »."""
+LANGUAGE_SCHEMA = {"type": "OBJECT",
+                   "properties": {"langue": {"type": "STRING", "enum": ["fr", "he"]},
+                                  "transcription": {"type": "STRING"}},
+                   "required": ["langue", "transcription"]}
+
+
+async def spoken_french(wav: bytes) -> str:
+    """La réponse enregistrée, transcrite, si l'élève a parlé français (cf. LANGUAGE_PROMPT) ; vide sinon, ou si
+    l'appel échoue."""
+    global _client
+    _client = _client or genai.Client(api_key=GEMINI_API_KEY)
+    try:
+        response = await _client.aio.models.generate_content(
+            model=SPELLING_MODEL, contents=[types.Part.from_bytes(data=wav, mime_type="audio/wav")],
+            config=types.GenerateContentConfig(
+                system_instruction=LANGUAGE_PROMPT, temperature=0,
+                thinking_config=types.ThinkingConfig(thinking_level="minimal"),
+                response_mime_type="application/json", response_schema=LANGUAGE_SCHEMA,
+            ),
+        )
+        count_response("Langue de la réponse", SPELLING_MODEL, response)
+        result = json.loads(response.text or "{}")
+    except Exception:
+        log.exception("langue de la réponse impossible à reconnaître")
+        return ""
+    text = str(result.get("transcription") or "").strip()
+    if result.get("langue") != "fr" or french_words(text) < FRENCH_MIN:
+        return ""
+    return hebraized(text)
+
+
+def same_length(text: str, written: str) -> bool:
+    before, after = len(text.split()), len(written.split())
+    return abs(before - after) <= max(1, round(before * SCRIPT_WORDS_SLACK))
 
 
 def hebraized(text: str) -> str:
@@ -160,24 +231,37 @@ async def in_hebrew_letters(text: str) -> str:
     surtout en hébreu ou si l'appel échoue."""
     if len(LATIN_LETTER.findall(text)) <= len(HEBREW_LETTER.findall(text)):
         return text
+    if french_words(text) >= FRENCH_MIN:
+        log.info("transcription en français, gardée telle quelle : %s", text)
+        return text
     global _client
     _client = _client or genai.Client(api_key=GEMINI_API_KEY)
-    try:
-        response = await _client.aio.models.generate_content(
-            model=SPELLING_MODEL, contents=text,
-            config=types.GenerateContentConfig(
-                system_instruction=SCRIPT_PROMPT, temperature=0,
-                thinking_config=types.ThinkingConfig(thinking_level="minimal"),
-            ),
-        )
-    except Exception:
-        log.exception("réécriture en lettres hébraïques impossible : %s", text)
-        return text
-    count_response("Lettres hébraïques", SPELLING_MODEL, response)
-    written = hebraized((response.text or "").strip())
-    if written and written != text:
-        log.info("transcription en lettres latines : %s → %s", text, written)
-    return written or text
+    request = text
+    for attempt in range(SCRIPT_RETRIES + 1):
+        try:
+            response = await _client.aio.models.generate_content(
+                model=SPELLING_MODEL, contents=request,
+                config=types.GenerateContentConfig(
+                    system_instruction=SCRIPT_PROMPT, temperature=0,
+                    thinking_config=types.ThinkingConfig(thinking_level="minimal"),
+                ),
+            )
+        except Exception:
+            log.exception("réécriture en lettres hébraïques impossible : %s", text)
+            return text
+        count_response("Lettres hébraïques", SPELLING_MODEL, response)
+        written = hebraized((response.text or "").strip())
+        if not written:
+            return text
+        if same_length(text, written):
+            if written != text:
+                log.info("transcription en lettres latines : %s → %s", text, written)
+            return written
+        log.warning("réécriture en lettres hébraïques sans tous les mots (essai %d) : %s → %s", attempt + 1, text,
+                    written)
+        request = (f"{text}\n\n(Ta réécriture précédente, « {written} », a perdu ou traduit des mots. Recopie TOUS les "
+                   "mots, les mots français tels quels, en réécrivant seulement les mots hébreux.)")
+    return text
 
 
 async def heard_phonetic(wav: bytes, model: str) -> str:

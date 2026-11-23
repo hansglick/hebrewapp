@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { Answer, Evaluation } from "./Assessment";
 import Followup from "./Followup";
+import Verification from "./Verification";
 import TaskLayout from "./TaskLayout";
-import TeacherSpeech from "./TeacherSpeech";
+import TeacherSpeech, { SPEECH_STEP_MS } from "./TeacherSpeech";
+import { graphemes } from "./hebrew";
 
 const INSTRUCTION = "Trouve la question dont la réponse est la partie surlignée.";
 const EXERCISE_NAMES = { question: "Question" };
@@ -19,7 +21,9 @@ function TargetSentence({ sentence, spans, children }) {
   let at = 0;
   [...spans]
     .sort((a, b) => a[0] - b[0])
+    .filter(([start]) => start < sentence.length)
     .forEach(([start, end], i) => {
+      end = Math.min(end, sentence.length);
       parts.push(sentence.slice(at, start));
       parts.push(
         <mark key={start} className="ra-question-target ra-highlighter" style={{ "--stroke": i }}>
@@ -36,6 +40,26 @@ function TargetSentence({ sentence, spans, children }) {
       </p>
       {children}
     </div>
+  );
+}
+
+// La phrase au tableau (cf. demande explicite du user) : elle s'écrit comme un flux, caractère par caractère, de
+// droite à gauche, au pas de la parole du prof (cf. CompletionBoard), la cible surlignée à mesure ; la pastille de
+// l'indice n'apparaît qu'une fois tout écrit. Remontée à chaque phrase (cf. la clé du tableau), elle recommence à zéro.
+export function StreamedSentence({ sentence, spans, dot }) {
+  const chars = graphemes(sentence);
+  const [count, setCount] = useState(0);
+  const writing = count < chars.length;
+  useEffect(() => {
+    if (!writing) return undefined;
+    const timer = setTimeout(() => setCount((n) => n + 1), SPEECH_STEP_MS);
+    return () => clearTimeout(timer);
+  }, [count, writing]);
+  const written = chars.slice(0, count).join("");
+  return (
+    <TargetSentence sentence={written} spans={spans}>
+      {writing ? <span className="ra-caret" aria-hidden="true" /> : dot}
+    </TargetSentence>
   );
 }
 
@@ -143,12 +167,11 @@ export default function QuestionBoard({
       speech
     );
 
-  // Le tableau s'efface quand l'élève réussit la phrase affichée, et avant la
-  // suivante (cf. .ra-slate).
+  // Le tableau s'efface au passage à la phrase suivante (closing), comme la
+  // réponse de l'élève (cf. demande explicite du user, et .ra-slate) : pas dès
+  // le verdict, l'élève lit encore sa question réussie à ce moment-là.
   const shown = exercise ?? lastExercise;
-  const succeeded =
-    score?.event?.ok && shown && score.event.question === shown.number;
-  const erased = !done && (closing || !exercise || succeeded);
+  const erased = !done && (closing || !exercise);
   const board = (shown || done) && (
     <div
       key={done ? "done" : `question-${shown.number}`}
@@ -159,11 +182,11 @@ export default function QuestionBoard({
       ) : (
         <>
           <p className="ra-declension-instruction">{INSTRUCTION}</p>
-          <TargetSentence sentence={shown.sentence} spans={shown.spans}>
-            {hint?.offered && !hint.text && !erased && (
-              <HintDot key={shown.number} onClick={onHint} />
-            )}
-          </TargetSentence>
+          <StreamedSentence
+            sentence={shown.sentence}
+            spans={shown.spans}
+            dot={hint?.offered && !hint.text && !erased && <HintDot key={shown.number} onClick={onHint} />}
+          />
           {hint?.text && !erased && (
             <p className="ra-question-hint">
               Indice : <strong>{hint.text}</strong>
@@ -219,10 +242,13 @@ export default function QuestionBoard({
       exerciseKey="board"
       exerciseLabel="Question"
       exercisePersistent
-      answer={assessment || null}
-      answerBlind={Boolean(answerFrame)}
+      // Sans Gemini Live, l'évaluation s'affiche dans la fenêtre de la réponse (cf. StudentAnswer), comme en
+      // complétion : pas de fenêtre « Réponse » à part.
+      answer={(!composer && assessment) || null}
+      answerBlind={!composer && Boolean(answerFrame)}
       closing={closing}
       clock={controls || null}
+      check={shown?.check && !done ? <Verification check={shown.check} /> : null}
       followup={<Followup history={score?.history ?? []} names={EXERCISE_NAMES} />}
       followupLabel="Suivi"
       compactSide

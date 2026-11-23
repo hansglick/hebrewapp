@@ -39,7 +39,8 @@ from app.revision_agent.expression import (CLOSING_SECONDS, DECLENSION_EVALUATIO
 from app.revision_agent.gemini_live import GeminiLive, LiveEvent
 from app.revision_agent.intros import CONGRATULATIONS_TEXTS
 from app.revision_agent.judges import faults, teacher_errors
-from app.revision_agent.passages import is_previous, lesson_number
+from app.revision_agent.draws import RECENCY_HALF_LIFE, draw
+from app.revision_agent.passages import lesson_number
 from app.revision_agent.schema import (NO_RESPELL, app_message, as_json, farewell, step, teacher, teacher_voice,
                                        transcription, welcome)
 from app.revision_agent.transcribe import TEACHER_CONTEXT
@@ -128,52 +129,24 @@ def round_topics(lesson: str) -> list[tuple[dict, list[Item]]]:
     return result
 
 
-CURRENT_LESSON_SENTENCES = 2  # phrases de la leçon en cours quand les leçons antérieures sont aussi cochées
+RESERVE = 12  # phrases tirées en plus, pour remplacer celles dont la déclinaison échoue
 
 
-def rotate(lesson: str, keep, seen: set[tuple[str, ...]]) -> list[Item]:
-    """Les phrases retenues par keep, un sujet après l'autre, en tournant (tous les sujets avant d'en reprendre un),
-    jamais deux fois la même phrase, ni une simple variante (cf. sentence_key ; seen : les phrases déjà prises)."""
-    pools = []
-    for _, items in round_topics(lesson):
-        mine = [item for item in items if keep(item)]
-        if mine:
-            pools.append(random.sample(mine, len(mine)))
-    random.shuffle(pools)
-    drawn = []
-    while any(pools):
-        for pool in pools:
-            while pool:
-                item = pool.pop(0)
-                if sentence_key(item.sentence) not in seen:
-                    seen.add(sentence_key(item.sentence))
-                    drawn.append(item)
-                    break
-    return drawn
-
-
-def draw_items(lesson: str, current: bool, previous: bool) -> list[Item]:
-    """Toutes les phrases possibles, dans l'ordre du tirage, les sujets variés le plus possible (cf. rotate). Les
-    SENTENCES_PER_ROUND premières font la séance, les suivantes remplacent celles dont la déclinaison échoue.
-    Seulement les phrases des leçons cochées dans les paramètres (cf. demande explicite du user) : la leçon en cours,
-    les leçons antérieures, ou les deux ; jamais d'autres, même si la séance est alors plus courte. Les deux cochées,
-    CURRENT_LESSON_SENTENCES phrases de la séance viennent de la leçon en cours (moins si elle n'en a pas assez), les
-    autres des leçons antérieures."""
+def draw_items(lesson: str) -> list[Item]:
+    """Les phrases de la séance, dans l'ordre du tirage (cf. draws.draw, demande explicite du user) : celles de la leçon
+    choisie et des leçons antérieures, chacune tirée selon la récence de sa leçon, d'un sujet pas encore pris tant qu'il
+    en reste ; jamais deux fois la même phrase, ni une simple variante (cf. sentence_key). Les SENTENCES_PER_ROUND
+    premières font la séance, les RESERVE suivantes remplacent celles dont la déclinaison échoue."""
     level = lesson_number(lesson)
-    seen: set[tuple[str, ...]] = set()
-    mine = rotate(lesson, lambda item: lesson_number(item.lesson) == level, seen) if current else []
-    older = rotate(lesson, lambda item: is_previous(lesson_number(item.lesson), level), seen) if previous else []
-    if not (mine and older):
-        return mine or older
-    count = min(CURRENT_LESSON_SENTENCES, len(mine))
-    count = max(count, SENTENCES_PER_ROUND - len(older))  # pas assez de phrases antérieures : la leçon complète
-    session = mine[:count] + older[:SENTENCES_PER_ROUND - count]
+    if level is None:
+        return []
+    items = [item for _, topic_items in round_topics(lesson) for item in topic_items]
+    drawn = draw(items, level, SENTENCES_PER_ROUND + RESERVE, lambda item: item.lesson,
+                 novelty=lambda item, picked: item.topic["id"] not in {p.topic["id"] for p in picked},
+                 key=lambda item: sentence_key(item.sentence))
+    session = drawn[:SENTENCES_PER_ROUND]
     random.shuffle(session)
-    # Réserve : les deux sortes de phrases en alternance.
-    rest = [item for pair in zip(mine[count:], older[SENTENCES_PER_ROUND - count:]) for item in pair]
-    shortest = min(len(mine) - count, len(older) - SENTENCES_PER_ROUND + count)
-    rest += mine[count + shortest:] + older[SENTENCES_PER_ROUND - count + shortest:]
-    return session + rest
+    return session + drawn[SENTENCES_PER_ROUND:]
 
 
 def pick_target(item: Item, used: list[str]) -> str:
@@ -235,9 +208,10 @@ def schema() -> dict:
                    text=f"{SENTENCES_PER_ROUND} phrases, dans les sujets de déclinaison du niveau choisi (conjugaisons "
                         "et ל décliné), chacune avec son élément connu d'avance (sujet ou préposition déclinée, cf. "
                         "revision_course.json).",
-                   items=("seulement les leçons cochées : la leçon en cours, les leçons antérieures, ou les deux "
-                          f"(alors {CURRENT_LESSON_SENTENCES} phrases de la leçon en cours)",
-                          "les sujets en alternance, jamais deux fois la même phrase ni une simple variante",
+                   items=("la leçon choisie et les leçons antérieures, chaque phrase tirée selon la récence de sa "
+                          f"leçon (son poids divisé par deux tous les {RECENCY_HALF_LIFE} leçons d'écart)",
+                          "un sujet pas encore pris tant qu'il en reste, jamais deux fois la même phrase ni une simple "
+                          "variante",
                           "la personne cible : tirée au hasard parmi celles qui changent l'accord au présent (cf. la "
                           "note « Choix de la personne cible »), une autre que celles des phrases précédentes",
                           "les phrases suivantes du tirage en réserve, pour remplacer une phrase sans déclinaison"),
@@ -467,11 +441,10 @@ class DeclensionSession(TeacherSession):
             if declension is not None or not self.reserve:
                 return declension
             log.info("phrase remplacée (pas de déclinaison) : %s", self.items[index].sentence)
-            # De préférence une phrase de la même leçon (en cours ou antérieure), pour garder la part de chacune.
-            level = lesson_number(self.lesson)
-            same = lambda item: ((lesson_number(item.lesson) == level)  # noqa: E731
-                                 == (lesson_number(self.items[index].lesson) == level))
-            self.items[index] = self.reserve.pop(next((i for i, item in enumerate(self.reserve) if same(item)), 0))
+            # De préférence une phrase du même sujet, pour garder la variété de la séance.
+            topic = self.items[index].topic["id"]
+            self.items[index] = self.reserve.pop(next((i for i, item in enumerate(self.reserve)
+                                                       if item.topic["id"] == topic), 0))
             self.targets[index] = pick_target(self.items[index], self.targets[:index] + self.targets[index + 1:])
             del self.prepared[index]
 

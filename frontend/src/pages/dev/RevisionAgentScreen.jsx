@@ -2,16 +2,18 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { getChapitres, getLecons } from "../../api/content";
 import { getCompletionLessons, getRevisionTexts } from "../../api/revisionAgent";
 import { useConfig } from "../../config/ConfigContext";
-import { BillCloseContext, BillContext } from "./revisionAgent/billContext";
+import { BillCloseContext, BillContext, SkipIntroContext } from "./revisionAgent/billContext";
 import CompletionBoard from "./revisionAgent/CompletionBoard";
 import ComprehensionBoard from "./revisionAgent/ComprehensionBoard";
 import LanguageSwitch from "./revisionAgent/LanguageSwitch";
 import DeclensionBoard from "./revisionAgent/DeclensionBoard";
 import ExpressionBoard from "./revisionAgent/ExpressionBoard";
+import ExpressionTextBoard from "./revisionAgent/ExpressionTextBoard";
 import QuestionBoard from "./revisionAgent/QuestionBoard";
 import ReadingBoard from "./revisionAgent/ReadingBoard";
 import { extractText } from "./revisionAgent/readingText";
 import WordBoard from "./revisionAgent/WordBoard";
+import WordTextBoard from "./revisionAgent/WordTextBoard";
 import SessionClock from "./revisionAgent/SessionClock";
 import { Recorder } from "./revisionAgent/audio";
 import StudentAnswer from "./revisionAgent/StudentAnswer";
@@ -32,10 +34,6 @@ const BILL_LEAVE_MS = 500;
 // Tâches que l'agent fera réviser à l'étudiant (cf. demande explicite du
 // user) — toutes sont branchées.
 const LIVE_TASKS = ["lecture", "comprehension", "expression", "declinaison", "completion", "mot", "question"];
-// Phrases tirées des leçons cochées : toutes les leçons en ont.
-const PHRASE_TASKS = ["declinaison", "completion", "mot", "question"];
-// Leçons dont toutes les phrases sont déjà des questions : rien à faire questionner.
-const QUESTIONLESS_LESSONS = ["0.15"];
 // Leçons dont le texte n'a pas de questions de compréhension.
 const TEXT_WITHOUT_QUESTIONS = ["0.11"];
 const TEXT_TASKS = ["lecture", "comprehension"]; // n'ont de sens que pour une leçon qui a un texte
@@ -43,7 +41,7 @@ const TEXT_TASKS = ["lecture", "comprehension"]; // n'ont de sens que pour une l
 // explicite du user ; pour les rouvrir, les ajouter ici).
 const ENABLED_TASKS = ["lecture"];
 // En plus, sur la page texte seulement (/dev/revision-agent-texte, cf. demande explicite du user).
-const TEXT_MODE_ENABLED_TASKS = ["comprehension", "declinaison", "completion"];
+const TEXT_MODE_ENABLED_TASKS = ["comprehension", "expression", "declinaison", "completion", "mot", "question"];
 const DEFAULT_TASK = "lecture";
 // « Lecture » en premier (cf. demande explicite du user).
 const TASKS = [
@@ -94,7 +92,7 @@ const MODEL_CONFIGS = [
     pronunciation: "gemini-3.5-flash-lite",
     // Déclinaison : ni phonétique ni prononciation, FAST et SHARP y seraient identiques (SHARP seul). Lecture et
     // complétion : plus de FAST (cf. demande explicite du user).
-    except: ["lecture", "comprehension", "declinaison", "completion"],
+    except: ["lecture", "comprehension", "expression", "declinaison", "completion", "mot", "question"],
   },
   { id: "precise", label: "SHARP", phonetic: "gemini-3.8-flash", pronunciation: "gemini-3.5-flash" },
   {
@@ -106,17 +104,24 @@ const MODEL_CONFIGS = [
     tasks: ["lecture"],
   },
   { id: "precise_wo_pronunciation", label: "SHARP wo prononciation", phonetic: null, pronunciation: null,
-    tasks: ["comprehension", "completion"] },
+    tasks: ["comprehension", "expression", "completion", "mot", "question"] },
 ];
 
 // Tâches où les cases « Double route voyelle » et « Phonétique » sont masquées, cochées, part entière de l'application
 // (cf. demande explicite du user) ; les retirer d'ici pour qu'elles reviennent. En compréhension, la config choisit :
 // SHARP avec la double route, SHARP wo prononciation sans phonétique (cf. MODEL_CONFIGS).
-const HIDDEN_VOWEL_BOXES = ["lecture", "comprehension", "completion"];
+const HIDDEN_VOWEL_BOXES = ["lecture", "comprehension", "expression", "completion", "mot", "question"];
 
 // Tâches où la case « Double route voyelle » s'affiche (cf. config.VOWEL_ROUTE_TASKS), et si elle est cochée par
 // défaut : toujours (cf. demande explicite du user).
-const VOWEL_ROUTE_DEFAULTS = { lecture: true, expression: true, comprehension: true, completion: true };
+const VOWEL_ROUTE_DEFAULTS = {
+  lecture: true,
+  expression: true,
+  comprehension: true,
+  completion: true,
+  mot: true,
+  question: true,
+};
 
 // Voix du prof, fixée (cf. demande explicite du user) : une des voix prédéfinies de Gemini Live.
 const VOICE = "Enceladus";
@@ -164,8 +169,6 @@ export default function RevisionAgentScreen({ textMode = false }) {
   const [task, setTask] = useState(DEFAULT_TASK);
   const [teacherModel, setTeacherModel] = useState(TEACHER_MODELS[0].id);
   const [ttsModel, setTtsModel] = useState(TTS_MODELS[0].id);
-  const [currentLesson, setCurrentLesson] = useState(true);
-  const [previousLessons, setPreviousLessons] = useState(false);
   // Mode texte, lecture, expression libre et compréhension : la réponse enregistrée est aussi transcrite en lettres
   // latines, voyelles comprises, par phoneticModel (cf. transcribe.heard_phonetic), seulement si la case de la tâche
   // est cochée, ce qu'elle est par défaut (cf. demande explicite du user).
@@ -180,8 +183,14 @@ export default function RevisionAgentScreen({ textMode = false }) {
   const availableModels = MODEL_CONFIGS.filter(
     (config) => (!config.tasks || config.tasks.includes(task)) && !config.except?.includes(task),
   );
+  // Hors lecture, une seule case « Évaluer la prononciation » au lieu des boutons des configs : cochée, SHARP ;
+  // décochée, SHARP wo prononciation ; décochée par défaut (cf. demande explicite du user).
+  const pronunciationBox =
+    task !== "lecture" && availableModels.some((config) => config.id === "precise_wo_pronunciation");
+  const [pronunciationChecked, setPronunciationChecked] = useState(false);
+  const chosenConfig = pronunciationBox ? (pronunciationChecked ? "precise" : "precise_wo_pronunciation") : modelConfig;
   const models =
-    availableModels.find((config) => config.id === modelConfig) ??
+    availableModels.find((config) => config.id === chosenConfig) ??
     MODEL_CONFIGS.find((config) => config.id === "precise");
   // Lecture : nombre de répliques à lire par tour (cf. passages.MAX_PHRASES_PER_READING), réglable pendant la séance.
   const [perReading, setPerReading] = useState(1);
@@ -233,7 +242,7 @@ export default function RevisionAgentScreen({ textMode = false }) {
   // s'affichent dans la séance, en bas à droite, et non dans les réglages (cf. demande explicite du user).
   const clockInSession = ["lecture", "comprehension", "expression", "declinaison", "question", "completion"].includes(
     sessionTask,
-  );
+  ) || (textMode && sessionTask === "mot");
   const clock = active && <SessionClock status={session.status} seconds={session.seconds} />;
   // Compréhension : à la fin de la première prise de parole du prof, une bulle explique le logo du mode de langue,
   // puis disparaît (cf. demande explicite du user).
@@ -285,32 +294,21 @@ export default function RevisionAgentScreen({ textMode = false }) {
   const taskEnabled = (id) => ENABLED_TASKS.includes(id) || (textMode && TEXT_MODE_ENABLED_TASKS.includes(id));
   const needsText = (id) => TEXT_TASKS.includes(id) && !hasText;
   const needsQuestions = (id) => id === "comprehension" && TEXT_WITHOUT_QUESTIONS.includes(lessonCode);
-  // Toutes les leçons ont des phrases d'exercice (cf. les deux pools de app.revision_agent.utterances) : seule
-  // la toute première leçon n'a pas de leçon antérieure.
-  const firstLesson = lessons[0]?.lecons[0]?.code;
-  const needsPhrases = (id) => PHRASE_TASKS.includes(id) && !currentLesson && lessonCode === firstLesson;
-  const needsAnswers = (id) =>
-    id === "question" && currentLesson && !previousLessons && QUESTIONLESS_LESSONS.includes(lessonCode);
   // Complétion : seulement les concepts déjà vus (cf. app.revision_agent.completion) ; une leçon où aucun ne l'est
   // encore est grisée (cf. demande explicite du user).
   const completionsOf = (code) => completions?.[code] ?? { current: 0, previous: 0 };
   const conceptSeen = (code) => completionsOf(code).current + completionsOf(code).previous > 0;
-  const needsConcepts = (id) =>
-    id === "completion" &&
-    completions !== null &&
-    !((currentLesson && completionsOf(lessonCode).current) || (previousLessons && completionsOf(lessonCode).previous));
+  const needsConcepts = (id) => id === "completion" && completions !== null && !conceptSeen(lessonCode);
   const taskAvailable = (id) =>
     LIVE_TASKS.includes(id) &&
     taskEnabled(id) &&
     !needsText(id) &&
     !needsQuestions(id) &&
-    !needsPhrases(id) &&
-    !needsAnswers(id) &&
     !needsConcepts(id);
-  // Lecture : toujours le texte de la leçon en cours (cf. demande explicite du user), les cases n'y changent rien.
-  const lessonOnly = task === "lecture";
-  const scopeChosen = lessonOnly || currentLesson || previousLessons;
-  const ready = Boolean(lessonCode && taskAvailable(task) && scopeChosen);
+  // Plus de cases « Contenu révisé » (cf. demande explicite du user) : la lecture prend toujours le texte de la leçon
+  // choisie ; les autres tâches tirent dans la leçon choisie et les leçons antérieures, pondérées par la récence (cf.
+  // app.revision_agent.draws).
+  const ready = Boolean(lessonCode && taskAvailable(task));
 
   const toggleSession = () => {
     if (active) session.stop();
@@ -324,8 +322,8 @@ export default function RevisionAgentScreen({ textMode = false }) {
         lesson: lessonCode,
         voice: VOICE,
         task,
-        current: lessonOnly || currentLesson,
-        previous: !lessonOnly && previousLessons,
+        current: true,
+        previous: task !== "lecture",
         perReading,
         mode: textMode ? "texte" : "voix",
         teacherModel: textMode ? teacherModel : undefined,
@@ -473,7 +471,17 @@ export default function RevisionAgentScreen({ textMode = false }) {
                     Phonétique
                   </label>
                 )}
-                {vowelRoute && (
+                {vowelRoute && pronunciationBox && (
+                  <label className="revision-agent-vowel-route">
+                    <input
+                      type="checkbox"
+                      checked={pronunciationChecked}
+                      onChange={(e) => setPronunciationChecked(e.target.checked)}
+                    />
+                    Évaluer la prononciation (slower)
+                  </label>
+                )}
+                {vowelRoute && !pronunciationBox && (
                   <div className="revision-agent-field" role="radiogroup" aria-label="Modèles de la prononciation">
                     Modèles de la prononciation
                     <div className="revision-agent-scope">
@@ -503,49 +511,15 @@ export default function RevisionAgentScreen({ textMode = false }) {
               </div>
             )}
 
-            {/* Lecture : toujours le texte de la leçon choisie, rien à choisir (cf. demande explicite du user). */}
-            {!lessonOnly && (
-              <div className="revision-agent-field">
-                Contenu révisé
-                <div className="revision-agent-scope">
-                  <label>
-                    <input
-                      type="checkbox"
-                      checked={currentLesson}
-                      onChange={(e) => setCurrentLesson(e.target.checked)}
-                    />
-                    Leçon en cours
-                  </label>
-                  <label>
-                    <input
-                      type="checkbox"
-                      checked={previousLessons}
-                      onChange={(e) => setPreviousLessons(e.target.checked)}
-                    />
-                    Leçons antérieures
-                  </label>
-                </div>
-              </div>
-            )}
-
-            {!scopeChosen && <p className="muted revision-agent-note">Coche au moins un contenu à réviser.</p>}
-            {scopeChosen && !taskAvailable(task) && (
+            {!taskAvailable(task) && (
               <p className="muted revision-agent-note">
                 {needsText(task)
                   ? "Cette leçon n'a pas de texte."
                   : needsQuestions(task)
                     ? "Le texte de cette leçon n'a pas de questions."
-                    : needsPhrases(task)
-                      ? "Aucune leçon antérieure à la première leçon."
-                      : needsAnswers(task)
-                        ? "Cette leçon ne contient que des questions."
-                        : needsConcepts(task)
-                          ? !conceptSeen(lessonCode)
-                            ? "Aucun concept n'a encore été vu à cette leçon."
-                            : currentLesson
-                              ? "Cette leçon n'introduit pas de concept : coche « Leçons antérieures »."
-                              : "Aucun concept dans les leçons antérieures : coche « Leçon en cours »."
-                          : "Cette tâche n'est pas encore disponible."}
+                    : needsConcepts(task)
+                      ? "Aucun concept n'a encore été vu à cette leçon."
+                      : "Cette tâche n'est pas encore disponible."}
               </p>
             )}
           </fieldset>
@@ -603,6 +577,7 @@ export default function RevisionAgentScreen({ textMode = false }) {
       <div className={`revision-agent-session ${billPhase === "leaving" ? "ra-bill-leaving" : ""}`}>
         <BillContext.Provider value={session.bill}>
         <BillCloseContext.Provider value={closeBill}>
+        <SkipIntroContext.Provider value={session.introSkippable ? session.skipIntro : null}>
           {billPhase === "closed" ? null : sessionTask === "comprehension" ? (
             <ComprehensionBoard
               key={sessionRun}
@@ -625,6 +600,23 @@ export default function RevisionAgentScreen({ textMode = false }) {
               score={session.score}
               onNext={session.next}
               clock={sessionControls || null}
+              composer={composer()}
+            />
+          ) : sessionTask === "expression" && textMode ? (
+            <ExpressionTextBoard
+              key={sessionRun}
+              teacher={session.teacher}
+              exercise={session.exercise}
+              hint={session.hint}
+              closing={session.closing}
+              score={session.score}
+              done={session.phase === "done"}
+              notice={session.notice}
+              onHint={session.requestHint}
+              onNext={session.next}
+              clock={sessionControls || null}
+              keepOnDone
+              // Comme en question : l'évaluation s'affiche dans la fenêtre de la réponse.
               composer={composer()}
             />
           ) : sessionTask === "expression" ? (
@@ -673,7 +665,25 @@ export default function RevisionAgentScreen({ textMode = false }) {
               onNext={session.next}
               clock={sessionControls || null}
               keepOnDone={textMode}
-              composer={composer(session.evaluation)}
+              // Sans Gemini Live, comme en complétion : l'évaluation s'affiche dans la fenêtre de la réponse.
+              composer={composer()}
+            />
+          ) : sessionTask === "mot" && textMode ? (
+            <WordTextBoard
+              key={sessionRun}
+              teacher={session.teacher}
+              exercise={session.exercise}
+              hint={session.hint}
+              closing={session.closing}
+              score={session.score}
+              done={session.phase === "done"}
+              notice={session.notice}
+              onHint={session.requestHint}
+              onNext={session.next}
+              clock={sessionControls || null}
+              keepOnDone
+              // Comme en expression libre : l'évaluation s'affiche dans la fenêtre de la réponse.
+              composer={composer()}
             />
           ) : sessionTask === "mot" ? (
             <WordBoard
@@ -753,6 +763,7 @@ export default function RevisionAgentScreen({ textMode = false }) {
               composer={composer(undefined, extractText(session.text, session.extract))}
             />
           )}
+        </SkipIntroContext.Provider>
         </BillCloseContext.Provider>
         </BillContext.Provider>
       </div>

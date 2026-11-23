@@ -18,7 +18,7 @@ function Mixed({ text }) {
 // d'introduction, une puce par règle ou par forme — le terme en gras, sa
 // traduction, la règle, puis les exemples « hébreu — traduction » —, et une
 // remarque finale. À défaut, le texte rédigé (details).
-function Course({ topic }) {
+export function Course({ topic }) {
   const course = topic.course;
   if (!course) return <Mixed text={topic.details} />;
   return (

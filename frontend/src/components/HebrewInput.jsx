@@ -1,56 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { VoicePrefill } from "./VoicePrefill";
+import { TRANSLIT_MAP, finalizeWordAt } from "./hebrewKeys";
 import "./HebrewInput.css";
 import "./ConfigModal.css";
 
 const KEYBOARD_VISIBLE_KEY = "hebrew-keyboard-visible";
 const VOICE_PREFILL_VISIBLE_KEY = "voice-prefill-visible";
 
-// Mapping du clavier hébreu physique français AZERTY (cf.
-// instructions/keyboard/example.jpg — vrai sticker de clavier bilingue
-// hébreu/AZERTY vendu dans le commerce). Contrairement au clavier QWERTY,
-// AZERTY inverse physiquement A<->Q, Z<->W et M<->; : chaque lettre hébraïque
-// reste donc sur la MÊME touche physique que sur un clavier hébreu/QWERTY
-// standard, mais son étiquette latine change en conséquence (ex: la touche
-// physique "A/Q" porte ש sur un clavier hébreu/QWERTY ; sur AZERTY cette
-// même touche physique s'appelle "Q", donc q -> ש ici, pas a).
-// a et z tombent sur des touches de ponctuation du clavier hébreu (/ et '),
-// pas sur une lettre — comportement authentique du clavier réel, pas un
-// oubli. צ/ת/ץ sont sur les touches de ponctuation ,/;/ : (accessibles
-// uniquement via ces touches sur un vrai clavier, pas via une lettre a-z).
-const TRANSLIT_MAP = {
-  a: "/",
-  b: "נ",
-  c: "ב",
-  d: "ג",
-  e: "ק",
-  f: "כ",
-  g: "ע",
-  h: "י",
-  i: "ן",
-  j: "ח",
-  k: "ל",
-  l: "ך",
-  m: "ף",
-  n: "מ",
-  o: "ם",
-  p: "פ",
-  q: "ש",
-  r: "ר",
-  s: "ד",
-  t: "א",
-  u: "ו",
-  v: "ה",
-  w: "ז",
-  x: "ס",
-  y: "ט",
-  z: "'",
-  ",": "צ",
-  ";": "ת",
-  ":": "ץ",
-};
-
-const FINAL_FORMS = { כ: "ך", מ: "ם", נ: "ן", פ: "ף", צ: "ץ" };
 
 // Touches "brutes" du clavier virtuel : insèrent directement le caractère
 // lui-même plutôt qu'une lettre hébraïque translittérée — même résultat
@@ -78,14 +34,6 @@ const AZERTY_ROWS = [
 // combine donc les deux signaux pour une détection robuste.
 function isAltGrPressed(e) {
   return (e.getModifierState && e.getModifierState("AltGraph")) || (e.ctrlKey && e.altKey);
-}
-
-function finalizeWordAt(text, cursor) {
-  const i = cursor - 1;
-  if (i < 0) return text;
-  const finalForm = FINAL_FORMS[text[i]];
-  if (!finalForm) return text;
-  return text.slice(0, i) + finalForm + text.slice(i + 1);
 }
 
 export default function HebrewInput({
@@ -332,42 +280,50 @@ export default function HebrewInput({
           .voice-prefill-frame-wrap, nécessaire pour l'animation d'ouverture/
           fermeture — un démontage direct sauterait la transition, cf.
           demande explicite du user (même animation que le bloc pré-remplir). */}
-      <div className={`hebrew-keyboard-wrap${keyboardVisible ? " open" : ""}`}>
-        <div className="hebrew-keyboard-inner">
-          <div className="hebrew-keyboard">
-            {AZERTY_ROWS.map((row, i) => (
-              <div key={i} className="hebrew-keyboard-row">
-                {row.map((latin) => {
-                  const isRaw = latin in RAW_KEYS;
-                  const insertChar = isRaw ? RAW_KEYS[latin] : TRANSLIT_MAP[latin];
-                  return (
-                    <button
-                      key={latin}
-                      type="button"
-                      className={`hebrew-key${activeKey === latin ? " active" : ""}`}
-                      // Empêche le bouton de voler le focus au textarea (comportement
-                      // par défaut au mousedown) : sans ça, chaque clic déclenche un
-                      // blur -> finalizeWordAt en plein milieu du mot (la lettre tout
-                      // juste tapée se retrouve en forme finale alors que d'autres
-                      // lettres suivent), cf. bug rapporté par le user.
-                      onMouseDown={(e) => e.preventDefault()}
-                      onClick={() => handleKeyClick(insertChar)}
-                    >
-                      <span className="hebrew-key-hebrew">{insertChar}</span>
-                      {!isRaw && <span className="hebrew-key-latin">{latin}</span>}
-                    </button>
-                  );
-                })}
-              </div>
-            ))}
-            <div className="hebrew-keyboard-row">
-              <button
-                type="button"
-                className={`hebrew-key hebrew-key-space${activeKey === " " ? " active" : ""}`}
-                onMouseDown={(e) => e.preventDefault()}
-                onClick={() => handleKeyClick(" ")}
-              />
+      <HebrewKeyboard visible={keyboardVisible} activeKey={activeKey} onKey={handleKeyClick} />
+    </div>
+  );
+}
+
+// Le clavier virtuel seul (cf. HebrewInput), réutilisé ailleurs (le crayon de la réponse de l'élève, cf.
+// StudentAnswer) : onKey reçoit le caractère de la touche (" " pour l'espace).
+export function HebrewKeyboard({ visible, activeKey = null, onKey }) {
+  return (
+    <div className={`hebrew-keyboard-wrap${visible ? " open" : ""}`}>
+      <div className="hebrew-keyboard-inner">
+        <div className="hebrew-keyboard">
+          {AZERTY_ROWS.map((row, i) => (
+            <div key={i} className="hebrew-keyboard-row">
+              {row.map((latin) => {
+                const isRaw = latin in RAW_KEYS;
+                const insertChar = isRaw ? RAW_KEYS[latin] : TRANSLIT_MAP[latin];
+                return (
+                  <button
+                    key={latin}
+                    type="button"
+                    className={`hebrew-key${activeKey === latin ? " active" : ""}`}
+                    // Empêche le bouton de voler le focus au textarea (comportement
+                    // par défaut au mousedown) : sans ça, chaque clic déclenche un
+                    // blur -> finalizeWordAt en plein milieu du mot (la lettre tout
+                    // juste tapée se retrouve en forme finale alors que d'autres
+                    // lettres suivent), cf. bug rapporté par le user.
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => onKey(insertChar)}
+                  >
+                    <span className="hebrew-key-hebrew">{insertChar}</span>
+                    {!isRaw && <span className="hebrew-key-latin">{latin}</span>}
+                  </button>
+                );
+              })}
             </div>
+          ))}
+          <div className="hebrew-keyboard-row">
+            <button
+              type="button"
+              className={`hebrew-key hebrew-key-space${activeKey === " " ? " active" : ""}`}
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => onKey(" ")}
+            />
           </div>
         </div>
       </div>

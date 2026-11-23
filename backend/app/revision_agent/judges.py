@@ -161,9 +161,14 @@ entendue, écrite en lettres latines, voyelles comprises, par un autre modèle q
 La transcription n'a pas de voyelles, et une même lettre peut s'y lire de deux façons (ב : b ou v, כ : k ou kh, פ : p
 ou f) : ne suppose jamais que l'élève a lu le mot autrement. Ne juge que la prononciation : ni la grammaire, ni le
 choix des mots, ni l'orthographe de la transcription.
+Il n'y a pas de prononciation de référence : la transcription a été écrite d'après ce que l'élève a dit. Donne-lui le
+bénéfice du doute : une prononciation qui est une lecture valable de ces lettres, dans cette phrase, n'est jamais une
+faute, même si une autre lecture te semble plus probable ; ne relève une faute que si ce qu'il a dit ne correspond à
+aucune lecture valable du mot. Dans le doute, pas de faute.
 Pour chaque mot de la transcription, dans l'ordre :
 - mot : le mot tel qu'il est écrit dans la transcription ;
-- correct : sa prononciation correcte dans cette phrase, en lettres latines (בא dans « הוא בא » : « ba ») ;"""
+- correct : sa prononciation correcte dans cette phrase, en lettres latines : parmi ses lectures valables dans cette
+  phrase, celle qui est la plus proche de ce que l'élève a dit (בא dans « הוא בא » : « ba ») ;"""
 READING_INPUT = """Voici un texte hébreu qu'un élève débutant vient de lire à voix haute, sa prononciation correcte, et
 sa prononciation entendue, écrite en lettres latines, voyelles comprises, par un modèle qui a écouté sa lecture. Ne
 juge que la prononciation des mots qu'il a lus : un mot sauté, ajouté ou remplacé par un autre est relevé ailleurs ;
@@ -242,9 +247,13 @@ async def mispronounced(text: str, phonetic: str, model: str, expected_phonetic:
     l'hébreu parlé, pas une faute importante) : d'une réponse, text sa transcription ; d'une lecture, text le texte
     lu et expected_phonetic sa prononciation correcte. Aucun si l'appel échoue."""
     prompt, contents = pronunciation_request(text, phonetic, expected_phonetic)
+    # Sans prononciation de référence (une réponse libre), le juge la déduit lui-même : un palier de réflexion de plus
+    # (cf. demande explicite du user ; sans elle, il inventait des prononciations fausses, « li-glot » pour ולגלות) ; la
+    # lecture, qui a sa référence, garde la réflexion minimale.
+    thinking = "minimal" if expected_phonetic else "low"
     try:
         words = [w for w in json.loads(await translate(contents, prompt, PRONUNCIATION_SCHEMA, model,
-                                                     "Juge de prononciation") or "[]")
+                                                     "Juge de prononciation", thinking) or "[]")
                  if isinstance(w, dict)]
     except Exception:
         log.exception("contrôle de la prononciation impossible : %s · %s", text, phonetic)

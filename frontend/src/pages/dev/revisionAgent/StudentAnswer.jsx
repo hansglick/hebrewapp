@@ -7,6 +7,7 @@ import { graphemes, withoutNikkud } from "./hebrew";
 import RecordButton from "./RecordButton";
 import { SPEECH_STEP_MS } from "./TeacherSpeech";
 import CleanReading from "./CleanReading";
+import CorrectionField from "./CorrectionField";
 import { Dimensions } from "./CompletionBoard";
 import "../../../components/ConfigModal.css";
 
@@ -283,12 +284,6 @@ export default function StudentAnswer({
       sendText();
     }
   };
-  // Le champ du crayon prend la hauteur de son texte.
-  const growField = (field) => {
-    if (!field) return;
-    field.style.height = "auto";
-    field.style.height = `${field.scrollHeight}px`;
-  };
   // La réponse corrigée remplace l'affichée (son enregistrement reste à réécouter).
   const sendCorrection = () => {
     const message = editing?.draft.trim();
@@ -425,39 +420,14 @@ export default function StudentAnswer({
                 )}
                 <div className="ra-exchange-text">
                   {correcting ? (
-                    <div className="ra-exchange-edit">
-                      {/* Toute la phrase, à la ligne s'il le faut (cf. demande explicite du user) : le champ
-                          grandit avec son texte (cf. growField). Entrée envoie, Maj+Entrée va à la ligne. */}
-                      <textarea
-                        ref={growField}
-                        rows={1}
-                        dir="auto"
-                        lang="he"
-                        value={editing.draft}
-                        onChange={(e) => {
-                          setEditing({ ...editing, draft: e.target.value });
-                          growField(e.target);
-                        }}
-                        onKeyDown={(e) => {
-                          e.stopPropagation(); // pas l'envoi du champ principal (cf. onKeyDown)
-                          if (e.key === "Enter" && !e.shiftKey) {
-                            e.preventDefault();
-                            sendCorrection();
-                          }
-                          if (e.key === "Escape") setEditing(null);
-                        }}
-                        aria-label="Ma réponse corrigée"
-                        autoFocus
-                      />
-                      <button
-                        type="button"
-                        className="ra-composer-send"
-                        onClick={sendCorrection}
-                        disabled={!editing.draft.trim()}
-                      >
-                        Envoyer
-                      </button>
-                    </div>
+                    // Toute la phrase, à la ligne s'il le faut, avec le clavier hébreu à la demande (cf.
+                    // CorrectionField).
+                    <CorrectionField
+                      value={editing.draft}
+                      onChange={(draft) => setEditing((current) => current && { ...current, draft })}
+                      onSend={sendCorrection}
+                      onCancel={() => setEditing(null)}
+                    />
                   ) : sent.live && heard === null ? (
                     // Ce que l'élève dit, transcrit pendant qu'il parle.
                     <p className="ra-answer ra-answer-live" dir="rtl" lang="he">

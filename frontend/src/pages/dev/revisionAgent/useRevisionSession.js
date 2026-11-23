@@ -90,6 +90,8 @@ export function useRevisionSession() {
   // La dernière relecture demandée de l'orthographe ({seq, text, changed}, cf. respell).
   const [respelled, setRespelled] = useState(null);
   const [exchange, setExchange] = useState(null);
+  // Page texte : l'accueil enregistré peut être passé (bouton « Passer l'intro », cf. TaskLayout).
+  const [introSkippable, setIntroSkippable] = useState(false);
   const wsRef = useRef(null);
   const audioRef = useRef(null);
 
@@ -145,6 +147,7 @@ export function useRevisionSession() {
       setIntent(null);
       setLiveText("");
       setExchange(null);
+      setIntroSkippable(false);
       setStatus("connecting");
 
       const textMode = params.mode === "texte";
@@ -246,6 +249,9 @@ export function useRevisionSession() {
           case "interrupt":
             audioRef.current?.flush();
             break;
+          case "intro_skip":
+            setIntroSkippable(Boolean(msg.available));
+            break;
           case "bill":
             setBill(msg.bill);
             break;
@@ -296,6 +302,7 @@ export function useRevisionSession() {
         setPaused(false);
         setAnswering(false);
         setLanguage(null);
+        setIntroSkippable(false);
       };
 
       if (textMode) return;
@@ -381,6 +388,14 @@ export function useRevisionSession() {
     if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ type: "retry" }));
   }, []);
 
+  // Bouton « Passer l'intro » : le prof se tait et lance tout de suite le premier exercice (cf. session.skip_intro).
+  const skipIntro = useCallback(() => {
+    const ws = wsRef.current;
+    if (ws?.readyState !== WebSocket.OPEN) return;
+    setIntroSkippable(false);
+    ws.send(JSON.stringify({ type: "skip_intro" }));
+  }, []);
+
   // Tâche « Question » : l'élève a cliqué sur la pastille de l'indice.
   const requestHint = useCallback(() => {
     const ws = wsRef.current;
@@ -397,7 +412,8 @@ export function useRevisionSession() {
   return {
     status, phase, seconds, teacher, extract, text, highlight, excerpts, answer, exercise, solution, notice, paused, answering, language, firstTurnDone,
     question, evaluation, topics, hints, declension, declensionEvaluation, closing, score, hint, answerFrame, bill, transcript, intent, respelled, liveText, liveReady, exchange,
-    start, stop, next, retry, requestHint, switchLanguage, listen, setPerReading, sendText, sendAudio,
+    introSkippable,
+    start, stop, next, retry, requestHint, skipIntro, switchLanguage, listen, setPerReading, sendText, sendAudio,
     startAudio, sendAudioChunk, cancelAudio, respell,
   };
 }

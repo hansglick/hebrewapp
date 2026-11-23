@@ -1,14 +1,19 @@
 import { useEffect, useState } from "react";
 import { Answer, Evaluation } from "./Assessment";
 import Followup from "./Followup";
+import Verification from "./Verification";
 import Program from "./Program";
 import { HintDot } from "./QuestionBoard";
 import TaskLayout from "./TaskLayout";
-import TeacherSpeech from "./TeacherSpeech";
+import TeacherSpeech, { SPEECH_STEP_MS } from "./TeacherSpeech";
+import { graphemes } from "./hebrew";
 
 const EXERCISE_NAMES = { completion: "Complétion" };
 // Effacement de la réponse précédente quand l'élève en redonne une (cf. .ra-assessment-erasing).
 const ERASE_MS = 700;
+// L'énoncé s'écrit au tableau caractère par caractère, au pas de la parole du prof (cf. Statement) ; entre le début
+// de phrase et la contrainte, une courte pause (en pas d'écriture).
+const STATEMENT_PAUSE_STEPS = 8;
 
 // Le début de phrase (cf. demande explicite du user) ; avec le second indice,
 // le début prolongé, sa partie nouvelle surlignée comme l'extrait à lire de la
@@ -25,6 +30,65 @@ function Prefix({ prefix, longer }) {
       )}{" "}
       …
     </span>
+  );
+}
+
+// L'énoncé au tableau (cf. demande explicite du user) : il s'écrit comme un flux, caractère par caractère, d'abord
+// le début de phrase hébreu, de droite à gauche, puis, après une courte pause, la contrainte en français dessous, de
+// gauche à droite ; la pastille de l'indice n'apparaît qu'une fois tout écrit. Remonté à chaque phrase (cf. la clé
+// du tableau), il recommence à zéro.
+function Statement({ exercise, hint, erased, onHint }) {
+  const prefixChars = graphemes(`${exercise.prefix} …`);
+  const constraint = exercise.constraint.charAt(0).toUpperCase() + exercise.constraint.slice(1);
+  const constraintChars = graphemes(constraint);
+  const total = prefixChars.length + STATEMENT_PAUSE_STEPS + constraintChars.length;
+  const [count, setCount] = useState(0);
+  const writing = count < total;
+  useEffect(() => {
+    if (!writing) return undefined;
+    const timer = setTimeout(() => setCount((n) => n + 1), SPEECH_STEP_MS);
+    return () => clearTimeout(timer);
+  }, [count, writing]);
+  const prefixShown = Math.min(count, prefixChars.length);
+  const constraintShown = Math.max(0, count - prefixChars.length - STATEMENT_PAUSE_STEPS);
+  const caret = <span className="ra-caret" aria-hidden="true" />;
+  return (
+    <ul className="ra-completion-items">
+      {/* L'hébreu, de droite à gauche, calé à droite : la pastille au bout de la phrase, à gauche. */}
+      <li className="ra-completion-line" dir="rtl">
+        {writing ? (
+          <span className="ra-completion-prefix" dir="rtl" lang="he">
+            {prefixChars.slice(0, prefixShown).join("")}
+            {prefixShown < prefixChars.length && caret}
+          </span>
+        ) : (
+          <Prefix prefix={exercise.prefix} longer={hint?.prefix} />
+        )}
+        {hint?.offered && !erased && !writing && (
+          <HintDot key={`${exercise.number}-${hint.action ? 2 : 1}`} onClick={onHint} />
+        )}
+      </li>
+      {/* Premier indice (l'action) : il glisse entre le début de phrase et la contrainte (cf. demande explicite du
+          user). */}
+      {hint?.action && !erased && (
+        <li className="ra-completion-hint-line">
+          <div className="ra-completion-hint-inner">
+            <p className="ra-question-hint">
+              Indice : <strong>{hint.action}</strong>
+            </p>
+          </div>
+        </li>
+      )}
+      <li className="ra-completion-constraint-line">
+        {/* Calée à droite : la suite à écrire garde sa place, invisible, pour que la ligne s'écrive bien de gauche à
+            droite sans glisser. */}
+        <strong className="ra-completion-constraint">
+          {constraintChars.slice(0, constraintShown).join("")}
+          {constraintShown > 0 && constraintShown < constraintChars.length && caret}
+          <span className="ra-completion-unwritten">{constraintChars.slice(constraintShown).join("")}</span>
+        </strong>
+      </li>
+    </ul>
   );
 }
 
@@ -134,41 +198,17 @@ export default function CompletionBoard({
       speech
     );
 
-  // Le tableau s'efface quand l'élève réussit la phrase affichée, et avant la
-  // suivante (cf. .ra-slate).
+  // Le tableau s'efface au passage à la phrase suivante (closing), comme la
+  // réponse de l'élève (cf. demande explicite du user, et .ra-slate) : pas dès
+  // le verdict, l'élève lit encore sa phrase réussie à ce moment-là.
   const shown = exercise ?? lastExercise;
-  const succeeded = score?.event?.ok && shown && score.event.question === shown.number;
-  const erased = !done && (closing || !exercise || succeeded);
+  const erased = !done && (closing || !exercise);
   const board = (shown || done) && (
     <div key={done ? "done" : `completion-${shown.number}`} className={`ra-slate ${erased ? "ra-slate-erased" : ""}`}>
       {done ? (
         <p className="ra-done">Toutes les phrases ont été complétées.</p>
       ) : (
-        <>
-          <ul className="ra-completion-items">
-            {/* L'hébreu, de droite à gauche, calé à droite : la pastille au bout de la phrase, à gauche. */}
-            <li className="ra-completion-line" dir="rtl">
-              <Prefix prefix={shown.prefix} longer={hint?.prefix} />
-              {hint?.offered && !erased && <HintDot key={`${shown.number}-${hint.action ? 2 : 1}`} onClick={onHint} />}
-            </li>
-            {/* Premier indice (l'action) : il glisse entre le début de phrase et la contrainte (cf. demande
-                explicite du user). */}
-            {hint?.action && !erased && (
-              <li className="ra-completion-hint-line">
-                <div className="ra-completion-hint-inner">
-                  <p className="ra-question-hint">
-                    Indice : <strong>{hint.action}</strong>
-                  </p>
-                </div>
-              </li>
-            )}
-            <li className="ra-completion-constraint-line">
-              <strong className="ra-completion-constraint">
-                {shown.constraint.charAt(0).toUpperCase() + shown.constraint.slice(1)}
-              </strong>
-            </li>
-          </ul>
-        </>
+        <Statement exercise={shown} hint={hint} erased={erased} onHint={onHint} />
       )}
     </div>
   );
@@ -228,6 +268,7 @@ export default function CompletionBoard({
         />
       }
       materialLabel="Programme"
+      check={shown?.check && !done ? <Verification check={shown.check} /> : null}
       followup={topics && <Followup history={score?.history ?? []} names={EXERCISE_NAMES} />}
       followupLabel="Suivi"
       wideMain

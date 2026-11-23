@@ -39,13 +39,15 @@ from pathlib import Path
 
 from fastapi import WebSocket, WebSocketDisconnect
 
+from app.revision_agent import prompts
 from app.revision_agent.config import DEBUG_STUDENT_AUDIO, FRENCH_SPEECH_MODEL, SAMPLE_RATE
 from app.revision_agent.gemini_live import GeminiLive, LiveEvent
 from app.revision_agent.journal import SKIPPED_BROWSER_MESSAGES, SessionJournal
 from app.revision_agent.judges import faults, judged_note, mispronounced
 from app.revision_agent.live_transcribe import LiveTranscriber
 from app.revision_agent.text_teacher import TextTeacher
-from app.revision_agent.transcribe import TEACHER_CONTEXT, heard_phonetic, in_hebrew_letters, respelled, transcribe
+from app.revision_agent.transcribe import (TEACHER_CONTEXT, french_words, heard_phonetic, in_hebrew_letters, respelled,
+                                          spoken_french, transcribe)
 from app.revision_agent.translate import FLASH_USAGE, flash_bill, french_speech, translate_to_french
 
 log = logging.getLogger("revision_agent.session")
@@ -157,6 +159,9 @@ class TeacherSession:
         self.mic = bytearray()
         self.voice: tuple[float, float] | None = None
         self.journal: SessionJournal | None = None  # journal de la séance, branché par le routeur (cf. attach)
+        # Page texte : l'accueil enregistré peut être passé (bouton « Passer l'intro », cf. skip_intro) tant que ni
+        # l'élève ni le prof n'ont commencé l'exercice.
+        self.intro_skippable = False
 
     def attach(self, journal: SessionJournal) -> None:
         self.journal = self.live.journal = journal
@@ -255,6 +260,9 @@ class TeacherSession:
                             await self.to_browser({"type": "live_ready"})
                         self.transcriber = LiveTranscriber(show, ready)
                     continue
+                if data.get("type") == "skip_intro":
+                    await self.skip_intro()
+                    continue
                 if data.get("type") == "student_audio":
                     # Mode texte : la réponse enregistrée, transcrite puis traitée comme une réponse écrite.
                     self.background.append(asyncio.create_task(self.on_student_audio(str(data.get("audio") or ""))))
@@ -278,8 +286,26 @@ class TeacherSession:
             await self.to_browser({"type": "exchange", "kind": "evaluation", "evaluation": evaluation} if evaluation
                                   else {"type": "exchange", "kind": "conversation"})
 
+    async def close_intro(self) -> None:
+        """Le bouton « Passer l'intro » disparaît : l'exercice a commencé (l'élève a répondu, le prof a appelé une
+        fonction) ou l'élève l'a passée."""
+        if self.intro_skippable:
+            self.intro_skippable = False
+            await self.to_browser({"type": "intro_skip", "available": False})
+
+    async def skip_intro(self) -> None:
+        """Bouton « Passer l'intro » (cf. demande explicite du user) : la voix du prof se coupe, et il lance tout de
+        suite le premier exercice, comme si l'élève lui avait dit qu'il était prêt."""
+        if not self.intro_skippable:
+            return
+        log.info("accueil passé par l'élève")
+        await self.close_intro()
+        await self.cut_teacher()
+        await self.live.app_message(prompts.INTRO_SKIPPED)
+
     async def on_student_text(self, text: str, spoken: bool = False, corrected: bool = False) -> None:
         if text and self.started_at is not None:
+            await self.close_intro()
             await self.on_event(LiveEvent("user_text", f"{text} "))
             self.exchange_open, self.exchange_evaluated = True, False
             # Double route voyelle : la prononciation entendue (vide pour une réponse corrigée à la main, cf.
@@ -351,8 +377,14 @@ class TeacherSession:
         if transcriber:
             await self.heard_live(wav, transcriber, phonetic, started)
             return
+        # Une question au prof, en français, que Transcribe traduirait en hébreu (cf. transcribe.spoken_french) : un
+        # second modèle écoute en même temps.
+        french = asyncio.create_task(spoken_french(wav))
         try:
             said = await transcribe(wav)
+            if (heard_french := await french) and french_words(said) < french_words(heard_french):
+                log.info("réponse en français : %s (Transcribe : %s)", heard_french, said)
+                said = heard_french
             text = await in_hebrew_letters(said) if said else ""
             if text and self.respell_spoken:
                 text = await respelled(text, self.spelling_context(), self.spelling_label())
@@ -494,6 +526,7 @@ class TeacherSession:
             if self.exchange_open and event.data["name"].startswith("evaluer"):
                 self.exchange_open, self.exchange_evaluated = False, True
                 await self.to_browser({"type": "exchange", "kind": "evaluation"})
+            await self.close_intro()
             if DEBUG_STUDENT_AUDIO and event.data["name"].startswith("evaluer") and self.started_at is not None:
                 self.save_student_audio(event.data["name"])
             await self.on_tool_call(event.data)
@@ -513,6 +546,10 @@ class TeacherSession:
             self.background.append(asyncio.create_task(translate_to_french("שָׁלוֹם")))
             await self.to_browser({"type": "status", "state": "live"})
             await self.on_started()
+            # Page texte avec un accueil enregistré : il peut être passé (cf. skip_intro).
+            if isinstance(self.live, TextTeacher) and self.live.intro:
+                self.intro_skippable = True
+                await self.to_browser({"type": "intro_skip", "available": True})
         elif event.kind == "error":
             log.warning("Erreur du modèle live : %s", event.data)
             if self.journal:

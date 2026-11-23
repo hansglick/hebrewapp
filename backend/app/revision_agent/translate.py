@@ -55,9 +55,9 @@ _client: genai.Client | None = None
 FLASH_USAGE: ContextVar[dict[tuple[str, str], Counter] | None] = ContextVar("flash_usage", default=None)
 
 # Les postes de la facture, dans l'ordre où elle les liste : les étapes des schémas (cf. demande explicite du user).
-BILL_ITEMS = ("Transcription en direct", "Transcription hébraïque", "Lettres hébraïques", "Relecture de l'orthographe",
+BILL_ITEMS = ("Transcription en direct", "Transcription hébraïque", "Langue de la réponse", "Lettres hébraïques", "Relecture de l'orthographe",
               "Transcription phonétique", "Juge des mots", "Juge de prononciation", "Juge de la phrase",
-              "Juge de la contrainte", "Juge de la plausibilité", "Juge de la grammaire",
+              "Juge de la contrainte", "Juge des contraintes", "Juge de la consigne", "Juge de la réponse", "Juge de la plausibilité", "Juge de la grammaire",
               "Préparation de la déclinaison", "Juge de la déclinaison", "Commentaires en français",
               "Traduction du prof", "Le prof parle français", "Voix du prof")
 
@@ -108,8 +108,9 @@ async def french_speech(french: str, model: str = FRENCH_SPEECH_MODEL) -> tuple[
 
 
 async def translate(text: str, prompt: str, schema: dict | None = None, model: str = TRANSLATION_MODEL,
-                    item: str = "Traduction du prof") -> str:
-    """Un appel au modèle, compté dans la facture au poste item (cf. BILL_ITEMS)."""
+                    item: str = "Traduction du prof", thinking: str = "minimal") -> str:
+    """Un appel au modèle, compté dans la facture au poste item (cf. BILL_ITEMS) ; thinking : son niveau de
+    réflexion (« minimal » par défaut, cf. ci-dessous ; plus haut pour un juge qui en a besoin)."""
     global _client
     _client = _client or genai.Client(api_key=GEMINI_API_KEY)  # un seul client : la connexion reste ouverte entre deux traductions
     json_output = {"response_mime_type": "application/json", "response_schema": schema} if schema else {}
@@ -119,7 +120,7 @@ async def translate(text: str, prompt: str, schema: dict | None = None, model: s
         # Réflexion minimale : une traduction courte n'en a pas besoin, et elle doit suivre la voix du prof.
         config=types.GenerateContentConfig(
             system_instruction=prompt, temperature=0,
-            thinking_config=types.ThinkingConfig(thinking_level="minimal"), **json_output,
+            thinking_config=types.ThinkingConfig(thinking_level=thinking), **json_output,
         ),
     )
     count_response(item, model, response)

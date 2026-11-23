@@ -50,7 +50,9 @@ from app.revision_agent.gemini_live import GeminiLive, LiveEvent
 from app.revision_agent.intros import CONGRATULATIONS_TEXTS
 from app.revision_agent.judges import (error_list, judge_sentence, mispronounced, no_fault, plausibility, sense_errors,
                                        teacher_errors)
-from app.revision_agent.passages import is_previous, lesson_number
+from app.revision_agent.checks import sentence_check
+from app.revision_agent.draws import RECENCY_HALF_LIFE, draw
+from app.revision_agent.passages import lesson_number
 from app.revision_agent.schema import (NO_RESPELL, app_message, as_json, farewell, pronunciation_judge, step, teacher,
                                        teacher_voice, transcription, welcome)
 from app.revision_agent.transcribe import TEACHER_CONTEXT
@@ -60,7 +62,6 @@ from app.revision_agent.utterances import lesson_utterances, sentence_key
 log = logging.getLogger("revision_agent.completion")
 
 SENTENCES_PER_ROUND = 6  # comme la question (cf. demande explicite du user)
-CURRENT_LESSON_SENTENCES = 2  # phrases du concept de la leçon en cours quand les leçons antérieures sont aussi cochées
 HESITATION_SECONDS = 5  # silence de l'élève au-delà duquel la pastille de l'indice apparaît
 TEACHER_START_TIMEOUT = 4  # après une réussite, délai laissé au prof pour commencer à féliciter l'élève
 # Libellé court d'un concept sans petit cours (cf. concept_topic).
@@ -125,37 +126,16 @@ class Item:
 
 
 def items_for(lesson: str, u: dict, level: int) -> list[Item]:
-    """Un exercice par concept de l'énoncé vu au niveau level ou dans les leçons antérieures (cf. passages.is_previous),
-    s'il a une contrainte et un début à afficher (concept en tout début de phrase : écarté, cf. demande explicite du
-    user)."""
+    """Un exercice par concept de l'énoncé déjà vu au niveau level, s'il a une contrainte et un début à afficher
+    (concept en tout début de phrase : écarté, cf. demande explicite du user)."""
     items = []
     for c in u["concepts"]:
         concept = lesson_number(c["id"])
         prefix = (c.get("truncated_one") or "").strip()
-        if concept is not None and (concept == level or is_previous(concept, level)) and c.get("constraint") and HEBREW_LETTER.search(prefix):
+        if concept is not None and concept <= level and c.get("constraint") and HEBREW_LETTER.search(prefix):
             items.append(Item(lesson, c["id"], u["text"], prefix, (c.get("truncated_two") or "").strip(),
                               c["constraint"], (u.get("action") or {}).get("fr", ""), c["definition"]))
     return items
-
-
-def rotate(items: list[Item], seen: set[tuple[str, ...]]) -> list[Item]:
-    """Les exercices, un concept après l'autre, en tournant, jamais deux fois la même phrase, ni une simple variante
-    (cf. question.rotate ; seen : les phrases déjà prises)."""
-    pools: dict[str, list[Item]] = {}
-    for item in random.sample(items, len(items)):
-        pools.setdefault(item.concept, []).append(item)
-    order = list(pools.values())
-    random.shuffle(order)
-    drawn = []
-    while any(order):
-        for pool in order:
-            while pool:
-                item = pool.pop(0)
-                if sentence_key(item.sentence) not in seen:
-                    seen.add(sentence_key(item.sentence))
-                    drawn.append(item)
-                    break
-    return drawn
 
 
 def own(item: Item, lesson: str) -> bool:
@@ -168,30 +148,25 @@ def candidates(lesson: str) -> list[Item]:
     level = lesson_number(lesson)
     if level is None:
         return []
-    return [i for code, u in lesson_utterances(lesson, True, True) for i in items_for(code, u, level)]
+    return [i for code, u in lesson_utterances(lesson) for i in items_for(code, u, level)]
 
 
-def draw_items(lesson: str, current: bool, previous: bool) -> list[Item]:
-    """Les exercices, dans l'ordre du tirage : les SENTENCES_PER_ROUND premiers font la séance (moins s'il n'y en a
-    pas assez : la séance est écourtée). Les deux cases cochées, CURRENT_LESSON_SENTENCES viennent du concept de la
-    leçon en cours (cf. question.draw_items)."""
-    seen: set[tuple[str, ...]] = set()
-    items = candidates(lesson)
-    mine = rotate([i for i in items if own(i, lesson)], seen) if current else []
-    older = rotate([i for i in items if not own(i, lesson)], seen) if previous else []
-    if not (mine and older):
-        return mine or older
-    count = max(min(CURRENT_LESSON_SENTENCES, len(mine)), SENTENCES_PER_ROUND - len(older))
-    session = mine[:count] + older[:SENTENCES_PER_ROUND - count]
-    random.shuffle(session)
-    return session + mine[count:] + older[SENTENCES_PER_ROUND - count:]
+def draw_items(lesson: str) -> list[Item]:
+    """Les SENTENCES_PER_ROUND exercices de la séance (moins s'il n'y en a pas assez : la séance est écourtée), dans
+    l'ordre du tirage (cf. draws.draw, demande explicite du user) : chacun tiré selon la récence de son concept, d'un
+    concept pas encore pris tant qu'il en reste ; jamais deux fois la même phrase, ni une simple variante."""
+    level = lesson_number(lesson)
+    if level is None:
+        return []
+    return draw(candidates(lesson), level, SENTENCES_PER_ROUND, lambda item: item.concept,
+                novelty=lambda item, picked: item.concept not in {p.concept for p in picked},
+                key=lambda item: sentence_key(item.sentence))
 
 
-def qualified_concepts(lesson: str, current: bool, previous: bool) -> list[str]:
-    """Les concepts retenus par les cases cochées (ceux qui ont au moins un exercice), dans l'ordre des leçons."""
-    concepts = {i.concept for i in candidates(lesson)
-                if (current and own(i, lesson)) or (previous and not own(i, lesson))}
-    return sorted(concepts, key=lesson_number)
+def session_concepts(items: list[Item]) -> list[str]:
+    """Les concepts des exercices tirés (le programme de la séance, cf. demande explicite du user), dans l'ordre des
+    leçons."""
+    return sorted({i.concept for i in items}, key=lesson_number)
 
 
 @lru_cache(maxsize=1)
@@ -278,11 +253,12 @@ def is_attempt(text: str, prefix: str) -> bool:
     said, start = hebrew_words(text), hebrew_words(prefix)
     if not said:
         return False
-    if start and said[:len(start)] == start:
-        return True
+    # Le français d'abord : une question peut citer le début affiché (« comment on dit לא, לא, קר לי ? »).
     latin = LATIN_WORD.findall(text)
     if len(latin) >= QUESTION_LATIN_WORDS and len(latin) >= len(said):
         return False
+    if start and said[:len(start)] == start:
+        return True
     return not (said[0] in QUESTION_WORDS and text.strip().endswith("?"))
 
 
@@ -329,12 +305,19 @@ def schema(config: str = "sharp") -> dict:
     def judge_step(name: str, role: str, title: str, output: dict) -> dict:
         prompt, _, model, _ = completion_judges.JUDGES[name]
         return step("model", role, model=model, source="completion_judges.judge", title=title,
-                    system=prompt, message=completion_judges.judge_request(inputs, heard), output=as_json(output))
+                    hint=f"Réflexion « {completion_judges.THINKING.get(name, 'minimal')} ».", system=prompt, message=completion_judges.judge_request(inputs, heard, name), output=as_json(output))
 
     judges = [
         [judge_step("contrainte", "6a · Juge de la contrainte", "La contrainte est-elle respectée ?", ok)],
         [judge_step("grammaire", "6b · Juge de la grammaire", "Fautes de langue, mot par mot", grammar)],
-        [judge_step("plausibilite", "6c · Juge de la plausibilité", "La phrase a-t-elle un sens ?", ok)],
+        [step("model", "6c · Sens de la phrase", model=completion_judges.COMPLETION_PLAUSIBILITY_MODEL,
+              source="completion_judges.judge", title="La phrase traduite en français, ses fautes corrigées",
+              system=completion_judges.SENSE_PROMPT, message=heard, output="Nous allons à Haïfa et nous y mangeons."),
+         step("model", "6c · Juge de la plausibilité", model=completion_judges.COMPLETION_PLAUSIBILITY_MODEL,
+              source="completion_judges.judge", title="La phrase a-t-elle un sens ? (il ne voit que la traduction)",
+              system=completion_judges.PLAUSIBILITY_PROMPT,
+              message=completion_judges.judge_request(inputs, "Nous allons à Haïfa et nous y mangeons.", "plausibilite"),
+              output=as_json(ok))],
     ]
     if pronunciation:
         judges.append([pronunciation_judge("6d · Juge de prononciation", heard, phonetic, words,
@@ -363,15 +346,17 @@ def schema(config: str = "sharp") -> dict:
                  "questions." + ("" if pronunciation else " Ni transcription phonétique ni juge de prononciation."),
         "flow": [
             *([[[recorded]]] if (recorded := welcome("completion", language)) else []),
-            [[step("code", "1 · Les phrases", source="completion.draw_items · rotate",
+            [[step("code", "1 · Les phrases", source="completion.draw_items · draws.draw",
                    title="L'application tire les phrases",
                    text=f"{SENTENCES_PER_ROUND} phrases des leçons déjà vues, chacune avec un concept déjà vu au "
                         "niveau choisi, son début à afficher et sa contrainte (préparés d'avance, cf. "
                         "scripts/build_revision_completion_constraints.py).",
-                   items=("les concepts en alternance : un concept après l'autre, en tournant, pour la variété",
-                          "jamais deux fois la même phrase, ni une simple variante",
-                          "seulement les leçons cochées : la leçon en cours, les leçons antérieures, ou les deux "
-                          f"(alors {CURRENT_LESSON_SENTENCES} phrases du concept de la leçon en cours)",
+                   items=("les concepts de la leçon choisie et des leçons antérieures, chaque phrase tirée selon la "
+                          f"récence de son concept (son poids divisé par deux tous les {RECENCY_HALF_LIFE} leçons "
+                          "d'écart)",
+                          "un concept pas encore pris tant qu'il en reste, jamais deux fois la même phrase, ni une "
+                          "simple variante",
+                          "le programme de la séance : les concepts des phrases tirées",
                           "la phrase d'origine n'est jamais affichée : elle ne sert qu'aux indices"),
                    hint="À droite : le programme de la séance (un concept par tuile, avec son petit cours) et le "
                         "suivi.")]],
@@ -383,7 +368,9 @@ def schema(config: str = "sharp") -> dict:
                           "première phrase : le prof explique la consigne en une ou deux phrases",
                           "les suivantes : quelques mots seulement, sans réexpliquer, une tournure différente",
                           "indices, à la demande : l'action de la phrase, puis le début prolongé ; la pastille les "
-                          f"offre après une phrase ratée, ou {HESITATION_SECONDS} s de silence"),
+                          f"offre après une phrase ratée, ou {HESITATION_SECONDS} s de silence",
+                          "au tableau, l'énoncé s'écrit en flux : le début, de droite à gauche, puis la contrainte "
+                          "dessous, de gauche à droite ; il s'efface au passage à la phrase suivante"),
                    parts=(("La fonction phrase_suivante", as_json(NEXT_SENTENCE_TOOL)),
                           ("Réponse de l'application au prof (première phrase)", as_json({"consigne": exercise})),
                           ("Phrase suivante, après une réussite (exemple)",
@@ -403,8 +390,9 @@ def schema(config: str = "sharp") -> dict:
                           "que de mots hébreux",
                           "une question en hébreu (מה, למה, איך… en tête, « ? » à la fin), qui ne reprend pas le "
                           "début affiché"),
-                   hint="Elle reprend le début affiché : toujours une phrase. Dans le doute, une phrase. Adressée au "
-                        "prof : il y répond en français, sans donner de suite.",
+                   hint="Le français d'abord : une question peut citer le début affiché. Sinon, elle reprend le "
+                        "début affiché : toujours une phrase. Dans le doute, une phrase. Adressée au prof : il y "
+                        "répond en français, sans donner de suite.",
                    parts=(("Note au prof : adressée au prof", prompts.COMPLETION_ADDRESSED),))]],
             judges,
             [[step("code", "7 · Le code réunit les verdicts", source="completion_judges.aggregate",
@@ -423,8 +411,10 @@ def schema(config: str = "sharp") -> dict:
                         "historique. C'est la conversation : l'élève redonne sa phrase (de nouveau triée, puis "
                         "jugée), pose une question au prof, demande un indice, ou passe à la suite.",
                    hint="Le bouton « Complétion suivante », ou la demande au prof (phrase_suivante), passe à la "
-                        "phrase suivante.",
-                   output=shown["summary"])],
+                        "phrase suivante. Le prof reçoit aussi le verdict, pour expliquer si l'élève lui demande "
+                        "pourquoi.",
+                   output=shown["summary"],
+                   parts=(("Note au prof (exemple)", completion_judges.teacher_note(shown)),))],
              [step("good", "8b · Phrase réussie", source="intros.CONGRATULATIONS_TEXTS · advance",
                    text="Une félicitation en hébreu, tirée au hasard, jouée à la place du prof : sa voix enregistrée "
                         "d'avance, son verbatim et sa traduction affichés ; la phrase de l'élève, soulignée en vert et "
@@ -712,7 +702,9 @@ class CompletionSession(TeacherSession):
         self.hint = {"offered": False, "action": None, "prefix": None}
         messages = [{"type": "hint", "hint": self.hint},
                     {"type": "exercise", "exercise": {"number": self.asked, "prefix": item.prefix,
-                                                      "constraint": item.constraint}}]
+                                                      "constraint": item.constraint,
+                                                      "check": sentence_check(item.sentence, item.lesson,
+                                                                              self.lesson)}}]
         await self.send_topics()
         if self.closing:
             self.pending = messages
@@ -792,6 +784,11 @@ class CompletionSession(TeacherSession):
         self.live.tools = [NEXT_SENTENCE_TOOL]
 
     async def on_student_text(self, text: str, spoken: bool = False, corrected: bool = False) -> None:
+        if self.app_judges and self.judging and text and self.current and is_attempt(text, self.current.prefix):
+            # Une phrase arrivée pendant qu'une autre est jugée (envoyée en double, vérifié en tâche « Question ») :
+            # ignorée, plutôt que partie au prof, qui la prendrait pour une réplique.
+            log.info("phrase ignorée, une autre est en cours de jugement : %s", text)
+            return
         if (not self.app_judges or not text or self.started_at is None or self.current is None or self.finished
                 or self.closing or self.judging):
             await super().on_student_text(text, spoken, corrected)
@@ -853,6 +850,9 @@ class CompletionSession(TeacherSession):
         if pronunciation:
             self.background.append(asyncio.create_task(self.late_pronunciation(pronunciation, verdicts, text,
                                                                                attempt)))
+        # Le prof sait pourquoi, si l'élève le lui demande (cf. completion_judges.teacher_note).
+        if note := completion_judges.teacher_note(result):
+            await self.live.note(note)
         await self.say({"text": result["summary"] or prompts.COMPLETION_FAILED_REPLY})
 
     async def late_pronunciation(self, pronunciation: asyncio.Task, verdicts: dict, text: str, attempt: int) -> None:

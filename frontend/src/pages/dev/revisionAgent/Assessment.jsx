@@ -24,6 +24,7 @@ const ERROR_KINDS = {
   language: "faute de langue",
   truth: "faux d'après le texte",
   sense: "incohérent ou hors de propos", // expression libre (plausibilité)
+  constraint: "contrainte non respectée", // tâche « Mot »
   reading: "erreur de lecture", // lecture à voix haute
   pronunciation: "faute de prononciation", // double route voyelle
 };

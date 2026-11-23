@@ -32,20 +32,29 @@
     }
   },
   "expression": {
-    "he": {
-      "text": "שָׁלוֹם! מָה נִשְׁמַע? אֲנִי שׁוֹאֵל אוֹתְךָ שְׁאֵלוֹת, וְאַתָּה עוֹנֶה מָה שֶׁבָּא לְךָ, הָעִקָּר בְּעִבְרִית טוֹבָה. אַתָּה מוּכָן?",
-      "french": "Salut ! Comment ça va ? Je te pose des questions, et tu réponds ce que tu veux, l'essentiel c'est que ce soit en bon hébreu. Tu es prêt ?",
-      "hebrew": "שָׁלוֹם! מָה נִשְׁמַע? אֲנִי שׁוֹאֵל אוֹתְךָ שְׁאֵלוֹת, וְאַתָּה עוֹנֶה מָה שֶׁבָּא לְךָ, הָעִקָּר בְּעִבְרִית טוֹבָה. אַתָּה מוּכָן?",
-      "spoken": "he",
-      "audio": "expression-he.wav"
-    },
-    "fr": {
-      "text": "Salut ! Bien dormi ? Je te pose des questions, tu me réponds ce qui te passe par la tête, tant que ton hébreu est bon : c'est de l'expression libre ! Tu es prêt ?",
-      "french": "Salut ! Bien dormi ? Je te pose des questions, tu me réponds ce qui te passe par la tête, tant que ton hébreu est bon : c'est de l'expression libre ! Tu es prêt ?",
-      "hebrew": "היי ! ישנת טוב ? אני שואל אותך שאלות, אתה עונה לי מה שעולה לך לראש, כל עוד העברית שלך טובה : זה ביטוי חופשי ! אתה מוכן ?",
-      "spoken": "fr",
-      "audio": "expression-fr.wav"
-    }
+    "he": [
+      {
+        "text": "שָׁלוֹם! הַיּוֹם אֲנַחְנוּ מְדַבְּרִים. אֲנִי שׁוֹאֵל אוֹתְךָ שְׁאֵלָה, וְאַתָּה עוֹנֶה בְּמִשְׁפָּט שָׁלֵם. בּוֹא נַתְחִיל!",
+        "french": "Salut ! Aujourd'hui, on discute. Je te pose une question, et tu réponds par une phrase complète. On commence !",
+        "hebrew": "שָׁלוֹם! הַיּוֹם אֲנַחְנוּ מְדַבְּרִים. אֲנִי שׁוֹאֵל אוֹתְךָ שְׁאֵלָה, וְאַתָּה עוֹנֶה בְּמִשְׁפָּט שָׁלֵם. בּוֹא נַתְחִיל!",
+        "spoken": "he",
+        "audio": "expression-he-1.wav"
+      },
+      {
+        "text": "שָׁלוֹם, מָה שְׁלוֹמְךָ? הַיּוֹם אֲנִי שׁוֹאֵל וְאַתָּה עוֹנֶה. תַּעֲנֶה תָּמִיד בְּמִשְׁפָּט שָׁלֵם, וְאִם אַתָּה צָרִיךְ עֶזְרָה, יֵשׁ רֶמֶז לְיַד הַשְּׁאֵלָה. קָדִימָה!",
+        "french": "Salut, comment vas-tu ? Aujourd'hui, je pose les questions et tu réponds. Réponds toujours par une phrase complète, et si tu as besoin d'aide, il y a un indice à côté de la question. Allez !",
+        "hebrew": "שָׁלוֹם, מָה שְׁלוֹמְךָ? הַיּוֹם אֲנִי שׁוֹאֵל וְאַתָּה עוֹנֶה. תַּעֲנֶה תָּמִיד בְּמִשְׁפָּט שָׁלֵם, וְאִם אַתָּה צָרִיךְ עֶזְרָה, יֵשׁ רֶמֶז לְיַד הַשְּׁאֵלָה. קָדִימָה!",
+        "spoken": "he",
+        "audio": "expression-he-2.wav"
+      },
+      {
+        "text": "הֵי! בּוֹא נְדַבֵּר קְצָת בְּעִבְרִית. אֲנִי אֶשְׁאַל אוֹתְךָ כַּמָּה שְׁאֵלוֹת, וְאַתָּה תַּעֲנֶה בְּמִשְׁפָּטִים שְׁלֵמִים, אֵיךְ שֶׁאַתָּה רוֹצֶה. מַתְחִילִים!",
+        "french": "Hé ! Parlons un peu hébreu. Je vais te poser quelques questions, et tu réponds par des phrases complètes, comme tu veux. On commence !",
+        "hebrew": "הֵי! בּוֹא נְדַבֵּר קְצָת בְּעִבְרִית. אֲנִי אֶשְׁאַל אוֹתְךָ כַּמָּה שְׁאֵלוֹת, וְאַתָּה תַּעֲנֶה בְּמִשְׁפָּטִים שְׁלֵמִים, אֵיךְ שֶׁאַתָּה רוֹצֶה. מַתְחִילִים!",
+        "spoken": "he",
+        "audio": "expression-he-3.wav"
+      }
+    ]
   },
   "declinaison": {
     "he": {
@@ -80,20 +89,29 @@
     }
   },
   "question": {
-    "he": {
-      "text": "שָׁלוֹם! מָה נִשְׁמַע? הַיּוֹם אֲנַחְנוּ מִתְאַמְּנִים עַל שְׁאֵלוֹת. אַתָּה מוֹצֵא אֶת הַשְּׁאֵלָה שֶׁהַתְּשׁוּבָה שֶׁלָּהּ הִיא הַמִּילִּים הַמְּסוּמָּנוֹת. אַתָּה מוּכָן?",
-      "french": "Salut ! Comment ça va ? Aujourd'hui, on s'entraîne sur les questions. Tu trouves la question dont la réponse est les mots surlignés. Tu es prêt ?",
-      "hebrew": "שָׁלוֹם! מָה נִשְׁמַע? הַיּוֹם אֲנַחְנוּ מִתְאַמְּנִים עַל שְׁאֵלוֹת. אַתָּה מוֹצֵא אֶת הַשְּׁאֵלָה שֶׁהַתְּשׁוּבָה שֶׁלָּהּ הִיא הַמִּילִּים הַמְּסוּמָּנוֹת. אַתָּה מוּכָן?",
-      "spoken": "he",
-      "audio": "question-he.wav"
-    },
-    "fr": {
-      "text": "Salut ! Bienvenue dans cette séance d'entraînement. Aujourd'hui, on va s'entraîner à poser des questions : sur chaque phrase à l'écran, tu auras une partie surlignée, et tu devras trouver la question en hébreu qui correspond à cette réponse. Tu es prêt ?",
-      "french": "Salut ! Bienvenue dans cette séance d'entraînement. Aujourd'hui, on va s'entraîner à poser des questions : sur chaque phrase à l'écran, tu auras une partie surlignée, et tu devras trouver la question en hébreu qui correspond à cette réponse. Tu es prêt ?",
-      "hebrew": "היי! ברוך הבא לאימון הזה. היום, אנחנו נתאמן על לשאול שאלות: בכל משפט על המסך, תהיה לך חלק מודגש, ואתה תצטרך למצוא את השאלה בעברית שתואמת לתשובה הזו. אתה מוכן?",
-      "spoken": "fr",
-      "audio": "question-fr.wav"
-    }
+    "he": [
+      {
+        "text": "שָׁלוֹם! הַיּוֹם אֲנַחְנוּ מְתַרְגְּלִים שְׁאֵלוֹת. אֲנִי מַרְאֶה לְךָ מִשְׁפָּט, וְאַתָּה שׁוֹאֵל אֶת הַשְּׁאֵלָה שֶׁהַתְּשׁוּבָה שֶׁלָּהּ הִיא הַחֵלֶק הַמְּסֻמָּן. בּוֹא נַתְחִיל!",
+        "french": "Salut ! Aujourd'hui, on s'entraîne à poser des questions. Je te montre une phrase, et tu poses la question dont la réponse est la partie surlignée. On commence !",
+        "hebrew": "שָׁלוֹם! הַיּוֹם אֲנַחְנוּ מְתַרְגְּלִים שְׁאֵלוֹת. אֲנִי מַרְאֶה לְךָ מִשְׁפָּט, וְאַתָּה שׁוֹאֵל אֶת הַשְּׁאֵלָה שֶׁהַתְּשׁוּבָה שֶׁלָּהּ הִיא הַחֵלֶק הַמְּסֻמָּן. בּוֹא נַתְחִיל!",
+        "spoken": "he",
+        "audio": "question-he-1.wav"
+      },
+      {
+        "text": "שָׁלוֹם, מָה נִשְׁמַע? הַיּוֹם אַתָּה שׁוֹאֵל אֶת הַשְּׁאֵלוֹת! בְּכָל מִשְׁפָּט יֵשׁ חֵלֶק מְסֻמָּן, וְזֹאת הַתְּשׁוּבָה. אַתָּה צָרִיךְ לִמְצֹא אֶת הַשְּׁאֵלָה. אָז בּוֹא נַתְחִיל!",
+        "french": "Salut, ça va ? Aujourd'hui, c'est toi qui poses les questions ! Dans chaque phrase, une partie est surlignée : c'est la réponse. À toi de trouver la question. Allez, on commence !",
+        "hebrew": "שָׁלוֹם, מָה נִשְׁמַע? הַיּוֹם אַתָּה שׁוֹאֵל אֶת הַשְּׁאֵלוֹת! בְּכָל מִשְׁפָּט יֵשׁ חֵלֶק מְסֻמָּן, וְזֹאת הַתְּשׁוּבָה. אַתָּה צָרִיךְ לִמְצֹא אֶת הַשְּׁאֵלָה. אָז בּוֹא נַתְחִיל!",
+        "spoken": "he",
+        "audio": "question-he-2.wav"
+      },
+      {
+        "text": "הֵי! עַכְשָׁיו מְשַׂחֲקִים הָפוּךְ: אֲנִי נוֹתֵן לְךָ אֶת הַתְּשׁוּבָה, וְאַתָּה מוֹצֵא אֶת הַשְּׁאֵלָה. הַחֵלֶק הַמְּסֻמָּן בַּמִּשְׁפָּט הוּא מָה שֶׁהַשְּׁאֵלָה שֶׁלְּךָ מְבַקֶּשֶׁת. קָדִימָה!",
+        "french": "Hé ! Maintenant, on joue à l'envers : je te donne la réponse, et toi, tu trouves la question. La partie surlignée de la phrase, c'est ce que ta question demande. C'est parti !",
+        "hebrew": "הֵי! עַכְשָׁיו מְשַׂחֲקִים הָפוּךְ: אֲנִי נוֹתֵן לְךָ אֶת הַתְּשׁוּבָה, וְאַתָּה מוֹצֵא אֶת הַשְּׁאֵלָה. הַחֵלֶק הַמְּסֻמָּן בַּמִּשְׁפָּט הוּא מָה שֶׁהַשְּׁאֵלָה שֶׁלְּךָ מְבַקֶּשֶׁת. קָדִימָה!",
+        "spoken": "he",
+        "audio": "question-he-3.wav"
+      }
+    ]
   },
   "au_revoir": {
     "he": {
@@ -154,5 +172,273 @@
       "spoken": "he",
       "audio": "felicitations-6.wav"
     }
-  ]
+  ],
+  "question_reussie": [
+    {
+      "text": "יָפֶה מְאוֹד! וּמָה עִם הַמִּשְׁפָּט הַזֶּה?",
+      "french": "Très bien ! Et avec cette phrase ?",
+      "hebrew": "יָפֶה מְאוֹד! וּמָה עִם הַמִּשְׁפָּט הַזֶּה?",
+      "spoken": "he",
+      "audio": "question_reussie-1.wav"
+    },
+    {
+      "text": "מְצֻיָּן! הִנֵּה הַמִּשְׁפָּט הַבָּא.",
+      "french": "Excellent ! Voici la phrase suivante.",
+      "hebrew": "מְצֻיָּן! הִנֵּה הַמִּשְׁפָּט הַבָּא.",
+      "spoken": "he",
+      "audio": "question_reussie-2.wav"
+    },
+    {
+      "text": "כָּל הַכָּבוֹד! עוֹבְרִים לַמִּשְׁפָּט הַבָּא.",
+      "french": "Bravo ! On passe à la phrase suivante.",
+      "hebrew": "כָּל הַכָּבוֹד! עוֹבְרִים לַמִּשְׁפָּט הַבָּא.",
+      "spoken": "he",
+      "audio": "question_reussie-3.wav"
+    },
+    {
+      "text": "נָכוֹן מְאוֹד! וְעַכְשָׁיו, הַמִּשְׁפָּט הַזֶּה.",
+      "french": "Très juste ! Et maintenant, cette phrase-ci.",
+      "hebrew": "נָכוֹן מְאוֹד! וְעַכְשָׁיו, הַמִּשְׁפָּט הַזֶּה.",
+      "spoken": "he",
+      "audio": "question_reussie-4.wav"
+    },
+    {
+      "text": "סוּפֶּר! בּוֹא נִרְאֶה אֶת הַבָּא.",
+      "french": "Super ! Voyons la suivante.",
+      "hebrew": "סוּפֶּר! בּוֹא נִרְאֶה אֶת הַבָּא.",
+      "spoken": "he",
+      "audio": "question_reussie-5.wav"
+    },
+    {
+      "text": "יוֹפִי! וּמָה תִּשְׁאַל כָּאן?",
+      "french": "Super ! Et ici, que demanderais-tu ?",
+      "hebrew": "יוֹפִי! וּמָה תִּשְׁאַל כָּאן?",
+      "spoken": "he",
+      "audio": "question_reussie-6.wav"
+    },
+    {
+      "text": "מֻשְׁלָם! מַמְשִׁיכִים.",
+      "french": "Parfait ! On continue.",
+      "hebrew": "מֻשְׁלָם! מַמְשִׁיכִים.",
+      "spoken": "he",
+      "audio": "question_reussie-7.wav"
+    },
+    {
+      "text": "טוֹב מְאוֹד! וְהִנֵּה עוֹד אֶחָד.",
+      "french": "Très bien ! Et en voici une autre.",
+      "hebrew": "טוֹב מְאוֹד! וְהִנֵּה עוֹד אֶחָד.",
+      "spoken": "he",
+      "audio": "question_reussie-8.wav"
+    }
+  ],
+  "question_passee": [
+    {
+      "text": "טוֹב, עוֹבְרִים לַמִּשְׁפָּט הַבָּא.",
+      "french": "Bon, on passe à la phrase suivante.",
+      "hebrew": "טוֹב, עוֹבְרִים לַמִּשְׁפָּט הַבָּא.",
+      "spoken": "he",
+      "audio": "question_passee-1.wav"
+    },
+    {
+      "text": "בְּסֵדֶר, הִנֵּה מִשְׁפָּט אַחֵר.",
+      "french": "D'accord, voici une autre phrase.",
+      "hebrew": "בְּסֵדֶר, הִנֵּה מִשְׁפָּט אַחֵר.",
+      "spoken": "he",
+      "audio": "question_passee-2.wav"
+    },
+    {
+      "text": "אוֹקֵיי, בּוֹא נְנַסֶּה אֶת הַבָּא.",
+      "french": "OK, essayons la suivante.",
+      "hebrew": "אוֹקֵיי, בּוֹא נְנַסֶּה אֶת הַבָּא.",
+      "spoken": "he",
+      "audio": "question_passee-3.wav"
+    }
+  ],
+  "expression_reussie": [
+    {
+      "text": "יָפֶה מְאוֹד! וְעַכְשָׁיו, שְׁאֵלָה אַחֶרֶת.",
+      "french": "Très bien ! Et maintenant, une autre question.",
+      "hebrew": "יָפֶה מְאוֹד! וְעַכְשָׁיו, שְׁאֵלָה אַחֶרֶת.",
+      "spoken": "he",
+      "audio": "expression_reussie-1.wav"
+    },
+    {
+      "text": "מְצֻיָּן! הִנֵּה הַשְּׁאֵלָה הַבָּאָה.",
+      "french": "Excellent ! Voici la question suivante.",
+      "hebrew": "מְצֻיָּן! הִנֵּה הַשְּׁאֵלָה הַבָּאָה.",
+      "spoken": "he",
+      "audio": "expression_reussie-2.wav"
+    },
+    {
+      "text": "כָּל הַכָּבוֹד! עוֹבְרִים לַשְּׁאֵלָה הַבָּאָה.",
+      "french": "Bravo ! On passe à la question suivante.",
+      "hebrew": "כָּל הַכָּבוֹד! עוֹבְרִים לַשְּׁאֵלָה הַבָּאָה.",
+      "spoken": "he",
+      "audio": "expression_reussie-3.wav"
+    },
+    {
+      "text": "נָכוֹן מְאוֹד! בּוֹא נַמְשִׁיךְ.",
+      "french": "Très juste ! Continuons.",
+      "hebrew": "נָכוֹן מְאוֹד! בּוֹא נַמְשִׁיךְ.",
+      "spoken": "he",
+      "audio": "expression_reussie-4.wav"
+    },
+    {
+      "text": "סוּפֶּר! עוֹד שְׁאֵלָה.",
+      "french": "Super ! Encore une question.",
+      "hebrew": "סוּפֶּר! עוֹד שְׁאֵלָה.",
+      "spoken": "he",
+      "audio": "expression_reussie-5.wav"
+    },
+    {
+      "text": "יוֹפִי! תַּקְשִׁיב לַשְּׁאֵלָה הַבָּאָה.",
+      "french": "Super ! Écoute la question suivante.",
+      "hebrew": "יוֹפִי! תַּקְשִׁיב לַשְּׁאֵלָה הַבָּאָה.",
+      "spoken": "he",
+      "audio": "expression_reussie-6.wav"
+    },
+    {
+      "text": "מֻשְׁלָם! מַמְשִׁיכִים.",
+      "french": "Parfait ! On continue.",
+      "hebrew": "מֻשְׁלָם! מַמְשִׁיכִים.",
+      "spoken": "he",
+      "audio": "expression_reussie-7.wav"
+    },
+    {
+      "text": "טוֹב מְאוֹד! וְהִנֵּה עוֹד אַחַת.",
+      "french": "Très bien ! Et en voici une autre.",
+      "hebrew": "טוֹב מְאוֹד! וְהִנֵּה עוֹד אַחַת.",
+      "spoken": "he",
+      "audio": "expression_reussie-8.wav"
+    }
+  ],
+  "expression_passee": [
+    {
+      "text": "טוֹב, עוֹבְרִים לַשְּׁאֵלָה הַבָּאָה.",
+      "french": "Bon, on passe à la question suivante.",
+      "hebrew": "טוֹב, עוֹבְרִים לַשְּׁאֵלָה הַבָּאָה.",
+      "spoken": "he",
+      "audio": "expression_passee-1.wav"
+    },
+    {
+      "text": "בְּסֵדֶר, הִנֵּה שְׁאֵלָה אַחֶרֶת.",
+      "french": "D'accord, voici une autre question.",
+      "hebrew": "בְּסֵדֶר, הִנֵּה שְׁאֵלָה אַחֶרֶת.",
+      "spoken": "he",
+      "audio": "expression_passee-2.wav"
+    },
+    {
+      "text": "אוֹקֵיי, בּוֹא נְנַסֶּה אֶת הַבָּאָה.",
+      "french": "OK, essayons la suivante.",
+      "hebrew": "אוֹקֵיי, בּוֹא נְנַסֶּה אֶת הַבָּאָה.",
+      "spoken": "he",
+      "audio": "expression_passee-3.wav"
+    }
+  ],
+  "mot_reussi": [
+    {
+      "text": "יָפֶה מְאוֹד! הִנֵּה עוֹד מִשְׁפָּט אֶפְשָׁרִי:",
+      "french": "Très bien ! Voici une autre phrase possible :",
+      "hebrew": "יָפֶה מְאוֹד! הִנֵּה עוֹד מִשְׁפָּט אֶפְשָׁרִי:",
+      "spoken": "he",
+      "audio": "mot_reussi-1.wav"
+    },
+    {
+      "text": "מְצֻיָּן! בַּשִּׁעוּר הָיָה הַמִּשְׁפָּט הַזֶּה:",
+      "french": "Excellent ! Dans le cours, il y avait cette phrase :",
+      "hebrew": "מְצֻיָּן! בַּשִּׁעוּר הָיָה הַמִּשְׁפָּט הַזֶּה:",
+      "spoken": "he",
+      "audio": "mot_reussi-2.wav"
+    },
+    {
+      "text": "כָּל הַכָּבוֹד! וְהִנֵּה דֻּגְמָה מֵהַשִּׁעוּר:",
+      "french": "Bravo ! Et voici un exemple du cours :",
+      "hebrew": "כָּל הַכָּבוֹד! וְהִנֵּה דֻּגְמָה מֵהַשִּׁעוּר:",
+      "spoken": "he",
+      "audio": "mot_reussi-3.wav"
+    },
+    {
+      "text": "נָכוֹן מְאוֹד! אֶפְשָׁר גַּם לְהַגִּיד כָּךְ:",
+      "french": "Très juste ! On peut aussi dire ceci :",
+      "hebrew": "נָכוֹן מְאוֹד! אֶפְשָׁר גַּם לְהַגִּיד כָּךְ:",
+      "spoken": "he",
+      "audio": "mot_reussi-4.wav"
+    },
+    {
+      "text": "סוּפֶּר! תַּקְשִׁיב לְמִשְׁפָּט מֵהַשִּׁעוּר:",
+      "french": "Super ! Écoute une phrase du cours :",
+      "hebrew": "סוּפֶּר! תַּקְשִׁיב לְמִשְׁפָּט מֵהַשִּׁעוּר:",
+      "spoken": "he",
+      "audio": "mot_reussi-5.wav"
+    },
+    {
+      "text": "מֻשְׁלָם! הִנֵּה עוֹד אֶפְשָׁרוּת:",
+      "french": "Parfait ! Voici une autre possibilité :",
+      "hebrew": "מֻשְׁלָם! הִנֵּה עוֹד אֶפְשָׁרוּת:",
+      "spoken": "he",
+      "audio": "mot_reussi-6.wav"
+    },
+    {
+      "text": "טוֹב מְאוֹד! וּבַשִּׁעוּר אָמַרְנוּ כָּךְ:",
+      "french": "Très bien ! Et dans le cours, on a dit ceci :",
+      "hebrew": "טוֹב מְאוֹד! וּבַשִּׁעוּר אָמַרְנוּ כָּךְ:",
+      "spoken": "he",
+      "audio": "mot_reussi-7.wav"
+    },
+    {
+      "text": "יוֹפִי! גַּם זֶה מִשְׁפָּט טוֹב:",
+      "french": "Super ! Voici aussi une bonne phrase :",
+      "hebrew": "יוֹפִי! גַּם זֶה מִשְׁפָּט טוֹב:",
+      "spoken": "he",
+      "audio": "mot_reussi-8.wav"
+    }
+  ],
+  "mot_passe": [
+    {
+      "text": "טוֹב, עוֹבְרִים לַמִּשְׁפָּט הַבָּא.",
+      "french": "Bon, on passe à la phrase suivante.",
+      "hebrew": "טוֹב, עוֹבְרִים לַמִּשְׁפָּט הַבָּא.",
+      "spoken": "he",
+      "audio": "mot_passe-1.wav"
+    },
+    {
+      "text": "בְּסֵדֶר, הִנֵּה מִלִּים אֲחֵרוֹת.",
+      "french": "D'accord, voici d'autres mots.",
+      "hebrew": "בְּסֵדֶר, הִנֵּה מִלִּים אֲחֵרוֹת.",
+      "spoken": "he",
+      "audio": "mot_passe-2.wav"
+    },
+    {
+      "text": "אוֹקֵיי, בּוֹא נְנַסֶּה אֶת הַבָּא.",
+      "french": "OK, essayons le suivant.",
+      "hebrew": "אוֹקֵיי, בּוֹא נְנַסֶּה אֶת הַבָּא.",
+      "spoken": "he",
+      "audio": "mot_passe-3.wav"
+    }
+  ],
+  "mot": {
+    "he": [
+      {
+        "text": "שָׁלוֹם! הַיּוֹם אַתָּה בּוֹנֶה מִשְׁפָּטִים. עַל הַמָּסָךְ יֵשׁ מִלָּה, פֹּעַל אוֹ כְּלָל, וְאַתָּה אוֹמֵר מִשְׁפָּט מִשֶּׁלְּךָ אִתָּם. בּוֹא נַתְחִיל!",
+        "french": "Salut ! Aujourd'hui, tu construis des phrases. À l'écran, il y a un mot, un verbe ou une règle, et tu dis ta propre phrase avec eux. On commence !",
+        "hebrew": "שָׁלוֹם! הַיּוֹם אַתָּה בּוֹנֶה מִשְׁפָּטִים. עַל הַמָּסָךְ יֵשׁ מִלָּה, פֹּעַל אוֹ כְּלָל, וְאַתָּה אוֹמֵר מִשְׁפָּט מִשֶּׁלְּךָ אִתָּם. בּוֹא נַתְחִיל!",
+        "spoken": "he",
+        "audio": "mot-he-1.wav"
+      },
+      {
+        "text": "שָׁלוֹם, מָה שְׁלוֹמְךָ? הַיּוֹם נִבְנֶה מִשְׁפָּטִים. בְּכָל פַּעַם יֵשׁ עַל הַמָּסָךְ כַּמָּה מִלִּים, וְאַתָּה מִשְׁתַּמֵּשׁ בָּהֶן בְּמִשְׁפָּט אֶחָד. אִם אַתָּה צָרִיךְ עֶזְרָה, יֵשׁ רֶמֶז. קָדִימָה!",
+        "french": "Salut, comment vas-tu ? Aujourd'hui, on construit des phrases. À chaque fois, il y a quelques mots à l'écran, et tu les utilises dans une seule phrase. Si tu as besoin d'aide, il y a un indice. Allez !",
+        "hebrew": "שָׁלוֹם, מָה שְׁלוֹמְךָ? הַיּוֹם נִבְנֶה מִשְׁפָּטִים. בְּכָל פַּעַם יֵשׁ עַל הַמָּסָךְ כַּמָּה מִלִּים, וְאַתָּה מִשְׁתַּמֵּשׁ בָּהֶן בְּמִשְׁפָּט אֶחָד. אִם אַתָּה צָרִיךְ עֶזְרָה, יֵשׁ רֶמֶז. קָדִימָה!",
+        "spoken": "he",
+        "audio": "mot-he-2.wav"
+      },
+      {
+        "text": "הֵי! בּוֹא נְשַׂחֵק קְצָת עִם מִלִּים. אֲנִי נוֹתֵן לְךָ מִלִּים, וְאַתָּה מַמְצִיא מִשְׁפָּט, אֵיךְ שֶׁאַתָּה רוֹצֶה. מַתְחִילִים!",
+        "french": "Hé ! Jouons un peu avec les mots. Je te donne des mots, et tu inventes une phrase, comme tu veux. On commence !",
+        "hebrew": "הֵי! בּוֹא נְשַׂחֵק קְצָת עִם מִלִּים. אֲנִי נוֹתֵן לְךָ מִלִּים, וְאַתָּה מַמְצִיא מִשְׁפָּט, אֵיךְ שֶׁאַתָּה רוֹצֶה. מַתְחִילִים!",
+        "spoken": "he",
+        "audio": "mot-he-3.wav"
+      }
+    ]
+  }
 }

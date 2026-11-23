@@ -13,11 +13,16 @@ un fichier WAV par accueil (PCM16 mono 24 kHz).
 
 L'au revoir fixe, commun à toutes les tâches (intros.FAREWELL_TEXTS, écrit à la main), y est enregistré aussi, sous
 la clé intros.FAREWELL ; de même les félicitations de la déclinaison (intros.CONGRATULATIONS_TEXTS, écrites à la main,
-avec leur traduction), sous la clé intros.CONGRATULATIONS (« felicitations »), une liste.
+avec leur traduction), sous la clé intros.CONGRATULATIONS (« felicitations »), une liste ; de même les transitions de la
+tâche « Question » (intros.QUESTION_SUCCESS_TEXTS, QUESTION_SKIP_TEXTS), sous leur clé.
+
+Les tâches « Question » et « Expression libre » (cf. demande explicite du user) : leurs accueils sont écrits à la main
+(intros.WRITTEN_INTROS, plusieurs versions, en hébreu seulement) ; ils sont seulement enregistrés, sous
+{tâche: {"he": [accueil, …]}} ; de même leurs transitions (intros.RECORDED_LINES).
 
 Usage (depuis backend/) : .venv/Scripts/python.exe -m scripts.build_revision_intros [tâche…]
-Seulement les tâches données (toutes par défaut, au revoir et félicitations compris ; « au_revoir » ou
-« felicitations » pour eux seuls) : les autres sont gardées.
+Seulement les tâches données (toutes par défaut, au revoir et répliques en liste compris ; « au_revoir »,
+« felicitations », « question_reussie » ou « question_passee » pour eux seuls) : les autres sont gardées.
 """
 
 import asyncio
@@ -28,15 +33,15 @@ import wave
 from google.genai import types
 
 from app.revision_agent import prompts
-from app.revision_agent.completion import CompletionSession, qualified_concepts
+from app.revision_agent.completion import CompletionSession, session_concepts
 from app.revision_agent.completion import draw_items as completion_items
 from app.revision_agent.comprehension import ComprehensionSession
 from app.revision_agent.config import DEFAULT_LANGUAGES, SAMPLE_RATE
 from app.revision_agent.declension import DeclensionSession
 from app.revision_agent.declension import draw_items as declension_items
 from app.revision_agent.expression import ExpressionSession
-from app.revision_agent.intros import (CONGRATULATIONS, CONGRATULATIONS_TEXTS, FAREWELL, FAREWELL_TEXTS,
-                                       INTRO_TTS_MODEL, INTRO_VOICE, INTROS_DIR, INTROS_FILE)
+from app.revision_agent.intros import (FAREWELL, FAREWELL_TEXTS, INTRO_TTS_MODEL, INTRO_VOICE, INTROS_DIR, INTROS_FILE,
+                                       RECORDED_LINES, WRITTEN_INTROS)
 from app.revision_agent.question import QuestionSession
 from app.revision_agent.question import draw_items as question_items
 from app.revision_agent.reading import ReadingSession
@@ -59,12 +64,12 @@ def session(task: str):
     if task == "expression":
         return ExpressionSession(None, INTRO_VOICE, LESSON)
     if task == "declinaison":
-        return DeclensionSession(None, INTRO_VOICE, LESSON, declension_items(LESSON, True, True))
+        return DeclensionSession(None, INTRO_VOICE, LESSON, declension_items(LESSON))
     if task == "completion":
-        return CompletionSession(None, INTRO_VOICE, LESSON, completion_items(LESSON, True, True),
-                                 qualified_concepts(LESSON, True, True))
+        items = completion_items(LESSON)
+        return CompletionSession(None, INTRO_VOICE, LESSON, items, session_concepts(items))
     if task == "question":
-        return QuestionSession(None, INTRO_VOICE, LESSON, question_items(LESSON, True, True))
+        return QuestionSession(None, INTRO_VOICE, LESSON, question_items(LESSON))
     raise ValueError(task)
 
 
@@ -102,14 +107,21 @@ async def main(tasks: list[str]) -> None:
             await record(entry["text"], INTROS_DIR / audio)
             intros.setdefault(FAREWELL, {})[language] = {**entry, "audio": audio}
             print(f"{FAREWELL} / {language} : {entry['text']}")
-    if CONGRATULATIONS in tasks:
-        intros[CONGRATULATIONS] = []
-        for number, entry in enumerate(CONGRATULATIONS_TEXTS, 1):
-            audio = f"{CONGRATULATIONS}-{number}.wav"
+    for key in (key for key in RECORDED_LINES if key in tasks):
+        intros[key] = []
+        for number, entry in enumerate(RECORDED_LINES[key], 1):
+            audio = f"{key}-{number}.wav"
             await record(entry["text"], INTROS_DIR / audio)
-            intros[CONGRATULATIONS].append({**entry, "audio": audio})
-            print(f"{CONGRATULATIONS} / {number} : {entry['text']} → {entry['french']}")
-    for task in (task for task in tasks if task not in (FAREWELL, CONGRATULATIONS)):
+            intros[key].append({**entry, "audio": audio})
+            print(f"{key} / {number} : {entry['text']} → {entry['french']}")
+    for task in (task for task in WRITTEN_INTROS if task in tasks):
+        intros[task] = {"he": []}
+        for number, entry in enumerate(WRITTEN_INTROS[task], 1):
+            audio = f"{task}-he-{number}.wav"
+            await record(entry["text"], INTROS_DIR / audio)
+            intros[task]["he"].append({**entry, "audio": audio})
+            print(f"{task} / he / {number} : {entry['text']} → {entry['french']}")
+    for task in (task for task in tasks if task not in (FAREWELL, *WRITTEN_INTROS, *RECORDED_LINES)):
         for language in ("he", "fr"):
             text = await welcome(task, language)
             # Comme en séance (cf. session.translate_segment) : en français, ses mots hébreux réécrits en hébreu et sa
@@ -128,4 +140,4 @@ async def main(tasks: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(main(sys.argv[1:] or [*DEFAULT_LANGUAGES, FAREWELL, CONGRATULATIONS]))
+    asyncio.run(main(sys.argv[1:] or [*DEFAULT_LANGUAGES, FAREWELL, *RECORDED_LINES]))

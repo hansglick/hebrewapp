@@ -16,6 +16,8 @@
 // l'exercice ne se referme jamais (closing ne ferme que les autres). followup :
 // une fenêtre à droite, sous la matière (followupLabel) ; avec composer, au
 // centre, sous la réponse de l'élève.
+// check : la fenêtre « Vérification » (cf. Verification), à droite, sous la matière, toujours dans la colonne de
+// droite, même avec composer.
 // materialOpen : la matière à la demande (cf. ExpressionBoard, l'ampoule de
 // l'antisèche). Sur mobile (cf. .ra-main-fold), elle prend la place des
 // fenêtres du centre, qu'elle pousse vers le haut ; elle défile avec la page,
@@ -41,7 +43,7 @@
 
 import { useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
 import Bill from "./Bill";
-import { BillCloseContext, BillContext } from "./billContext";
+import { BillCloseContext, BillContext, SkipIntroContext } from "./billContext";
 
 // Décalage entre la fermeture de deux fenêtres voisines (cf. .ra-volet-closing).
 const CLOSE_STEP_SECONDS = 0.15;
@@ -134,6 +136,7 @@ export default function TaskLayout({
   exercisePersistent = false,
   followup,
   followupLabel,
+  check,
   compactSide = false,
   wideMain = false,
   answerBlind,
@@ -144,6 +147,7 @@ export default function TaskLayout({
 }) {
   const bill = useContext(BillContext);
   const closeBill = useContext(BillCloseContext);
+  const skipIntro = useContext(SkipIntroContext);
   const foldRef = useRef(null);
   const fitScreen = Boolean(composer) && !(material && materialOpen === undefined);
   useScreenHeight(foldRef, fitScreen);
@@ -216,7 +220,7 @@ export default function TaskLayout({
   ].filter(Boolean);
 
   // Colonne de droite : la matière et / ou le suivi (la tâche « Question » n'a que le suivi).
-  const side = Boolean(materialLabel || followup);
+  const side = Boolean(materialLabel || followup || check);
   const billZone = bill && (
     <Volet>
       <Zone
@@ -266,7 +270,20 @@ export default function TaskLayout({
         >
         <div className="ra-layout-main">
           <Zone className="ra-zone-conversation" label="Conversation" empty="Le prof va prendre la parole…">
-            {conversation}
+            {/* Pendant l'accueil du prof seulement (cf. demande explicite du user) : il se tait et lance l'exercice.
+                Sans rien à afficher, la zone garde son texte d'attente (cf. Zone, empty). */}
+            {conversation ? (
+              <>
+                {conversation}
+                {skipIntro && (
+                  <div className="ra-skip-intro">
+                    <button type="button" onClick={skipIntro}>
+                      Passer l’intro ›
+                    </button>
+                  </div>
+                )}
+              </>
+            ) : undefined}
           </Zone>
           {volets.map((volet, i) => (
             <Volet
@@ -337,6 +354,13 @@ export default function TaskLayout({
                 </Zone>
               </div>
             </div>
+          )}
+          {check && (
+            <Volet className="ra-volet-check">
+              <Zone className="ra-zone-check" label="Vérification">
+                {check}
+              </Zone>
+            </Volet>
           )}
           {followup && !composer && (
             <Volet>

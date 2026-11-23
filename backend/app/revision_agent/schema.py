@@ -13,11 +13,11 @@ import json
 from app.revision_agent import prompts
 from app.revision_agent.config import (FRENCH_SPEECH_MODEL, PHONETIC_MODELS, PRONUNCIATION_MODELS, SPELLING_MODEL,
                                       TEXT_TEACHER_MODEL, TRANSCRIBE_MODEL, TRANSLATION_MODEL, TTS_MODELS)
-from app.revision_agent.intros import FAREWELL, FAREWELL_TEXTS, INTRO_TTS_MODEL, INTRO_VOICE, intros
+from app.revision_agent.intros import FAREWELL, FAREWELL_TEXTS, INTRO_TTS_MODEL, INTRO_VOICE, WRITTEN_INTROS, intros
 from app.revision_agent.judges import pronunciation_request
 from app.revision_agent.text_teacher import APP_PREFIX
-from app.revision_agent.transcribe import (PHONETIC_PROMPT, SCRIPT_PROMPT, SPELLING_PROMPT, TEACHER_CONTEXT,
-                                           spelling_request)
+from app.revision_agent.transcribe import (FRENCH_MIN, LANGUAGE_PROMPT, PHONETIC_PROMPT, SCRIPT_PROMPT,
+                                           SPELLING_PROMPT, TEACHER_CONTEXT, spelling_request)
 from app.revision_agent.translate import FRENCH_SPEECH_PROMPT, TRANSLATION_PROMPT
 from app.revision_agent.tts import speech_input
 
@@ -64,7 +64,9 @@ def welcome(task: str, language: str) -> dict | None:
                 title="Le prof accueille l'élève", text=f"« {entries[language]['french']} »",
                 hint=f"Joué tel quel au lancement, sans appeler le prof : texte fixe, voix enregistrée ({INTRO_VOICE}, "
                      f"{INTRO_TTS_MODEL}) ; avec un autre modèle de voix, le même texte dit à la volée. Mode texte "
-                     "seulement.",
+                     "seulement. Pendant l'accueil, le bouton « Passer l'intro › » (sous la conversation) coupe le "
+                     "prof et lui dit de lancer tout de suite le premier exercice (prompts.INTRO_SKIPPED) ; il "
+                     "disparaît dès que l'élève parle ou que l'exercice commence.",
                 parts=tuple((f"Mode {LANGUAGE_NAMES.get(mode, mode)}{' (celui du départ)' if mode == language else ''}",
                              said(entries[mode])) for mode in modes))
 
@@ -99,8 +101,17 @@ def transcription(raw: str, heard: str, phonetic: str, context: str, label: str 
               hint="Tend à ramener un son déformé vers un vrai mot.",
               system="(aucune instruction : modèle de transcription audio, langue « he-IL »)", message=AUDIO,
               output=raw),
+         step("model", "en même temps · langue de la réponse", model=SPELLING_MODEL, source="transcribe.spoken_french",
+              when="Lancée avec la transcription hébraïque : imposée en hébreu, celle-ci traduit parfois une question "
+                   "dite en français. Si ce modèle entend du français (au moins "
+                   f"{FRENCH_MIN} mots français, et plus que dans la transcription hébraïque), sa transcription "
+                   "remplace l'autre.",
+              system=LANGUAGE_PROMPT, message=AUDIO, output=as_json({"langue": "he", "transcription": ""}),
+              small=True),
          step("model", "puis · lettres hébraïques", model=SPELLING_MODEL, source="transcribe.in_hebrew_letters",
-              when="Seulement si la transcription est surtout en lettres latines (exemple à part).",
+              when=f"Seulement si la transcription est surtout en lettres latines (exemple à part), et pas du "
+                   f"français (au moins {FRENCH_MIN} mots français : gardée telle quelle, c'est une question au "
+                   "prof). Si le nombre de mots change, un nouvel essai, puis la transcription d'origine.",
               system=SCRIPT_PROMPT, message=LATIN_HEARD, output=LATIN_WRITTEN, small=True),
          *([step("model", "puis · relecture de l'orthographe", model=SPELLING_MODEL, source="transcribe.respelled",
                  when="Corrige l'orthographe d'après le contexte ; écartée si elle change la prononciation.",
@@ -153,8 +164,9 @@ def pronunciation_judge(role: str, text: str, phonetic: str, words: list[dict], 
                        "son préfixe",
                        "remarque verte : forme courante de l'hébreu parlé (ו de liaison, dagesh kal, tséré)",
                        "toléré : accent, petit i/e entre consonnes ou autour d'un y, h au milieu d'un mot"),
-                hint="Puis le code range en remarque une variante déjà vérifiée (ACCEPTED_VARIANTS), même si le juge "
-                     "l'a oubliée.")
+                hint="Réflexion « minimal » avec une prononciation de référence (lecture), « low » sans (le juge la "
+                     "reconstitue, avec le bénéfice du doute). Puis le code range en remarque une variante déjà "
+                     "vérifiée (ACCEPTED_VARIANTS), même si le juge l'a oubliée.")
 
 
 def teacher_voice(said: str, french: str, french_said: str, french_shown: dict,
@@ -189,7 +201,7 @@ def teacher(instructions: str, start_message: str, text: str, task: str = "", la
     prompts.without_language_mode ; language_modes : la tâche le garde), et sa première réplique, l'accueil enregistré
     de la tâche s'il y en a un (cf. TextTeacher._play_intro) ; ses réponses aux messages de l'application : cf. le
     verdict de chaque tâche."""
-    entry = intros().get(task, {}).get(language)
+    entry = WRITTEN_INTROS[task][0] if task in WRITTEN_INTROS else intros().get(task, {}).get(language)
     return step("model", "Le prof", model=model, model_note=f"{model_note}, avec une voix TTS",
                 source="text_teacher.TextTeacher", text=text,
                 system=(instructions + prompts.text_mode(phonetic) if language_modes

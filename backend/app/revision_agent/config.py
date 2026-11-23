@@ -37,7 +37,7 @@ LIVE_TRANSCRIBE_MODEL = "gemini-3.5-transcribe-live"
 # transcription hébraïque (cf. transcribe.heard_phonetic) ; pour ces tâches seulement. Le premier, celui par défaut :
 # gemini-3.8-flash (cf. demande explicite du user).
 PHONETIC_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash"]
-VOWEL_ROUTE_TASKS = ["lecture", "expression", "comprehension", "completion"]
+VOWEL_ROUTE_TASKS = ["lecture", "expression", "comprehension", "completion", "question", "mot"]
 # Double route voyelle, les trois tâches : la prononciation jugée à part, en comparant la prononciation entendue au mot
 # transcrit ou au texte lu (cf. judges.mispronounced), par l'un de ces modèles, choisi sur la page (cf. demande
 # explicite du user) ; Flash par défaut (cf. demande explicite du user : le plus juste au banc d'essai).
@@ -74,6 +74,17 @@ JUDGE_MODEL = "gemini-3.5-flash"
 COMPLETION_CONSTRAINT_MODEL = "gemini-3.5-flash"
 COMPLETION_PLAUSIBILITY_MODEL = "gemini-3.5-flash-lite"
 COMPLETION_GRAMMAR_MODEL = "gemini-3.5-flash"
+# Les juges de la tâche « Question », page texte (cf. question_judges, demande explicite du user).
+QUESTION_INSTRUCTION_MODEL = "gemini-3.5-flash"
+QUESTION_GRAMMAR_MODEL = "gemini-3.5-flash"
+# Les juges de la tâche « Expression libre », page texte (cf. expression_judges, demande explicite du user) : la
+# réponse (répond-elle à la question, en phrase complète ?), un jugement simple, en Flash-Lite ; la grammaire en Flash.
+EXPRESSION_ANSWER_MODEL = "gemini-3.5-flash-lite"
+EXPRESSION_GRAMMAR_MODEL = "gemini-3.5-flash"
+# Les juges de la tâche « Mot », page texte (cf. word_judges, demande explicite du user) : les contraintes et la
+# grammaire, en Flash.
+WORD_CONSTRAINT_MODEL = "gemini-3.5-flash"
+WORD_GRAMMAR_MODEL = "gemini-3.5-flash"
 READING_MODEL = "gemini-3.5-flash"  # tâche « Lecture » : la transcription de la lecture comparée au texte
 # La phrase que ce modèle attend est envoyée à la fenêtre « Déclinaison », qui l'affiche si l'élève coche la case
 # (cf. demande explicite du user), puis retirée à sa demande : False, jamais envoyée, pas de case.

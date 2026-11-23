@@ -7,6 +7,7 @@ nikkoud) ne montre pas.
 """
 
 import json
+import re
 from functools import cache
 
 from app.config import DATA_DIR
@@ -35,3 +36,26 @@ def reference(lesson: str, index: int) -> dict | None:
     """Prononciation attendue d'une réplique ({"phonetic", "pointed"}), si elle a été préparée."""
     phrases = references().get(lesson) or []
     return phrases[index] if index < len(phrases) else None
+
+
+# Prononciation attendue des phrases du cours tirées par la complétion (scripts/build_course_phonetics.py) :
+# {leçon: {phrase: {"phonetic", "pointed"}}}.
+COURSE_PHONETICS = DATA_DIR / "revision_course_phonetics.json"
+
+
+@cache
+def course_references() -> dict[str, dict[str, dict]]:
+    try:
+        return json.loads(COURSE_PHONETICS.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def prefix_phonetic(lesson: str, sentence: str, prefix: str) -> str | None:
+    """Prononciation attendue d'un début de phrase (prefix, début de sentence) : ses N premiers mots latins, N = son
+    nombre de mots hébreux ; None si la phrase n'a pas été préparée."""
+    entry = course_references().get(lesson, {}).get(sentence)
+    if not entry:
+        return None
+    count = len(re.findall(r"[א-ת][א-ת֑-ׇ\"'׳״]*", prefix))
+    return " ".join(entry["phonetic"].split()[:count]) or None

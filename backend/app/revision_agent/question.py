@@ -10,6 +10,14 @@ Indice : le mot interrogatif en français (« où ? »), seulement à la demande
 déjà raté la phrase, hésite (plus de HESITATION_SECONDS de silence après la consigne) ou dit qu'il ne sait pas ; le
 prof n'en parle jamais.
 
+Page texte (cf. judge_by_app, demande explicite du user) : l'application fait tout, le prof ne parle que dans la
+conversation. Un accueil enregistré (plusieurs versions, cf. intros.QUESTION_INTROS), passable par « Passer l'intro » ;
+la première phrase s'affiche dès qu'il est fini. Chaque réplique de l'élève est triée (cf. is_attempt) ; une question
+est jugée par deux juges, la consigne et la grammaire, et la prononciation en SHARP (cf. question_judges), sauf si elle
+est l'une des questions attendues (cf. expected). Réussie : une transition enregistrée (félicitation et annonce de la
+suivante, cf. intros.QUESTION_SUCCESS_TEXTS), puis la phrase suivante ; ratée : la phrase de résumé du premier juge en
+faute. Les phrases tirées sont aussi diverses que possible (cf. family, draw_items).
+
 Messages propres à la tâche (backend → navigateur, en plus de ceux de session.py) :
   {"type": "exercise", "exercise": {"number": int, "sentence", "spans": [[début, fin]]} | null}
   {"type": "hint", "hint": {"offered": bool, "text": str | null}}
@@ -29,21 +37,31 @@ from dataclasses import dataclass
 
 from fastapi import WebSocket
 
-from app.revision_agent import prompts
+from app.revision_agent import prompts, question_judges
+from app.revision_agent.completion import LATIN_WORD, QUESTION_LATIN_WORDS, hebrew_words
+from app.revision_agent.completion_judges import pronunciation_verdict, teacher_note
 from app.revision_agent.comprehension import LANGUAGE_TOOL, LANGUAGES
 from app.revision_agent.config import DEFAULT_LANGUAGES
-from app.revision_agent.evaluation import HEBREW_LETTER, align_error_words, hebrew_answer
+from app.revision_agent.evaluation import HEBREW_LETTER, align_error_words, hebrew_answer, letters
 from app.revision_agent.expression import ANSWER, CLOSING_SECONDS, RETRY_TOOL, RETRY_VERDICT, TEACHER_IDLE_TIMEOUT
-from app.revision_agent.gemini_live import GeminiLive
-from app.revision_agent.judges import error_list, judge_sentence, no_fault, sense_errors, teacher_errors
+from app.revision_agent.gemini_live import GeminiLive, LiveEvent
+from app.revision_agent.completion_judges import PRONUNCIATION_SUMMARY
+from app.revision_agent.intros import (CONGRATULATIONS_TEXTS, INTRO_TTS_MODEL, INTRO_VOICE, QUESTION_INTROS,
+                                       QUESTION_SKIP, QUESTION_SKIP_TEXTS, QUESTION_SUCCESS, QUESTION_SUCCESS_TEXTS,
+                                       RECORDED_LINES)
+from app.revision_agent.judges import error_list, judge_sentence, mispronounced, no_fault, sense_errors, teacher_errors
+from app.revision_agent.checks import sentence_check
+from app.revision_agent.draws import RECENCY_HALF_LIFE, draw
 from app.revision_agent.passages import lesson_number
+from app.revision_agent.schema import (NO_RESPELL, as_json, farewell, pronunciation_judge, step, teacher, teacher_voice,
+                                       transcription)
+from app.revision_agent.transcribe import TEACHER_CONTEXT
 from app.revision_agent.session import TeacherSession
 from app.revision_agent.utterances import lesson_utterances, sentence_key, word_span
 
 log = logging.getLogger("revision_agent.question")
 
 SENTENCES_PER_ROUND = 6  # comme la déclinaison
-CURRENT_LESSON_SENTENCES = 2  # phrases de la leçon en cours quand les leçons antérieures sont aussi cochées
 HESITATION_SECONDS = 5  # silence de l'élève après la consigne au-delà duquel l'indice lui est offert
 TEACHER_START_TIMEOUT = 4  # après une réussite, délai laissé au prof pour commencer à féliciter l'élève
 
@@ -107,6 +125,29 @@ class Item:
     questions: list[str]  # questions attendues (deux, rarement, pour une même cible)
     interrogative: str
 
+    @property
+    def double(self) -> bool:
+        """Une question double (deux morceaux de cible : « combien de … et combien de … »)."""
+        return len(self.target) > 1
+
+
+# La famille d'un mot interrogatif (cf. family) : son mot de base, איזו et אילו rangés avec איזה.
+INTERROGATIVES = ("מה", "מי", "איפה", "מאיפה", "מתי", "למה", "איך", "כמה", "איזה", "איזו", "אילו", "לאן")
+SAME_FAMILY = {"איזו": "איזה", "אילו": "איזה"}
+ATTACHED = "בלמ"  # prépositions collées au mot interrogatif (למי, במה, באיזו, ממי)
+
+
+def family(interrogative: str) -> tuple[str, str]:
+    """Le mot interrogatif de base et sa préposition (cf. demande explicite du user : des phrases aussi diverses que
+    possible) : « עם אילו חברים » → (איזה, עם), « למי » → (מי, ל), « בן כמה » → (כמה, בן), « איפה » → (איפה, rien)."""
+    tokens = interrogative.split()
+    for i, token in enumerate(tokens):
+        if token in INTERROGATIVES:
+            return SAME_FAMILY.get(token, token), " ".join(tokens[:i])
+        if len(token) > 2 and token[0] in ATTACHED and token[1:] in INTERROGATIVES:
+            return SAME_FAMILY.get(token[1:], token[1:]), " ".join([*tokens[:i], token[0]])
+    return interrogative, ""
+
 
 def items_for(lesson: str, u: dict) -> list[Item]:
     """Un exercice par cible de l'énoncé ; deux questions de même cible n'en font qu'un, qui les accepte toutes deux
@@ -124,42 +165,192 @@ def items_for(lesson: str, u: dict) -> list[Item]:
     return items
 
 
-def rotate(items: list[Item], seen: set[tuple[str, ...]]) -> list[Item]:
-    """Les exercices, un mot interrogatif après l'autre, en tournant (tous avant d'en reprendre un), jamais deux fois
-    la même phrase, ni une simple variante (cf. sentence_key ; seen : les phrases déjà prises)."""
-    pools: dict[str, list[Item]] = {}
-    for item in random.sample(items, len(items)):
-        pools.setdefault(item.interrogative, []).append(item)
-    order = list(pools.values())
-    random.shuffle(order)
-    drawn = []
-    while any(order):
-        for pool in order:
-            while pool:
-                item = pool.pop(0)
-                if sentence_key(item.sentence) not in seen:
-                    seen.add(sentence_key(item.sentence))
-                    drawn.append(item)
-                    break
-    return drawn
-
-
-def draw_items(lesson: str, current: bool, previous: bool) -> list[Item]:
-    """Toutes les phrases possibles, dans l'ordre du tirage (cf. rotate) : les SENTENCES_PER_ROUND premières font la
-    séance. Seulement les leçons cochées, comme la déclinaison : les deux cochées, CURRENT_LESSON_SENTENCES phrases
-    viennent de la leçon en cours (cf. declension.draw_items)."""
+def draw_items(lesson: str) -> list[Item]:
+    """Les SENTENCES_PER_ROUND phrases de la séance (moins s'il n'y en a pas assez), dans l'ordre du tirage (cf.
+    draws.draw, demande explicite du user) : celles de la leçon choisie et des leçons antérieures, chacune tirée selon
+    la récence de sa leçon, aussi diverses que possible : d'une famille de mot interrogatif pas encore prise si
+    possible, puis d'une préposition pas encore prise (cf. family) ; jamais deux fois la même phrase, ni une simple
+    variante (cf. sentence_key) ; une question double au plus."""
     level = lesson_number(lesson)
-    seen: set[tuple[str, ...]] = set()
-    mine = rotate([i for code, u in lesson_utterances(lesson, True, False) for i in items_for(code, u)],
-                  seen) if current else []
-    older = rotate([i for code, u in lesson_utterances(lesson, False, True) for i in items_for(code, u)],
-                   seen) if previous else []
-    if not (mine and older) or level is None:
-        return mine or older
-    count = max(min(CURRENT_LESSON_SENTENCES, len(mine)), SENTENCES_PER_ROUND - len(older))
-    session = mine[:count] + older[:SENTENCES_PER_ROUND - count]
-    random.shuffle(session)
-    return session + mine[count:] + older[SENTENCES_PER_ROUND - count:]
+    if level is None:
+        return []
+
+    def novelty(item: Item, picked: list[Item]) -> int:
+        base, preposition = family(item.interrogative)
+        taken = [family(p.interrogative) for p in picked]
+        return 2 * (base not in {b for b, _ in taken}) + (preposition not in {p for _, p in taken})
+
+    items = [i for code, u in lesson_utterances(lesson) for i in items_for(code, u)]
+    return draw(items, level, SENTENCES_PER_ROUND, lambda item: item.lesson, novelty,
+                allowed=lambda item, picked: not (item.double and any(p.double for p in picked)),
+                key=lambda item: sentence_key(item.sentence))
+
+
+def expected(question: str, item: Item) -> bool:
+    """La question de l'élève est-elle l'une des questions attendues, au mot près (sans nikkoud ni ponctuation) ?"""
+    said = [w for w in (letters(word) for word in question.split()) if w]
+    return any(said == [w for w in (letters(word) for word in q.split()) if w] for q in item.questions)
+
+
+# Tri de la page texte (cf. demande explicite du user) : la réponse attendue est elle-même une question, en hébreu ;
+# seule la langue décide. Une réplique est adressée au prof si elle n'a aucun mot hébreu, ou au moins
+# QUESTION_LATIN_WORDS mots en lettres latines (du français), et au moins autant que de mots hébreux (cf.
+# completion.is_attempt, sans sa règle des questions en hébreu) ; sinon, c'est une question à juger.
+def is_attempt(text: str) -> bool:
+    said = hebrew_words(text)
+    if not said:
+        return False
+    latin = LATIN_WORD.findall(text)
+    return not (len(latin) >= QUESTION_LATIN_WORDS and len(latin) >= len(said))
+
+
+def schema(config: str = "sharp") -> dict:
+    """Le schéma de la tâche (cf. schema.py), page texte, config SHARP (« sharp ») ou SHARP wo prononciation
+    (« sharp_wo_pronunciation » : ni phonétique ni juge de prononciation), sur un exemple : la phrase « אני גרה בתל
+    אביב. », sa cible בתל אביב, et une question avec une faute d'accord (גר)."""
+    pronunciation = config != "sharp_wo_pronunciation"
+    item = Item("0.10", "אני גרה בתל אביב.", ["בתל אביב"], [(7, 15)], "où ?", ["איפה את גרה?"], "איפה")
+    inputs = {"phrase": item.sentence, "cible": " … ".join(item.target), "questions_attendues": item.questions}
+    heard = "איפה את גר?"
+    phonetic = "eifo at gar"
+    instructions = prompts.without_language_mode(prompts.question_text_instructions(SENTENCES_PER_ROUND))
+    ok = {"ok": True, "commentaire": "", "resume": ""}
+    grammar = {"ok": False, "fautes": [{"mot": "גר", "commentaire": "Le verbe ne s'accorde pas avec את, au féminin."}],
+               "resume": "שים לב לפועל, הוא לא מתאים לאת."}
+    words = [{"mot": mot, "correct": correct, "entendu": correct, "faute": False, "remarque": False}
+             for mot, correct in [("איפה", "eifo"), ("את", "at"), ("גר", "gar")]]
+    first = {"consigne": ok, "grammaire": {**grammar, "commentaire": ""}}
+    shown = question_judges.aggregate(first)
+    spoken = transcription(heard, heard, phonetic, item.sentence, TEACHER_CONTEXT, role="4", respell=False)
+    if not pronunciation:
+        spoken = spoken[:1]
+    versions = "\n\n".join(f"{entry['text']}\n{entry['french']}" for entry in QUESTION_INTROS)
+    successes = "\n".join(f"{entry['text']} · {entry['french']}" for entry in QUESTION_SUCCESS_TEXTS)
+    skips = "\n".join(f"{entry['text']} · {entry['french']}" for entry in QUESTION_SKIP_TEXTS)
+    congratulations = "\n".join(f"{entry['text']} · {entry['french']}" for entry in CONGRATULATIONS_TEXTS)
+
+    def judge_step(name: str, role: str, title: str, output: dict) -> dict:
+        prompt, _, model, _ = question_judges.JUDGES[name]
+        return step("model", role, model=model, source="question_judges.judge", title=title,
+                    hint=f"Réflexion « {question_judges.THINKING.get(name, 'minimal')} ».", system=prompt,
+                    message=question_judges.judge_request(inputs, heard), output=as_json(output))
+
+    judges = [[judge_step("consigne", "6a · Juge de la consigne", "La question demande-t-elle la cible ?", ok)],
+              [judge_step("grammaire", "6b · Juge de la grammaire", "Fautes de langue, mot par mot", grammar)]]
+    if pronunciation:
+        judges.append([pronunciation_judge("6c · Juge de prononciation", heard, phonetic, words,
+                                           what="Les mots sont-ils bien prononcés ? Compare la phonétique entendue (4b) "
+                                                "à la prononciation correcte de la transcription. Seules les fautes "
+                                                "comptent : les remarques vertes ne s'affichent pas.")])
+        aggregation = ("affichage en deux temps : si la consigne ou la grammaire est fausse, l'évaluation s'affiche et "
+                       "l'application répond sans attendre la prononciation, dont les fautes s'ajoutent à l'écran à "
+                       "leur arrivée ; les deux bonnes, on l'attend",
+                       f"prononciation en faute : la réplique est un modèle du code, « {PRONUNCIATION_SUMMARY} »")
+    else:
+        aggregation = ()
+    order = "consigne, grammaire" + (", prononciation" if pronunciation else "")
+    return {
+        "title": "Question · SHARP" + ("" if pronunciation else " wo prononciation"),
+        "intro": "L'élève voit une phrase hébraïque dont une partie, la cible, est surlignée, et pose à voix haute la "
+                 f"question dont la réponse est la cible. Mode texte, {SENTENCES_PER_ROUND} phrases par séance. "
+                 "L'application accueille l'élève, tire et enchaîne les phrases, trie chaque réplique, et juge "
+                 f"elle-même chaque question : {len(judges)} juges en parallèle ({order}), réunis par le code, qui "
+                 "choisit la réplique. Le prof ne parle que dans la conversation, quand l'élève lui parle."
+                 + ("" if pronunciation else " Ni transcription phonétique ni juge de prononciation."),
+        "flow": [
+            [[step("code", "0 · Accueil enregistré", source="intros.QUESTION_INTROS · intro",
+                   title="L'application accueille l'élève",
+                   text=f"Une version sur {len(QUESTION_INTROS)}, tirée au hasard, en hébreu ; sa traduction affichée "
+                        "dessous. Sans question finale : la première phrase s'affiche dès qu'elle est dite.",
+                   hint=f"Écrite à la main, voix enregistrée ({INTRO_VOICE}, {INTRO_TTS_MODEL}) ; avec un autre "
+                        "modèle de voix, le même texte dit à la volée. Le bouton « Passer l'intro › » la coupe et "
+                        "affiche aussitôt la première phrase.",
+                   parts=(("Les versions", versions),))]],
+            [[step("code", "1 · Les phrases", source="question.draw_items · draws.draw · family",
+                   title="L'application tire les phrases, aussi diverses que possible",
+                   text=f"{SENTENCES_PER_ROUND} phrases de la leçon choisie et des leçons antérieures, chacune avec "
+                        "sa cible et la ou les questions attendues (préparées d'avance, cf. "
+                        "scripts/build_revision_question_targets.py), chacune tirée selon la récence de sa leçon (son "
+                        f"poids divisé par deux tous les {RECENCY_HALF_LIFE} leçons d'écart).",
+                   items=("une famille de mot interrogatif différente pour chaque phrase tant qu'il en reste (quoi, "
+                          "qui, où, d'où, quand, pourquoi, comment, combien, quel, vers où), איזו et אילו avec איזה",
+                          "puis une préposition différente (עם, את, ל, ב, על, בן…)",
+                          "jamais deux fois la même phrase, une question double au plus"),
+                   hint="Quelques millisecondes, sans modèle : faites au lancement, pendant l'accueil.")]],
+            [[step("code", "2 · La phrase s'affiche", source="QuestionSession.serve_sentence · next_sentence",
+                   title="La phrase au tableau, sa cible surlignée",
+                   text="La première après l'accueil ; les suivantes après la transition. Le prof ne dit rien : il "
+                        "reçoit une note (la phrase, sa cible, la question attendue à ne jamais dire).",
+                   items=("au tableau, la phrase s'écrit en flux, de droite à gauche, la cible surlignée ; elle "
+                          "s'efface au passage à la phrase suivante",
+                          f"indice, à la demande : le mot interrogatif en français ; la pastille l'offre après une "
+                          f"question ratée, ou {HESITATION_SECONDS} s de silence"),
+                   parts=(("Note au prof (exemple)", prompts.question_text_exercise(1, item.sentence, inputs["cible"],
+                                                                                    item.questions)),))]],
+            [[step("student", "3 · L'élève", title="Pose sa question, ou parle au prof",
+                   text="Touche le bouton rond, puis, à « Parlez », dit sa question ; touche le carré pour envoyer. Il "
+                        "peut aussi l'écrire, ou corriger la transcription au crayon et la renvoyer.")]],
+            spoken,
+            [[step("code", "5 · Tri : une question, ou une réplique au prof ?", source="question.is_attempt",
+                   title="Le code décide, d'après la langue seulement",
+                   text="La réponse attendue est elle-même une question en hébreu : seule la langue compte. La "
+                        "réplique est adressée au prof si :",
+                   items=("elle n'a aucun mot hébreu",
+                          f"ou au moins {QUESTION_LATIN_WORDS} mots en lettres latines (du français), et au moins "
+                          "autant que de mots hébreux"),
+                   hint="Sinon, c'est une question à juger, même une question au prof posée en hébreu. Adressée au "
+                        "prof : il y répond en français, sans donner la solution.",
+                   parts=(("Note au prof : adressée au prof", prompts.QUESTION_ADDRESSED),))],
+             [step("code", "5b · Une question attendue ?", source="question.expected",
+                   title="Identique à une question attendue : réussie sans les juges",
+                   text="Au mot près, sans nikkoud ni ponctuation."
+                        + (" La prononciation reste jugée." if pronunciation else ""))]],
+            judges,
+            [[step("code", "7 · Le code réunit les verdicts", source="question_judges.aggregate",
+                   title="Le verdict de l'application, et sa réplique",
+                   text="Réussie seulement si tous les juges sont bons. Sinon, toutes les fautes s'affichent, et la "
+                        f"réplique est la phrase de résumé du premier juge en faute, dans cet ordre : {order}.",
+                   items=aggregation + (
+                       "fenêtre de la réponse : la question de l'élève, ses mots fautifs surlignés et commentés, et "
+                       "une puce par axe en faute (" + ", ".join(d["name"] for d in shown["dimensions"])
+                       + (", Prononciation" if pronunciation else "") + ")",
+                       "suivi de la séance : question réussie ou ratée"),
+                   parts=(("Les verdicts réunis (exemple)", as_json(shown)),))]],
+            [[step("bad", "8a · Question ratée", source="QuestionSession.judge · say",
+                   text="La phrase de résumé du juge choisi est dite à la place du prof, et gardée dans son historique. "
+                        "C'est la conversation : l'élève redonne sa question (de nouveau triée, puis jugée), parle au "
+                        "prof, demande l'indice, ou passe avec « Question suivante » (une transition sans "
+                        "félicitation, puis la phrase suivante).",
+                   hint="Le prof reçoit aussi le verdict, pour expliquer si l'élève lui demande pourquoi.",
+                   output=shown["summary"],
+                   parts=(("Note au prof (exemple)", teacher_note(shown)),
+                          ("Les transitions après « Question suivante »", skips)))],
+             [step("good", "8b · Question réussie", source="intros.QUESTION_SUCCESS_TEXTS · line",
+                   text="Une transition en hébreu, félicitation et annonce de la suivante, jamais deux fois la même "
+                        "dans la séance : sa voix enregistrée, son verbatim et sa traduction affichés. Le prof ne "
+                        "répète pas la question. Puis la phrase suivante (étape 2) ; après la dernière, une "
+                        "félicitation, puis l'au revoir.",
+                   parts=(("Les transitions", successes), ("Les félicitations (après la dernière)", congratulations)))]],
+            [[farewell(f"9 · Au revoir (après la phrase {SENTENCES_PER_ROUND})", "he")]],
+        ],
+        "notes": [
+            NO_RESPELL,
+            teacher(instructions, prompts.QUESTION_TEXT_START,
+                    "Seulement la conversation : il répond aux répliques que l'élève lui adresse. Il n'accueille pas, "
+                    "ne donne aucune consigne, ne juge ni ne commente aucune question ; seule fonction : "
+                    "phrase_suivante, si l'élève lui demande de passer.", "question", "he", phonetic=False),
+            *teacher_voice("תסתכל טוב על החלק המסומן.", "Regarde bien la partie surlignée.",
+                           "Ici, איפה demande un lieu.",
+                           {"francais": "Ici, איפה demande un lieu.", "hebreu": "כאן איפה שואל על מקום."}),
+            "Langue (page texte, sans mode de langue) : le prof répond en français à une réplique que l'élève lui "
+            "adresse, les mots hébreux cités en lettres hébraïques ; les répliques de l'application (accueil, "
+            "transitions, phrases de résumé des juges, au revoir) sont en hébreu, leur traduction française dessous.",
+            "Deux configs : SHARP (avec la prononciation : phonétique 4b et juge 6c, comme en lecture) et SHARP wo "
+            "prononciation (sans eux).",
+            f"Les messages affichés sont ceux d'un exemple : la phrase « {item.sentence} », sa cible "
+            f"« {inputs['cible']} », et la question « {heard} ». Les instructions système sont celles du code actuel.",
+        ],
+    }
 
 
 async def judge_target(item: Item, question: str) -> list[dict]:
@@ -200,6 +391,19 @@ class QuestionSession(TeacherSession):
         self.spoke_at = 0.0  # dernière transcription de l'élève
         self.hint = {"offered": False, "text": None}
         self.answer_frame = False  # la fenêtre « Réponse » est apparue
+        # Page texte (cf. judge_by_app) : l'application trie et juge les questions de l'élève, et y répond.
+        self.app_judges = False
+        self.language_modes = True
+        self.judging = False
+        self.solved = False  # la question en cours est réussie : l'application enchaîne
+        self.attempts = 0  # questions jugées : la prononciation arrivée en retard ne vaut que pour la dernière
+        self.first_served = False  # la première phrase est affichée (après l'accueil, cf. tick)
+        # Ses transitions et félicitations, voix comprise (cf. intros.recorded), données par le routeur ; dites à la
+        # volée sinon. unused : celles pas encore dites dans la séance (cf. line).
+        self.lines: dict[str, list[dict]] = {key: [{**entry, "pcm": None} for entry in texts]
+                                             for key, texts in RECORDED_LINES.items()}
+        self.congratulations: list[dict] = [{**entry, "pcm": None} for entry in CONGRATULATIONS_TEXTS]
+        self.unused: dict[str, list[dict]] = {}
 
     @property
     def current(self) -> Item | None:
@@ -207,8 +411,9 @@ class QuestionSession(TeacherSession):
 
     async def on_started(self) -> None:
         log.info("Séance « question » lancée · voix %s · leçon %s · %s", self.live.voice, self.lesson,
-                 [(i.sentence, i.target, i.questions) for i in self.items])
-        await self.to_browser({"type": "language", "language": self.language})
+                 [(i.sentence, i.target, i.questions, family(i.interrogative)) for i in self.items])
+        if self.language_modes:
+            await self.to_browser({"type": "language", "language": self.language})
         await self.to_browser({"type": "score", "score": self.score, "event": None})
 
     async def on_event(self, event) -> None:
@@ -220,7 +425,7 @@ class QuestionSession(TeacherSession):
         if event.kind == "agent_text" and not self.turn.open:
             self.turn_started_at = time.monotonic()
         await super().on_event(event)
-        if event.kind == "turn_complete":
+        if event.kind == "turn_complete" and not self.app_judges:
             await self.check_evaluated()
 
     async def tick(self, now: float) -> None:
@@ -228,10 +433,17 @@ class QuestionSession(TeacherSession):
                 and 0 < self.playback_until <= now):
             self.first_turn_done = True
             await self.to_browser({"type": "first_turn_done"})
-        # Hésitation : la consigne est dite, le prof se tait, l'élève aussi depuis HESITATION_SECONDS.
+        # Page texte : l'accueil dit (sa voix jouée), la première phrase s'affiche, sans attendre l'élève.
+        if (self.app_judges and not self.first_served and self.turn.segments and not self.turn.open
+                and self.playback_until <= now and not self.judging):
+            self.first_served = True
+            await self.close_intro()
+            await self.serve_sentence()
+        # Hésitation : la consigne est dite (page texte : la phrase affichée), le prof se tait, l'élève aussi depuis
+        # HESITATION_SECONDS.
         if (self.answering and not self.hint["offered"] and not self.closing and self.attempt_at is None
-                and self.turn_started_at > self.given_at and not self.turn.open
-                and now - max(self.playback_until, self.spoke_at) > HESITATION_SECONDS):
+                and (self.app_judges or self.turn_started_at > self.given_at) and not self.turn.open
+                and now - max(self.playback_until, self.spoke_at, self.given_at) > HESITATION_SECONDS):
             log.info("l'élève hésite : indice offert")
             await self.offer_hint()
 
@@ -261,6 +473,11 @@ class QuestionSession(TeacherSession):
     async def on_tool_call(self, call: dict) -> None:
         name, args = call["name"], call.get("args") or {}
         respond = lambda response, **kw: self.live.tool_response(call["id"], name, response, **kw)  # noqa: E731
+        if self.app_judges and name == NEXT_SENTENCE_TOOL["name"]:
+            # Page texte : l'élève a demandé au prof de passer à la suite ; l'application l'annonce elle-même.
+            await respond({"consigne": prompts.QUESTION_SKIPPED_BY_TEACHER}, silent=True)
+            await self.skip_sentence()
+            return
         if name == NEXT_SENTENCE_TOOL["name"]:
             if not self.asked and self.intro_cut:
                 log.info("première phrase demandée après un accueil coupé : refusée")
@@ -369,20 +586,24 @@ class QuestionSession(TeacherSession):
         item = self.current
         log.info("phrase %d/%d : %s · cible %s · %s", self.asked, len(self.items), item.sentence, item.target,
                  item.questions)
-        self.evaluated = self.failed = False
+        self.evaluated = self.failed = self.solved = False
         self.heard = ""
         self.attempt_at = None
         self.given_at = time.monotonic()
         self.hint = {"offered": False, "text": None}
         messages = [{"type": "hint", "hint": self.hint},
                     {"type": "exercise", "exercise": {"number": self.asked, "sentence": item.sentence,
-                                                      "spans": [list(span) for span in item.spans]}}]
+                                                      "spans": [list(span) for span in item.spans],
+                                                      "check": sentence_check(item.sentence, item.lesson,
+                                                                              self.lesson)}}]
         if self.closing:
             self.pending = messages
         else:
             for message in messages:
                 await self.to_browser(message)
         await self.set_answering(True)
+        if self.app_judges:
+            return prompts.question_text_exercise(self.asked, item.sentence, " … ".join(item.target), item.questions)
         return prompts.question_exercise(self.asked, item.sentence, " … ".join(item.target), item.questions)
 
     async def finish(self) -> None:
@@ -425,6 +646,10 @@ class QuestionSession(TeacherSession):
         # « Question suivante » : après une évaluation, ou pour passer la phrase en cours.
         if data.get("type") != "next" or not self.current or self.closing or self.finished:
             return
+        if self.app_judges:
+            await self.cut_teacher()
+            await self.skip_sentence()
+            return
         self.cancel_advance()
         await self.cut_teacher()
         instruction = await self.next_sentence()
@@ -436,7 +661,8 @@ class QuestionSession(TeacherSession):
         await self.to_browser({"type": "language", "language": language})
 
     def in_mode(self, message: str) -> str:
-        return f"{message} {prompts.language_mode(self.language)}"
+        # Sans mode de langue (page texte, cf. language_modes) : le message seul.
+        return f"{message} {prompts.language_mode(self.language)}" if self.language_modes else message
 
     async def set_answering(self, answering: bool) -> None:
         self.answering = answering
@@ -453,3 +679,155 @@ class QuestionSession(TeacherSession):
         # Un essai : de l'hébreu dit pendant que le prof se tait (pas l'écho de sa voix).
         if self.answering and HEBREW_LETTER.search(text) and self.playback_until <= now:
             self.attempt_at = now
+
+    # --- page texte : l'application accueille, trie, juge et répond -----------
+
+    def judge_by_app(self, instructions: str) -> None:
+        """Page texte (cf. demande explicite du user) : plus de mode de langue, ni de relecture de l'orthographe ;
+        l'application affiche et enchaîne les phrases, trie chaque réplique de l'élève (question à juger, ou adressée
+        au prof, cf. is_attempt), juge elle-même ses questions (cf. question_judges) et y répond ; le prof
+        (instructions, sans mode de langue) ne parle que dans la conversation."""
+        self.app_judges, self.language_modes, self.language = True, False, "he"
+        self.respell_spoken = False
+        self.live.instructions = instructions
+        self.live.start_message = prompts.QUESTION_TEXT_START
+        self.live.tools = [NEXT_SENTENCE_TOOL]
+
+    def line(self, key: str) -> dict:
+        """Une transition (cf. intros.QUESTION_SUCCESS_TEXTS, QUESTION_SKIP_TEXTS), jamais deux fois la même dans la
+        séance tant qu'il en reste (cf. demande explicite du user)."""
+        if not self.unused.get(key):
+            self.unused[key] = random.sample(self.lines[key], len(self.lines[key]))
+        return self.unused[key].pop()
+
+    async def serve_sentence(self) -> None:
+        """La phrase suivante à l'écran, et pour le prof une simple note (il ne parle pas) ; plus de phrase : la séance
+        finit, le prof dit l'au revoir fixe (cf. TextTeacher.end)."""
+        exercise = await self.next_sentence()
+        if self.finished:
+            await self.live.app_message(prompts.NO_MORE_SENTENCES)
+        else:
+            await self.live.note(exercise)
+
+    async def skip_intro(self) -> None:
+        """Page texte : « Passer l'intro » coupe l'accueil et affiche tout de suite la première phrase (cf.
+        TeacherSession.skip_intro)."""
+        if not self.app_judges:
+            await super().skip_intro()
+            return
+        if not self.intro_skippable:
+            return
+        log.info("accueil passé par l'élève")
+        await self.close_intro()
+        await self.cut_teacher()
+        if not self.first_served:
+            self.first_served = True
+            await self.serve_sentence()
+
+    async def skip_sentence(self) -> None:
+        """« Question suivante », ou la demande au prof : une transition sans félicitation (pas après la dernière
+        phrase : l'au revoir), puis la phrase suivante."""
+        if not self.first_served:
+            self.first_served = True
+            await self.close_intro()
+        elif self.asked < len(self.items):
+            await self.say(self.line(QUESTION_SKIP))
+        await self.serve_sentence()
+
+    async def on_student_text(self, text: str, spoken: bool = False, corrected: bool = False) -> None:
+        if self.app_judges and self.judging and text and is_attempt(text):
+            # Une réponse arrivée pendant qu'une autre est jugée (envoyée en double, vérifié) : ignorée, plutôt que
+            # partie au prof, qui la prendrait pour une réplique.
+            log.info("réponse ignorée, une autre est en cours de jugement : %s", text)
+            return
+        if (not self.app_judges or not text or self.started_at is None or self.current is None or self.finished
+                or self.closing or self.judging or self.solved):
+            await super().on_student_text(text, spoken, corrected)
+            return
+        attempt = is_attempt(text)
+        log.info("tri : %s", "question de l'élève" if attempt else "adressée au prof")
+        if not attempt:
+            self.audio_phonetic = ""  # adressée au prof : sa prononciation n'est pas jugée
+            await self.live.note(prompts.QUESTION_ADDRESSED)
+            await super().on_student_text(text, spoken, corrected)
+            return
+        self.judging = True
+        try:
+            await self.judge(text, spoken, corrected)
+        finally:
+            self.judging = False
+
+    async def judge(self, text: str, spoken: bool, corrected: bool) -> None:
+        """La question de l'élève jugée par les juges en parallèle, réunis par le code (cf. question_judges) ; l'une
+        des questions attendues, réussie sans eux (la prononciation reste jugée). Réussie : une transition (ou, après
+        la dernière phrase, une félicitation), puis la phrase suivante ; ratée : la phrase de résumé du juge le plus
+        prioritaire, puis la conversation. La prononciation n'est attendue que si les autres juges sont bons ; sinon
+        ses fautes s'ajoutent à l'écran à leur arrivée (cf. late_pronunciation)."""
+        await self.on_event(LiveEvent("user_text", f"{text} "))
+        phonetic = self.audio_phonetic if spoken else ""
+        self.audio_phonetic = ""
+        await self.live.student_text(text, spoken, corrected, respond=False)
+        self.attempts += 1
+        item, attempt = self.current, self.attempts
+        inputs = {"phrase": item.sentence, "cible": " … ".join(item.target), "questions_attendues": item.questions}
+        pronunciation = (asyncio.create_task(mispronounced(text, phonetic, self.pronunciation_model))
+                         if phonetic and self.pronunciation_model else None)
+        if pronunciation:
+            self.background.append(pronunciation)
+        names = ("consigne", "grammaire")
+        if expected(text, item):
+            log.info("question attendue, réussie sans les juges")
+            verdicts = {name: question_judges.passed() for name in names}
+        else:
+            verdicts = dict(zip(names, await asyncio.gather(*(question_judges.judge(name, inputs, text)
+                                                              for name in names))))
+        if pronunciation and question_judges.aggregate(verdicts)["ok"]:
+            verdicts["prononciation"] = pronunciation_verdict(await pronunciation)
+            pronunciation = None
+        result = question_judges.aggregate(verdicts)
+        self.evaluated = True
+        await self.show_evaluation(text, result)
+        succeeded = result["ok"]
+        await self.record(succeeded)
+        await self.set_answering(False)
+        if succeeded:
+            self.solved = True
+            self.hint = {**self.hint, "offered": False}
+            await self.to_browser({"type": "hint", "hint": self.hint})
+            last = self.asked >= len(self.items)
+            await self.say(random.choice(self.congratulations) if last else self.line(QUESTION_SUCCESS))
+            await self.serve_sentence()
+            return
+        self.failed = True
+        await self.offer_hint()
+        if pronunciation:
+            self.background.append(asyncio.create_task(self.late_pronunciation(pronunciation, verdicts, text,
+                                                                               attempt)))
+        # Le prof sait pourquoi, si l'élève le lui demande (cf. completion_judges.teacher_note).
+        if note := teacher_note(result):
+            await self.live.note(note)
+        await self.say({"text": result["summary"] or question_judges.FAILED_REPLY})
+
+    async def late_pronunciation(self, pronunciation: asyncio.Task, verdicts: dict, text: str, attempt: int) -> None:
+        """Affichage en deux temps (cf. completion.CompletionSession.late_pronunciation) : les fautes de prononciation,
+        arrivées après le verdict, s'ajoutent à l'évaluation affichée ; le prof n'en parle pas."""
+        found = await pronunciation
+        if attempt != self.attempts or self.closing or self.finished:
+            return
+        result = question_judges.aggregate({**verdicts, "prononciation": pronunciation_verdict(found)})
+        log.info("prononciation arrivée après le verdict : %s", result["dimensions"][-1])
+        await self.show_evaluation(text, result)
+
+    async def show_evaluation(self, text: str, result: dict) -> None:
+        """L'évaluation dans la fenêtre de la réponse, sur le verbatim déjà écrit (cf. StudentAnswer), comme en
+        complétion : fautes surlignées et commentées, puis les puces."""
+        await self.to_browser({"type": "exchange", "kind": "evaluation", "evaluation": {
+            "answer": align_error_words(text.strip(), result["errors"]), "errors": result["errors"],
+            "dimensions": result["dimensions"]}})
+
+    async def say(self, entry: dict) -> None:
+        """Une réplique de l'application ({"text"}, et pour une transition sa traduction et sa voix enregistrée), dite
+        à la place du prof et gardée dans son historique (cf. TextTeacher.say)."""
+        if entry.get("french"):
+            self.known_translations[entry["text"]] = entry
+        await self.live.say({"text": entry["text"], "pcm": entry.get("pcm")})

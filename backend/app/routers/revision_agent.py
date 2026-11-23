@@ -8,7 +8,7 @@ from app.data_loader import get_dataset
 from app.revision_agent.config import (LAST_LESSON, LESSON_CHAPTER, PHONETIC_MODELS, PRONUNCIATION_MODELS,
                                       TEXT_TEACHER_MODEL, TEXT_TEACHER_MODELS, TTS_MODELS, VOICES, VOWEL_ROUTE_TASKS)
 from app.revision_agent.passages import lessons_with_text
-from app.revision_agent.completion import CompletionSession, availability, qualified_concepts
+from app.revision_agent.completion import CompletionSession, availability, session_concepts
 from app.revision_agent.completion import schema as completion_schema
 from app.revision_agent.completion import draw_items as completion_items
 from app.revision_agent.comprehension import ComprehensionSession
@@ -17,7 +17,10 @@ from app.revision_agent.declension import DeclensionSession
 from app.revision_agent.declension import draw_items as declension_items
 from app.revision_agent.declension import schema as declension_schema
 from app.revision_agent.expression import ExpressionSession
-from app.revision_agent.intros import congratulations, farewells, intro
+from app.revision_agent.expression_text import ExpressionTextSession
+from app.revision_agent.expression_text import draw_items as expression_items
+from app.revision_agent.expression_text import schema as expression_schema
+from app.revision_agent.intros import RECORDED_LINES, congratulations, farewells, intro, recorded
 from app.revision_agent.journal import SessionJournal
 from app.revision_agent.material import vocabulary
 from app.revision_agent.reading import ReadingSession
@@ -27,10 +30,14 @@ from app.revision_agent.text_teacher import TextTeacher
 from app.revision_agent.passages import lesson_number
 from app.revision_agent.question import QuestionSession
 from app.revision_agent.question import draw_items as question_items
+from app.revision_agent.question import schema as question_schema
 from app.revision_agent.topics import TASK_TYPES, topics_for
 from app.revision_agent.utterances import lesson_utterances
 from app.revision_agent.word import WordSession
 from app.revision_agent.word import exercises_for as word_exercises
+from app.revision_agent.word_text import WordTextSession
+from app.revision_agent.word_text import draw_items as word_items
+from app.revision_agent.word_text import schema as word_schema
 
 router = APIRouter(prefix="/api/revision-agent", tags=["revision-agent"])
 log = logging.getLogger("revision_agent")
@@ -44,11 +51,18 @@ SCHEMAS = {"lecture": ("Lecture · SHARP", reading_schema),
            "comprehension": ("Compréhension · SHARP", comprehension_schema),
            "comprehension_sans_prononciation": ("Compréhension · SHARP wo prononciation",
                                                 lambda: comprehension_schema("sharp_wo_pronunciation")),
-           "expression": ("Expression libre", None), "declinaison": ("Déclinaison", declension_schema),
+           "expression": ("Expression libre · SHARP", expression_schema),
+           "expression_sans_prononciation": ("Expression libre · SHARP wo prononciation",
+                                             lambda: expression_schema("sharp_wo_pronunciation")),
+           "declinaison": ("Déclinaison", declension_schema),
            "completion": ("Complétion · SHARP", completion_schema),
            "completion_sans_prononciation": ("Complétion · SHARP wo prononciation",
                                              lambda: completion_schema("sharp_wo_pronunciation")),
-           "mot": ("Mot", None), "question": ("Question", None)}
+           "mot": ("Mot · SHARP", word_schema),
+           "mot_sans_prononciation": ("Mot · SHARP wo prononciation", lambda: word_schema("sharp_wo_pronunciation")),
+           "question": ("Question · SHARP", question_schema),
+           "question_sans_prononciation": ("Question · SHARP wo prononciation",
+                                           lambda: question_schema("sharp_wo_pronunciation"))}
 
 
 @router.get("/texts")
@@ -139,6 +153,16 @@ async def revision_agent_ws(websocket: WebSocket, pseudo: str, pin: str, lesson:
             return await refuse("Clé API manquante côté serveur.", 1011)
         # Toujours en conversation, évaluation orale comprise, comme l'expression libre (cf. demande explicite du user).
         session = ComprehensionSession(websocket, voice, lesson)
+    elif task == "expression" and mode == "texte":
+        # Page texte (cf. demande explicite du user) : l'application tire les questions de la leçon choisie et des
+        # leçons antérieures, les pose, trie et juge les réponses (deux juges et la prononciation, cf.
+        # expression_judges) et y répond ; le prof ne parle que dans la conversation (cf. expression_text).
+        items = expression_items(lesson)
+        if not items:
+            return await refuse("Aucune question d'expression libre à ce niveau.")
+        if not GEMINI_API_KEY:
+            return await refuse("Clé API manquante côté serveur.", 1011)
+        session = ExpressionTextSession(websocket, voice, lesson, items)
     elif task == "expression":
         # Questions tirées des sujets d'expression du niveau choisi, quelles que soient les cases cochées (cf.
         # demande explicite du user) ; toujours en conversation, évaluation orale comprise.
@@ -149,7 +173,7 @@ async def revision_agent_ws(websocket: WebSocket, pseudo: str, pin: str, lesson:
         session = ExpressionSession(websocket, voice, lesson)
     elif task == "declinaison":
         # Phrases tirées dans les sujets de déclinaison du niveau, les leçons cochées d'abord (cf. declension.draw_items).
-        items = declension_items(lesson, current, previous)
+        items = declension_items(lesson)
         if not items:
             return await refuse("Aucune phrase à décliner pour ces leçons.")
         if not GEMINI_API_KEY:
@@ -157,21 +181,31 @@ async def revision_agent_ws(websocket: WebSocket, pseudo: str, pin: str, lesson:
         session = DeclensionSession(websocket, voice, lesson, items)
     elif task == "completion":
         # Concepts déjà vus au niveau choisi, selon les cases cochées (cf. completion.draw_items).
-        items = completion_items(lesson, current, previous)
+        items = completion_items(lesson)
         if not items:
             return await refuse("Aucune phrase à compléter pour ces leçons.")
         if not GEMINI_API_KEY:
             return await refuse("Clé API manquante côté serveur.", 1011)
-        session = CompletionSession(websocket, voice, lesson, items, qualified_concepts(lesson, current, previous))
+        session = CompletionSession(websocket, voice, lesson, items, session_concepts(items))
+    elif task == "mot" and mode == "texte":
+        # Page texte (cf. demande explicite du user) : l'application tire des phrases du cours de la leçon choisie et
+        # des leçons antérieures, en affiche les contraintes, trie et juge les phrases de l'élève (deux juges et la
+        # prononciation, cf. word_judges) et y répond ; le prof ne parle que dans la conversation (cf. word_text).
+        items = word_items(lesson)
+        if not items:
+            return await refuse("Aucune phrase à construire à ce niveau.")
+        if not GEMINI_API_KEY:
+            return await refuse("Clé API manquante côté serveur.", 1011)
+        session = WordTextSession(websocket, voice, lesson, items)
     elif task == "mot":
-        pool = lesson_utterances(lesson, current, previous)
+        pool = lesson_utterances(lesson)
         if not any(word_exercises(code, u, lesson_number(lesson)) for code, u in pool):
             return await refuse("Aucun mot à proposer pour ces leçons.")
         if not GEMINI_API_KEY:
             return await refuse("Clé API manquante côté serveur.", 1011)
         session = WordSession(websocket, voice, lesson, pool)
     elif task == "question":
-        items = question_items(lesson, current, previous)
+        items = question_items(lesson)
         if not items:
             return await refuse("Aucune phrase à questionner pour ces leçons.")
         if not GEMINI_API_KEY:
@@ -198,6 +232,17 @@ async def revision_agent_ws(websocket: WebSocket, pseudo: str, pin: str, lesson:
             # prononciation entendue (la prononciation a son propre juge).
             session.judge_by_app(prompts.without_language_mode(prompts.completion_text_instructions(
                 len(session.items))))
+            without_phonetic = True
+        elif task == "question":
+            # Question (cf. demande explicite du user) : l'application accueille, enchaîne les phrases, trie, juge les
+            # questions (deux juges et la prononciation, cf. question_judges) et y répond ; le prof ne parle que dans
+            # la conversation, sans mode de langue ni prononciation entendue.
+            session.judge_by_app(prompts.without_language_mode(prompts.question_text_instructions(
+                len(session.items))))
+            without_phonetic = True
+        elif task in ("expression", "mot"):
+            # Expression libre, mot : déjà réglés par leur session (cf. expression_text, word_text) ; la prononciation
+            # a son propre juge.
             without_phonetic = True
         elif task in WITHOUT_LANGUAGE_MODE:
             # Lecture et compréhension (cf. demande explicite du user) : plus de mode de langue ; le prof répond en
@@ -230,8 +275,11 @@ async def revision_agent_ws(websocket: WebSocket, pseudo: str, pin: str, lesson:
             for entry in session.live.farewells.values():
                 session.known_translations[entry["text"]] = entry
         # Déclinaison : les félicitations enregistrées (cf. intros.congratulations).
-        if task in ("declinaison", "completion") and session.app_judges:
+        if task in ("declinaison", "completion", "question", "expression", "mot") and session.app_judges:
             session.congratulations = congratulations(tts_model, voice)
+        # Question, expression libre : leurs transitions (cf. intros.QUESTION_SUCCESS_TEXTS, EXPRESSION_SUCCESS_TEXTS…).
+        if task in ("question", "expression", "mot") and session.app_judges:
+            session.lines = {key: recorded(key, tts_model, voice) for key in RECORDED_LINES}
 
     # Journal de la séance sur le disque persistant : déroulé et durée, par compte (cf. app.revision_agent.journal).
     journal = SessionJournal(get_user_id(pseudo, pin), pseudo, task, lesson, voice=voice, current=current,

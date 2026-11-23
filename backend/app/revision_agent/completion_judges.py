@@ -31,36 +31,67 @@ pas de phrase à deviner. action_reference est l'action de la phrase d'origine, 
 pas tenu de la suivre. phrase_eleve est sa phrase entière, début compris, transcrite de l'oral (ou écrite) : n'en juge
 JAMAIS l'orthographe, c'est une transcription (ת et ט, כ et ח, ק et כ, א et ע, ו et ב, ס, ש et צ se valent : סריך est
 צריך), ni la ponctuation ; lis chaque mot comme le mot qu'il veut visiblement dire. Chaque juge ne juge que son axe :
-une faute d'un autre axe ne compte pas ici."""
+une faute d'un autre axe ne compte pas ici.
+Rappel, les nombres devant un nom (un piège : c'est l'inverse de l'intuition, ne le corrige jamais à tort) : devant un
+nom féminin, le nombre est SANS ה final (שתי, שלוש, ארבע, חמש, שש, שבע, שמונה, תשע, עשר : ארבע ילדות, חמש בנות) ;
+devant un nom masculin, il est AVEC ה final (שני, שלושה, ארבעה, חמישה, שישה, שבעה, שמונה, תשעה, עשרה : ארבעה ילדים,
+חמישה תלמידים). אחד et אחת se placent après le nom."""
 
-COMMENT = """en français, court et factuel, tout mot hébreu cité écrit en lettres hébraïques ; il ne donne JAMAIS la
-forme correcte, ni une suite possible."""
+COMMENT = """en français, court et factuel, tout mot hébreu cité écrit en lettres hébraïques : il nomme la règle
+précise enfreinte, pour que l'élève comprenne quoi corriger (« le verbe s'accorde avec אנחנו », « devant un nom féminin,
+le nombre est sans ה final ») ; jamais un vague « mot erroné ». Il ne donne JAMAIS la phrase corrigée, ni la forme
+correcte d'un mot, ni une suite possible."""
 
 SUMMARY = """- resume : ce que le prof dit ensuite à l'élève, à voix haute, uniquement en hébreu, SANS nikkoud, sans
   aucune lettre latine ni aucun chiffre : une phrase courte et familière, au masculin singulier, qui décrit
   directement le problème, sans compliment ni encouragement avant, sans jamais donner la solution (ni une suite
-  possible, ni la forme correcte d'un mot), en le mettant sur la voie ; ne lui propose pas de recommencer. Vide si ok
-  est vrai."""
+  possible, ni la phrase corrigée), en le mettant sur la voie : pour une faute de grammaire, la règle en jeu ; ne lui
+  propose pas de recommencer. Vide si ok est vrai."""
 
 CONSTRAINT_PROMPT = EXERCISE + """
 Juge SEULEMENT la contrainte : la phrase emploie-t-elle l'outil de grammaire demandé, de la façon demandée ? « exprime
 une absence avec אין + ל » : une possession avec יש est fausse ; « utilise la préposition de direction ל » : une
 destination sans ל, ou avec ב, est fausse. Cherche d'abord, dans phrase_eleve, les mots qui emploient l'outil demandé
-(début compris) : s'ils y sont, la contrainte est respectée. Une forme de cet outil mal accordée ou mal déclinée, une
-faute de grammaire ailleurs dans la phrase (un accord, une préposition, את), un mot répété ou en trop, ou une phrase
+(début compris) : s'ils y sont, la contrainte est respectée.
+Le début affiché (debut) fait partie de la phrase : un mot de l'outil demandé qui s'y trouve déjà compte, l'élève n'a
+pas à le redire ; il complète alors la phrase avec ce mot. La transcription perd souvent la ponctuation : lis
+phrase_eleve avec celle du début affiché. Ainsi, debut « לא, לא » et phrase_eleve « לא לא קר לנו » se lisent « לא, לא
+קר לנו » (« non, nous n'avons pas froid ») : le premier לא est « non », le second nie la sensation, et la contrainte
+« nie une sensation physique avec ל décliné » est respectée ; de même « לא לא כואב לי », « לא לא לא חם לך ». Une
+sensation se nie avec לא (לא קר לי), jamais avec אין. Ne réclame jamais un autre outil que celui demandé.
+Une forme de cet outil mal accordée ou mal déclinée (un nombre au
+mauvais genre, par exemple), une faute de grammaire ailleurs dans la phrase (un accord, une préposition, את), un mot répété ou en trop, ou une phrase
 sans grand sens ne comptent pas ici : d'autres juges s'en chargent.
-- passage : les mots de phrase_eleve qui emploient l'outil demandé, recopiés tels quels ; vide s'il n'y en a pas ;
+- passage : les mots de phrase_eleve qui emploient l'outil demandé, début compris, recopiés tels quels ; vide s'il
+  n'y en a pas ;
 - ok : vrai si la contrainte est respectée ;
 - commentaire : si elle ne l'est pas, ce qui manque, """ + COMMENT + """ Vide si ok est vrai.
 """ + SUMMARY
 
-PLAUSIBILITY_PROMPT = EXERCISE + """
-Juge SEULEMENT la plausibilité : la phrase entière, début compris, a un sens et pourrait se dire dans la vie courante.
-Ce n'est pas la vérité qui compte : l'élève dit ce qu'il veut. Toute phrase sensée est juste, même très simple, même
-avec des mots plus avancés que le niveau, même très différente de l'action de référence ; « דוד נוסע לשולחן » ne l'est
-pas. Ni la grammaire, ni la contrainte ne comptent ici : une phrase sensée malgré une faute de grammaire est plausible.
+# La plausibilité en deux appels (cf. demande explicite du user : elle ne juge que le sens, jamais la grammaire ni
+# l'orthographe) : la phrase est d'abord traduite en français, ses fautes corrigées (SENSE_PROMPT) ; le juge ne voit
+# que cette traduction (PLAUSIBILITY_PROMPT), jamais l'hébreu : il ne peut plus y relever une faute d'accord (il le
+# faisait malgré la consigne, « שולחן אחת », vérifié). Ni la contrainte, ni le concept, ni l'action de référence.
+# Ces deux appels courts finissent avant le juge de la grammaire, lancé en même temps : pas d'attente en plus.
+SENSE_PROMPT = """Traduis en français la phrase hébraïque qu'un élève débutant a dite, transcrite de l'oral : lis
+chaque mot comme le mot qu'il veut visiblement dire (l'orthographe d'une transcription ne compte pas : סריך est צריך)
+et corrige en pensée toute faute de grammaire (accord, genre, nombre, conjugaison, préposition) : « רק שולחן אחת » →
+« une seule table », « אנחנו הולך » → « nous allons ». Traduis fidèlement ce qu'elle raconte, même si c'est bizarre ou
+absurde : ne corrige jamais le sens, n'ajoute rien, n'explique rien.
+Réponds uniquement par la traduction française, en une ligne, sans guillemets ni commentaire."""
+
+PLAUSIBILITY_PROMPT = """Voici, traduite en français, une phrase qu'un élève débutant en hébreu a dite (phrase).
+Juge SEULEMENT sa plausibilité : ce qu'elle raconte a-t-il du sens, est-ce une phrase qu'on pourrait vraiment entendre
+dans la vie réelle ? Ni la forme, ni le choix des mots, ni la vérité ne comptent : l'élève parle de lui ou de gens
+qu'il invente, une phrase très simple ou banale est plausible. Elle ne l'est pas si la situation est bizarre, absurde
+ou impossible dans le monde réel : des mots qui ne vont pas ensemble, un animal ou un objet qui fait ce que seul un
+humain fait, une action impossible avec cet objet, un lieu, une cause ou un but qui n'a pas de sens. « J'ai dû
+dépenser 50 euros pour voir un cancer », « David voyage vers la table », « Le chien lit un livre », « Le livre mange
+une pomme » ne sont pas plausibles ; « David voyage à Haïfa », « Je dois acheter du pain », « Je n'ai pas le temps
+aujourd'hui » le sont.
 - ok : vrai si la phrase est plausible ;
-- commentaire : si elle ne l'est pas, pourquoi, """ + COMMENT + """ Vide si ok est vrai.
+- commentaire : si elle ne l'est pas, ce qui est bizarre, en français, court et factuel ; il ne donne JAMAIS une suite
+  possible. Vide si ok est vrai.
 """ + SUMMARY
 
 GRAMMAR_PROMPT = EXERCISE + """
@@ -102,6 +133,9 @@ JUDGES = {
     "plausibilite": (PLAUSIBILITY_PROMPT, VERDICT_SCHEMA, COMPLETION_PLAUSIBILITY_MODEL, "Juge de la plausibilité"),
     "grammaire": (GRAMMAR_PROMPT, GRAMMAR_SCHEMA, COMPLETION_GRAMMAR_MODEL, "Juge de la grammaire"),
 }
+# Leur niveau de réflexion (cf. translate) : « minimal » par défaut ; la grammaire, un palier au-dessus (cf. demande
+# explicite du user : sans réflexion, elle se trompait sur l'accord des nombres, ארבע ילדות).
+THINKING = {"grammaire": "low"}
 
 # La réplique du prof pour une faute de prononciation (le juge de la lecture n'en écrit pas) : le premier mot fautif.
 PRONUNCIATION_SUMMARY = "שים לב להגייה של המילה {word}."
@@ -110,9 +144,11 @@ DEFAULT_SUMMARIES = {"contrainte": "תקרא שוב את ההוראה.", "plausi
                      "grammaire": "יש טעות קטנה במשפט, תבדוק אותו שוב."}
 
 
-def judge_request(inputs: dict, sentence: str) -> str:
-    """La demande commune aux trois juges (inputs : debut, contrainte, concept, action_reference ; aussi pour le
-    schéma de la tâche)."""
+def judge_request(inputs: dict, sentence: str, name: str = "") -> str:
+    """La demande d'un juge (inputs : debut, contrainte, concept, action_reference ; aussi pour le schéma de la
+    tâche) ; la plausibilité ne reçoit que la traduction française de la phrase (sentence, cf. SENSE_PROMPT)."""
+    if name == "plausibilite":
+        return json.dumps({"phrase": sentence}, ensure_ascii=False)
     return json.dumps({**inputs, "phrase_eleve": sentence}, ensure_ascii=False)
 
 
@@ -121,11 +157,15 @@ async def judge(name: str, inputs: dict, sentence: str) -> dict:
     échoue (la séance continue)."""
     prompt, schema, model, item = JUDGES[name]
     try:
-        result = json.loads(await translate(judge_request(inputs, sentence), prompt, schema, model, item))
+        heard = sentence
+        if name == "plausibilite":
+            heard = await translate(sentence, SENSE_PROMPT, None, model, item)
+        result = json.loads(await translate(judge_request(inputs, heard, name), prompt, schema, model, item,
+                                            THINKING.get(name, "minimal")))
     except Exception:
         log.exception("Juge %s impossible : %s", name, sentence)
         return {"ok": True, "commentaire": "", "resume": "", "fautes": []}
-    log.info("%s : %s → %s", name, sentence, result)
+    log.info("%s : %s%s → %s", name, sentence, f" ({heard})" if heard != sentence else "", result)
     verdict = {"ok": bool(result.get("ok", True)), "commentaire": str(result.get("commentaire") or "").strip(),
                "resume": str(result.get("resume") or "").strip(), "fautes": result.get("fautes") or []}
     if name == "grammaire" and verdict["fautes"]:
@@ -169,6 +209,22 @@ def aggregate(verdicts: dict[str, dict]) -> dict:
     return {"ok": not failed, "errors": errors, "summary": summary,
             "dimensions": [{"name": NAMES[name], "ok": verdicts[name]["ok"],
                             "text": dimension_text(name, verdicts[name])} for name in PRIORITY if name in verdicts]}
+
+
+def teacher_note(result: dict) -> str | None:
+    """Le verdict d'une phrase ratée, pour le prof (cf. demande explicite du user : il ne savait pas expliquer à l'élève
+    pourquoi sa phrase était ratée) : les axes en faute et le commentaire de chaque faute, affichés à l'écran ; aussi
+    pour la tâche « Question » (cf. question_judges.aggregate, même format). None si la phrase est réussie."""
+    failed = [d for d in result["dimensions"] if not d["ok"]]
+    if not failed:
+        return None
+    faults = " ; ".join(f"{f'« {e['word']} » : ' if e['word'] else ''}{e['comment'].rstrip('.')}"
+                        for e in result["errors"])
+    return ("Verdict de l'application sur la dernière réponse de l'élève, affiché à son écran (ne le récite pas : "
+            "sers-t'en s'il te demande pourquoi, sans donner la solution) : "
+            + " ; ".join(f"{d['name']} : {d['text']}" for d in failed) + (f". Fautes : {faults}" if faults else "")
+            + ". Le verdict vient d'un modèle et peut se tromper : si l'élève le conteste et que sa réponse te paraît "
+              "juste, dis-le-lui franchement.")
 
 
 def dimension_text(name: str, verdict: dict) -> str:
