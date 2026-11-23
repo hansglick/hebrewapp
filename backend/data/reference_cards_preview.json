@@ -1,0 +1,1517 @@
+{
+ "declinaison:ל": {
+  "type": "declinaison",
+  "base": "ל",
+  "short": "ל décliné : לי, לך, לו…",
+  "elements": [
+   "preposition:ל",
+   "pronom_objet:ל"
+  ],
+  "details": "ל décliné dit « à qui » : sans verbe, pour la possession et les sensations ; après un verbe construit avec ל, pour son complément. sans verbe : יש / אין + ל décliné : avoir, ne pas avoir. sans verbe : sensation + ל décliné : La personne qui ressent s'exprime par ל décliné. complément du verbe : verbe + ל décliné : me, te, lui… : Après un verbe construit avec ל (לחכות ל, לעזור ל, לענות ל…). La déclinaison : moi לי ; toi (masc.) לְךָ ; toi (fém.) לָךְ ; lui לו ; elle לה ; nous לנו ; vous (masc.) לכם ; vous (fém.) לכן ; eux להם ; elles להן. Devant un nom, ל s'accole au nom : יש לדוד ספר. Le français dit souvent « me, te, lui » sans préposition : l'hébreu garde ל. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "ל décliné dit « à qui » : sans verbe, pour la possession et les sensations ; après un verbe construit avec ל, pour son complément.",
+   "points": [
+    {
+     "term": "sans verbe : יש / אין + ל décliné",
+     "meaning": "avoir, ne pas avoir",
+     "rule": "",
+     "examples": [
+      {
+       "he": "יש לי ספר",
+       "fr": "J'ai un livre"
+      },
+      {
+       "he": "אין לי ספר",
+       "fr": "Je n'ai pas de livre"
+      }
+     ],
+     "element": "preposition:ל"
+    },
+    {
+     "term": "sans verbe : sensation + ל décliné",
+     "meaning": "",
+     "rule": "La personne qui ressent s'exprime par ל décliné.",
+     "examples": [
+      {
+       "he": "קר לך?",
+       "fr": "Tu as froid ?"
+      },
+      {
+       "he": "כן, חם לנו.",
+       "fr": "Oui, nous avons chaud."
+      }
+     ],
+     "element": "preposition:ל"
+    },
+    {
+     "term": "complément du verbe : verbe + ל décliné",
+     "meaning": "me, te, lui…",
+     "rule": "Après un verbe construit avec ל (לחכות ל, לעזור ל, לענות ל…).",
+     "examples": [
+      {
+       "he": "אתה יכול לחכות לי?",
+       "fr": "Peux-tu m'attendre ?"
+      },
+      {
+       "he": "אני יכולה לעזור לך.",
+       "fr": "Je peux t'aider."
+      },
+      {
+       "he": "איך קוראים לך?",
+       "fr": "Comment t'appelles-tu ?"
+      }
+     ],
+     "element": "pronom_objet:ל"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "לי"
+      ],
+      [
+       "toi (masc.)",
+       "לְךָ"
+      ],
+      [
+       "toi (fém.)",
+       "לָךְ"
+      ],
+      [
+       "lui",
+       "לו"
+      ],
+      [
+       "elle",
+       "לה"
+      ],
+      [
+       "nous",
+       "לנו"
+      ],
+      [
+       "vous (masc.)",
+       "לכם"
+      ],
+      [
+       "vous (fém.)",
+       "לכן"
+      ],
+      [
+       "eux",
+       "להם"
+      ],
+      [
+       "elles",
+       "להן"
+      ]
+     ]
+    }
+   ],
+   "note": "Devant un nom, ל s'accole au nom : יש לדוד ספר. Le français dit souvent « me, te, lui » sans préposition : l'hébreu garde ל. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:של": {
+  "type": "declinaison",
+  "base": "של",
+  "short": "של décliné : mon, ton, son…",
+  "elements": [
+   "preposition:של"
+  ],
+  "details": "של décliné exprime la possession : il se place après le nom, qui prend en général l'article ה. nom + של décliné : mon, ton, son…. état construit + של décliné : Après un état construit, l'article va sur le second nom. La déclinaison : moi שלי ; toi (masc.) שֶׁלְּךָ ; toi (fém.) שֶׁלָּךְ ; lui שלו ; elle שלה ; nous שלנו ; vous (masc.) שלכם ; vous (fém.) שלכן ; eux שלהם ; elles שלהן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "של décliné exprime la possession : il se place après le nom, qui prend en général l'article ה.",
+   "points": [
+    {
+     "term": "nom + של décliné",
+     "meaning": "mon, ton, son…",
+     "rule": "",
+     "examples": [
+      {
+       "he": "הספר שלהם בבית.",
+       "fr": "Leur livre est à la maison."
+      },
+      {
+       "he": "הארוחה שלי חמה מדי!",
+       "fr": "Mon repas est trop chaud !"
+      }
+     ],
+     "element": "preposition:של"
+    },
+    {
+     "term": "état construit + של décliné",
+     "meaning": "",
+     "rule": "Après un état construit, l'article va sur le second nom.",
+     "examples": [
+      {
+       "he": "עוגת השוקולד שלהם",
+       "fr": "Leur gâteau au chocolat"
+      }
+     ],
+     "element": "preposition:של"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "שלי"
+      ],
+      [
+       "toi (masc.)",
+       "שֶׁלְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "שֶׁלָּךְ"
+      ],
+      [
+       "lui",
+       "שלו"
+      ],
+      [
+       "elle",
+       "שלה"
+      ],
+      [
+       "nous",
+       "שלנו"
+      ],
+      [
+       "vous (masc.)",
+       "שלכם"
+      ],
+      [
+       "vous (fém.)",
+       "שלכן"
+      ],
+      [
+       "eux",
+       "שלהם"
+      ],
+      [
+       "elles",
+       "שלהן"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:מ": {
+  "type": "declinaison",
+  "base": "מ",
+  "short": "La déclinaison de la préposition מ",
+  "elements": [
+   "preposition:מ",
+   "pronom_objet:מ"
+  ],
+  "details": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose. ממני : de moi. ממך : de toi. ממנו : de lui : תומר פחות גבוה ממנו : Tomer est moins grand que lui. ממנה : d’elle : הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre. מאיתנו : de nous : המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir. מכם : de vous. מהם : d’eux. מהן : d’elles. La déclinaison : moi ממני ; toi (masc.) מִמְּךָ ; toi (fém.) מִמֵּךְ ; lui ממנו ; elle ממנה ; nous מאיתנו ; vous (masc.) מכם ; vous (fém.) מכן ; eux מהם ; elles מהן. Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose.",
+   "points": [
+    {
+     "term": "ממני",
+     "meaning": "de moi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "ממך",
+     "meaning": "de toi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "ממנו",
+     "meaning": "de lui",
+     "rule": "תומר פחות גבוה ממנו : Tomer est moins grand que lui.",
+     "examples": []
+    },
+    {
+     "term": "ממנה",
+     "meaning": "d’elle",
+     "rule": "הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre.",
+     "examples": []
+    },
+    {
+     "term": "מאיתנו",
+     "meaning": "de nous",
+     "rule": "המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir.",
+     "examples": []
+    },
+    {
+     "term": "מכם",
+     "meaning": "de vous",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "מהם",
+     "meaning": "d’eux",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "מהן",
+     "meaning": "d’elles",
+     "rule": "",
+     "examples": []
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "ממני"
+      ],
+      [
+       "toi (masc.)",
+       "מִמְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "מִמֵּךְ"
+      ],
+      [
+       "lui",
+       "ממנו"
+      ],
+      [
+       "elle",
+       "ממנה"
+      ],
+      [
+       "nous",
+       "מאיתנו"
+      ],
+      [
+       "vous (masc.)",
+       "מכם"
+      ],
+      [
+       "vous (fém.)",
+       "מכן"
+      ],
+      [
+       "eux",
+       "מהם"
+      ],
+      [
+       "elles",
+       "מהן"
+      ]
+     ]
+    }
+   ],
+   "note": "Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:עם": {
+  "type": "declinaison",
+  "base": "עם",
+  "short": "עם : avec un pronom personnel",
+  "elements": [
+   "preposition:עם",
+   "pronom_objet:עם"
+  ],
+  "details": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre. איתי : avec moi. איתך : avec toi. איתו : avec lui. איתה : avec elle. איתנו : avec nous. איתם : avec eux. La déclinaison : moi איתי ; toi (masc.) אִיתְּךָ ; toi (fém.) אִיתָּךְ ; lui איתו ; elle איתה ; nous איתנו ; vous (masc.) איתכם ; vous (fém.) איתכן ; eux איתם ; elles איתן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre.",
+   "points": [
+    {
+     "term": "איתי",
+     "meaning": "avec moi",
+     "rule": "",
+     "examples": [
+      {
+       "he": "מי רוצה לבוא איתי לתיאטרון?",
+       "fr": "Qui veut venir avec moi au théâtre ?"
+      }
+     ]
+    },
+    {
+     "term": "איתך",
+     "meaning": "avec toi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "איתו",
+     "meaning": "avec lui",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "איתה",
+     "meaning": "avec elle",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אני מעדיף להישאר איתה בבית",
+       "fr": "Je préfère rester avec elle à la maison."
+      }
+     ]
+    },
+    {
+     "term": "איתנו",
+     "meaning": "avec nous",
+     "rule": "",
+     "examples": [
+      {
+       "he": "כדאי לך לבוא איתנו",
+       "fr": "Tu ferais bien de venir avec nous."
+      }
+     ]
+    },
+    {
+     "term": "איתם",
+     "meaning": "avec eux",
+     "rule": "",
+     "examples": []
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "איתי"
+      ],
+      [
+       "toi (masc.)",
+       "אִיתְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "אִיתָּךְ"
+      ],
+      [
+       "lui",
+       "איתו"
+      ],
+      [
+       "elle",
+       "איתה"
+      ],
+      [
+       "nous",
+       "איתנו"
+      ],
+      [
+       "vous (masc.)",
+       "איתכם"
+      ],
+      [
+       "vous (fém.)",
+       "איתכן"
+      ],
+      [
+       "eux",
+       "איתם"
+      ],
+      [
+       "elles",
+       "איתן"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:את": {
+  "type": "declinaison",
+  "base": "את",
+  "short": "את déclinée : les pronoms COD",
+  "elements": [
+   "pronom_objet:את"
+  ],
+  "details": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom. אותו : le : צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu. אותה : la : אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ». אותם : les (masculin) : צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ». La déclinaison : moi אותי ; toi (masc.) אוֹתְךָ ; toi (fém.) אוֹתָךְ ; lui אותו ; elle אותה ; nous אותנו ; vous (masc.) אתכם ; vous (fém.) אתכן ; eux אותם ; elles אותן. La forme dépend de la personne, du genre et du nombre du complément remplacé. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom.",
+   "points": [
+    {
+     "term": "אותו",
+     "meaning": "le",
+     "rule": "צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu.",
+     "examples": [
+      {
+       "he": "צריך לפתוח אותו",
+       "fr": "Il faut l’ouvrir"
+      }
+     ]
+    },
+    {
+     "term": "אותה",
+     "meaning": "la",
+     "rule": "אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ».",
+     "examples": [
+      {
+       "he": "אני לובשת אותה כשאני הולכת לקולנוע",
+       "fr": "Je la porte quand je vais au cinéma"
+      }
+     ]
+    },
+    {
+     "term": "אותם",
+     "meaning": "les (masculin)",
+     "rule": "צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ».",
+     "examples": [
+      {
+       "he": "צריך לשאול אותם",
+       "fr": "Il faut leur demander"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אותי"
+      ],
+      [
+       "toi (masc.)",
+       "אוֹתְךָ"
+      ],
+      [
+       "toi (fém.)",
+       "אוֹתָךְ"
+      ],
+      [
+       "lui",
+       "אותו"
+      ],
+      [
+       "elle",
+       "אותה"
+      ],
+      [
+       "nous",
+       "אותנו"
+      ],
+      [
+       "vous (masc.)",
+       "אתכם"
+      ],
+      [
+       "vous (fém.)",
+       "אתכן"
+      ],
+      [
+       "eux",
+       "אותם"
+      ],
+      [
+       "elles",
+       "אותן"
+      ]
+     ]
+    }
+   ],
+   "note": "La forme dépend de la personne, du genre et du nombre du complément remplacé. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:ב": {
+  "type": "declinaison",
+  "base": "ב",
+  "short": "ב décliné, complément du verbe",
+  "elements": [
+   "pronom_objet:ב"
+  ],
+  "details": "Après un verbe construit avec ב (לבחור ב…), le complément s'exprime par ב décliné. verbe + ב décliné. La déclinaison : moi בי ; toi (masc.) בְּךָ ; toi (fém.) בָּךְ ; lui בו ; elle בה ; nous בנו ; vous (masc.) בכם ; vous (fém.) בכן ; eux בהם ; elles בהן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "Après un verbe construit avec ב (לבחור ב…), le complément s'exprime par ב décliné.",
+   "points": [
+    {
+     "term": "verbe + ב décliné",
+     "meaning": "",
+     "rule": "",
+     "examples": [
+      {
+       "he": "הוא בוחר בנעליים השחורות. הוא בוחר בהן.",
+       "fr": "Il choisit les chaussures noires. Il les choisit."
+      }
+     ],
+     "element": "pronom_objet:ב"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בי"
+      ],
+      [
+       "toi (masc.)",
+       "בְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "בָּךְ"
+      ],
+      [
+       "lui",
+       "בו"
+      ],
+      [
+       "elle",
+       "בה"
+      ],
+      [
+       "nous",
+       "בנו"
+      ],
+      [
+       "vous (masc.)",
+       "בכם"
+      ],
+      [
+       "vous (fém.)",
+       "בכן"
+      ],
+      [
+       "eux",
+       "בהם"
+      ],
+      [
+       "elles",
+       "בהן"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:אל": {
+  "type": "declinaison",
+  "base": "אל",
+  "short": "אל décliné : à moi, vers moi…",
+  "elements": [
+   "pronom_objet:אל"
+  ],
+  "details": "Après un verbe construit avec אל (להתקשר אל, לבוא אל…), la personne s'exprime par אל décliné. verbe + אל décliné : à moi, vers moi…. La déclinaison : moi אליי ; toi (masc.) אליך ; toi (fém.) אלייך ; lui אליו ; elle אליה ; nous אלינו ; vous (masc.) אליכם ; vous (fém.) אליכן ; eux אליהם ; elles אליהן. « toi » : אליך pour un homme, אלייך pour une femme.",
+  "course": {
+   "intro": "Après un verbe construit avec אל (להתקשר אל, לבוא אל…), la personne s'exprime par אל décliné.",
+   "points": [
+    {
+     "term": "verbe + אל décliné",
+     "meaning": "à moi, vers moi…",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אני קורא ספר ואחר כך אני מתקשר אליו.",
+       "fr": "Je lis un livre et après je l'appelle."
+      }
+     ],
+     "element": "pronom_objet:אל"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אליי"
+      ],
+      [
+       "toi (masc.)",
+       "אליך"
+      ],
+      [
+       "toi (fém.)",
+       "אלייך"
+      ],
+      [
+       "lui",
+       "אליו"
+      ],
+      [
+       "elle",
+       "אליה"
+      ],
+      [
+       "nous",
+       "אלינו"
+      ],
+      [
+       "vous (masc.)",
+       "אליכם"
+      ],
+      [
+       "vous (fém.)",
+       "אליכן"
+      ],
+      [
+       "eux",
+       "אליהם"
+      ],
+      [
+       "elles",
+       "אליהן"
+      ]
+     ]
+    }
+   ],
+   "note": "« toi » : אליך pour un homme, אלייך pour une femme."
+  }
+ },
+ "concept:0.19": {
+  "type": "concept",
+  "concept": "0.19",
+  "short": "Les nombres cardinaux : accord et place",
+  "details": "Le nombre s'accorde avec le genre du nom compté. Attention : de 3 à 10, c'est la forme en ה qui va avec un nom masculin. Pour compter (un, deux, trois…), on emploie le féminin. accord en genre : Le nombre prend la forme du genre du nom compté. אחד / אחת : un / une : Un se place après le nom. שני / שתי : deux, devant un nom : Les autres nombres se placent avant le nom ; deux prend alors la forme courte. dizaine + ו + unité : On relie l'unité à la dizaine par ו, au genre du nom. De 1 à 19 : 1 אחת אחד ; 2 שתיים שניים ; 3 שלוש שלושה ; 4 ארבע ארבעה ; 5 חמש חמישה ; 6 שש שישה ; 7 שבע שבעה ; 8 שמונה שמונה ; 9 תשע תשעה ; 10 עשר עשרה ; 11 אחת עשרה אחד עשר ; 12 שתים עשרה שנים עשר ; 13 שלוש עשרה שלושה עשר ; 14 ארבע עשרה ארבעה עשר ; 15 חמש עשרה חמישה עשר ; 16 שש עשרה שישה עשר ; 17 שבע עשרה שבעה עשר ; 18 שמונה עשרה שמונה עשר ; 19 תשע עשרה תשעה עשר. Dizaines et cent (même forme aux deux genres) : 20 עשרים ; 30 שלושים ; 40 ארבעים ; 50 חמישים ; 60 שישים ; 70 שבעים ; 80 שמונים ; 90 תשעים ; 100 מאה.",
+  "course": {
+   "intro": "Le nombre s'accorde avec le genre du nom compté. Attention : de 3 à 10, c'est la forme en ה qui va avec un nom masculin. Pour compter (un, deux, trois…), on emploie le féminin.",
+   "points": [
+    {
+     "term": "accord en genre",
+     "meaning": "",
+     "rule": "Le nombre prend la forme du genre du nom compté.",
+     "examples": [
+      {
+       "he": "שלושה ילדים",
+       "fr": "trois enfants"
+      },
+      {
+       "he": "ארבע מיטות",
+       "fr": "quatre lits"
+      }
+     ]
+    },
+    {
+     "term": "אחד / אחת",
+     "meaning": "un / une",
+     "rule": "Un se place après le nom.",
+     "examples": [
+      {
+       "he": "ספר אחד",
+       "fr": "un livre"
+      },
+      {
+       "he": "עוגה אחת",
+       "fr": "un gâteau"
+      }
+     ]
+    },
+    {
+     "term": "שני / שתי",
+     "meaning": "deux, devant un nom",
+     "rule": "Les autres nombres se placent avant le nom ; deux prend alors la forme courte.",
+     "examples": [
+      {
+       "he": "שני ספרים",
+       "fr": "deux livres"
+      },
+      {
+       "he": "שתי עוגות",
+       "fr": "deux gâteaux"
+      }
+     ]
+    },
+    {
+     "term": "dizaine + ו + unité",
+     "meaning": "",
+     "rule": "On relie l'unité à la dizaine par ו, au genre du nom.",
+     "examples": [
+      {
+       "he": "עשרים ואחת",
+       "fr": "vingt et un (fém.)"
+      },
+      {
+       "he": "עשרים ואחד",
+       "fr": "vingt et un (masc.)"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "De 1 à 19",
+     "columns": [
+      "",
+      "féminin",
+      "masculin"
+     ],
+     "rows": [
+      [
+       "1",
+       "אחת",
+       "אחד"
+      ],
+      [
+       "2",
+       "שתיים",
+       "שניים"
+      ],
+      [
+       "3",
+       "שלוש",
+       "שלושה"
+      ],
+      [
+       "4",
+       "ארבע",
+       "ארבעה"
+      ],
+      [
+       "5",
+       "חמש",
+       "חמישה"
+      ],
+      [
+       "6",
+       "שש",
+       "שישה"
+      ],
+      [
+       "7",
+       "שבע",
+       "שבעה"
+      ],
+      [
+       "8",
+       "שמונה",
+       "שמונה"
+      ],
+      [
+       "9",
+       "תשע",
+       "תשעה"
+      ],
+      [
+       "10",
+       "עשר",
+       "עשרה"
+      ],
+      [
+       "11",
+       "אחת עשרה",
+       "אחד עשר"
+      ],
+      [
+       "12",
+       "שתים עשרה",
+       "שנים עשר"
+      ],
+      [
+       "13",
+       "שלוש עשרה",
+       "שלושה עשר"
+      ],
+      [
+       "14",
+       "ארבע עשרה",
+       "ארבעה עשר"
+      ],
+      [
+       "15",
+       "חמש עשרה",
+       "חמישה עשר"
+      ],
+      [
+       "16",
+       "שש עשרה",
+       "שישה עשר"
+      ],
+      [
+       "17",
+       "שבע עשרה",
+       "שבעה עשר"
+      ],
+      [
+       "18",
+       "שמונה עשרה",
+       "שמונה עשר"
+      ],
+      [
+       "19",
+       "תשע עשרה",
+       "תשעה עשר"
+      ]
+     ]
+    },
+    {
+     "title": "Dizaines et cent (même forme aux deux genres)",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "20",
+       "עשרים"
+      ],
+      [
+       "30",
+       "שלושים"
+      ],
+      [
+       "40",
+       "ארבעים"
+      ],
+      [
+       "50",
+       "חמישים"
+      ],
+      [
+       "60",
+       "שישים"
+      ],
+      [
+       "70",
+       "שבעים"
+      ],
+      [
+       "80",
+       "שמונים"
+      ],
+      [
+       "90",
+       "תשעים"
+      ],
+      [
+       "100",
+       "מאה"
+      ]
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.31": {
+  "type": "concept",
+  "concept": "0.31",
+  "short": "Les nombres ordinaux : place et accord",
+  "details": "L'ordinal se place après le nom et s'accorde avec lui en genre et en nombre, comme un adjectif ; si le nom porte l'article ה, l'ordinal le porte aussi. nom + ordinal : Après le nom, avec l'article si le nom est défini. au-delà de 10 : On emploie le nombre cardinal, après le nom, avec l'article. De 1er à 10e : 1er ראשון ראשונה ראשונים ראשונות ; 2e שני שנייה שניים שניות ; 3e שלישי שלישית שלישיים שלישיות ; 4e רביעי רביעית רביעיים רביעיות ; 5e חמישי חמישית חמישיים חמישיות ; 6e שישי שישית שישיים שישיות ; 7e שביעי שביעית שביעיים שביעיות ; 8e שמיני שמינית שמיניים שמיניות ; 9e תשיעי תשיעית תשיעיים תשיעיות ; 10e עשירי עשירית עשיריים עשיריות. Les jours de la semaine (avec les ordinaux) : dimanche יום ראשון ; lundi יום שני ; mardi יום שלישי ; mercredi יום רביעי ; jeudi יום חמישי ; vendredi יום שישי ; samedi שבת. Samedi ne se dit pas avec un ordinal : שבת.",
+  "course": {
+   "intro": "L'ordinal se place après le nom et s'accorde avec lui en genre et en nombre, comme un adjectif ; si le nom porte l'article ה, l'ordinal le porte aussi.",
+   "points": [
+    {
+     "term": "nom + ordinal",
+     "meaning": "",
+     "rule": "Après le nom, avec l'article si le nom est défini.",
+     "examples": [
+      {
+       "he": "החודש הרביעי",
+       "fr": "le quatrième mois"
+      },
+      {
+       "he": "המכונית השנייה",
+       "fr": "la deuxième voiture"
+      }
+     ]
+    },
+    {
+     "term": "au-delà de 10",
+     "meaning": "",
+     "rule": "On emploie le nombre cardinal, après le nom, avec l'article.",
+     "examples": [
+      {
+       "he": "הקומה האחת עשרה",
+       "fr": "le onzième étage"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "De 1er à 10e",
+     "columns": [
+      "",
+      "masc. sing.",
+      "fém. sing.",
+      "masc. plur.",
+      "fém. plur."
+     ],
+     "rows": [
+      [
+       "1er",
+       "ראשון",
+       "ראשונה",
+       "ראשונים",
+       "ראשונות"
+      ],
+      [
+       "2e",
+       "שני",
+       "שנייה",
+       "שניים",
+       "שניות"
+      ],
+      [
+       "3e",
+       "שלישי",
+       "שלישית",
+       "שלישיים",
+       "שלישיות"
+      ],
+      [
+       "4e",
+       "רביעי",
+       "רביעית",
+       "רביעיים",
+       "רביעיות"
+      ],
+      [
+       "5e",
+       "חמישי",
+       "חמישית",
+       "חמישיים",
+       "חמישיות"
+      ],
+      [
+       "6e",
+       "שישי",
+       "שישית",
+       "שישיים",
+       "שישיות"
+      ],
+      [
+       "7e",
+       "שביעי",
+       "שביעית",
+       "שביעיים",
+       "שביעיות"
+      ],
+      [
+       "8e",
+       "שמיני",
+       "שמינית",
+       "שמיניים",
+       "שמיניות"
+      ],
+      [
+       "9e",
+       "תשיעי",
+       "תשיעית",
+       "תשיעיים",
+       "תשיעיות"
+      ],
+      [
+       "10e",
+       "עשירי",
+       "עשירית",
+       "עשיריים",
+       "עשיריות"
+      ]
+     ]
+    },
+    {
+     "title": "Les jours de la semaine (avec les ordinaux)",
+     "columns": [
+      "",
+      "en hébreu"
+     ],
+     "rows": [
+      [
+       "dimanche",
+       "יום ראשון"
+      ],
+      [
+       "lundi",
+       "יום שני"
+      ],
+      [
+       "mardi",
+       "יום שלישי"
+      ],
+      [
+       "mercredi",
+       "יום רביעי"
+      ],
+      [
+       "jeudi",
+       "יום חמישי"
+      ],
+      [
+       "vendredi",
+       "יום שישי"
+      ],
+      [
+       "samedi",
+       "שבת"
+      ]
+     ]
+    }
+   ],
+   "note": "Samedi ne se dit pas avec un ordinal : שבת."
+  }
+ },
+ "concept:0.23": {
+  "type": "concept",
+  "concept": "0.23",
+  "short": "L'âge : בן / בת + nombre",
+  "details": "Pour dire l'âge : בן (garçon, homme), בת (fille, femme), בני (groupe masculin ou mixte) ou בנות (groupe féminin), suivi du nombre au féminin, car on compte des années (שנה est féminin). בן / בת / בני / בנות + nombre : Selon la personne dont on dit l'âge. בן כמה אתה? · בת כמה את? : quel âge as-tu ? : À un garçon, à une fille. L'âge : 1 an בן שנה בת שנה ; 2 ans בן שנתיים בת שנתיים ; 3 ans בן שלוש בת שלוש ; 4 ans בן ארבע בת ארבע ; 5 ans בן חמש בת חמש ; 6 ans בן שש בת שש ; 7 ans בן שבע בת שבע ; 8 ans בן שמונה בת שמונה ; 9 ans בן תשע בת תשע ; 10 ans בן עשר בת עשר ; 11 ans בן אחת עשרה בת אחת עשרה ; 12 ans בן שתים עשרה בת שתים עשרה ; 15 ans בן חמש עשרה בת חמש עשרה ; 20 ans בן עשרים בת עשרים ; 21 ans בן עשרים ואחת בת עשרים ואחת ; 30 ans בן שלושים בת שלושים. Un an et deux ans se disent avec שנה et שנתיים, pas avec un nombre.",
+  "course": {
+   "intro": "Pour dire l'âge : בן (garçon, homme), בת (fille, femme), בני (groupe masculin ou mixte) ou בנות (groupe féminin), suivi du nombre au féminin, car on compte des années (שנה est féminin).",
+   "points": [
+    {
+     "term": "בן / בת / בני / בנות + nombre",
+     "meaning": "",
+     "rule": "Selon la personne dont on dit l'âge.",
+     "examples": [
+      {
+       "he": "אני בן חמש עשרה",
+       "fr": "J'ai quinze ans."
+      },
+      {
+       "he": "היא בת עשרים ואחת",
+       "fr": "Elle a vingt et un ans."
+      }
+     ]
+    },
+    {
+     "term": "בן כמה אתה? · בת כמה את?",
+     "meaning": "quel âge as-tu ?",
+     "rule": "À un garçon, à une fille.",
+     "examples": []
+    }
+   ],
+   "tables": [
+    {
+     "title": "L'âge",
+     "columns": [
+      "",
+      "garçon",
+      "fille"
+     ],
+     "rows": [
+      [
+       "1 an",
+       "בן שנה",
+       "בת שנה"
+      ],
+      [
+       "2 ans",
+       "בן שנתיים",
+       "בת שנתיים"
+      ],
+      [
+       "3 ans",
+       "בן שלוש",
+       "בת שלוש"
+      ],
+      [
+       "4 ans",
+       "בן ארבע",
+       "בת ארבע"
+      ],
+      [
+       "5 ans",
+       "בן חמש",
+       "בת חמש"
+      ],
+      [
+       "6 ans",
+       "בן שש",
+       "בת שש"
+      ],
+      [
+       "7 ans",
+       "בן שבע",
+       "בת שבע"
+      ],
+      [
+       "8 ans",
+       "בן שמונה",
+       "בת שמונה"
+      ],
+      [
+       "9 ans",
+       "בן תשע",
+       "בת תשע"
+      ],
+      [
+       "10 ans",
+       "בן עשר",
+       "בת עשר"
+      ],
+      [
+       "11 ans",
+       "בן אחת עשרה",
+       "בת אחת עשרה"
+      ],
+      [
+       "12 ans",
+       "בן שתים עשרה",
+       "בת שתים עשרה"
+      ],
+      [
+       "15 ans",
+       "בן חמש עשרה",
+       "בת חמש עשרה"
+      ],
+      [
+       "20 ans",
+       "בן עשרים",
+       "בת עשרים"
+      ],
+      [
+       "21 ans",
+       "בן עשרים ואחת",
+       "בת עשרים ואחת"
+      ],
+      [
+       "30 ans",
+       "בן שלושים",
+       "בת שלושים"
+      ]
+     ]
+    }
+   ],
+   "note": "Un an et deux ans se disent avec שנה et שנתיים, pas avec un nombre."
+  }
+ },
+ "interrogatifs": {
+  "type": "interrogatifs",
+  "short": "Les mots interrogatifs et leur préposition",
+  "elements": [
+   "interrogatif:איזה",
+   "interrogatif:איך",
+   "interrogatif:איפה",
+   "interrogatif:אל מי",
+   "interrogatif:את מי",
+   "interrogatif:באיזה",
+   "interrogatif:במה",
+   "interrogatif:בן כמה",
+   "interrogatif:כמה",
+   "interrogatif:לאיזה",
+   "interrogatif:לאן",
+   "interrogatif:למה",
+   "interrogatif:למי",
+   "interrogatif:מאיזה",
+   "interrogatif:מאיפה",
+   "interrogatif:מה",
+   "interrogatif:מי",
+   "interrogatif:ממה",
+   "interrogatif:ממי",
+   "interrogatif:מתי",
+   "interrogatif:עד לאן",
+   "interrogatif:על איזה",
+   "interrogatif:על יד איזה",
+   "interrogatif:על יד מי",
+   "interrogatif:על מה",
+   "interrogatif:עם איזה",
+   "interrogatif:עם מה",
+   "interrogatif:עם מי"
+  ],
+  "details": "Pour poser une question ouverte, on remplace l'information demandée par un mot interrogatif, placé en tête, et on garde le reste de la phrase. mot interrogatif + reste de la phrase : La question reprend le verbe et les autres mots de la phrase-réponse ; la personne change (je → tu). préposition + mot interrogatif : La préposition que demande le verbe se place devant le mot interrogatif, jamais en fin de question ; ב, ל et מ s'y collent. איפה · לאן · מאיפה : où, vers où, d'où : איפה pour le lieu où l'on est, לאן pour la destination (verbes de mouvement), מאיפה pour la provenance. את מי : qui ? (complément direct) : Quand on demande le complément direct d'un verbe et que c'est une personne, את reste devant מי. איזה / איזו / אילו + nom : quel, quelle, quels : S'accorde avec le nom qui suit : איזה (masculin singulier), איזו (féminin singulier), אילו (pluriel). בן כמה / בת כמה : quel âge ? : On demande l'âge avec בן (à un garçon), בת (à une fille), בני ou בנות (à un groupe). Les mots interrogatifs : מה quoi ? que ? מה אתה קורא? Que lis-tu ? ; מי qui ? מי חולה? Qui est malade ? ; איפה où ? (lieu où l'on est) איפה אתם? Où êtes-vous ? ; לאן où ? (destination) לאן שלמה טס? Où Shlomo part-il en avion ? ; מאיפה d'où ? מאיפה אתה? D'où es-tu ? ; מתי quand ? מתי אתה מגיע? Quand arrives-tu ? ; למה pourquoi ? למה דוד ממהר? Pourquoi David est-il pressé ? ; איך comment ? איך הם משלמים? Comment paient-ils ? ; כמה combien ? כמה עולה האבטיח? Combien coûte la pastèque ? ; איזה / איזו / אילו quel ? quelle ? quels ? איזה יום? Quel jour ?. Avec une préposition : למי à qui ? למי יש ספר? Qui a un livre ? (mot à mot : à qui y a-t-il un livre ?) ; את מי qui ? (complément direct) את מי אתה אוהב? Qui aimes-tu ? ; עם מי avec qui ? עם מי הוא מדבר? Avec qui parle-t-il ? ; ממי à qui ? de qui ? que qui ? ממי הם מבקשים ספר? À qui demandent-ils un livre ? ; אל מי à qui ? vers qui ? אל מי אתה מתקשר אחרי שאתה קורא ספר? Qui appelles-tu après avoir lu un livre ? ; על יד מי à côté de qui ? על יד מי רון ישב בכיתה? À côté de qui Ron était-il assis en classe ? ; על מה de quoi ? à quoi ? על מה הם מדברים? De quoi parlent-ils ? ; במה en quoi ? avec quoi ? במה אתה נוסע לפריז? En quoi vas-tu à Paris ? ; עם מה avec quoi ? עם מה את אוכלת פרוסת לחם אחר כך? Avec quoi manges-tu ensuite une tranche de pain ? ; ממה de quoi ? ממה הדירה שלהם רחוקה? De quoi leur appartement est-il loin ? ; באיזה / באיזו / באילו dans quel(le) ? à quel(le) ? באיזו קומה דוד עובד? À quel étage David travaille-t-il ? ; לאיזה / לאיזו à quel(le) ? dans quel(le) ? לאיזו מסעדה רון מחליט להזמין את דנה? Dans quel restaurant Ron décide-t-il d'inviter Dana ? ; מאיזה / מאיזו / מאילו de quel(le)(s) ? מאילו מדינות יש תלמידים בכיתה שלהם? De quels pays viennent les élèves de leur classe ? ; עם איזה / עם אילו avec quel(le)(s) ? עם אילו חברים הם מבלים? Avec quels amis sortent-ils ? ; על איזה / על איזו de quel(le) ? sur quel(le) ? על איזו פגישה היא מספרת לחברים שלה בארוחת הצהריים? De quelle réunion parle-t-elle à ses amis au déjeuner ? ; על יד איזה près de quel ? על יד איזה שוק תומר ועדן גרים בירושלים? Près de quel marché Tomer et Eden habitent-ils à Jérusalem ? ; בן כמה / בת כמה / בני כמה quel âge ? בן כמה אתה? Quel âge as-tu ? ; עד לאן jusqu'où ? עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך? Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?. Une question ouverte n'est jamais une question en oui / non.",
+  "course": {
+   "intro": "Pour poser une question ouverte, on remplace l'information demandée par un mot interrogatif, placé en tête, et on garde le reste de la phrase.",
+   "points": [
+    {
+     "term": "mot interrogatif + reste de la phrase",
+     "meaning": "",
+     "rule": "La question reprend le verbe et les autres mots de la phrase-réponse ; la personne change (je → tu).",
+     "examples": [
+      {
+       "he": "לאן שלמה טס? — שלמה טס לישראל.",
+       "fr": "Où Shlomo part-il en avion ? — Shlomo part pour Israël."
+      },
+      {
+       "he": "מתי אתה מגיע? — אני מגיע אחרי העבודה.",
+       "fr": "Quand arrives-tu ? — J'arrive après le travail."
+      }
+     ]
+    },
+    {
+     "term": "préposition + mot interrogatif",
+     "meaning": "",
+     "rule": "La préposition que demande le verbe se place devant le mot interrogatif, jamais en fin de question ; ב, ל et מ s'y collent.",
+     "examples": [
+      {
+       "he": "עם מי הוא מדבר? — הוא מדבר עם המנהל שלו.",
+       "fr": "Avec qui parle-t-il ? — Il parle avec son chef."
+      },
+      {
+       "he": "למי יש ספר? — לרוני יש ספר.",
+       "fr": "Qui a un livre ? — Roni a un livre."
+      }
+     ]
+    },
+    {
+     "term": "איפה · לאן · מאיפה",
+     "meaning": "où, vers où, d'où",
+     "rule": "איפה pour le lieu où l'on est, לאן pour la destination (verbes de mouvement), מאיפה pour la provenance.",
+     "examples": []
+    },
+    {
+     "term": "את מי",
+     "meaning": "qui ? (complément direct)",
+     "rule": "Quand on demande le complément direct d'un verbe et que c'est une personne, את reste devant מי.",
+     "examples": [
+      {
+       "he": "את מי אתה אוהב? — אני אוהב את חנה.",
+       "fr": "Qui aimes-tu ? — J'aime Hanna."
+      }
+     ]
+    },
+    {
+     "term": "איזה / איזו / אילו + nom",
+     "meaning": "quel, quelle, quels",
+     "rule": "S'accorde avec le nom qui suit : איזה (masculin singulier), איזו (féminin singulier), אילו (pluriel).",
+     "examples": [
+      {
+       "he": "באיזו קומה דוד עובד?",
+       "fr": "À quel étage David travaille-t-il ?"
+      },
+      {
+       "he": "עם אילו חברים הם מבלים?",
+       "fr": "Avec quels amis sortent-ils ?"
+      }
+     ]
+    },
+    {
+     "term": "בן כמה / בת כמה",
+     "meaning": "quel âge ?",
+     "rule": "On demande l'âge avec בן (à un garçon), בת (à une fille), בני ou בנות (à un groupe).",
+     "examples": [
+      {
+       "he": "בן כמה אתה? — אני בן עשרים.",
+       "fr": "Quel âge as-tu ? — J'ai vingt ans."
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Les mots interrogatifs",
+     "columns": [
+      "",
+      "sens",
+      "exemple",
+      "traduction"
+     ],
+     "rows": [
+      [
+       "מה",
+       "quoi ? que ?",
+       "מה אתה קורא?",
+       "Que lis-tu ?"
+      ],
+      [
+       "מי",
+       "qui ?",
+       "מי חולה?",
+       "Qui est malade ?"
+      ],
+      [
+       "איפה",
+       "où ? (lieu où l'on est)",
+       "איפה אתם?",
+       "Où êtes-vous ?"
+      ],
+      [
+       "לאן",
+       "où ? (destination)",
+       "לאן שלמה טס?",
+       "Où Shlomo part-il en avion ?"
+      ],
+      [
+       "מאיפה",
+       "d'où ?",
+       "מאיפה אתה?",
+       "D'où es-tu ?"
+      ],
+      [
+       "מתי",
+       "quand ?",
+       "מתי אתה מגיע?",
+       "Quand arrives-tu ?"
+      ],
+      [
+       "למה",
+       "pourquoi ?",
+       "למה דוד ממהר?",
+       "Pourquoi David est-il pressé ?"
+      ],
+      [
+       "איך",
+       "comment ?",
+       "איך הם משלמים?",
+       "Comment paient-ils ?"
+      ],
+      [
+       "כמה",
+       "combien ?",
+       "כמה עולה האבטיח?",
+       "Combien coûte la pastèque ?"
+      ],
+      [
+       "איזה / איזו / אילו",
+       "quel ? quelle ? quels ?",
+       "איזה יום?",
+       "Quel jour ?"
+      ]
+     ]
+    },
+    {
+     "title": "Avec une préposition",
+     "columns": [
+      "",
+      "sens",
+      "exemple",
+      "traduction"
+     ],
+     "rows": [
+      [
+       "למי",
+       "à qui ?",
+       "למי יש ספר?",
+       "Qui a un livre ? (mot à mot : à qui y a-t-il un livre ?)"
+      ],
+      [
+       "את מי",
+       "qui ? (complément direct)",
+       "את מי אתה אוהב?",
+       "Qui aimes-tu ?"
+      ],
+      [
+       "עם מי",
+       "avec qui ?",
+       "עם מי הוא מדבר?",
+       "Avec qui parle-t-il ?"
+      ],
+      [
+       "ממי",
+       "à qui ? de qui ? que qui ?",
+       "ממי הם מבקשים ספר?",
+       "À qui demandent-ils un livre ?"
+      ],
+      [
+       "אל מי",
+       "à qui ? vers qui ?",
+       "אל מי אתה מתקשר אחרי שאתה קורא ספר?",
+       "Qui appelles-tu après avoir lu un livre ?"
+      ],
+      [
+       "על יד מי",
+       "à côté de qui ?",
+       "על יד מי רון ישב בכיתה?",
+       "À côté de qui Ron était-il assis en classe ?"
+      ],
+      [
+       "על מה",
+       "de quoi ? à quoi ?",
+       "על מה הם מדברים?",
+       "De quoi parlent-ils ?"
+      ],
+      [
+       "במה",
+       "en quoi ? avec quoi ?",
+       "במה אתה נוסע לפריז?",
+       "En quoi vas-tu à Paris ?"
+      ],
+      [
+       "עם מה",
+       "avec quoi ?",
+       "עם מה את אוכלת פרוסת לחם אחר כך?",
+       "Avec quoi manges-tu ensuite une tranche de pain ?"
+      ],
+      [
+       "ממה",
+       "de quoi ?",
+       "ממה הדירה שלהם רחוקה?",
+       "De quoi leur appartement est-il loin ?"
+      ],
+      [
+       "באיזה / באיזו / באילו",
+       "dans quel(le) ? à quel(le) ?",
+       "באיזו קומה דוד עובד?",
+       "À quel étage David travaille-t-il ?"
+      ],
+      [
+       "לאיזה / לאיזו",
+       "à quel(le) ? dans quel(le) ?",
+       "לאיזו מסעדה רון מחליט להזמין את דנה?",
+       "Dans quel restaurant Ron décide-t-il d'inviter Dana ?"
+      ],
+      [
+       "מאיזה / מאיזו / מאילו",
+       "de quel(le)(s) ?",
+       "מאילו מדינות יש תלמידים בכיתה שלהם?",
+       "De quels pays viennent les élèves de leur classe ?"
+      ],
+      [
+       "עם איזה / עם אילו",
+       "avec quel(le)(s) ?",
+       "עם אילו חברים הם מבלים?",
+       "Avec quels amis sortent-ils ?"
+      ],
+      [
+       "על איזה / על איזו",
+       "de quel(le) ? sur quel(le) ?",
+       "על איזו פגישה היא מספרת לחברים שלה בארוחת הצהריים?",
+       "De quelle réunion parle-t-elle à ses amis au déjeuner ?"
+      ],
+      [
+       "על יד איזה",
+       "près de quel ?",
+       "על יד איזה שוק תומר ועדן גרים בירושלים?",
+       "Près de quel marché Tomer et Eden habitent-ils à Jérusalem ?"
+      ],
+      [
+       "בן כמה / בת כמה / בני כמה",
+       "quel âge ?",
+       "בן כמה אתה?",
+       "Quel âge as-tu ?"
+      ],
+      [
+       "עד לאן",
+       "jusqu'où ?",
+       "עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך?",
+       "Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?"
+      ]
+     ]
+    }
+   ],
+   "note": "Une question ouverte n'est jamais une question en oui / non."
+  }
+ }
+}

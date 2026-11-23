@@ -1,0 +1,958 @@
+{
+ "window": 25,
+ "items": [
+  {
+   "id": "0.11:18/0#concept:0.11",
+   "phrase": "0.11:18",
+   "lesson": "0.11",
+   "text": "אחרי שהם לומדים ביחד הם הולכים לטייל במרכז העיר.",
+   "french": "Après avoir étudié ensemble, ils vont se promener dans le centre-ville.",
+   "type": "concept",
+   "target": "אחרי שהם",
+   "elements": [
+    "concept:0.11"
+   ],
+   "words": [
+    "אחרי",
+    "שהם"
+   ],
+   "prefix": "",
+   "short": true,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "traduction",
+   "indication": "Après avoir étudié …",
+   "attempts": [
+    {
+     "passage": "Après avoir étudié",
+     "cible": "Après avoir",
+     "refus": ""
+    }
+   ],
+   "cible": "Après avoir",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.25:2/0#concept:0.19",
+   "phrase": "0.25:2",
+   "lesson": "0.25",
+   "text": "חמישה תלמידים לא יכולים לבוא היום לכיתה.",
+   "french": "5 élèves ne peuvent pas venir aujourd'hui en classe.",
+   "type": "concept",
+   "target": "חמישה תלמידים",
+   "elements": [
+    "concept:0.19"
+   ],
+   "words": [
+    "חמישה",
+    "תלמידים"
+   ],
+   "prefix": "",
+   "short": true,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "traduction_complete",
+   "indication": "5 élèves ne peuvent pas venir aujourd'hui en classe.",
+   "attempts": [
+    {
+     "passage": "5 élèves",
+     "cible": "5 élèves",
+     "refus": "le passage s'arrête sur le concept"
+    },
+    {
+     "passage": "5 élèves ne peuvent pas venir",
+     "cible": "5 élèves",
+     "refus": "plus de 3 mots après la cible"
+    }
+   ],
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.29:16/0#concept:0.29",
+   "phrase": "0.29:16",
+   "lesson": "0.29",
+   "text": "ארץ ישראל",
+   "french": "La Terre (pays) d'Israël",
+   "type": "concept",
+   "target": "ארץ ישראל",
+   "elements": [
+    "concept:0.29"
+   ],
+   "words": [
+    "ארץ",
+    "ישראל"
+   ],
+   "prefix": "",
+   "short": true,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "traduction_complete",
+   "indication": "La Terre (pays) d'Israël",
+   "attempts": [
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    },
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    }
+   ],
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.32:19/0#concept:0.28",
+   "phrase": "0.32:19",
+   "lesson": "0.32",
+   "text": "כל יום הוא מסיים לעבוד בשעה שבע בערב אבל ביום חמישי ושישי, הוא מסיים מוקדם יותר.",
+   "french": "Tous les jours, il finit de travailler à sept heures du soir, mais le jeudi et le vendredi, il finit plus tôt.",
+   "type": "concept",
+   "target": "כל",
+   "elements": [
+    "concept:0.28"
+   ],
+   "words": [
+    "כל"
+   ],
+   "prefix": "",
+   "short": true,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "traduction",
+   "indication": "Tous les jours …",
+   "attempts": [
+    {
+     "passage": "Tous les jours",
+     "cible": "Tous les",
+     "refus": ""
+    }
+   ],
+   "cible": "Tous les",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.40:23/0#concept:0.38",
+   "phrase": "0.40:23",
+   "lesson": "0.40",
+   "text": "דוד יותר גדול ממנו.",
+   "french": "David est plus grand que lui.",
+   "type": "concept",
+   "target": "יותר גדול ממנו",
+   "elements": [
+    "concept:0.38"
+   ],
+   "words": [
+    "יותר",
+    "גדול",
+    "ממנו"
+   ],
+   "prefix": "דוד",
+   "short": true,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "traduction_complete",
+   "indication": "David est plus grand que lui.",
+   "attempts": [
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    },
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    }
+   ],
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.07:20/0#concept:0.07",
+   "phrase": "0.07:20",
+   "lesson": "0.07",
+   "text": "בערב הוא הולך לקולנוע עם חנה.",
+   "french": "Le soir, il va au cinéma avec Hannah.",
+   "type": "concept",
+   "target": "ל",
+   "elements": [
+    "concept:0.07"
+   ],
+   "words": [
+    "לקולנוע"
+   ],
+   "prefix": "בערב הוא הולך",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "libelle",
+   "indication": "une destination après un verbe de mouvement",
+   "action": {
+    "fr": "aller quelque part avec quelqu'un",
+    "he": "ללכת למקום כלשהו עם מישהו"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.25:4/0#concept:0.19",
+   "phrase": "0.25:4",
+   "lesson": "0.25",
+   "text": "יש לי רק חמישים ושניים שקלים אבל אני יכול לקנות ירקות ודג.",
+   "french": "Je n'ai que 52 shekels mais je peux acheter des légumes et du poisson.",
+   "type": "concept",
+   "target": "חמישים ושניים שקלים",
+   "elements": [
+    "concept:0.19"
+   ],
+   "words": [
+    "חמישים",
+    "ושניים",
+    "שקלים"
+   ],
+   "prefix": "יש לי רק",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "libelle",
+   "indication": "un nombre accordé au nom",
+   "action": {
+    "fr": "pouvoir acheter quelque chose",
+    "he": "יכול לקנות משהו"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.34:6/0#concept:0.23",
+   "phrase": "0.34:6",
+   "lesson": "0.34",
+   "text": "הבן שלי והבת של חנה בני 32.",
+   "french": "Mon fils et la fille de Hana ont 32 ans.",
+   "type": "concept",
+   "target": "בני 32",
+   "elements": [
+    "concept:0.23"
+   ],
+   "words": [
+    "בני 32"
+   ],
+   "prefix": "הבן שלי והבת של חנה",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "libelle",
+   "indication": "l'âge de quelqu'un",
+   "action": {
+    "fr": "",
+    "he": ""
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.38:9/0#concept:0.38",
+   "phrase": "0.38:9",
+   "lesson": "0.38",
+   "text": "איזו עיר אתה הכי אוהב בצרפת?",
+   "french": "Quelle ville tu aimes le plus en France ?",
+   "type": "concept",
+   "target": "הכי אוהב",
+   "elements": [
+    "concept:0.38"
+   ],
+   "words": [
+    "הכי אוהב"
+   ],
+   "prefix": "איזו עיר אתה",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "libelle",
+   "indication": "une comparaison, un superlatif ou un excès (plus, moins, le plus, trop)",
+   "action": {
+    "fr": "aimer quelque chose",
+    "he": "לאהוב משהו"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.42:1/0#concept:0.30",
+   "phrase": "0.42:1",
+   "lesson": "0.42",
+   "text": "הן נשארות בבית כדי ללמוד.",
+   "french": "Elles restent à la maison pour étudier.",
+   "type": "concept",
+   "target": "כדי ללמוד",
+   "elements": [
+    "concept:0.30"
+   ],
+   "words": [
+    "כדי",
+    "ללמוד"
+   ],
+   "prefix": "הן נשארות בבית",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": null,
+   "kind": "libelle",
+   "indication": "un but suivi d'un infinitif",
+   "action": {
+    "fr": "rester quelque part pour étudier",
+    "he": "להישאר במקום כלשהו כדי ללמוד"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.16:17/0#conjugaison:לקרוא:present",
+   "phrase": "0.16:17",
+   "lesson": "0.16",
+   "text": "קוראים לי דוד, נעים מאוד.",
+   "french": "David : Je m'appelle David, enchanté.",
+   "type": "verbe_pronom",
+   "target": "קוראים … לי",
+   "elements": [
+    "conjugaison:לקרוא:present",
+    "verbe_prep:לקרוא+ל",
+    "pronom_objet:ל"
+   ],
+   "words": [
+    "קוראים"
+   ],
+   "prefix": "",
+   "short": true,
+   "binyan": "paal",
+   "temps": "present",
+   "verbe": "לקרוא",
+   "kind": "traduction",
+   "indication": "Je m'appelle …",
+   "attempts": [
+    {
+     "passage": "Je m'appelle",
+     "cible": "m'appelle",
+     "refus": ""
+    }
+   ],
+   "cible": "m'appelle",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.22:0/0#conjugaison:להתקשר:present",
+   "phrase": "0.22:0",
+   "lesson": "0.22",
+   "text": "אני קורא ספר ואחר כך אני מתקשר אליו.",
+   "french": "Je lis un livre et après je l’appelle.",
+   "type": "verbe_pronom",
+   "target": "מתקשר … אליו",
+   "elements": [
+    "conjugaison:להתקשר:present",
+    "verbe_prep:להתקשר+אל",
+    "pronom_objet:אל"
+   ],
+   "words": [
+    "מתקשר"
+   ],
+   "prefix": "אני קורא ספר ואחר כך אני",
+   "short": false,
+   "binyan": "hitpael",
+   "temps": "present",
+   "verbe": "להתקשר",
+   "kind": "traduction_complete",
+   "indication": "Je lis un livre et après je l’appelle.",
+   "attempts": [
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    },
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    }
+   ],
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.33:25/0#verbe_prep:להגיד+ל",
+   "phrase": "0.33:25",
+   "lesson": "0.33",
+   "text": "בשמחה נועה, אני יכולה להגיד לך שאת כל הבגדים שלי אני קונה במרכז העיר ממש על יד הקניון.",
+   "french": "Dana : Avec plaisir Noa, je peux te dire que j'achète tous mes vêtements au centre-ville, juste à côté du centre commercial.",
+   "type": "verbe_pronom",
+   "target": "להגיד … לך",
+   "elements": [
+    "verbe_prep:להגיד+ל",
+    "pronom_objet:ל"
+   ],
+   "words": [
+    "להגיד"
+   ],
+   "prefix": "בשמחה נועה, אני יכולה",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "להגיד",
+   "kind": "traduction",
+   "indication": "Avec plaisir Noa, je peux te dire que …",
+   "attempts": [
+    {
+     "passage": "Avec plaisir Noa, je peux te dire que",
+     "cible": "te dire",
+     "refus": ""
+    }
+   ],
+   "cible": "te dire",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.35:24/0#verbe_prep:לחכות+ל",
+   "phrase": "0.35:24",
+   "lesson": "0.35",
+   "text": "את יכולה לחכות לי?",
+   "french": "Peux-tu m'attendre ?",
+   "type": "verbe_pronom",
+   "target": "לחכות … לי",
+   "elements": [
+    "verbe_prep:לחכות+ל",
+    "pronom_objet:ל"
+   ],
+   "words": [
+    "לחכות"
+   ],
+   "prefix": "את יכולה",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "לחכות",
+   "kind": "traduction_complete",
+   "indication": "Peux-tu m'attendre ?",
+   "attempts": [
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    },
+    {
+     "passage": "",
+     "cible": "",
+     "refus": "pas de passage"
+    }
+   ],
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.37:9/1#verbe_prep:לעזור+ל",
+   "phrase": "0.37:9",
+   "lesson": "0.37",
+   "text": "אתם יכולים לעזור לה.",
+   "utterance": 1,
+   "utterances": 2,
+   "french": "Pouvez-vous aider ma grand-mère s'il vous plaît ? Vous pouvez l'aider.",
+   "type": "verbe_pronom",
+   "target": "לעזור … לה",
+   "elements": [
+    "verbe_prep:לעזור+ל",
+    "pronom_objet:ל"
+   ],
+   "words": [
+    "לעזור"
+   ],
+   "prefix": "אתם יכולים",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "לעזור",
+   "kind": "traduction_complete",
+   "indication": "Vous pouvez l'aider.",
+   "attempts": [],
+   "action": null,
+   "note": "réplique corrigée : traduction complète calculée par le code (cible en fin de phrase)"
+  },
+  {
+   "id": "0.40:15/0#verbe_prep:לבקש+מ",
+   "phrase": "0.40:15",
+   "lesson": "0.40",
+   "text": "אני יכול לבקש ממך מים?",
+   "french": "Je peux te demander de l'eau ?",
+   "type": "verbe_pronom",
+   "target": "לבקש … ממך",
+   "elements": [
+    "verbe_prep:לבקש+מ",
+    "pronom_objet:מ"
+   ],
+   "words": [
+    "לבקש"
+   ],
+   "prefix": "אני יכול",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "לבקש",
+   "kind": "traduction",
+   "indication": "Je peux te demander de …",
+   "attempts": [
+    {
+     "passage": "Je peux te demander de",
+     "cible": "te demander",
+     "refus": ""
+    }
+   ],
+   "cible": "te demander",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.43:0/0#verbe_prep:לבלות+עם",
+   "phrase": "0.43:0",
+   "lesson": "0.43",
+   "text": "אתן לא רוצות לבלות איתם היום?",
+   "french": "Vous (filles) ne voulez pas passer du temps avec eux aujourd'hui ?",
+   "type": "verbe_pronom",
+   "target": "לבלות … איתם",
+   "elements": [
+    "verbe_prep:לבלות+עם",
+    "pronom_objet:עם"
+   ],
+   "words": [
+    "לבלות"
+   ],
+   "prefix": "אתן לא רוצות",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "לבלות",
+   "kind": "traduction",
+   "indication": "Vous (filles) ne voulez pas passer du temps avec eux …",
+   "attempts": [
+    {
+     "passage": "Vous (filles) ne voulez pas passer du temps avec eux",
+     "cible": "passer du temps avec eux",
+     "refus": ""
+    }
+   ],
+   "cible": "passer du temps avec eux",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.43:6/1#verbe_prep:לטייל+עם",
+   "phrase": "0.43:6",
+   "lesson": "0.43",
+   "text": "אני רוצה לטייל איתכן.",
+   "utterance": 1,
+   "utterances": 2,
+   "french": "Vous (filles) allez vous promener ? Je veux me promener avec vous.",
+   "type": "verbe_pronom",
+   "target": "לטייל … איתכן",
+   "elements": [
+    "verbe_prep:לטייל+עם",
+    "pronom_objet:עם"
+   ],
+   "words": [
+    "לטייל"
+   ],
+   "prefix": "אני רוצה",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "לטייל",
+   "kind": "traduction_complete",
+   "indication": "Je veux me promener avec vous.",
+   "attempts": [],
+   "action": null,
+   "note": "réplique corrigée : traduction complète calculée par le code (cible en fin de phrase)"
+  },
+  {
+   "id": "0.48:13/0#conjugaison:לקחת:passe",
+   "phrase": "0.48:13",
+   "lesson": "0.48",
+   "text": "מה רוני ודנית לקחו איתם לחופשה?",
+   "french": "Qu'est-ce que Roni et Danit ont pris avec eux en vacances ?",
+   "type": "verbe_pronom",
+   "target": "לקחו … איתם",
+   "elements": [
+    "conjugaison:לקחת:passe",
+    "verbe_prep:לקחת+עם",
+    "pronom_objet:עם"
+   ],
+   "words": [
+    "לקחו"
+   ],
+   "prefix": "מה רוני ודנית",
+   "short": false,
+   "binyan": "paal",
+   "temps": "passe",
+   "verbe": "לקחת",
+   "kind": "traduction",
+   "indication": "Qu'est-ce que Roni et Danit ont pris avec eux en …",
+   "attempts": [
+    {
+     "passage": "Qu'est-ce que Roni et Danit ont pris avec eux en",
+     "cible": "ont pris avec eux",
+     "refus": ""
+    }
+   ],
+   "cible": "ont pris avec eux",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.17:5/0#verbe_prep:לספר+ל",
+   "phrase": "0.17:5",
+   "lesson": "0.17",
+   "text": "אתה יכול לספר לי מאיפה אתה בא?",
+   "french": "Peux-tu me raconter d'où tu viens ?",
+   "type": "verbe_pronom",
+   "target": "לספר … לי",
+   "elements": [
+    "verbe_prep:לספר+ל",
+    "pronom_objet:ל"
+   ],
+   "words": [
+    "לספר"
+   ],
+   "prefix": "אתה יכול",
+   "short": false,
+   "binyan": null,
+   "temps": null,
+   "verbe": "לספר",
+   "kind": "traduction",
+   "indication": "Peux-tu me raconter d'où …",
+   "attempts": [
+    {
+     "passage": "Peux-tu me raconter d'où",
+     "cible": "me raconter",
+     "refus": ""
+    }
+   ],
+   "cible": "me raconter",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.01:8/0#conjugaison:לגור:present",
+   "phrase": "0.01:8",
+   "lesson": "0.01",
+   "text": "דוד גר בתל אביב.",
+   "french": "David habite à Tel Aviv.",
+   "type": "verbe",
+   "target": "גר",
+   "elements": [
+    "conjugaison:לגור:present",
+    "verbe_prep:לגור+ב"
+   ],
+   "words": [
+    "גר"
+   ],
+   "prefix": "דוד",
+   "short": true,
+   "binyan": "paal",
+   "temps": "present",
+   "verbe": "לגור",
+   "kind": "traduction",
+   "indication": "David habite à …",
+   "attempts": [
+    {
+     "passage": "David habite à",
+     "cible": "habite",
+     "refus": ""
+    }
+   ],
+   "cible": "habite",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.10:19/0#conjugaison:לאהוב:present",
+   "phrase": "0.10:19",
+   "lesson": "0.10",
+   "text": "אני אוהב את חנה",
+   "french": "J'aime Hanna",
+   "type": "verbe",
+   "target": "אוהב",
+   "elements": [
+    "conjugaison:לאהוב:present"
+   ],
+   "words": [
+    "אוהב"
+   ],
+   "prefix": "אני",
+   "short": true,
+   "binyan": "paal",
+   "temps": "present",
+   "verbe": "לאהוב",
+   "kind": "traduction",
+   "indication": "J'aime …",
+   "attempts": [
+    {
+     "passage": "J'aime",
+     "cible": "aime",
+     "refus": ""
+    }
+   ],
+   "cible": "aime",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.24:23/0#conjugaison:לבקש:present",
+   "phrase": "0.24:23",
+   "lesson": "0.24",
+   "text": "הם מבקשים מהמוכר גם אבטיח, בננות, מלפפונים, פלפל ותפוחי אדמה.",
+   "french": "Ils demandent aussi au vendeur une pastèque, des bananes, des concombres, du poivron et des pommes de terre.",
+   "type": "verbe",
+   "target": "מבקשים",
+   "elements": [
+    "conjugaison:לבקש:present",
+    "verbe_prep:לבקש+מ"
+   ],
+   "words": [
+    "מבקשים"
+   ],
+   "prefix": "הם",
+   "short": true,
+   "binyan": "piel",
+   "temps": "present",
+   "verbe": "לבקש",
+   "kind": "traduction",
+   "indication": "Ils demandent …",
+   "attempts": [
+    {
+     "passage": "Ils demandent",
+     "cible": "demandent",
+     "refus": ""
+    }
+   ],
+   "cible": "demandent",
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.37:12/0#conjugaison:להבין:present",
+   "phrase": "0.37:12",
+   "lesson": "0.37",
+   "text": "הילדים מבינים את התרגיל.",
+   "french": "Les enfants comprennent l'exercice. Les enfants le comprennent.",
+   "type": "verbe",
+   "target": "מבינים",
+   "elements": [
+    "conjugaison:להבין:present"
+   ],
+   "words": [
+    "מבינים"
+   ],
+   "prefix": "הילדים",
+   "short": true,
+   "binyan": "hifil",
+   "temps": "present",
+   "verbe": "להבין",
+   "kind": "traduction",
+   "indication": "Les enfants comprennent …",
+   "attempts": [
+    {
+     "passage": "Les enfants comprennent",
+     "cible": "comprennent",
+     "refus": ""
+    }
+   ],
+   "cible": "comprennent",
+   "utterance": 0,
+   "utterances": 2
+  },
+  {
+   "id": "0.43:6/1#conjugaison:לרצות:present",
+   "phrase": "0.43:6",
+   "lesson": "0.43",
+   "text": "אני רוצה לטייל איתכן.",
+   "french": "Vous (filles) allez vous promener ? Je veux me promener avec vous.",
+   "type": "verbe",
+   "target": "רוצה",
+   "elements": [
+    "conjugaison:לרצות:present"
+   ],
+   "words": [
+    "רוצה"
+   ],
+   "prefix": "אני",
+   "short": true,
+   "binyan": "paal",
+   "temps": "present",
+   "verbe": "לרצות",
+   "kind": "traduction",
+   "indication": "Je veux …",
+   "attempts": [
+    {
+     "passage": "Je veux",
+     "cible": "veux",
+     "refus": ""
+    }
+   ],
+   "cible": "veux",
+   "utterance": 1,
+   "utterances": 2
+  },
+  {
+   "id": "0.01:20/0#conjugaison:ללמוד:present",
+   "phrase": "0.01:20",
+   "lesson": "0.01",
+   "text": "חנה ודוד, איפה אתם לומדים עברית?",
+   "french": "Itzik : Hannah et David, où étudiez-vous l'hébreu ?",
+   "type": "verbe",
+   "target": "לומדים",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ],
+   "words": [
+    "לומדים"
+   ],
+   "prefix": "חנה ודוד, איפה אתם",
+   "short": false,
+   "binyan": "paal",
+   "temps": "present",
+   "verbe": "ללמוד",
+   "kind": "binyan",
+   "indication": "continue avec un verbe פעל au présent",
+   "action": {
+    "fr": "apprendre quelque chose quelque part",
+    "he": "ללמוד משהו במקום כלשהו"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.11:22/0#conjugaison:ללכת:present",
+   "phrase": "0.11:22",
+   "lesson": "0.11",
+   "text": "אחרי שהם שותים קפה הם הולכים לטייל.",
+   "french": "Après avoir bu un café, ils vont se promener.",
+   "type": "verbe",
+   "target": "הולכים",
+   "elements": [
+    "conjugaison:ללכת:present"
+   ],
+   "words": [
+    "הולכים"
+   ],
+   "prefix": "אחרי שהם שותים קפה הם",
+   "short": false,
+   "binyan": "paal",
+   "temps": "present",
+   "verbe": "ללכת",
+   "kind": "binyan",
+   "indication": "continue avec un verbe פעל au présent",
+   "action": {
+    "fr": "aller se promener",
+    "he": "ללכת לטייל"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.25:8/0#conjugaison:לבקש:present",
+   "phrase": "0.25:8",
+   "lesson": "0.25",
+   "text": "הם תשעים וכולם מבקשים לשתות ולאכול.",
+   "french": "Ils sont 90 et ils demandent tous à boire et à manger.",
+   "type": "verbe",
+   "target": "מבקשים",
+   "elements": [
+    "conjugaison:לבקש:present"
+   ],
+   "words": [
+    "מבקשים"
+   ],
+   "prefix": "הם תשעים וכולם",
+   "short": false,
+   "binyan": "piel",
+   "temps": "present",
+   "verbe": "לבקש",
+   "kind": "binyan",
+   "indication": "continue avec un verbe פיעל au présent",
+   "action": {
+    "fr": "demander à boire et à manger",
+    "he": "לבקש לשתות ולאכול"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.34:14/0#conjugaison:להשתזף:present",
+   "phrase": "0.34:14",
+   "lesson": "0.34",
+   "text": "חנה ודוד משתזפים בים.",
+   "french": "Hana et David bronzent à la mer.",
+   "type": "verbe",
+   "target": "משתזפים",
+   "elements": [
+    "conjugaison:להשתזף:present"
+   ],
+   "words": [
+    "משתזפים"
+   ],
+   "prefix": "חנה ודוד",
+   "short": false,
+   "binyan": "hitpael",
+   "temps": "present",
+   "verbe": "להשתזף",
+   "kind": "binyan",
+   "indication": "continue avec un verbe התפעל au présent",
+   "action": {
+    "fr": "bronzer quelque part",
+    "he": "להשתזף במקום כלשהו"
+   },
+   "utterance": 0,
+   "utterances": 1
+  },
+  {
+   "id": "0.42:19/0#conjugaison:להזמין:present",
+   "phrase": "0.42:19",
+   "lesson": "0.42",
+   "text": "עודד מזמין קפה הפוך, טלי מזמינה קפוצ'ינו ורן מזמין תה ירוק.",
+   "french": "Oded commande un café renversé, Tali commande un cappuccino et Ran commande un thé vert.",
+   "type": "verbe",
+   "target": "מזמינה",
+   "elements": [
+    "conjugaison:להזמין:present"
+   ],
+   "words": [
+    "מזמינה"
+   ],
+   "prefix": "עודד מזמין קפה הפוך, טלי",
+   "short": false,
+   "binyan": "hifil",
+   "temps": "present",
+   "verbe": "להזמין",
+   "kind": "binyan",
+   "indication": "continue avec un verbe הפעיל au présent",
+   "action": {
+    "fr": "commander quelque chose",
+    "he": "להזמין משהו"
+   },
+   "utterance": 0,
+   "utterances": 1
+  }
+ ]
+}

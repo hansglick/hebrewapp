@@ -1,0 +1,6097 @@
+{
+ "conjugaison:paal:ayin-vav:present": {
+  "type": "conjugaison",
+  "level": "0.01",
+  "binyan": "paal",
+  "famille": "ayin-vav",
+  "temps": "present",
+  "verbes": [
+   "לגור",
+   "לטוס",
+   "לקום",
+   "לשיר"
+  ],
+  "fiche": "conjugaison:paal:ayin-vav:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:regulier:present": {
+  "type": "conjugaison",
+  "level": "0.01",
+  "binyan": "paal",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "ללמוד",
+   "לכתוב",
+   "לשבת",
+   "לעבוד",
+   "לאכול",
+   "ללכת",
+   "לאהוב",
+   "לחזור",
+   "לפגוש",
+   "לתת",
+   "למכור",
+   "לשאול",
+   "לומר",
+   "ללבוש",
+   "לעזור",
+   "לבחור",
+   "לחגוג",
+   "לאסוף",
+   "לחשוב",
+   "לזכור"
+  ],
+  "fiche": "conjugaison:paal:regulier:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-alef:present": {
+  "type": "conjugaison",
+  "level": "0.02",
+  "binyan": "paal",
+  "famille": "lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "לקרוא",
+   "לצאת"
+  ],
+  "fiche": "conjugaison:paal:lamed-alef:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:gutturale-3:present": {
+  "type": "conjugaison",
+  "level": "0.04",
+  "binyan": "paal",
+  "famille": "gutturale-3",
+  "temps": "present",
+  "verbes": [
+   "לנסוע",
+   "לשמוע",
+   "לפתוח",
+   "לקחת",
+   "לדעת",
+   "לשלוח",
+   "לשכוח"
+  ],
+  "fiche": "conjugaison:paal:gutturale-3:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-he:present": {
+  "type": "conjugaison",
+  "level": "0.04",
+  "binyan": "paal",
+  "famille": "lamed-he",
+  "temps": "present",
+  "verbes": [
+   "לעשות",
+   "לראות",
+   "לרצות",
+   "לשתות",
+   "לקנות",
+   "לעלות",
+   "לענות",
+   "לקרות"
+  ],
+  "fiche": "conjugaison:paal:lamed-he:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:regulier:present": {
+  "type": "conjugaison",
+  "level": "0.04",
+  "binyan": "piel",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "לטייל",
+   "לדבר",
+   "ללמד",
+   "לספר",
+   "לבקר",
+   "לסדר",
+   "לבקש",
+   "לשלם",
+   "לסיים",
+   "לצלם",
+   "לחמם",
+   "לבשל"
+  ],
+  "fiche": "conjugaison:piel:regulier:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-vav+gutturale-3:present": {
+  "type": "conjugaison",
+  "level": "0.05",
+  "binyan": "paal",
+  "famille": "ayin-vav+gutturale-3",
+  "temps": "present",
+  "verbes": [
+   "לנוח"
+  ],
+  "fiche": "conjugaison:paal:ayin-vav+gutturale-3:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:gutturale-2:present": {
+  "type": "conjugaison",
+  "level": "0.07",
+  "binyan": "hitpael",
+  "famille": "gutturale-2",
+  "temps": "present",
+  "verbes": [
+   "להתרחץ"
+  ],
+  "fiche": "conjugaison:hitpael:gutturale-2:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-vav+lamed-alef:present": {
+  "type": "conjugaison",
+  "level": "0.07",
+  "binyan": "paal",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "לבוא"
+  ],
+  "fiche": "conjugaison:paal:ayin-vav+lamed-alef:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:regulier:present": {
+  "type": "conjugaison",
+  "level": "0.18",
+  "binyan": "hifil",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "להזמין",
+   "להתחיל",
+   "להמשיך",
+   "להסכים"
+  ],
+  "fiche": "conjugaison:hifil:regulier:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:sifflante+gutturale-2:present": {
+  "type": "conjugaison",
+  "level": "0.18",
+  "binyan": "hitpael",
+  "famille": "sifflante+gutturale-2",
+  "temps": "present",
+  "verbes": [
+   "להצטרך",
+   "להצטער",
+   "להצטרף"
+  ],
+  "fiche": "conjugaison:hitpael:sifflante+gutturale-2:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:gutturale-2:present": {
+  "type": "conjugaison",
+  "level": "0.18",
+  "binyan": "piel",
+  "famille": "gutturale-2",
+  "temps": "present",
+  "verbes": [
+   "למהר"
+  ],
+  "fiche": "conjugaison:piel:gutturale-2:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:regulier:present": {
+  "type": "conjugaison",
+  "level": "0.22",
+  "binyan": "hitpael",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "להתקשר",
+   "להתרגל",
+   "להתרגש",
+   "להתעורר",
+   "להתכונן"
+  ],
+  "fiche": "conjugaison:hitpael:regulier:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:nifal:lamed-alef:present": {
+  "type": "conjugaison",
+  "level": "0.28",
+  "binyan": "nifal",
+  "famille": "lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "להימצא"
+  ],
+  "fiche": "conjugaison:nifal:lamed-alef:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:lamed-he:present": {
+  "type": "conjugaison",
+  "level": "0.28",
+  "binyan": "piel",
+  "famille": "lamed-he",
+  "temps": "present",
+  "verbes": [
+   "לבלות",
+   "לגלות",
+   "לקוות",
+   "לחכות"
+  ],
+  "fiche": "conjugaison:piel:lamed-he:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:ayin-vav+gutturale-1:present": {
+  "type": "conjugaison",
+  "level": "0.30",
+  "binyan": "hifil",
+  "famille": "ayin-vav+gutturale-1",
+  "temps": "present",
+  "verbes": [
+   "להעיר"
+  ],
+  "fiche": "conjugaison:hifil:ayin-vav+gutturale-1:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-nun+gutturale-3:present": {
+  "type": "conjugaison",
+  "level": "0.30",
+  "binyan": "hifil",
+  "famille": "pe-nun+gutturale-3",
+  "temps": "present",
+  "verbes": [
+   "להגיע"
+  ],
+  "fiche": "conjugaison:hifil:pe-nun+gutturale-3:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:nifal:regulier:present": {
+  "type": "conjugaison",
+  "level": "0.30",
+  "binyan": "nifal",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "להיכנס",
+   "להיפגש",
+   "להישאר"
+  ],
+  "fiche": "conjugaison:nifal:regulier:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:sifflante:present": {
+  "type": "conjugaison",
+  "level": "0.32",
+  "binyan": "hitpael",
+  "famille": "sifflante",
+  "temps": "present",
+  "verbes": [
+   "להצטלם",
+   "להשתזף"
+  ],
+  "fiche": "conjugaison:hitpael:sifflante:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:ayin-vav+lamed-alef:present": {
+  "type": "conjugaison",
+  "level": "0.35",
+  "binyan": "hifil",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "להביא"
+  ],
+  "fiche": "conjugaison:hifil:ayin-vav+lamed-alef:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:gutturale-1:present": {
+  "type": "conjugaison",
+  "level": "0.35",
+  "binyan": "hifil",
+  "famille": "gutturale-1",
+  "temps": "present",
+  "verbes": [
+   "להעדיף",
+   "להחליט"
+  ],
+  "fiche": "conjugaison:hifil:gutturale-1:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:ayin-vav:present": {
+  "type": "conjugaison",
+  "level": "0.37",
+  "binyan": "hifil",
+  "famille": "ayin-vav",
+  "temps": "present",
+  "verbes": [
+   "להבין"
+  ],
+  "fiche": "conjugaison:hifil:ayin-vav:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-nun:present": {
+  "type": "conjugaison",
+  "level": "0.39",
+  "binyan": "hifil",
+  "famille": "pe-nun",
+  "temps": "present",
+  "verbes": [
+   "להכיר",
+   "להגיש"
+  ],
+  "fiche": "conjugaison:hifil:pe-nun:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:quadrilitere:present": {
+  "type": "conjugaison",
+  "level": "0.39",
+  "binyan": "piel",
+  "famille": "quadrilitere",
+  "temps": "present",
+  "verbes": [
+   "לפטפט",
+   "ללכלך"
+  ],
+  "fiche": "conjugaison:piel:quadrilitere:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-yod+lamed-alef:present": {
+  "type": "conjugaison",
+  "level": "0.42",
+  "binyan": "hifil",
+  "famille": "pe-yod+lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "להוציא"
+  ],
+  "fiche": "conjugaison:hifil:pe-yod+lamed-alef:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:gutturale-1:passe": {
+  "type": "conjugaison",
+  "level": "0.45",
+  "binyan": "paal",
+  "famille": "gutturale-1",
+  "temps": "passe",
+  "verbes": [
+   "לאכול",
+   "לומר",
+   "ללכת",
+   "לעבוד",
+   "לאהוב",
+   "לחזור",
+   "לאסוף",
+   "לחגוג",
+   "לחשוב",
+   "לעזור",
+   "לעזוב"
+  ],
+  "fiche": "conjugaison:paal:gutturale-1:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:gutturale-3:passe": {
+  "type": "conjugaison",
+  "level": "0.45",
+  "binyan": "paal",
+  "famille": "gutturale-3",
+  "temps": "passe",
+  "verbes": [
+   "לדעת",
+   "לנסוע",
+   "לקחת",
+   "לשמוע",
+   "לפתוח",
+   "לשלוח",
+   "לשמוח",
+   "לשכוח"
+  ],
+  "fiche": "conjugaison:paal:gutturale-3:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-alef:passe": {
+  "type": "conjugaison",
+  "level": "0.45",
+  "binyan": "paal",
+  "famille": "lamed-alef",
+  "temps": "passe",
+  "verbes": [
+   "לצאת",
+   "לקרוא"
+  ],
+  "fiche": "conjugaison:paal:lamed-alef:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:regulier:passe": {
+  "type": "conjugaison",
+  "level": "0.45",
+  "binyan": "paal",
+  "famille": "regulier",
+  "temps": "passe",
+  "verbes": [
+   "לבחור",
+   "ללבוש",
+   "ללמוד",
+   "לשבת",
+   "לכתוב",
+   "לפגוש",
+   "למכור",
+   "לשאול"
+  ],
+  "fiche": "conjugaison:paal:regulier:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:regulier:passe": {
+  "type": "conjugaison",
+  "level": "0.47",
+  "binyan": "hifil",
+  "famille": "regulier",
+  "temps": "passe",
+  "verbes": [
+   "להתאים"
+  ],
+  "fiche": "conjugaison:hifil:regulier:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:irregulier:passe": {
+  "type": "conjugaison",
+  "level": "0.48",
+  "binyan": "paal",
+  "famille": "irregulier",
+  "temps": "passe",
+  "verbes": [
+   "להיות",
+   "לתת"
+  ],
+  "fiche": "conjugaison:paal:irregulier:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "preposition:ל": {
+  "type": "preposition",
+  "level": "0.08",
+  "base": "ל",
+  "fr": "à, pour",
+  "fiche": "declinaison:ל",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_associe",
+    "libelle": "mot associé"
+   }
+  ]
+ },
+ "preposition:של": {
+  "type": "preposition",
+  "level": "0.22",
+  "base": "של",
+  "fr": "de (appartenance)",
+  "fiche": "declinaison:של",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_associe",
+    "libelle": "mot associé"
+   }
+  ]
+ },
+ "preposition:מ": {
+  "type": "preposition",
+  "level": "0.40",
+  "base": "מ",
+  "fr": "de, depuis, que",
+  "fiche": "declinaison:מ",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_associe",
+    "libelle": "mot associé"
+   }
+  ]
+ },
+ "preposition:עם": {
+  "type": "preposition",
+  "level": "0.42",
+  "base": "עם",
+  "fr": "avec",
+  "fiche": "declinaison:עם",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_associe",
+    "libelle": "mot associé"
+   }
+  ]
+ },
+ "pronom_objet:ל": {
+  "type": "pronom_objet",
+  "level": "0.16",
+  "base": "ל",
+  "fr": "à, pour",
+  "fiche": "declinaison:ל",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "pronom objet"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe complété"
+   }
+  ]
+ },
+ "pronom_objet:אל": {
+  "type": "pronom_objet",
+  "level": "0.22",
+  "base": "אל",
+  "fr": "vers, à",
+  "fiche": "declinaison:אל",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "pronom objet"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe complété"
+   }
+  ]
+ },
+ "pronom_objet:את": {
+  "type": "pronom_objet",
+  "level": "0.36",
+  "base": "את",
+  "fr": "marque du complément direct",
+  "fiche": "declinaison:את",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "pronom objet"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe complété"
+   }
+  ]
+ },
+ "pronom_objet:ב": {
+  "type": "pronom_objet",
+  "level": "0.37",
+  "base": "ב",
+  "fr": "dans, en, à",
+  "fiche": "declinaison:ב",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "pronom objet"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe complété"
+   }
+  ]
+ },
+ "pronom_objet:מ": {
+  "type": "pronom_objet",
+  "level": "0.40",
+  "base": "מ",
+  "fr": "de, depuis, que",
+  "fiche": "declinaison:מ",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "pronom objet"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe complété"
+   }
+  ]
+ },
+ "pronom_objet:עם": {
+  "type": "pronom_objet",
+  "level": "0.43",
+  "base": "עם",
+  "fr": "avec",
+  "fiche": "declinaison:עם",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "pronom objet"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe complété"
+   }
+  ]
+ },
+ "concept:0.07": {
+  "type": "concept",
+  "level": "0.07",
+  "concept": "0.07",
+  "libelle": "une destination après un verbe de mouvement",
+  "fiche": "concept:0.07",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition ל"
+   },
+   {
+    "id": "verbe_mouvement",
+    "libelle": "verbe de mouvement"
+   },
+   {
+    "id": "lieu",
+    "libelle": "lieu"
+   }
+  ]
+ },
+ "concept:0.11": {
+  "type": "concept",
+  "level": "0.11",
+  "concept": "0.11",
+  "libelle": "une succession dans le temps (après, ensuite)",
+  "fiche": "concept:0.11",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "אחרי, אחרי ש, אחר כך"
+   },
+   {
+    "id": "suite",
+    "libelle": "mot qui suit אחרי"
+   }
+  ]
+ },
+ "concept:0.14": {
+  "type": "concept",
+  "level": "0.14",
+  "concept": "0.14",
+  "libelle": "un complément d'objet direct défini",
+  "fiche": "concept:0.14",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "את"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   },
+   {
+    "id": "cod",
+    "libelle": "complément d'objet direct"
+   }
+  ]
+ },
+ "concept:0.16": {
+  "type": "concept",
+  "level": "0.16",
+  "concept": "0.16",
+  "libelle": "un superlatif (le plus…)",
+  "fiche": "concept:0.16",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "הכי"
+   },
+   {
+    "id": "qualite",
+    "libelle": "adjectif ou verbe"
+   }
+  ]
+ },
+ "concept:0.17": {
+  "type": "concept",
+  "level": "0.17",
+  "concept": "0.17",
+  "libelle": "une obligation ou une capacité suivie d'un infinitif",
+  "fiche": "concept:0.17",
+  "roles": [
+   {
+    "id": "modal",
+    "libelle": "צריך, יכול"
+   },
+   {
+    "id": "infinitif",
+    "libelle": "infinitif"
+   }
+  ]
+ },
+ "concept:0.19": {
+  "type": "concept",
+  "level": "0.19",
+  "concept": "0.19",
+  "libelle": "un nombre accordé au nom",
+  "fiche": "concept:0.19",
+  "roles": [
+   {
+    "id": "nombre",
+    "libelle": "nombre"
+   },
+   {
+    "id": "nom",
+    "libelle": "nom compté"
+   }
+  ]
+ },
+ "concept:0.23": {
+  "type": "concept",
+  "level": "0.23",
+  "concept": "0.23",
+  "libelle": "l'âge de quelqu'un",
+  "fiche": "concept:0.23",
+  "roles": [
+   {
+    "id": "age",
+    "libelle": "âge"
+   },
+   {
+    "id": "ben",
+    "libelle": "בן, בת, בני, בנות"
+   }
+  ]
+ },
+ "concept:0.28": {
+  "type": "concept",
+  "level": "0.28",
+  "concept": "0.28",
+  "libelle": "« tous » ou « chaque »",
+  "fiche": "concept:0.28",
+  "roles": [
+   {
+    "id": "kol",
+    "libelle": "כל"
+   },
+   {
+    "id": "defini",
+    "libelle": "mot défini"
+   },
+   {
+    "id": "indefini",
+    "libelle": "mot indéfini singulier"
+   }
+  ]
+ },
+ "concept:0.29": {
+  "type": "concept",
+  "level": "0.29",
+  "concept": "0.29",
+  "libelle": "deux noms liés en état construit",
+  "fiche": "concept:0.29",
+  "roles": [
+   {
+    "id": "premier",
+    "libelle": "premier nom (état construit)"
+   },
+   {
+    "id": "second",
+    "libelle": "second nom"
+   }
+  ]
+ },
+ "concept:0.30": {
+  "type": "concept",
+  "level": "0.30",
+  "concept": "0.30",
+  "libelle": "un but suivi d'un infinitif",
+  "fiche": "concept:0.30",
+  "roles": [
+   {
+    "id": "kedei",
+    "libelle": "כדי"
+   },
+   {
+    "id": "infinitif",
+    "libelle": "infinitif"
+   }
+  ]
+ },
+ "concept:0.31": {
+  "type": "concept",
+  "level": "0.31",
+  "concept": "0.31",
+  "libelle": "un nombre ordinal accordé (premier, deuxième…)",
+  "fiche": "concept:0.31",
+  "roles": [
+   {
+    "id": "ordinal",
+    "libelle": "ordinal"
+   },
+   {
+    "id": "nom",
+    "libelle": "nom qualifié"
+   }
+  ]
+ },
+ "concept:0.32": {
+  "type": "concept",
+  "level": "0.32",
+  "concept": "0.32",
+  "libelle": "un nom au duel (une paire)",
+  "fiche": "concept:0.32",
+  "roles": [
+   {
+    "id": "mots",
+    "libelle": "mots du concept"
+   }
+  ]
+ },
+ "concept:0.33a": {
+  "type": "concept",
+  "level": "0.33",
+  "concept": "0.33a",
+  "libelle": "quelque chose ou quelqu'un d'indéterminé",
+  "fiche": "concept:0.33a",
+  "roles": [
+   {
+    "id": "mots",
+    "libelle": "mots du concept"
+   }
+  ]
+ },
+ "concept:0.33b": {
+  "type": "concept",
+  "level": "0.33",
+  "concept": "0.33b",
+  "libelle": "une possibilité ou une impossibilité suivie d'un infinitif",
+  "fiche": "concept:0.33b",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "אפשר, אי אפשר"
+   },
+   {
+    "id": "demande",
+    "libelle": "l'infinitif qui suit אפשר"
+   }
+  ]
+ },
+ "concept:0.37": {
+  "type": "concept",
+  "level": "0.37",
+  "concept": "0.37",
+  "libelle": "une demande de nouvelles de quelqu'un",
+  "fiche": "concept:0.37",
+  "roles": [
+   {
+    "id": "mots",
+    "libelle": "mots du concept"
+   }
+  ]
+ },
+ "concept:0.38a": {
+  "type": "concept",
+  "level": "0.38",
+  "concept": "0.38a",
+  "libelle": "une comparaison (plus, moins)",
+  "fiche": "concept:0.38a",
+  "roles": [
+   {
+    "id": "comparatif",
+    "libelle": "יותר, פחות"
+   },
+   {
+    "id": "qualite",
+    "libelle": "caractéristique comparée"
+   },
+   {
+    "id": "objet1",
+    "libelle": "objet de comparaison I"
+   },
+   {
+    "id": "objet2",
+    "libelle": "objet de comparaison II"
+   }
+  ]
+ },
+ "concept:0.38b": {
+  "type": "concept",
+  "level": "0.38",
+  "concept": "0.38b",
+  "libelle": "un excès (trop, avec מדי)",
+  "fiche": "concept:0.38b",
+  "roles": [
+   {
+    "id": "exces",
+    "libelle": "מדי, יותר מדי"
+   },
+   {
+    "id": "qualite",
+    "libelle": "ce qui est en excès"
+   },
+   {
+    "id": "sujet",
+    "libelle": "de qui ou de quoi l'on parle"
+   }
+  ]
+ },
+ "concept:0.39": {
+  "type": "concept",
+  "level": "0.39",
+  "concept": "0.39",
+  "libelle": "la proximité ou l'éloignement (près de, loin de)",
+  "fiche": "concept:0.39",
+  "roles": [
+   {
+    "id": "karov",
+    "libelle": "קרוב, רחוק"
+   },
+   {
+    "id": "lieu",
+    "libelle": "lieu"
+   }
+  ]
+ },
+ "concept:0.40b": {
+  "type": "concept",
+  "level": "0.40",
+  "concept": "0.40b",
+  "libelle": "le bon verbe pour « demander »",
+  "fiche": "concept:0.40b",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "לבקש, לשאול"
+   },
+   {
+    "id": "complement",
+    "libelle": "à qui l'on demande"
+   }
+  ]
+ },
+ "concept:0.41": {
+  "type": "concept",
+  "level": "0.41",
+  "concept": "0.41",
+  "libelle": "une demande polie pour obtenir quelque chose",
+  "fiche": "concept:0.41",
+  "roles": [
+   {
+    "id": "mots",
+    "libelle": "mots du concept"
+   }
+  ]
+ },
+ "concept:0.42a": {
+  "type": "concept",
+  "level": "0.42",
+  "concept": "0.42a",
+  "libelle": "la durée ou la répétition (encore, toujours)",
+  "fiche": "concept:0.42a",
+  "roles": [
+   {
+    "id": "mots",
+    "libelle": "mots du concept"
+   }
+  ]
+ },
+ "concept:0.42b": {
+  "type": "concept",
+  "level": "0.42",
+  "concept": "0.42b",
+  "libelle": "un conseil suivi d'un infinitif",
+  "fiche": "concept:0.42b",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "כדאי, לא כדאי"
+   },
+   {
+    "id": "destinataire",
+    "libelle": "à qui s'adresse le conseil"
+   },
+   {
+    "id": "conseil",
+    "libelle": "le conseil (infinitif)"
+   }
+  ]
+ },
+ "concept:0.44": {
+  "type": "concept",
+  "level": "0.44",
+  "concept": "0.44",
+  "libelle": "un verbe de perception suivi d'un autre verbe",
+  "fiche": "concept:0.44",
+  "roles": [
+   {
+    "id": "perception",
+    "libelle": "verbe de perception"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet de l'action"
+   },
+   {
+    "id": "action",
+    "libelle": "verbe d'action"
+   }
+  ]
+ },
+ "concept:0.48": {
+  "type": "concept",
+  "level": "0.48",
+  "concept": "0.48",
+  "libelle": "une double négation (jamais, rien)",
+  "fiche": "concept:0.48",
+  "roles": [
+   {
+    "id": "mots",
+    "libelle": "mots du concept"
+   }
+  ]
+ },
+ "verbe:לגור ב": {
+  "type": "verbe",
+  "level": "0.01",
+  "he": "לגור ב",
+  "fr": "habiter à / dans",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לכתוב ל": {
+  "type": "verbe",
+  "level": "0.02",
+  "he": "לכתוב ל",
+  "fr": "écrire à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לטוס ב": {
+  "type": "verbe",
+  "level": "0.04",
+  "he": "לטוס ב",
+  "fr": "voler à bord de",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לטוס ל": {
+  "type": "verbe",
+  "level": "0.04",
+  "he": "לטוס ל",
+  "fr": "aller en avion à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לטייל ב": {
+  "type": "verbe",
+  "level": "0.04",
+  "he": "לטייל ב",
+  "fr": "se promener dans",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לנסוע ב": {
+  "type": "verbe",
+  "level": "0.04",
+  "he": "לנסוע ב",
+  "fr": "voyager en",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לנסוע ל": {
+  "type": "verbe",
+  "level": "0.04",
+  "he": "לנסוע ל",
+  "fr": "aller à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לנסוע עם": {
+  "type": "verbe",
+  "level": "0.04",
+  "he": "לנסוע עם",
+  "fr": "voyager avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:ללכת ל": {
+  "type": "verbe",
+  "level": "0.07",
+  "he": "ללכת ל",
+  "fr": "aller à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:ללמוד עם": {
+  "type": "verbe",
+  "level": "0.09",
+  "he": "ללמוד עם",
+  "fr": "étudier avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לספר ל": {
+  "type": "verbe",
+  "level": "0.09",
+  "he": "לספר ל",
+  "fr": "raconter à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לעשות ל": {
+  "type": "verbe",
+  "level": "0.10",
+  "he": "לעשות ל",
+  "fr": "faire quelque chose pour quelqu’un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:ללמוד מ": {
+  "type": "verbe",
+  "level": "0.13",
+  "he": "ללמוד מ",
+  "fr": "apprendre de / auprès de",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבקר ב": {
+  "type": "verbe",
+  "level": "0.16",
+  "he": "לבקר ב",
+  "fr": "visiter un lieu",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לעבוד ב": {
+  "type": "verbe",
+  "level": "0.16",
+  "he": "לעבוד ב",
+  "fr": "travailler dans un domaine / exercer un métier",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לקרוא ל": {
+  "type": "verbe",
+  "level": "0.16",
+  "he": "לקרוא ל",
+  "fr": "appeler quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבוא מ": {
+  "type": "verbe",
+  "level": "0.17",
+  "he": "לבוא מ",
+  "fr": "venir de",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבוא ל": {
+  "type": "verbe",
+  "level": "0.18",
+  "he": "לבוא ל",
+  "fr": "venir à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להזמין ל": {
+  "type": "verbe",
+  "level": "0.18",
+  "he": "להזמין ל",
+  "fr": "inviter à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לשבת עם": {
+  "type": "verbe",
+  "level": "0.18",
+  "he": "לשבת עם",
+  "fr": "être assis avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לתת ל": {
+  "type": "verbe",
+  "level": "0.20",
+  "he": "לתת ל",
+  "fr": "donner à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להתקשר אל": {
+  "type": "verbe",
+  "level": "0.22",
+  "he": "להתקשר אל",
+  "fr": "téléphoner à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבקש מ": {
+  "type": "verbe",
+  "level": "0.24",
+  "he": "לבקש מ",
+  "fr": "demander à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לענות ל": {
+  "type": "verbe",
+  "level": "0.24",
+  "he": "לענות ל",
+  "fr": "répondre à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לשלם ב": {
+  "type": "verbe",
+  "level": "0.24",
+  "he": "לשלם ב",
+  "fr": "payer en",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לשלם על": {
+  "type": "verbe",
+  "level": "0.26",
+  "he": "לשלם על",
+  "fr": "payer pour",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לקרוא ב": {
+  "type": "verbe",
+  "level": "0.27",
+  "he": "לקרוא ב",
+  "fr": "lire dans",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבלות עם": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "לבלות עם",
+  "fr": "passer du temps avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להיות עם": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "להיות עם",
+  "fr": "être avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להימצא ב": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "להימצא ב",
+  "fr": "se trouver à / dans",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להימצא עליד": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "להימצא עליד",
+  "fr": "se trouver à côté de",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להתרגל ל": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "להתרגל ל",
+  "fr": "s'habituer à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לחזור ל": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "לחזור ל",
+  "fr": "revenir à / retourner à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לעלות ל": {
+  "type": "verbe",
+  "level": "0.28",
+  "he": "לעלות ל",
+  "fr": "immigrer en",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להגיע ל": {
+  "type": "verbe",
+  "level": "0.30",
+  "he": "להגיע ל",
+  "fr": "arriver à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להיכנס ל": {
+  "type": "verbe",
+  "level": "0.30",
+  "he": "להיכנס ל",
+  "fr": "entrer dans",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לשיר ל": {
+  "type": "verbe",
+  "level": "0.30",
+  "he": "לשיר ל",
+  "fr": "chanter à quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לשלם ל": {
+  "type": "verbe",
+  "level": "0.30",
+  "he": "לשלם ל",
+  "fr": "payer à quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:למהר ל": {
+  "type": "verbe",
+  "level": "0.32",
+  "he": "למהר ל",
+  "fr": "se dépêcher d'aller à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לדבר על": {
+  "type": "verbe",
+  "level": "0.33",
+  "he": "לדבר על",
+  "fr": "parler de",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להגיד ל": {
+  "type": "verbe",
+  "level": "0.33",
+  "he": "להגיד ל",
+  "fr": "dire à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לומר ל": {
+  "type": "verbe",
+  "level": "0.33",
+  "he": "לומר ל",
+  "fr": "dire à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לעזור ל": {
+  "type": "verbe",
+  "level": "0.33",
+  "he": "לעזור ל",
+  "fr": "aider quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לדבר עם": {
+  "type": "verbe",
+  "level": "0.34",
+  "he": "לדבר עם",
+  "fr": "parler avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להביא ל": {
+  "type": "verbe",
+  "level": "0.35",
+  "he": "להביא ל",
+  "fr": "apporter à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להיפגש עם": {
+  "type": "verbe",
+  "level": "0.35",
+  "he": "להיפגש עם",
+  "fr": "rencontrer quelqu'un / se retrouver avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לחכות ל": {
+  "type": "verbe",
+  "level": "0.35",
+  "he": "לחכות ל",
+  "fr": "attendre quelqu'un / quelque chose",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבחור ב": {
+  "type": "verbe",
+  "level": "0.37",
+  "he": "לבחור ב",
+  "fr": "choisir quelqu'un / quelque chose",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להתקשר ל": {
+  "type": "verbe",
+  "level": "0.37",
+  "he": "להתקשר ל",
+  "fr": "téléphoner à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לצאת מ": {
+  "type": "verbe",
+  "level": "0.37",
+  "he": "לצאת מ",
+  "fr": "sortir de",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לשלוח ל": {
+  "type": "verbe",
+  "level": "0.37",
+  "he": "לשלוח ל",
+  "fr": "envoyer à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לחגוג ל": {
+  "type": "verbe",
+  "level": "0.39",
+  "he": "לחגוג ל",
+  "fr": "fêter quelque chose pour quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לרצות מ": {
+  "type": "verbe",
+  "level": "0.40",
+  "he": "לרצות מ",
+  "fr": "vouloir quelque chose de quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להגיש ל": {
+  "type": "verbe",
+  "level": "0.41",
+  "he": "להגיש ל",
+  "fr": "servir quelque chose à quelqu'un",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לחשוב על": {
+  "type": "verbe",
+  "level": "0.42",
+  "he": "לחשוב על",
+  "fr": "penser à / de quelque chose",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבוא עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "לבוא עם",
+  "fr": "venir avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לבשל עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "לבשל עם",
+  "fr": "cuisiner avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לגור עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "לגור עם",
+  "fr": "habiter avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להישאר עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "להישאר עם",
+  "fr": "rester avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להצטלם עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "להצטלם עם",
+  "fr": "se faire photographier avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לטייל עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "לטייל עם",
+  "fr": "se promener avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לפטפט עם": {
+  "type": "verbe",
+  "level": "0.43",
+  "he": "לפטפט עם",
+  "fr": "bavarder avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להסכים עם": {
+  "type": "verbe",
+  "level": "0.44",
+  "he": "להסכים עם",
+  "fr": "être d'accord avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להצטרף ל": {
+  "type": "verbe",
+  "level": "0.44",
+  "he": "להצטרף ל",
+  "fr": "se joindre à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להתכונן ל": {
+  "type": "verbe",
+  "level": "0.44",
+  "he": "להתכונן ל",
+  "fr": "se préparer à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לאסוף מ": {
+  "type": "verbe",
+  "level": "0.47",
+  "he": "לאסוף מ",
+  "fr": "aller chercher quelqu’un à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:להתאים ל": {
+  "type": "verbe",
+  "level": "0.47",
+  "he": "להתאים ל",
+  "fr": "convenir à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:ללכת עם": {
+  "type": "verbe",
+  "level": "0.47",
+  "he": "ללכת עם",
+  "fr": "aller avec",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לעבור ל": {
+  "type": "verbe",
+  "level": "0.48",
+  "he": "לעבור ל",
+  "fr": "déménager à",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "verbe:לקחת עם": {
+  "type": "verbe",
+  "level": "0.48",
+  "he": "לקחת עם",
+  "fr": "prendre avec soi",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "verbe",
+    "libelle": "verbe"
+   }
+  ]
+ },
+ "mot:עברית": {
+  "type": "mot",
+  "level": "0.01",
+  "he": "עברית",
+  "fr": "Hébreu (langue)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תלמיד": {
+  "type": "mot",
+  "level": "0.01",
+  "he": "תלמיד",
+  "fr": "Élève (m/f)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כיתה": {
+  "type": "mot",
+  "level": "0.02",
+  "he": "כיתה",
+  "fr": "Classe(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מכתב": {
+  "type": "mot",
+  "level": "0.02",
+  "he": "מכתב",
+  "fr": "Lettre(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ספר": {
+  "type": "mot",
+  "level": "0.02",
+  "he": "ספר",
+  "fr": "Un livre, des livres",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עיתון": {
+  "type": "mot",
+  "level": "0.02",
+  "he": "עיתון",
+  "fr": "Journal",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בית": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "בית",
+  "fr": "Maison",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:גדול": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "גדול",
+  "fr": "Grand(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:יפה": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "יפה",
+  "fr": "Beau(x), belle(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מטוס": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "מטוס",
+  "fr": "Avion",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עיר": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "עיר",
+  "fr": "Ville",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רכבת": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "רכבת",
+  "fr": "Train",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שלום": {
+  "type": "mot",
+  "level": "0.04",
+  "he": "שלום",
+  "fr": "Paix",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אוטובוס": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "אוטובוס",
+  "fr": "Bus",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אולפן": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "אולפן",
+  "fr": "studio, atelier, école d'hébreu",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:גינה": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "גינה",
+  "fr": "Jardin(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:דירה": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "דירה",
+  "fr": "Appartement",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חלון": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "חלון",
+  "fr": "Fenêtre(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:טלוויזיה": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "טלוויזיה",
+  "fr": "Télévision",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כיסא": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "כיסא",
+  "fr": "Chaise(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מוסיקה": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "מוסיקה",
+  "fr": "Musique",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מיטה": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "מיטה",
+  "fr": "Lit(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מכונית": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "מכונית",
+  "fr": "Voiture(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קטן": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "קטן",
+  "fr": "Petit(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שבת": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "שבת",
+  "fr": "Samedi",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שולחן": {
+  "type": "mot",
+  "level": "0.05",
+  "he": "שולחן",
+  "fr": "Table(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ארוחתבוקר": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "ארוחת בוקר",
+  "fr": "Petit-déjeuner",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ארוחתצהרים": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "ארוחת צהרים",
+  "fr": "Déjeuner",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בוקר": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "בוקר",
+  "fr": "Matin",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חבר": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "חבר",
+  "fr": "Ami(e.s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:טוב": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "טוב",
+  "fr": "Bon(ne.s), bien",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מסעדה": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "מסעדה",
+  "fr": "Restaurant(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:סרט": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "סרט",
+  "fr": "Film(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עוגה": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "עוגה",
+  "fr": "Gâteau(x)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ערב": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "ערב",
+  "fr": "Soir",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:פרי": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "פרי",
+  "fr": "Fruit(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:צהריים": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "צהריים",
+  "fr": "midi",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קולנוע": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "קולנוע",
+  "fr": "Cinéma",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קפה": {
+  "type": "mot",
+  "level": "0.07",
+  "he": "קפה",
+  "fr": "Café",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:דבר": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "דבר",
+  "fr": "Chose(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:זמן": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "זמן",
+  "fr": "Temps",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חנות": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "חנות",
+  "fr": "Magasin(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מורה": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "מורה",
+  "fr": "Enseignant(e)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מרכזהעיר": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "מרכז העיר",
+  "fr": "Centre-ville",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:סבלנות": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "סבלנות",
+  "fr": "Patience",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רעש": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "רעש",
+  "fr": "Bruit",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שיעור": {
+  "type": "mot",
+  "level": "0.09",
+  "he": "שיעור",
+  "fr": "Cours",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ביתקפה": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "בית קפה",
+  "fr": "Café (lieu)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חודש": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "חודש",
+  "fr": "Mois",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:טעים": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "טעים",
+  "fr": "Délicieux, savoureux",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:יום": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "יום",
+  "fr": "Jour(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עייף": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "עייף",
+  "fr": "Fatigué(e)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:צמא": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "צמא",
+  "fr": "Assoiffé(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רעב": {
+  "type": "mot",
+  "level": "0.11",
+  "he": "רעב",
+  "fr": "Affamé(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חדר": {
+  "type": "mot",
+  "level": "0.14",
+  "he": "חדר",
+  "fr": "Chambre, pièce",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חדש": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "חדש",
+  "fr": "nouveau",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חופשה": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "חופשה",
+  "fr": "Les vacances, congés",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חמוד": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "חמוד",
+  "fr": "mignon(n.e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ילד": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "ילד",
+  "fr": "Enfant(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מיוחד": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "מיוחד",
+  "fr": "Spécial(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מעניין": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "מעניין",
+  "fr": "Intéressant(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:משפחה": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "משפחה",
+  "fr": "Famille",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נעיםמאוד": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "נעים מאוד",
+  "fr": "enchanté",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נשוי": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "נשוי",
+  "fr": "Marié(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עבודה": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "עבודה",
+  "fr": "Travail",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רווק": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "רווק",
+  "fr": "Célibataire(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רופא": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "רופא",
+  "fr": "médecin",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רחוק": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "רחוק",
+  "fr": "Loin",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רכב": {
+  "type": "mot",
+  "level": "0.16",
+  "he": "רכב",
+  "fr": "Véhicule(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ארוחה": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "ארוחה",
+  "fr": "repas",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בשר": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "בשר",
+  "fr": "viande",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:דג": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "דג",
+  "fr": "poisson",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חם": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "חם",
+  "fr": "chaud(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ירק": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "ירק",
+  "fr": "légume(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:משקה": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "משקה",
+  "fr": "boisson(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קר": {
+  "type": "mot",
+  "level": "0.18",
+  "he": "קר",
+  "fr": "froid(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בן": {
+  "type": "mot",
+  "level": "0.20",
+  "he": "בן",
+  "fr": "Garçon(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בת": {
+  "type": "mot",
+  "level": "0.20",
+  "he": "בת",
+  "fr": "Fille(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חולה": {
+  "type": "mot",
+  "level": "0.20",
+  "he": "חולה",
+  "fr": "Malade(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תודהרבה": {
+  "type": "mot",
+  "level": "0.20",
+  "he": "תודה רבה",
+  "fr": "Merci beaucoup",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אדמה": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "אדמה",
+  "fr": "La terre, le sol",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מוכר": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "מוכר",
+  "fr": "Vendeur(s), vendeuse(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מזומן": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "מזומן",
+  "fr": "Espèce",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מלפפון": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "מלפפון",
+  "fr": "Concombre",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:סבא": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "סבא",
+  "fr": "papi - grand-père",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:סבתא": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "סבתא",
+  "fr": "mamie - grand-mère",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עגבניה": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "עגבניה",
+  "fr": "tomate(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קנייה": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "קנייה",
+  "fr": "achat",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שוק": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "שוק",
+  "fr": "Marché",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שיח": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "שיח",
+  "fr": "buisson",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שקל": {
+  "type": "mot",
+  "level": "0.24",
+  "he": "שקל",
+  "fr": "Shekel",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מספר": {
+  "type": "mot",
+  "level": "0.25",
+  "he": "מספר",
+  "fr": "Nombre, numéro",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שתיה": {
+  "type": "mot",
+  "level": "0.26",
+  "he": "שתיה",
+  "fr": "Boisson / Action de boire",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ישראלי": {
+  "type": "mot",
+  "level": "0.27",
+  "he": "ישראלי",
+  "fr": "Israélien(n.es)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מדינה": {
+  "type": "mot",
+  "level": "0.27",
+  "he": "מדינה",
+  "fr": "état, nation",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ארץ": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "ארץ",
+  "fr": "pays (terre)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ביקור": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "ביקור",
+  "fr": "Visite",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:דוד": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "דוד",
+  "fr": "Oncle(s), Tante(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:דודה": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "דודה",
+  "fr": "Tante",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:הורה": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "הורה",
+  "fr": "Parent(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חום": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "חום",
+  "fr": "Fièvre",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חוף": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "חוף",
+  "fr": "Plage",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ים": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "ים",
+  "fr": "Mer",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:לחות": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "לחות",
+  "fr": "Humidité",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מקום": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "מקום",
+  "fr": "Endroit(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:פעם": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "פעם",
+  "fr": "Une, des fois",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קיץ": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "קיץ",
+  "fr": "Été",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קשה": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "קשה",
+  "fr": "dur / difficile",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רגיל": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "רגיל",
+  "fr": "Normal(e.s), habitué(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שנה": {
+  "type": "mot",
+  "level": "0.28",
+  "he": "שנה",
+  "fr": "année",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ברכה": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "ברכה",
+  "fr": "bénédiction",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:גן": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "גן",
+  "fr": "jardin",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:יד": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "יד",
+  "fr": "Main(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כנסת": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "כנסת",
+  "fr": "Parlement israélien",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מזון": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "מזון",
+  "fr": "Nourriture / Aliment",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עצמאות": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "עצמאות",
+  "fr": "indépendance",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ריבה": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "ריבה",
+  "fr": "Confiture",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תורה": {
+  "type": "mot",
+  "level": "0.29",
+  "he": "תורה",
+  "fr": "Enseignement, théorie",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חביתה": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "חביתה",
+  "fr": "Omelette",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:לחם": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "לחם",
+  "fr": "Pain",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מיץ": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "מיץ",
+  "fr": "Jus",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מנהל": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "מנהל",
+  "fr": "Directeur",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:משרד": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "משרד",
+  "fr": "bureau (lieu)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נהג": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "נהג",
+  "fr": "Chauffeur(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:פגישה": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "פגישה",
+  "fr": "rendez-vous",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:פרוסה": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "פרוסה",
+  "fr": "Tranche",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שזיף": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "שזיף",
+  "fr": "Prune(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שיר": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "שיר",
+  "fr": "Chanson, poème",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תפוז": {
+  "type": "mot",
+  "level": "0.30",
+  "he": "תפוז",
+  "fr": "Orange(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אחרון": {
+  "type": "mot",
+  "level": "0.31",
+  "he": "אחרון",
+  "fr": "Dernier(e)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שינוי": {
+  "type": "mot",
+  "level": "0.31",
+  "he": "שינוי",
+  "fr": "Changement(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אתר": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "אתר",
+  "fr": "Site",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ביתמלון": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "בית מלון",
+  "fr": "Hôtel",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בניין": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "בניין",
+  "fr": "Bâtiment",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:גבוה": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "גבוה",
+  "fr": "Haut(e), élevé(e)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מלון": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "מלון",
+  "fr": "Hôtel(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קומה": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "קומה",
+  "fr": "Étage",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שבוע": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "שבוע",
+  "fr": "Semaine",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שעה": {
+  "type": "mot",
+  "level": "0.32",
+  "he": "שעה",
+  "fr": "Heure",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אורז": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "אורז",
+  "fr": "Riz",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אינטרנט": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "אינטרנט",
+  "fr": "Internet",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בגד": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "בגד",
+  "fr": "Vêtement(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חיים": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "חיים",
+  "fr": "Vie",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חלצה": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "חלצה",
+  "fr": "Chemise(s), Top, haut",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חנותבגדים": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "חנות בגדים",
+  "fr": "Magasin de vêtements",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חצאית": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "חצאית",
+  "fr": "Jupe(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מידה": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "מידה",
+  "fr": "taille",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מכנסיים": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "מכנסיים",
+  "fr": "Pantalon",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נעל": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "נעל",
+  "fr": "Chaussure(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עוף": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "עוף",
+  "fr": "Poulet",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:צבע": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "צבע",
+  "fr": "Couleur(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קניון": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "קניון",
+  "fr": "Centre commercial",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שירותים": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "שירותים",
+  "fr": "Toilettes",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שמחה": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "שמחה",
+  "fr": "joie",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שמלה": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "שמלה",
+  "fr": "Robe(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תיאבון": {
+  "type": "mot",
+  "level": "0.33",
+  "he": "תיאבון",
+  "fr": "appétit",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אח": {
+  "type": "mot",
+  "level": "0.34",
+  "he": "אח",
+  "fr": "Frère(s) Sœur(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אחות": {
+  "type": "mot",
+  "level": "0.34",
+  "he": "אחות",
+  "fr": "Sœur",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אנגלי": {
+  "type": "mot",
+  "level": "0.34",
+  "he": "אנגלי",
+  "fr": "Anglais",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חברה": {
+  "type": "mot",
+  "level": "0.34",
+  "he": "חברה",
+  "fr": "Société",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:צהרים": {
+  "type": "mot",
+  "level": "0.34",
+  "he": "צהרים",
+  "fr": "Midi (Après-midi)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ורוד": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "ורוד",
+  "fr": "Rose(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:יוםהולדת": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "יום הולדת",
+  "fr": "Anniversaire",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ירוק": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "ירוק",
+  "fr": "Vert(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כחול": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "כחול",
+  "fr": "Bleu(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כתום": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "כתום",
+  "fr": "Orange(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מצין": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "מצין",
+  "fr": "Super",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מרוצה": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "מרוצה",
+  "fr": "Satisfait(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מתנה": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "מתנה",
+  "fr": "cadeau",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נורא": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "נורא",
+  "fr": "Grave",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:סגול": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "סגול",
+  "fr": "Violet(te.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:פנים": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "פנים",
+  "fr": "Visage",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:צהוב": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "צהוב",
+  "fr": "Jaune(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קופה": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "קופה",
+  "fr": "Caisse(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שחור": {
+  "type": "mot",
+  "level": "0.35",
+  "he": "שחור",
+  "fr": "Noir(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אדום": {
+  "type": "mot",
+  "level": "0.36",
+  "he": "אדום",
+  "fr": "Rouge",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נחמד": {
+  "type": "mot",
+  "level": "0.36",
+  "he": "נחמד",
+  "fr": "Gentil, sympa",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:הפסקה": {
+  "type": "mot",
+  "level": "0.37",
+  "he": "הפסקה",
+  "fr": "Pause",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:סיפור": {
+  "type": "mot",
+  "level": "0.37",
+  "he": "סיפור",
+  "fr": "histoire",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:שמח": {
+  "type": "mot",
+  "level": "0.37",
+  "he": "שמח",
+  "fr": "joyeux",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תודה": {
+  "type": "mot",
+  "level": "0.37",
+  "he": "תודה על...",
+  "fr": "Merci pour...",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עולם": {
+  "type": "mot",
+  "level": "0.38",
+  "he": "עולם",
+  "fr": "Monde",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מוזיאון": {
+  "type": "mot",
+  "level": "0.39",
+  "he": "מוז יאון",
+  "fr": "Musée",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קרוב": {
+  "type": "mot",
+  "level": "0.39",
+  "he": "קרוב",
+  "fr": "proche",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תושב": {
+  "type": "mot",
+  "level": "0.39",
+  "he": "תושב",
+  "fr": "Habitant(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מים": {
+  "type": "mot",
+  "level": "0.40",
+  "he": "מים",
+  "fr": "Eau",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:אוכל": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "אוכל",
+  "fr": "Nourriture",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:איטלקי": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "איטלקי",
+  "fr": "Italien(ne) adj.",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:איש": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "איש",
+  "fr": "homme",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בקבוק": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "בקבוק",
+  "fr": "Bouteille(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:דקה": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "דקה",
+  "fr": "Minute(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:יין": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "יין",
+  "fr": "Vin",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מלצר": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "מלצר",
+  "fr": "Serveur(s), serveuses",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מלצרית": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "מלצרית",
+  "fr": "serveuse",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מנה": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "מנה",
+  "fr": "plat(s) (à manger)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מרק": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "מרק",
+  "fr": "Soupe(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עיקרי": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "עיקרי",
+  "fr": "Principal/e",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קישוא": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "קישוא",
+  "fr": "Courgette(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קציצה": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "קציצה",
+  "fr": "Boulette(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תפריט": {
+  "type": "mot",
+  "level": "0.41",
+  "he": "תפריט",
+  "fr": "Menu(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ארוך": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "ארוך",
+  "fr": "Long(s), Longue(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:בסדרגמור": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "בסדר גמור",
+  "fr": "Parfaitement bien",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חיה": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "חיה",
+  "fr": "Animal, animaux",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:חתול": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "חתול",
+  "fr": "Chat(s), chatte(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:טיסה": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "טיסה",
+  "fr": "Vol(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כדאי": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "כדאי",
+  "fr": "Ça vaut la peine",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כוח": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "כוח",
+  "fr": "Force(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:כלב": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "כלב",
+  "fr": "Chien(s), chienne(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מלוכלך": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "מלוכלך",
+  "fr": "Sale(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נקי": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "נקי",
+  "fr": "Propre(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קפההפוך": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "קפה הפוך",
+  "fr": "Un café crème",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:קפוצ'ינו": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "קפוצ'ינו",
+  "fr": "Cappuccino",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תה": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "תה",
+  "fr": "Thé",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:תיאטרון": {
+  "type": "mot",
+  "level": "0.42",
+  "he": "תיאטרון",
+  "fr": "Théâtre",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מבחן": {
+  "type": "mot",
+  "level": "0.44",
+  "he": "מבחן",
+  "fr": "examen (test)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נוח": {
+  "type": "mot",
+  "level": "0.44",
+  "he": "נוח",
+  "fr": "Confortable(s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מחברת": {
+  "type": "mot",
+  "level": "0.46",
+  "he": "מחברת",
+  "fr": "Cahier(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:ספגטי": {
+  "type": "mot",
+  "level": "0.46",
+  "he": "ספגטי",
+  "fr": "Spaghetti",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:פיצה": {
+  "type": "mot",
+  "level": "0.46",
+  "he": "פיצה",
+  "fr": "Pizza",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:רוטב": {
+  "type": "mot",
+  "level": "0.46",
+  "he": "רוטב",
+  "fr": "Sauce(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:מונית": {
+  "type": "mot",
+  "level": "0.48",
+  "he": "מונית",
+  "fr": "Taxi(s)",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:נסיעה": {
+  "type": "mot",
+  "level": "0.48",
+  "he": "נסיעה",
+  "fr": "Voyage",
+  "nature": "nom",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "mot:עסוק": {
+  "type": "mot",
+  "level": "0.48",
+  "he": "עסוק",
+  "fr": "Occupé(e.s)",
+  "nature": "adjectif",
+  "fiche": "",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "mot"
+   }
+  ]
+ },
+ "interrogatif:איפה": {
+  "type": "interrogatif",
+  "level": "0.01",
+  "he": "איפה",
+  "fr": "où ?",
+  "formes": [
+   "איפה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:מה": {
+  "type": "interrogatif",
+  "level": "0.01",
+  "he": "מה",
+  "fr": "quoi ? que ?",
+  "formes": [
+   "מה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:מי": {
+  "type": "interrogatif",
+  "level": "0.01",
+  "he": "מי",
+  "fr": "qui ?",
+  "formes": [
+   "מי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:מאיפה": {
+  "type": "interrogatif",
+  "level": "0.02",
+  "he": "מאיפה",
+  "fr": "d'où ?",
+  "formes": [
+   "מאיפה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:לאן": {
+  "type": "interrogatif",
+  "level": "0.04",
+  "he": "לאן",
+  "fr": "où ? (destination)",
+  "formes": [
+   "לאן"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:עם מי": {
+  "type": "interrogatif",
+  "level": "0.04",
+  "he": "עם מי",
+  "fr": "avec qui ?",
+  "formes": [
+   "עם מי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:על יד מי": {
+  "type": "interrogatif",
+  "level": "0.07",
+  "he": "על יד מי",
+  "fr": "à côté de qui ?",
+  "formes": [
+   "על יד מי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:איזה": {
+  "type": "interrogatif",
+  "level": "0.15",
+  "he": "איזה",
+  "fr": "quel, quelle, quels ?",
+  "formes": [
+   "איזו",
+   "איזה",
+   "אילו"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:איך": {
+  "type": "interrogatif",
+  "level": "0.15",
+  "he": "איך",
+  "fr": "comment ?",
+  "formes": [
+   "איך"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:את מי": {
+  "type": "interrogatif",
+  "level": "0.15",
+  "he": "את מי",
+  "fr": "qui ? (complément direct)",
+  "formes": [
+   "את מי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:לאיזה": {
+  "type": "interrogatif",
+  "level": "0.15",
+  "he": "לאיזה",
+  "fr": "à quel(le) ? dans quel(le) ?",
+  "formes": [
+   "לאיזה",
+   "לאיזו"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:למה": {
+  "type": "interrogatif",
+  "level": "0.15",
+  "he": "למה",
+  "fr": "pourquoi ?",
+  "formes": [
+   "למה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:באיזה": {
+  "type": "interrogatif",
+  "level": "0.16",
+  "he": "באיזה",
+  "fr": "dans quel(le) ? à quel(le) ?",
+  "formes": [
+   "באיזו",
+   "באיזה",
+   "באילו"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:במה": {
+  "type": "interrogatif",
+  "level": "0.16",
+  "he": "במה",
+  "fr": "en quoi ? avec quoi ?",
+  "formes": [
+   "במה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:כמה": {
+  "type": "interrogatif",
+  "level": "0.16",
+  "he": "כמה",
+  "fr": "combien ?",
+  "formes": [
+   "כמה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:מתי": {
+  "type": "interrogatif",
+  "level": "0.16",
+  "he": "מתי",
+  "fr": "quand ?",
+  "formes": [
+   "מתי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:אל מי": {
+  "type": "interrogatif",
+  "level": "0.22",
+  "he": "אל מי",
+  "fr": "à qui ? vers qui ?",
+  "formes": [
+   "אל מי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:בן כמה": {
+  "type": "interrogatif",
+  "level": "0.24",
+  "he": "בן כמה",
+  "fr": "quel âge ?",
+  "formes": [
+   "בן כמה",
+   "בני כמה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:על יד איזה": {
+  "type": "interrogatif",
+  "level": "0.24",
+  "he": "על יד איזה",
+  "fr": "près de quel ?",
+  "formes": [
+   "על יד איזה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:על מה": {
+  "type": "interrogatif",
+  "level": "0.26",
+  "he": "על מה",
+  "fr": "de quoi ? à quoi ?",
+  "formes": [
+   "על מה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:למי": {
+  "type": "interrogatif",
+  "level": "0.27",
+  "he": "למי",
+  "fr": "à qui ?",
+  "formes": [
+   "למי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:מאיזה": {
+  "type": "interrogatif",
+  "level": "0.27",
+  "he": "מאיזה",
+  "fr": "de quel(le)(s) ?",
+  "formes": [
+   "מאילו",
+   "מאיזה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:עם איזה": {
+  "type": "interrogatif",
+  "level": "0.28",
+  "he": "עם איזה",
+  "fr": "avec quel(le)(s) ?",
+  "formes": [
+   "עם אילו"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:על איזה": {
+  "type": "interrogatif",
+  "level": "0.30",
+  "he": "על איזה",
+  "fr": "de quel(le) ? sur quel(le) ?",
+  "formes": [
+   "על איזו"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:עד לאן": {
+  "type": "interrogatif",
+  "level": "0.34",
+  "he": "עד לאן",
+  "fr": "jusqu'où ?",
+  "formes": [
+   "עד לאן"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:עם מה": {
+  "type": "interrogatif",
+  "level": "0.34",
+  "he": "עם מה",
+  "fr": "avec quoi ?",
+  "formes": [
+   "עם מה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:ממה": {
+  "type": "interrogatif",
+  "level": "0.39",
+  "he": "ממה",
+  "fr": "de quoi ?",
+  "formes": [
+   "ממה"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ },
+ "interrogatif:ממי": {
+  "type": "interrogatif",
+  "level": "0.44",
+  "he": "ממי",
+  "fr": "à qui ? de qui ? que qui ?",
+  "formes": [
+   "ממי"
+  ],
+  "fiche": "interrogatifs",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
+   }
+  ]
+ }
+}

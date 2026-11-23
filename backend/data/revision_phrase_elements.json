@@ -1,0 +1,6485 @@
+{
+ "elements": {
+  "mot:יפה": {
+   "type": "mot",
+   "level": "0.04",
+   "he": "יָפֶה",
+   "fr": "Beau(x), belle(s)"
+  },
+  "mot:מטוס": {
+   "type": "mot",
+   "level": "0.04",
+   "he": "מָטוֹס",
+   "fr": "Avion"
+  },
+  "mot:אבל": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "אֲבָל",
+   "fr": "Mais"
+  },
+  "mot:אוטובוס": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "אוֹטוֹבוּס",
+   "fr": "Bus"
+  },
+  "mot:גינה": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "גִּינָּה",
+   "fr": "Jardin(s)"
+  },
+  "mot:חלון": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "חַלּוֹן",
+   "fr": "Fenêtre(s)"
+  },
+  "mot:טלוויזיה": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "טֶלֶוִויזְיָה",
+   "fr": "Télévision"
+  },
+  "mot:כיסא": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "כִּיסֵּא",
+   "fr": "Chaise(s)"
+  },
+  "mot:מוסיקה": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "מוּסִיקָה",
+   "fr": "Musique"
+  },
+  "mot:מיטה": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "מִיטָּה",
+   "fr": "Lit(s)"
+  },
+  "mot:קטן": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "קָטָן",
+   "fr": "Petit(e.s)"
+  },
+  "mot:שולחן": {
+   "type": "mot",
+   "level": "0.05",
+   "he": "שׁוּלְחָן",
+   "fr": "Table(s)"
+  },
+  "mot:מוקדם": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "מוּקְדָם",
+   "fr": "Tôt"
+  },
+  "mot:מסעדה": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "מִסְעָדָה",
+   "fr": "Restaurant(s)"
+  },
+  "mot:סרט": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "סֶרֶט",
+   "fr": "Film(s)"
+  },
+  "mot:ערב": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "עֶרֶב",
+   "fr": "Soir"
+  },
+  "mot:פרי": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "פְּרִי",
+   "fr": "Fruit(s)"
+  },
+  "mot:צהרים": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "צָהֳרַיִם",
+   "fr": "Midi (Après-midi)"
+  },
+  "mot:קולנוע": {
+   "type": "mot",
+   "level": "0.07",
+   "he": "קוֹלְנוֹעַ",
+   "fr": "Cinéma"
+  },
+  "mot:דבר": {
+   "type": "mot",
+   "level": "0.09",
+   "he": "דָּבָר",
+   "fr": "Chose(s)"
+  },
+  "mot:חנות": {
+   "type": "mot",
+   "level": "0.09",
+   "he": "חֲנוּת",
+   "fr": "Magasin(s)"
+  },
+  "mot:כמובן": {
+   "type": "mot",
+   "level": "0.09",
+   "he": "כַּמּוּבָן",
+   "fr": "Évidemment"
+  },
+  "mot:סבלנות": {
+   "type": "mot",
+   "level": "0.09",
+   "he": "סַבְלָנוּת",
+   "fr": "Patience"
+  },
+  "mot:רעש": {
+   "type": "mot",
+   "level": "0.09",
+   "he": "רַעַשׁ",
+   "fr": "Bruit"
+  },
+  "mot:ביחד": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "בְּיַחַד",
+   "fr": "Ensemble"
+  },
+  "mot:חודש": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "חוֹדֶשׁ",
+   "fr": "Mois"
+  },
+  "mot:טעים": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "טָעִים",
+   "fr": "Délicieux, savoureux"
+  },
+  "mot:כל": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "כָּל",
+   "fr": "Tout"
+  },
+  "mot:כמעט": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "כִּמְעַט",
+   "fr": "Presque"
+  },
+  "mot:עייף": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "עָיֵיף",
+   "fr": "Fatigué(e)"
+  },
+  "mot:עכשיו": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "עַכְשָׁיו",
+   "fr": "Maintenant"
+  },
+  "mot:צמא": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "צָמֵא",
+   "fr": "Assoiffé(e.s)"
+  },
+  "mot:רעב": {
+   "type": "mot",
+   "level": "0.11",
+   "he": "רָעֵב",
+   "fr": "Affamé(e.s)"
+  },
+  "mot:אוגוסט": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "אוֹגוּסְט",
+   "fr": "Août"
+  },
+  "mot:הכי": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "הֲכִי",
+   "fr": "Le, la, les plus"
+  },
+  "mot:חופשה": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "חוּפְשָׁה",
+   "fr": "Les vacances, congés"
+  },
+  "mot:חמוד": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "חָמוּד",
+   "fr": "mignon(n.e.s)"
+  },
+  "mot:מיוחד": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "מְיוּחָד",
+   "fr": "Spécial(e.s)"
+  },
+  "mot:מעניין": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "מְעַנְיֵין",
+   "fr": "Intéressant(e.s)"
+  },
+  "mot:נשוי": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "נָשׂוּי",
+   "fr": "Marié(e.s)"
+  },
+  "mot:רווק": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "רַוָּוק",
+   "fr": "Célibataire(s)"
+  },
+  "mot:רופא": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "רוֹפֵא",
+   "fr": "médecin"
+  },
+  "mot:רחוק": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "רָחוֹק",
+   "fr": "Loin"
+  },
+  "mot:רכב": {
+   "type": "mot",
+   "level": "0.16",
+   "he": "רֶכֶב",
+   "fr": "Véhicule(s)"
+  },
+  "mot:בשר": {
+   "type": "mot",
+   "level": "0.18",
+   "he": "בָּשָׂר",
+   "fr": "viande"
+  },
+  "mot:דג": {
+   "type": "mot",
+   "level": "0.18",
+   "he": "דָּג",
+   "fr": "poisson"
+  },
+  "mot:משקה": {
+   "type": "mot",
+   "level": "0.18",
+   "he": "מַשְׁקֶה",
+   "fr": "boisson(s)"
+  },
+  "mot:קר": {
+   "type": "mot",
+   "level": "0.18",
+   "he": "קַר",
+   "fr": "froid(e.s)"
+  },
+  "mot:בבקשה": {
+   "type": "mot",
+   "level": "0.20",
+   "he": "בְּבַקָּשָׁה",
+   "fr": "S'il vous plait, de rien"
+  },
+  "mot:חולה": {
+   "type": "mot",
+   "level": "0.20",
+   "he": "חוֹלֶה",
+   "fr": "Malade(s)"
+  },
+  "mot:כולם": {
+   "type": "mot",
+   "level": "0.20",
+   "he": "כּוּלָּם",
+   "fr": "Tous, tout le monde"
+  },
+  "mot:רק": {
+   "type": "mot",
+   "level": "0.20",
+   "he": "רַק",
+   "fr": "Seulement"
+  },
+  "mot:מוכר": {
+   "type": "mot",
+   "level": "0.24",
+   "he": "מוֹכֵר",
+   "fr": "Vendeur(s), vendeuse(s)"
+  },
+  "mot:סבא": {
+   "type": "mot",
+   "level": "0.24",
+   "he": "סָבָּא",
+   "fr": "papi - grand-père"
+  },
+  "mot:סבתא": {
+   "type": "mot",
+   "level": "0.24",
+   "he": "סָבְתָא",
+   "fr": "mamie - grand-mère"
+  },
+  "mot:עגבניה": {
+   "type": "mot",
+   "level": "0.24",
+   "he": "עַגְבָנִיָּה",
+   "fr": "tomate(s)"
+  },
+  "mot:קניות": {
+   "type": "mot",
+   "level": "0.24",
+   "he": "קְנִיּוֹת",
+   "fr": "Courses"
+  },
+  "mot:שוק": {
+   "type": "mot",
+   "level": "0.24",
+   "he": "שׁוּק",
+   "fr": "Marché"
+  },
+  "mot:אנגליה": {
+   "type": "mot",
+   "level": "0.27",
+   "he": "אַנְגְּלִיָּה",
+   "fr": "Angleterre"
+  },
+  "mot:ישראלי": {
+   "type": "mot",
+   "level": "0.27",
+   "he": "יִשְׂרְאֵלִי",
+   "fr": "Israélien(n.es)"
+  },
+  "mot:מדינה": {
+   "type": "mot",
+   "level": "0.27",
+   "he": "מְדִינָה",
+   "fr": "état, nation"
+  },
+  "mot:צרפת": {
+   "type": "mot",
+   "level": "0.27",
+   "he": "צָרְפַת",
+   "fr": "France"
+  },
+  "mot:רוסיה": {
+   "type": "mot",
+   "level": "0.27",
+   "he": "רוּסְיָה",
+   "fr": "Russie"
+  },
+  "mot:דוד": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "דּוֹד",
+   "fr": "Oncle(s), Tante(s)"
+  },
+  "mot:הורה": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "הוֹרֶה",
+   "fr": "Parent(s)"
+  },
+  "mot:חדש": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "חָדָשׁ",
+   "fr": "nouveau"
+  },
+  "mot:חוף": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "חוֹף",
+   "fr": "Plage"
+  },
+  "mot:ים": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "יָם",
+   "fr": "Mer"
+  },
+  "mot:לחות": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "לַחוּת",
+   "fr": "Humidité"
+  },
+  "mot:מקום": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "מָקוֹם",
+   "fr": "Endroit(s)"
+  },
+  "mot:עד": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "עַד",
+   "fr": "Jusqu'à"
+  },
+  "mot:פעם": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "פַּעַם",
+   "fr": "Une, des fois"
+  },
+  "mot:קיץ": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "קַיִץ",
+   "fr": "Été"
+  },
+  "mot:רגיל": {
+   "type": "mot",
+   "level": "0.28",
+   "he": "רָגִיל",
+   "fr": "Normal(e.s), habitué(e.s)"
+  },
+  "mot:חביתה": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "חֲבִיתָה",
+   "fr": "Omelette"
+  },
+  "mot:חדר": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "חֶדֶר",
+   "fr": "Chambre, pièce"
+  },
+  "mot:לחם": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "לֶחֶם",
+   "fr": "Pain"
+  },
+  "mot:מיץ": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "מִיץ",
+   "fr": "Jus"
+  },
+  "mot:מנהל": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "מְנַהֵל",
+   "fr": "Directeur"
+  },
+  "mot:נהג": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "נֶהָג",
+   "fr": "Chauffeur(s)"
+  },
+  "mot:פגישה": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "פְּגִישָׁה",
+   "fr": "rendez-vous"
+  },
+  "mot:פרוסה": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "פְּרוּסָה",
+   "fr": "Tranche"
+  },
+  "mot:ריבה": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "רִיבָּה",
+   "fr": "Confiture"
+  },
+  "mot:שזיף": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "שְׁזִיף",
+   "fr": "Prune(s)"
+  },
+  "mot:שיר": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "שִׁיר",
+   "fr": "Chanson, poème"
+  },
+  "mot:תפוז": {
+   "type": "mot",
+   "level": "0.30",
+   "he": "תַּפּוּז",
+   "fr": "Orange(s)"
+  },
+  "mot:ביקור": {
+   "type": "mot",
+   "level": "0.32",
+   "he": "בִּיקוּר",
+   "fr": "Visite"
+  },
+  "mot:יד": {
+   "type": "mot",
+   "level": "0.33",
+   "he": "יָד",
+   "fr": "Main(s)"
+  },
+  "mot:על": {
+   "type": "mot",
+   "level": "0.33",
+   "he": "עַל",
+   "fr": "Sur"
+  },
+  "mot:תמיד": {
+   "type": "mot",
+   "level": "0.42",
+   "he": "תָּמִיד",
+   "fr": "Toujours"
+  },
+  "verbe_prep:לגור+ב": {
+   "type": "verbe_prep",
+   "level": "0.01",
+   "he": "לגור + ב",
+   "fr": "habiter à, dans",
+   "verbe": "לגור",
+   "preposition": "ב"
+  },
+  "verbe_prep:לכתוב+ל": {
+   "type": "verbe_prep",
+   "level": "0.02",
+   "he": "לכתוב + ל",
+   "fr": "écrire à quelqu'un",
+   "verbe": "לכתוב",
+   "preposition": "ל"
+  },
+  "verbe_prep:לטוס+ל": {
+   "type": "verbe_prep",
+   "level": "0.04",
+   "he": "לטוס + ל",
+   "fr": "aller en avion à, prendre l'avion pour",
+   "verbe": "לטוס",
+   "preposition": "ל"
+  },
+  "verbe_prep:לנסוע+ב": {
+   "type": "verbe_prep",
+   "level": "0.04",
+   "he": "לנסוע + ב",
+   "fr": "voyager en, se déplacer en utilisant un moyen de transport",
+   "verbe": "לנסוע",
+   "preposition": "ב"
+  },
+  "verbe_prep:לנסוע+ל": {
+   "type": "verbe_prep",
+   "level": "0.04",
+   "he": "לנסוע + ל",
+   "fr": "aller ou se rendre à",
+   "verbe": "לנסוע",
+   "preposition": "ל"
+  },
+  "verbe_prep:ללכת+ל": {
+   "type": "verbe_prep",
+   "level": "0.07",
+   "he": "ללכת + ל",
+   "fr": "aller à, se rendre à une destination",
+   "verbe": "ללכת",
+   "preposition": "ל"
+  },
+  "verbe_prep:לספר+ל": {
+   "type": "verbe_prep",
+   "level": "0.09",
+   "he": "לספר + ל",
+   "fr": "raconter quelque chose à quelqu'un",
+   "verbe": "לספר",
+   "preposition": "ל"
+  },
+  "verbe_prep:ללמוד+מ": {
+   "type": "verbe_prep",
+   "level": "0.13",
+   "he": "ללמוד + מ",
+   "fr": "apprendre de quelqu'un ou de quelque chose, tirer une leçon de",
+   "verbe": "ללמוד",
+   "preposition": "מ"
+  },
+  "verbe_prep:לאהוב+ב": {
+   "type": "verbe_prep",
+   "level": "0.16",
+   "he": "לאהוב + ב",
+   "fr": "aimer ou apprécier un aspect chez quelqu'un ou dans quelque chose",
+   "verbe": "לאהוב",
+   "preposition": "ב"
+  },
+  "verbe_prep:לעבוד+ב": {
+   "type": "verbe_prep",
+   "level": "0.16",
+   "he": "לעבוד + ב",
+   "fr": "travailler dans un domaine ou un établissement",
+   "verbe": "לעבוד",
+   "preposition": "ב"
+  },
+  "verbe_prep:לקרוא+ל": {
+   "type": "verbe_prep",
+   "level": "0.16",
+   "he": "לקרוא + ל",
+   "fr": "lire à ; appeler quelqu'un, donner un nom à",
+   "verbe": "לקרוא",
+   "preposition": "ל"
+  },
+  "verbe_prep:להזמין+ל": {
+   "type": "verbe_prep",
+   "level": "0.18",
+   "he": "להזמין + ל",
+   "fr": "inviter quelqu'un à un événement ou à une activité",
+   "verbe": "להזמין",
+   "preposition": "ל"
+  },
+  "verbe_prep:לתת+ל": {
+   "type": "verbe_prep",
+   "level": "0.20",
+   "he": "לתת + ל",
+   "fr": "donner à ; laisser quelqu'un faire quelque chose",
+   "verbe": "לתת",
+   "preposition": "ל"
+  },
+  "verbe_prep:להתקשר+אל": {
+   "type": "verbe_prep",
+   "level": "0.22",
+   "he": "להתקשר + אל",
+   "fr": "téléphoner à, prendre contact avec",
+   "verbe": "להתקשר",
+   "preposition": "אל"
+  },
+  "verbe_prep:למהר+ל": {
+   "type": "verbe_prep",
+   "level": "0.22",
+   "he": "למהר + ל",
+   "fr": "se hâter de faire quelque chose ; se dépêcher de se rendre à",
+   "verbe": "למהר",
+   "preposition": "ל"
+  },
+  "verbe_prep:לבקש+מ": {
+   "type": "verbe_prep",
+   "level": "0.24",
+   "he": "לבקש + מ",
+   "fr": "demander quelque chose à quelqu'un",
+   "verbe": "לבקש",
+   "preposition": "מ"
+  },
+  "verbe_prep:לענות+ל": {
+   "type": "verbe_prep",
+   "level": "0.24",
+   "he": "לענות + ל",
+   "fr": "répondre à quelqu'un, à un appel ou à un message",
+   "verbe": "לענות",
+   "preposition": "ל"
+  },
+  "verbe_prep:לשלם+ב": {
+   "type": "verbe_prep",
+   "level": "0.24",
+   "he": "לשלם + ב",
+   "fr": "payer avec un moyen de paiement ; payer de quelque chose",
+   "verbe": "לשלם",
+   "preposition": "ב"
+  },
+  "verbe_prep:לשלם+על": {
+   "type": "verbe_prep",
+   "level": "0.26",
+   "he": "לשלם + על",
+   "fr": "payer pour quelque chose ; payer les conséquences de",
+   "verbe": "לשלם",
+   "preposition": "על"
+  },
+  "verbe_prep:לקרוא+ב": {
+   "type": "verbe_prep",
+   "level": "0.27",
+   "he": "לקרוא + ב",
+   "fr": "lire dans un ouvrage ; lire dans les cartes",
+   "verbe": "לקרוא",
+   "preposition": "ב"
+  },
+  "verbe_prep:לבלות+עם": {
+   "type": "verbe_prep",
+   "level": "0.28",
+   "he": "לבלות + עם",
+   "fr": "passer du temps avec ; sortir avec",
+   "verbe": "לבלות",
+   "preposition": "עם"
+  },
+  "verbe_prep:להיות+עם": {
+   "type": "verbe_prep",
+   "level": "0.28",
+   "he": "להיות + עם",
+   "fr": "être avec, accompagner ou soutenir quelqu'un",
+   "verbe": "להיות",
+   "preposition": "עם"
+  },
+  "verbe_prep:להמצא+ב": {
+   "type": "verbe_prep",
+   "level": "0.28",
+   "he": "להמצא + ב",
+   "fr": "se trouver dans une situation / un état",
+   "verbe": "להמצא",
+   "preposition": "ב"
+  },
+  "verbe_prep:להתרגל+ל": {
+   "type": "verbe_prep",
+   "level": "0.28",
+   "he": "להתרגל + ל",
+   "fr": "s'habituer à",
+   "verbe": "להתרגל",
+   "preposition": "ל"
+  },
+  "verbe_prep:לעלות+ל": {
+   "type": "verbe_prep",
+   "level": "0.28",
+   "he": "לעלות + ל",
+   "fr": "coûter à quelqu'un ; accéder à un niveau ou à un rang",
+   "verbe": "לעלות",
+   "preposition": "ל"
+  },
+  "verbe_prep:לשיר+ל": {
+   "type": "verbe_prep",
+   "level": "0.30",
+   "he": "לשיר + ל",
+   "fr": "chanter à quelqu'un, pour quelqu'un",
+   "verbe": "לשיר",
+   "preposition": "ל"
+  },
+  "verbe_prep:לשלם+ל": {
+   "type": "verbe_prep",
+   "level": "0.30",
+   "he": "לשלם + ל",
+   "fr": "payer quelqu'un, verser de l'argent à",
+   "verbe": "לשלם",
+   "preposition": "ל"
+  },
+  "concept:0.07": {
+   "type": "concept",
+   "level": "0.07",
+   "label": "La préposition de direction ל"
+  },
+  "concept:0.11": {
+   "type": "concept",
+   "level": "0.11",
+   "label": "אחרי, אחרי ש et אחר כך"
+  },
+  "concept:0.14": {
+   "type": "concept",
+   "level": "0.14",
+   "label": "את devant l'objet défini"
+  },
+  "concept:0.16": {
+   "type": "concept",
+   "level": "0.16",
+   "label": "Le superlatif avec הכי"
+  },
+  "concept:0.17": {
+   "type": "concept",
+   "level": "0.17",
+   "label": "צריך et יכול"
+  },
+  "concept:0.19": {
+   "type": "concept",
+   "level": "0.19",
+   "label": "Les nombres : accord et place"
+  },
+  "concept:0.23": {
+   "type": "concept",
+   "level": "0.23",
+   "label": "L'âge : בן / בת + nombre"
+  },
+  "concept:0.28": {
+   "type": "concept",
+   "level": "0.28",
+   "label": "כל : tous ou chaque"
+  },
+  "concept:0.29": {
+   "type": "concept",
+   "level": "0.29",
+   "label": "L'état construit (סמיכות)"
+  },
+  "concept:0.30": {
+   "type": "concept",
+   "level": "0.30",
+   "label": "כדי + infinitif : pour"
+  },
+  "concept:0.31": {
+   "type": "concept",
+   "level": "0.31",
+   "label": "Les adjectifs numéraux ordinaux et leur accord en genre et…"
+  },
+  "concept:0.32": {
+   "type": "concept",
+   "level": "0.32",
+   "label": "La forme duelle exprimant la paire ou le double avec le…"
+  },
+  "conjugaison:לגור:present": {
+   "type": "conjugaison",
+   "level": "0.01",
+   "verbe": "לגור",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ג-ו-ר",
+   "famille": "ayin-vav"
+  },
+  "conjugaison:ללמוד:present": {
+   "type": "conjugaison",
+   "level": "0.01",
+   "verbe": "ללמוד",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ל-מ-ד",
+   "famille": "regulier"
+  },
+  "conjugaison:לכתוב:present": {
+   "type": "conjugaison",
+   "level": "0.02",
+   "verbe": "לכתוב",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "כ-ת-ב",
+   "famille": "regulier"
+  },
+  "conjugaison:לקרוא:present": {
+   "type": "conjugaison",
+   "level": "0.02",
+   "verbe": "לקרוא",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ק-ר-א",
+   "famille": "lamed-alef"
+  },
+  "conjugaison:לטוס:present": {
+   "type": "conjugaison",
+   "level": "0.04",
+   "verbe": "לטוס",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ט-ו-ס",
+   "famille": "ayin-vav"
+  },
+  "conjugaison:לטייל:present": {
+   "type": "conjugaison",
+   "level": "0.04",
+   "verbe": "לטייל",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ט-י-ל",
+   "famille": "regulier"
+  },
+  "conjugaison:לנסוע:present": {
+   "type": "conjugaison",
+   "level": "0.04",
+   "verbe": "לנסוע",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "נ-ס-ע",
+   "famille": "gutturale-3"
+  },
+  "conjugaison:לנוח:present": {
+   "type": "conjugaison",
+   "level": "0.05",
+   "verbe": "לנוח",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "נ-ו-ח",
+   "famille": "ayin-vav+gutturale-3"
+  },
+  "conjugaison:לעבוד:present": {
+   "type": "conjugaison",
+   "level": "0.05",
+   "verbe": "לעבוד",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ע-ב-ד",
+   "famille": "regulier"
+  },
+  "conjugaison:לראות:present": {
+   "type": "conjugaison",
+   "level": "0.05",
+   "verbe": "לראות",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ר-א-ה",
+   "famille": "lamed-he"
+  },
+  "conjugaison:לשמוע:present": {
+   "type": "conjugaison",
+   "level": "0.05",
+   "verbe": "לשמוע",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ש-מ-ע",
+   "famille": "gutturale-3"
+  },
+  "conjugaison:לאכול:present": {
+   "type": "conjugaison",
+   "level": "0.07",
+   "verbe": "לאכול",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "א-כ-ל",
+   "famille": "regulier"
+  },
+  "conjugaison:לדבר:present": {
+   "type": "conjugaison",
+   "level": "0.07",
+   "verbe": "לדבר",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ד-ב-ר",
+   "famille": "regulier"
+  },
+  "conjugaison:להתרחץ:present": {
+   "type": "conjugaison",
+   "level": "0.07",
+   "verbe": "להתרחץ",
+   "temps": "present",
+   "binyan": "hitpael",
+   "racine": "ר-ח-צ",
+   "famille": "gutturale-2"
+  },
+  "conjugaison:ללכת:present": {
+   "type": "conjugaison",
+   "level": "0.07",
+   "verbe": "ללכת",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ה-ל-כ",
+   "famille": "regulier"
+  },
+  "conjugaison:לקום:present": {
+   "type": "conjugaison",
+   "level": "0.07",
+   "verbe": "לקום",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ק-ו-מ",
+   "famille": "ayin-vav"
+  },
+  "conjugaison:לרצות:present": {
+   "type": "conjugaison",
+   "level": "0.07",
+   "verbe": "לרצות",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ר-צ-ה",
+   "famille": "lamed-he"
+  },
+  "conjugaison:לאהוב:present": {
+   "type": "conjugaison",
+   "level": "0.09",
+   "verbe": "לאהוב",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "א-ה-ב",
+   "famille": "regulier"
+  },
+  "conjugaison:ללמד:present": {
+   "type": "conjugaison",
+   "level": "0.09",
+   "verbe": "ללמד",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ל-מ-ד",
+   "famille": "regulier"
+  },
+  "conjugaison:לספר:present": {
+   "type": "conjugaison",
+   "level": "0.09",
+   "verbe": "לספר",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ס-פ-ר",
+   "famille": "regulier"
+  },
+  "conjugaison:להזמין:present": {
+   "type": "conjugaison",
+   "level": "0.18",
+   "verbe": "להזמין",
+   "temps": "present",
+   "binyan": "hifil",
+   "racine": "ז-מ-נ",
+   "famille": "regulier"
+  },
+  "conjugaison:למהר:present": {
+   "type": "conjugaison",
+   "level": "0.18",
+   "verbe": "למהר",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "מ-ה-ר",
+   "famille": "gutturale-2"
+  },
+  "conjugaison:לפגוש:present": {
+   "type": "conjugaison",
+   "level": "0.18",
+   "verbe": "לפגוש",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "פ-ג-ש",
+   "famille": "regulier"
+  },
+  "conjugaison:לתת:present": {
+   "type": "conjugaison",
+   "level": "0.20",
+   "verbe": "לתת",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "נ-ת-נ",
+   "famille": "regulier"
+  },
+  "conjugaison:לקחת:present": {
+   "type": "conjugaison",
+   "level": "0.21",
+   "verbe": "לקחת",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ל-ק-ח",
+   "famille": "gutturale-3"
+  },
+  "conjugaison:להתקשר:present": {
+   "type": "conjugaison",
+   "level": "0.22",
+   "verbe": "להתקשר",
+   "temps": "present",
+   "binyan": "hitpael",
+   "racine": "ק-ש-ר",
+   "famille": "regulier"
+  },
+  "conjugaison:לקנות:present": {
+   "type": "conjugaison",
+   "level": "0.23",
+   "verbe": "לקנות",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ק-נ-ה",
+   "famille": "lamed-he"
+  },
+  "conjugaison:לבקש:present": {
+   "type": "conjugaison",
+   "level": "0.24",
+   "verbe": "לבקש",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ב-ק-ש",
+   "famille": "regulier"
+  },
+  "conjugaison:למכור:present": {
+   "type": "conjugaison",
+   "level": "0.24",
+   "verbe": "למכור",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "מ-כ-ר",
+   "famille": "regulier"
+  },
+  "conjugaison:לעלות:present": {
+   "type": "conjugaison",
+   "level": "0.24",
+   "verbe": "לעלות",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ע-ל-ה",
+   "famille": "lamed-he"
+  },
+  "conjugaison:לענות:present": {
+   "type": "conjugaison",
+   "level": "0.24",
+   "verbe": "לענות",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ע-נ-ה",
+   "famille": "lamed-he"
+  },
+  "conjugaison:לשלם:present": {
+   "type": "conjugaison",
+   "level": "0.24",
+   "verbe": "לשלם",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ש-ל-מ",
+   "famille": "regulier"
+  },
+  "conjugaison:לבלות:present": {
+   "type": "conjugaison",
+   "level": "0.28",
+   "verbe": "לבלות",
+   "temps": "present",
+   "binyan": "piel",
+   "racine": "ב-ל-ה",
+   "famille": "lamed-he"
+  },
+  "conjugaison:להמצא:present": {
+   "type": "conjugaison",
+   "level": "0.28",
+   "verbe": "להמצא",
+   "temps": "present",
+   "binyan": "nifal",
+   "racine": "מ-צ-א",
+   "famille": "lamed-alef"
+  },
+  "conjugaison:להתרגל:present": {
+   "type": "conjugaison",
+   "level": "0.28",
+   "verbe": "להתרגל",
+   "temps": "present",
+   "binyan": "hitpael",
+   "racine": "ר-ג-ל",
+   "famille": "regulier"
+  },
+  "conjugaison:להתרגש:present": {
+   "type": "conjugaison",
+   "level": "0.28",
+   "verbe": "להתרגש",
+   "temps": "present",
+   "binyan": "hitpael",
+   "racine": "ר-ג-ש",
+   "famille": "regulier"
+  },
+  "conjugaison:להיפגש:present": {
+   "type": "conjugaison",
+   "level": "0.30",
+   "verbe": "להיפגש",
+   "temps": "present",
+   "binyan": "nifal",
+   "racine": "פ-ג-ש",
+   "famille": "regulier"
+  },
+  "conjugaison:להעיר:present": {
+   "type": "conjugaison",
+   "level": "0.30",
+   "verbe": "להעיר",
+   "temps": "present",
+   "binyan": "hifil",
+   "racine": "ע-ו-ר",
+   "famille": "ayin-vav+gutturale-1"
+  },
+  "conjugaison:לשיר:present": {
+   "type": "conjugaison",
+   "level": "0.30",
+   "verbe": "לשיר",
+   "temps": "present",
+   "binyan": "paal",
+   "racine": "ש-י-ר",
+   "famille": "ayin-vav"
+  },
+  "preposition:ל": {
+   "type": "preposition",
+   "level": "0.08",
+   "he": "ל"
+  },
+  "preposition:אל": {
+   "type": "preposition",
+   "level": "0.22",
+   "he": "אל"
+  },
+  "preposition:של": {
+   "type": "preposition",
+   "level": "0.22",
+   "he": "של"
+  }
+ },
+ "phrases": [
+  {
+   "id": "0.01:0",
+   "lesson": "0.01",
+   "he": "הן גרות בתל אביב ודוד גר בירושלים.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:1",
+   "lesson": "0.01",
+   "he": "- אתם לומדים בתל אביב ? - כן אנחנו לומדים בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:2",
+   "lesson": "0.01",
+   "he": "- חנה איפה את גרה ? - אני גרה בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:3",
+   "lesson": "0.01",
+   "he": "חנה ושרה גרות בתל אביב. הן לומדות עברית.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:4",
+   "lesson": "0.01",
+   "he": "- דוד תלמיד ? - כן הוא תלמיד.",
+   "elements": []
+  },
+  {
+   "id": "0.01:5",
+   "lesson": "0.01",
+   "he": "דוד וחנה לומדים עברית.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:6",
+   "lesson": "0.01",
+   "he": "דוד וחנה לומדים עברית בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:7",
+   "lesson": "0.01",
+   "he": "חנה גרה בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:8",
+   "lesson": "0.01",
+   "he": "דוד גר בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:9",
+   "lesson": "0.01",
+   "he": "כן, חנה תלמידה.",
+   "elements": []
+  },
+  {
+   "id": "0.01:10",
+   "lesson": "0.01",
+   "he": "מה דוד וחנה לומדים ?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:11",
+   "lesson": "0.01",
+   "he": "איפה דוד וחנה לומדים עברית ?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:12",
+   "lesson": "0.01",
+   "he": "איפה חנה גרה ?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:13",
+   "lesson": "0.01",
+   "he": "איפה דוד גר ?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:14",
+   "lesson": "0.01",
+   "he": "חנה תלמידה ?",
+   "elements": []
+  },
+  {
+   "id": "0.01:15",
+   "lesson": "0.01",
+   "he": "אלי: אני אלי, מי אתה? אתה רוני?",
+   "elements": []
+  },
+  {
+   "id": "0.01:16",
+   "lesson": "0.01",
+   "he": "איציק: לא, אני לא רוני, אני איציק.",
+   "elements": []
+  },
+  {
+   "id": "0.01:17",
+   "lesson": "0.01",
+   "he": "אלי: זה דוד, זאת חנה. הוא תלמיד, היא תלמידה.",
+   "elements": []
+  },
+  {
+   "id": "0.01:18",
+   "lesson": "0.01",
+   "he": "איציק: מה הם לומדים?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:19",
+   "lesson": "0.01",
+   "he": "אלי: הם לומדים עברית.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:20",
+   "lesson": "0.01",
+   "he": "איציק: חנה ודוד, איפה אתם לומדים עברית?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:21",
+   "lesson": "0.01",
+   "he": "חנה ודוד: אנחנו לומדים עברית בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.01:22",
+   "lesson": "0.01",
+   "he": "אלי: חנה, איפה את גרה?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:23",
+   "lesson": "0.01",
+   "he": "חנה: אני גרה בתל אביב. דוד, איפה אתה גר?",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.01:24",
+   "lesson": "0.01",
+   "he": "דוד: גם אני גר בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.02:0",
+   "lesson": "0.02",
+   "he": "הוא קורא ספר בכיתה.",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.02:1",
+   "lesson": "0.02",
+   "he": "חנה ולאה קוראות עיתון וכותבות מכתב.",
+   "elements": [
+    "conjugaison:לקרוא:present",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.02:2",
+   "lesson": "0.02",
+   "he": "דוד יושב בכיתה.",
+   "elements": []
+  },
+  {
+   "id": "0.02:3",
+   "lesson": "0.02",
+   "he": "הם לא גרים בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.02:4",
+   "lesson": "0.02",
+   "he": "- את לומדת עברית בתל אביב? - כן, אני לומדת עברית בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.02:5",
+   "lesson": "0.02",
+   "he": "- חנה ולאה תלמידות? - כן, הן תלמידות.",
+   "elements": []
+  },
+  {
+   "id": "0.02:6",
+   "lesson": "0.02",
+   "he": "רוני קורא עיתון.",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.02:7",
+   "lesson": "0.02",
+   "he": "דוד כותב מכתב לחנה.",
+   "elements": [
+    "verbe_prep:לכתוב+ל",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.02:8",
+   "lesson": "0.02",
+   "he": "חנה גרה בישראל.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.02:9",
+   "lesson": "0.02",
+   "he": "רוני מישראל.",
+   "elements": []
+  },
+  {
+   "id": "0.02:10",
+   "lesson": "0.02",
+   "he": "יעל ושלמה גרים בישראל.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.02:11",
+   "lesson": "0.02",
+   "he": "יעל ושלמה לומדים עברית.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.02:12",
+   "lesson": "0.02",
+   "he": "מה רוני קורא ?",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.02:13",
+   "lesson": "0.02",
+   "he": "מה דוד כותב ?",
+   "elements": [
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.02:14",
+   "lesson": "0.02",
+   "he": "איפה חנה גרה ?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.02:15",
+   "lesson": "0.02",
+   "he": "מאיפה רוני ?",
+   "elements": []
+  },
+  {
+   "id": "0.02:16",
+   "lesson": "0.02",
+   "he": "איפה יעל ושלמה גרים ?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.02:17",
+   "lesson": "0.02",
+   "he": "מה יעל ושלמה לומדים ?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.02:18",
+   "lesson": "0.02",
+   "he": "דוד: שלום רוני, מה אתה קורא ?",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.02:19",
+   "lesson": "0.02",
+   "he": "רוני: אני קורא עיתון, ואתה דוד מה אתה כותב ?",
+   "elements": [
+    "conjugaison:לקרוא:present",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.02:20",
+   "lesson": "0.02",
+   "he": "דוד: אני כותב מכתב. המכתב לחנה, היא גרה בישראל.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.02:21",
+   "lesson": "0.02",
+   "he": "רוני: חנה מישראל ?",
+   "elements": []
+  },
+  {
+   "id": "0.02:22",
+   "lesson": "0.02",
+   "he": "דוד: כן, היא מישראל. ואתה רוני, מאיפה אתה ?",
+   "elements": []
+  },
+  {
+   "id": "0.02:23",
+   "lesson": "0.02",
+   "he": "רוני: גם אני מישראל.",
+   "elements": []
+  },
+  {
+   "id": "0.02:24",
+   "lesson": "0.02",
+   "he": "דוד: רוני, מי אלה ?",
+   "elements": []
+  },
+  {
+   "id": "0.02:25",
+   "lesson": "0.02",
+   "he": "רוני: זה שלמה וזאת יעל. הם גם גרים בישראל. בישראל הם לומדים עברית. הם לומדים בכיתה. בכיתה הם יושבים, כותבים וקוראים. הכיתה בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "conjugaison:ללמוד:present",
+    "conjugaison:לכתוב:present",
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.03:0",
+   "lesson": "0.03",
+   "he": "איפה אתה גר?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.03:1",
+   "lesson": "0.03",
+   "he": "אני קורא ספר!",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.03:2",
+   "lesson": "0.03",
+   "he": "זה ספר, זה עיתון, זה מכתב.",
+   "elements": []
+  },
+  {
+   "id": "0.03:3",
+   "lesson": "0.03",
+   "he": "כן זאת שרה, זאת תלמידה.",
+   "elements": []
+  },
+  {
+   "id": "0.03:4",
+   "lesson": "0.03",
+   "he": "היא לומדת עברית בכיתה, היא לא מישראל.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.03:5",
+   "lesson": "0.03",
+   "he": "התלמידים לומדים עברית, הם מתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.03:6",
+   "lesson": "0.03",
+   "he": "דוד, מי הם? ומה הם כותבים?",
+   "elements": [
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.03:7",
+   "lesson": "0.03",
+   "he": "בתל אביב התלמידים יושבים וקוראים עיתון.",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.03:8",
+   "lesson": "0.03",
+   "he": "אני לומד עברית, אני מתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.03:9",
+   "lesson": "0.03",
+   "he": "אני קורא ספר ואתה כותב מכתב לחנה.",
+   "elements": [
+    "verbe_prep:לכתוב+ל",
+    "conjugaison:לקרוא:present",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.03:10",
+   "lesson": "0.03",
+   "he": "- מאיפה אתה? - אני מישראל.",
+   "elements": []
+  },
+  {
+   "id": "0.03:11",
+   "lesson": "0.03",
+   "he": "גם הם גרים בתל אביב ולומדים עברית.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.03:12",
+   "lesson": "0.03",
+   "he": "איפה אתה יושב?",
+   "elements": []
+  },
+  {
+   "id": "0.03:13",
+   "lesson": "0.03",
+   "he": "גם אתם כותבים מכתבים?",
+   "elements": [
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.04:0",
+   "lesson": "0.04",
+   "he": "לאן אתם טסים ?",
+   "elements": [
+    "verbe_prep:לטוס+ל",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.04:1",
+   "lesson": "0.04",
+   "he": "לאן אתן נוסעות ? - אנחנו נוסעות לפריז.",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:2",
+   "lesson": "0.04",
+   "he": "חנה מטיילת בפריז עם שלמה.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.04:3",
+   "lesson": "0.04",
+   "he": "מה אתה עושה בישראל ? - אני מטייל בתל אביב.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.04:4",
+   "lesson": "0.04",
+   "he": "שלמה טס לישראל.",
+   "elements": [
+    "verbe_prep:לטוס+ל",
+    "concept:0.07",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.04:5",
+   "lesson": "0.04",
+   "he": "דוד נוסע לפריז.",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:6",
+   "lesson": "0.04",
+   "he": "דוד נוסע ברכבת.",
+   "elements": [
+    "verbe_prep:לנסוע+ב",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:7",
+   "lesson": "0.04",
+   "he": "דוד נוסע עם חנה.",
+   "elements": [
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:8",
+   "lesson": "0.04",
+   "he": "שלמה מטייל בירושלים ובתל אביב.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.04:9",
+   "lesson": "0.04",
+   "he": "לאן שלמה טס ?",
+   "elements": [
+    "verbe_prep:לטוס+ל",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.04:10",
+   "lesson": "0.04",
+   "he": "לאן דוד נוסע ?",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:11",
+   "lesson": "0.04",
+   "he": "דוד נוסע ברכבת או טס במטוס ?",
+   "elements": [
+    "mot:מטוס",
+    "verbe_prep:לנסוע+ב",
+    "conjugaison:לנסוע:present",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.04:12",
+   "lesson": "0.04",
+   "he": "עם מי דוד נוסע ?",
+   "elements": [
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:13",
+   "lesson": "0.04",
+   "he": "מה שלמה עושה בישראל ?",
+   "elements": []
+  },
+  {
+   "id": "0.04:14",
+   "lesson": "0.04",
+   "he": "דוד: שלום שלמה, לאן אתה טס?",
+   "elements": [
+    "verbe_prep:לטוס+ל",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.04:15",
+   "lesson": "0.04",
+   "he": "שלמה: אני טס לישראל במטוס ואתה דוד לאן אתה נוסע?",
+   "elements": [
+    "mot:מטוס",
+    "verbe_prep:לטוס+ל",
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לטוס:present",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:16",
+   "lesson": "0.04",
+   "he": "דוד: אני נוסע ברכבת לפריז.",
+   "elements": [
+    "verbe_prep:לנסוע+ב",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:17",
+   "lesson": "0.04",
+   "he": "שלמה: עם מי אתה נוסע?",
+   "elements": [
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:18",
+   "lesson": "0.04",
+   "he": "דוד: אני נוסע עם חנה.",
+   "elements": [
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:19",
+   "lesson": "0.04",
+   "he": "פריז זאת עיר גדולה ויפה.",
+   "elements": [
+    "mot:יפה"
+   ]
+  },
+  {
+   "id": "0.04:20",
+   "lesson": "0.04",
+   "he": "שלמה: גם ירושלים זאת עיר גדולה ויפה.",
+   "elements": [
+    "mot:יפה"
+   ]
+  },
+  {
+   "id": "0.04:21",
+   "lesson": "0.04",
+   "he": "דוד: שלמה, מה אתה עושה בישראל?",
+   "elements": []
+  },
+  {
+   "id": "0.04:22",
+   "lesson": "0.04",
+   "he": "שלמה: בישראל אני מטייל בירושלים ובתל-אביב.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.04:23",
+   "lesson": "0.04",
+   "he": "איפה אתה לומד?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.04:24",
+   "lesson": "0.04",
+   "he": "אני לומד בבית.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.04:25",
+   "lesson": "0.04",
+   "he": "לאן אתה נוסע?",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.04:26",
+   "lesson": "0.04",
+   "he": "אני נוסע לישראל.",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.05:0",
+   "lesson": "0.05",
+   "he": "הן גרות בתל אביב ודוד גר בירושלים.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.05:1",
+   "lesson": "0.05",
+   "he": "-אתם לומדים בתל אביב? -כן אנחנו לומדים בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.05:2",
+   "lesson": "0.05",
+   "he": "חנה ושרה גרות בתל אביב. הן לומדות עברית.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.05:3",
+   "lesson": "0.05",
+   "he": "שלמה גר בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.05:4",
+   "lesson": "0.05",
+   "he": "לא, אין טלוויזיה בדירה.",
+   "elements": [
+    "mot:טלוויזיה"
+   ]
+  },
+  {
+   "id": "0.05:5",
+   "lesson": "0.05",
+   "he": "שלמה לומד בדירה, קורא ספר ושומע מוסיקה.",
+   "elements": [
+    "mot:מוסיקה",
+    "conjugaison:ללמוד:present",
+    "conjugaison:לקרוא:present",
+    "conjugaison:לשמוע:present"
+   ]
+  },
+  {
+   "id": "0.05:6",
+   "lesson": "0.05",
+   "he": "מהחלון בדירה הוא רואה מכוניות, אוטובוסים וגם גינה גדולה.",
+   "elements": [
+    "mot:חלון",
+    "mot:אוטובוס",
+    "mot:גינה",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.05:7",
+   "lesson": "0.05",
+   "he": "איפה שלמה גר ?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.05:8",
+   "lesson": "0.05",
+   "he": "יש טלוויזיה בדירה ?",
+   "elements": [
+    "mot:טלוויזיה"
+   ]
+  },
+  {
+   "id": "0.05:9",
+   "lesson": "0.05",
+   "he": "מה שלמה עושה בדירה ?",
+   "elements": []
+  },
+  {
+   "id": "0.05:10",
+   "lesson": "0.05",
+   "he": "מה שלמה רואה מהחלון ?",
+   "elements": [
+    "mot:חלון",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.05:11",
+   "lesson": "0.05",
+   "he": "שלמה גר בתל אביב.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.05:12",
+   "lesson": "0.05",
+   "he": "הוא לומד עברית באולפן בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.05:13",
+   "lesson": "0.05",
+   "he": "הוא גר על יד תל אביב בדירה קטנה.",
+   "elements": [
+    "mot:קטן",
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.05:14",
+   "lesson": "0.05",
+   "he": "בדירה יש שולחן גדול כיסא ומיטה קטנה.",
+   "elements": [
+    "mot:שולחן",
+    "mot:כיסא",
+    "mot:מיטה",
+    "mot:קטן"
+   ]
+  },
+  {
+   "id": "0.05:15",
+   "lesson": "0.05",
+   "he": "בדירה יש ספרים אבל אין טלוויזיה.",
+   "elements": [
+    "mot:אבל",
+    "mot:טלוויזיה"
+   ]
+  },
+  {
+   "id": "0.05:16",
+   "lesson": "0.05",
+   "he": "שלמה לומד בדירה, קורא ספר ושומע מוסיקה.",
+   "elements": [
+    "mot:מוסיקה",
+    "conjugaison:ללמוד:present",
+    "conjugaison:לקרוא:present",
+    "conjugaison:לשמוע:present"
+   ]
+  },
+  {
+   "id": "0.05:17",
+   "lesson": "0.05",
+   "he": "מהחלון בדירה הוא רואה מכוניות, אוטובוסים וגם גינה גדולה.",
+   "elements": [
+    "mot:חלון",
+    "mot:אוטובוס",
+    "mot:גינה",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.05:18",
+   "lesson": "0.05",
+   "he": "בשבת, שלמה לא עובד ולא לומד הוא נח.",
+   "elements": [
+    "conjugaison:ללמוד:present",
+    "conjugaison:לעבוד:present",
+    "conjugaison:לנוח:present"
+   ]
+  },
+  {
+   "id": "0.05:19",
+   "lesson": "0.05",
+   "he": "אין ספר",
+   "elements": []
+  },
+  {
+   "id": "0.05:20",
+   "lesson": "0.05",
+   "he": "יש ספר",
+   "elements": []
+  },
+  {
+   "id": "0.05:21",
+   "lesson": "0.05",
+   "he": "אין תלמידים בכיתה",
+   "elements": []
+  },
+  {
+   "id": "0.05:22",
+   "lesson": "0.05",
+   "he": "יש תלמידים בכיתה",
+   "elements": []
+  },
+  {
+   "id": "0.05:23",
+   "lesson": "0.05",
+   "he": "אין עיתון",
+   "elements": []
+  },
+  {
+   "id": "0.05:24",
+   "lesson": "0.05",
+   "he": "יש עיתון",
+   "elements": []
+  },
+  {
+   "id": "0.06:0",
+   "lesson": "0.06",
+   "he": "איפה אתה?",
+   "elements": []
+  },
+  {
+   "id": "0.06:1",
+   "lesson": "0.06",
+   "he": "לאן אתה טס?",
+   "elements": [
+    "verbe_prep:לטוס+ל",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.06:2",
+   "lesson": "0.06",
+   "he": "אני נוסע ברכבת לתל אביב.",
+   "elements": [
+    "verbe_prep:לנסוע+ב",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.06:3",
+   "lesson": "0.06",
+   "he": "ירושלים, זאת עיר קטנה?",
+   "elements": [
+    "mot:קטן"
+   ]
+  },
+  {
+   "id": "0.06:4",
+   "lesson": "0.06",
+   "he": "דוד, מה אתה עושה בפריז?",
+   "elements": []
+  },
+  {
+   "id": "0.06:5",
+   "lesson": "0.06",
+   "he": "בדירה בתל אביב יש שולחן, כיסאות וטלוויזיה.",
+   "elements": [
+    "mot:שולחן",
+    "mot:כיסא",
+    "mot:טלוויזיה"
+   ]
+  },
+  {
+   "id": "0.06:6",
+   "lesson": "0.06",
+   "he": "בשבת הם לא עובדים, הם נחים.",
+   "elements": [
+    "conjugaison:לעבוד:present",
+    "conjugaison:לנוח:present"
+   ]
+  },
+  {
+   "id": "0.06:7",
+   "lesson": "0.06",
+   "he": "אתה שומע מוזיקה והיא לומדת.",
+   "elements": [
+    "mot:מוסיקה",
+    "conjugaison:ללמוד:present",
+    "conjugaison:לשמוע:present"
+   ]
+  },
+  {
+   "id": "0.06:8",
+   "lesson": "0.06",
+   "he": "בגינה אין מכוניות.",
+   "elements": [
+    "mot:גינה"
+   ]
+  },
+  {
+   "id": "0.06:9",
+   "lesson": "0.06",
+   "he": "בפריז יש מכוניות וגם אוטובוסים.",
+   "elements": [
+    "mot:אוטובוס"
+   ]
+  },
+  {
+   "id": "0.06:10",
+   "lesson": "0.06",
+   "he": "ליד השולחן יש מיטה גדולה ויפה.",
+   "elements": [
+    "mot:יפה",
+    "mot:שולחן",
+    "mot:מיטה"
+   ]
+  },
+  {
+   "id": "0.06:11",
+   "lesson": "0.06",
+   "he": "מהחלון של הדירה, הוא רואה גינה יפה.",
+   "elements": [
+    "mot:יפה",
+    "mot:חלון",
+    "mot:גינה",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.07:0",
+   "lesson": "0.07",
+   "he": "בבוקר הם קמים מוקדם.",
+   "elements": [
+    "mot:מוקדם",
+    "conjugaison:לקום:present"
+   ]
+  },
+  {
+   "id": "0.07:1",
+   "lesson": "0.07",
+   "he": "שרה מתרחצת בערב.",
+   "elements": [
+    "mot:ערב",
+    "conjugaison:להתרחץ:present"
+   ]
+  },
+  {
+   "id": "0.07:2",
+   "lesson": "0.07",
+   "he": "התלמידים מדברים בכיתה.",
+   "elements": [
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.07:3",
+   "lesson": "0.07",
+   "he": "את אוכלת במסעדה בערב?",
+   "elements": [
+    "mot:מסעדה",
+    "mot:ערב",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.07:4",
+   "lesson": "0.07",
+   "he": "שלמה לומד עברית בכיתה בירושלים.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.07:5",
+   "lesson": "0.07",
+   "he": "שלמה אוכל עוגה ופירות בבוקר.",
+   "elements": [
+    "mot:פרי",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.07:6",
+   "lesson": "0.07",
+   "he": "שלמה שותה קפה בבוקר.",
+   "elements": []
+  },
+  {
+   "id": "0.07:7",
+   "lesson": "0.07",
+   "he": "שלמה יושב על יד חנה.",
+   "elements": []
+  },
+  {
+   "id": "0.07:8",
+   "lesson": "0.07",
+   "he": "איפה שלמה לומד עברית ?",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.07:9",
+   "lesson": "0.07",
+   "he": "מה שלמה אוכל בבוקר ?",
+   "elements": [
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.07:10",
+   "lesson": "0.07",
+   "he": "מה שלמה שותה בבוקר ?",
+   "elements": []
+  },
+  {
+   "id": "0.07:11",
+   "lesson": "0.07",
+   "he": "על יד מי שלמה יושב ?",
+   "elements": []
+  },
+  {
+   "id": "0.07:12",
+   "lesson": "0.07",
+   "he": "שלמה לומד עברית בכיתה בירושלים.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.07:13",
+   "lesson": "0.07",
+   "he": "בבוקר הוא קם מוקדם, מתרחץ ואוכל ארוחת בוקר עוגה, פירות ושותה קפה.",
+   "elements": [
+    "mot:מוקדם",
+    "mot:פרי",
+    "conjugaison:לקום:present",
+    "conjugaison:להתרחץ:present",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.07:14",
+   "lesson": "0.07",
+   "he": "הוא נוסע באוטובוס לאולפן.",
+   "elements": [
+    "mot:אוטובוס",
+    "verbe_prep:לנסוע+ב",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.07:15",
+   "lesson": "0.07",
+   "he": "בכיתה יש הרבה תלמידים.",
+   "elements": []
+  },
+  {
+   "id": "0.07:16",
+   "lesson": "0.07",
+   "he": "חנה באה גם ללמוד.",
+   "elements": []
+  },
+  {
+   "id": "0.07:17",
+   "lesson": "0.07",
+   "he": "שלמה יושב על יד חנה.",
+   "elements": []
+  },
+  {
+   "id": "0.07:18",
+   "lesson": "0.07",
+   "he": "בצהריים הוא הולך לאכול במסעדה ארוחת צהריים עם החברים בכיתה.",
+   "elements": [
+    "mot:צהרים",
+    "mot:מסעדה",
+    "conjugaison:ללכת:present"
+   ]
+  },
+  {
+   "id": "0.07:19",
+   "lesson": "0.07",
+   "he": "הם יושבים, אוכלים, ומדברים.",
+   "elements": [
+    "conjugaison:לאכול:present",
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.07:20",
+   "lesson": "0.07",
+   "he": "בערב הוא הולך לקולנוע עם חנה.",
+   "elements": [
+    "mot:ערב",
+    "mot:קולנוע",
+    "verbe_prep:ללכת+ל",
+    "concept:0.07",
+    "conjugaison:ללכת:present"
+   ]
+  },
+  {
+   "id": "0.07:21",
+   "lesson": "0.07",
+   "he": "הם רוצים לראות סרט טוב בקולנוע.",
+   "elements": [
+    "mot:סרט",
+    "mot:קולנוע",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.08:0",
+   "lesson": "0.08",
+   "he": "יש להם גינה יפה.",
+   "elements": [
+    "mot:יפה",
+    "mot:גינה",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.08:1",
+   "lesson": "0.08",
+   "he": "יש לו מיטה.",
+   "elements": [
+    "mot:מיטה",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.08:2",
+   "lesson": "0.08",
+   "he": "- שרה, יש לך חבר? - לא, אין לי חבר.",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.08:3",
+   "lesson": "0.08",
+   "he": "אנחנו גרים בתל אביב ויש לנו מכונית.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.08:4",
+   "lesson": "0.08",
+   "he": "אין לי ספר",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.08:5",
+   "lesson": "0.08",
+   "he": "יש לי ספר",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.08:6",
+   "lesson": "0.08",
+   "he": "יש לרוני ספר",
+   "elements": []
+  },
+  {
+   "id": "0.08:7",
+   "lesson": "0.08",
+   "he": "לרוני יש ספר",
+   "elements": []
+  },
+  {
+   "id": "0.08:8",
+   "lesson": "0.08",
+   "he": "אין לרוני ספר",
+   "elements": []
+  },
+  {
+   "id": "0.08:9",
+   "lesson": "0.08",
+   "he": "לרוני אין ספר",
+   "elements": []
+  },
+  {
+   "id": "0.09:0",
+   "lesson": "0.09",
+   "he": "אנחנו עושים הרבה דברים בשיעור.",
+   "elements": [
+    "mot:דבר"
+   ]
+  },
+  {
+   "id": "0.09:1",
+   "lesson": "0.09",
+   "he": "המורים מלמדים טוב.",
+   "elements": [
+    "conjugaison:ללמד:present"
+   ]
+  },
+  {
+   "id": "0.09:2",
+   "lesson": "0.09",
+   "he": "חנה אוהבת ללמוד עם דוד.",
+   "elements": [
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.09:3",
+   "lesson": "0.09",
+   "he": "הן מטיילות במרכז העיר.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.09:4",
+   "lesson": "0.09",
+   "he": "דוד עושה הרבה דברים בשיעור, הוא לומד לקרוא לכתוב וגם כמובן לדבר.",
+   "elements": [
+    "mot:דבר",
+    "mot:כמובן",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.09:5",
+   "lesson": "0.09",
+   "he": "דוד מספר לתלמידים מאיפה הוא בא.",
+   "elements": [
+    "verbe_prep:לספר+ל",
+    "conjugaison:לספר:present"
+   ]
+  },
+  {
+   "id": "0.09:6",
+   "lesson": "0.09",
+   "he": "כן, יש למורה הרבה הרבה סבלנות.",
+   "elements": [
+    "mot:סבלנות"
+   ]
+  },
+  {
+   "id": "0.09:7",
+   "lesson": "0.09",
+   "he": "לא, בשבת אין לדוד שיעור.",
+   "elements": []
+  },
+  {
+   "id": "0.09:8",
+   "lesson": "0.09",
+   "he": "דוד מטייל במרכז העיר.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.09:9",
+   "lesson": "0.09",
+   "he": "מה דוד עושה בשיעור?",
+   "elements": []
+  },
+  {
+   "id": "0.09:10",
+   "lesson": "0.09",
+   "he": "מה דוד מספר לתלמידים בכיתה?",
+   "elements": [
+    "verbe_prep:לספר+ל",
+    "conjugaison:לספר:present"
+   ]
+  },
+  {
+   "id": "0.09:11",
+   "lesson": "0.09",
+   "he": "יש למורה סבלנות?",
+   "elements": [
+    "mot:סבלנות"
+   ]
+  },
+  {
+   "id": "0.09:12",
+   "lesson": "0.09",
+   "he": "לדוד יש שיעור בשבת?",
+   "elements": []
+  },
+  {
+   "id": "0.09:13",
+   "lesson": "0.09",
+   "he": "איפה דוד מטייל בשבת?",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.09:14",
+   "lesson": "0.09",
+   "he": "לדוד יש שיעור.",
+   "elements": []
+  },
+  {
+   "id": "0.09:15",
+   "lesson": "0.09",
+   "he": "בשיעור הוא עושה הרבה דברים, הוא לומד לקרוא לכתוב וגם כמובן לדבר.",
+   "elements": [
+    "mot:דבר",
+    "mot:כמובן",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.09:16",
+   "lesson": "0.09",
+   "he": "בכיתה הוא מספר לתלמידים מאיפה הוא בא.",
+   "elements": [
+    "verbe_prep:לספר+ל",
+    "conjugaison:לספר:present"
+   ]
+  },
+  {
+   "id": "0.09:17",
+   "lesson": "0.09",
+   "he": "לדוד יש מורה טובה.",
+   "elements": []
+  },
+  {
+   "id": "0.09:18",
+   "lesson": "0.09",
+   "he": "הוא אוהב ללמוד עם המורה והתלמידים.",
+   "elements": [
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.09:19",
+   "lesson": "0.09",
+   "he": "יש לו גם חברים טובים בכיתה.",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.09:20",
+   "lesson": "0.09",
+   "he": "המורה מלמדת טוב ויש לה הרבה הרבה סבלנות.",
+   "elements": [
+    "mot:סבלנות",
+    "conjugaison:ללמד:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.09:21",
+   "lesson": "0.09",
+   "he": "בשבת דוד לא לומד, אין לו שיעור, יש לו זמן לטייל במרכז העיר.",
+   "elements": [
+    "conjugaison:ללמוד:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.09:22",
+   "lesson": "0.09",
+   "he": "במרכז העיר יש הרבה חנויות והרבה הרבה מכוניות ורעש.",
+   "elements": [
+    "mot:חנות",
+    "mot:רעש"
+   ]
+  },
+  {
+   "id": "0.09:23",
+   "lesson": "0.09",
+   "he": "אבל אין הרבה מסעדות.",
+   "elements": [
+    "mot:אבל",
+    "mot:מסעדה"
+   ]
+  },
+  {
+   "id": "0.10:0",
+   "lesson": "0.10",
+   "he": "אנחנו אוכלים פירות.",
+   "elements": [
+    "mot:פרי",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.10:1",
+   "lesson": "0.10",
+   "he": "הם רוצים לראות את הסרט הזה.",
+   "elements": [
+    "mot:סרט",
+    "concept:0.14",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.10:2",
+   "lesson": "0.10",
+   "he": "אתה אוהב את הספר הזה?",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.10:3",
+   "lesson": "0.10",
+   "he": "היא שומעת את דוד.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לשמוע:present"
+   ]
+  },
+  {
+   "id": "0.10:4",
+   "lesson": "0.10",
+   "he": "אתם לא אוכלים את העוגה הזאת?",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.10:5",
+   "lesson": "0.10",
+   "he": "דוד רואה סרט. הוא רואה את הסרט עם חנה.",
+   "elements": [
+    "mot:סרט",
+    "concept:0.14",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.10:6",
+   "lesson": "0.10",
+   "he": "המורה מלמדת תלמידים. המורה מלמדת את התלמידים בכיתה באולפן.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:ללמד:present"
+   ]
+  },
+  {
+   "id": "0.10:7",
+   "lesson": "0.10",
+   "he": "דוד אוהב לטייל בתל אביב. הוא אוהב את תל אביב.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.10:8",
+   "lesson": "0.10",
+   "he": "דוד עושה קפה. הוא עושה את הקפה לחנה.",
+   "elements": [
+    "concept:0.14"
+   ]
+  },
+  {
+   "id": "0.10:9",
+   "lesson": "0.10",
+   "he": "אני אוכל את התפוח",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.10:10",
+   "lesson": "0.10",
+   "he": "אני אוכל תפוח",
+   "elements": [
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.10:11",
+   "lesson": "0.10",
+   "he": "אני לומד את השיעור",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.10:12",
+   "lesson": "0.10",
+   "he": "אני לומד שיעור",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.10:13",
+   "lesson": "0.10",
+   "he": "אני כותבת את המכתב",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.10:14",
+   "lesson": "0.10",
+   "he": "אני כותבת מכתב",
+   "elements": [
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.10:15",
+   "lesson": "0.10",
+   "he": "אני קורא את הספר",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.10:16",
+   "lesson": "0.10",
+   "he": "אני קורא ספר",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.10:17",
+   "lesson": "0.10",
+   "he": "אני רוצה את העוגה הזאת",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.10:18",
+   "lesson": "0.10",
+   "he": "אני רוצה עוגה",
+   "elements": [
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.10:19",
+   "lesson": "0.10",
+   "he": "אני אוהב את חנה",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.11:0",
+   "lesson": "0.11",
+   "he": "אחרי השיעור המורה נחה.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:לנוח:present"
+   ]
+  },
+  {
+   "id": "0.11:1",
+   "lesson": "0.11",
+   "he": "לאה וחנה פותחות את הספרים.",
+   "elements": [
+    "concept:0.14"
+   ]
+  },
+  {
+   "id": "0.11:2",
+   "lesson": "0.11",
+   "he": "דוד רואה את חנה כמעט כל יום.",
+   "elements": [
+    "mot:כמעט",
+    "mot:כל",
+    "concept:0.14",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.11:3",
+   "lesson": "0.11",
+   "he": "הם נחים בבית.",
+   "elements": [
+    "conjugaison:לנוח:present"
+   ]
+  },
+  {
+   "id": "0.11:4",
+   "lesson": "0.11",
+   "he": "אחרי חודש הוא מדבר יותר טוב.",
+   "elements": [
+    "mot:חודש",
+    "concept:0.11",
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.11:5",
+   "lesson": "0.11",
+   "he": "אחרי שאני קם אני מתרחץ.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:לקום:present",
+    "conjugaison:להתרחץ:present"
+   ]
+  },
+  {
+   "id": "0.11:6",
+   "lesson": "0.11",
+   "he": "בבוקר אנחנו הולכים לאולפן אחר כך אנחנו נחים.",
+   "elements": [
+    "verbe_prep:ללכת+ל",
+    "concept:0.07",
+    "concept:0.11",
+    "conjugaison:לנוח:present",
+    "conjugaison:ללכת:present"
+   ]
+  },
+  {
+   "id": "0.11:7",
+   "lesson": "0.11",
+   "he": "אחרי היום הזה היא רוצה לטייל.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.11:8",
+   "lesson": "0.11",
+   "he": "לדוד יש הרבה חברים.",
+   "elements": []
+  },
+  {
+   "id": "0.11:9",
+   "lesson": "0.11",
+   "he": "החברים של דוד לומדים גם באולפן.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.11:10",
+   "lesson": "0.11",
+   "he": "הם רואים את דוד כמעט כל יום בכיתה.",
+   "elements": [
+    "mot:כמעט",
+    "mot:כל",
+    "concept:0.14",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.11:11",
+   "lesson": "0.11",
+   "he": "בכיתה דוד לומד, פותח את הספר וקורא.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:ללמוד:present",
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.11:12",
+   "lesson": "0.11",
+   "he": "עכשיו, אחרי חודש הוא קורא יותר טוב.",
+   "elements": [
+    "mot:עכשיו",
+    "mot:חודש",
+    "concept:0.11",
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.11:13",
+   "lesson": "0.11",
+   "he": "אחרי השיעור הוא עייף צמא ורעב.",
+   "elements": [
+    "mot:עייף",
+    "mot:צמא",
+    "mot:רעב",
+    "concept:0.11"
+   ]
+  },
+  {
+   "id": "0.11:14",
+   "lesson": "0.11",
+   "he": "אחרי השיעור הוא אוכל בבית ונח.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:לנוח:present",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.11:15",
+   "lesson": "0.11",
+   "he": "אחר כך הוא לומד את השיעור.",
+   "elements": [
+    "concept:0.11",
+    "concept:0.14",
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.11:16",
+   "lesson": "0.11",
+   "he": "הוא רוצה ואוהב ללמוד את השיעור בבית קפה עם חנה.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לרצות:present",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.11:17",
+   "lesson": "0.11",
+   "he": "הם שותים קפה ואוכלים עוגה טעימה ופירות.",
+   "elements": [
+    "mot:פרי",
+    "mot:טעים",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.11:18",
+   "lesson": "0.11",
+   "he": "אחרי שהם לומדים ביחד הם הולכים לטייל במרכז העיר.",
+   "elements": [
+    "mot:ביחד",
+    "concept:0.11",
+    "conjugaison:ללמוד:present",
+    "conjugaison:ללכת:present"
+   ]
+  },
+  {
+   "id": "0.11:19",
+   "lesson": "0.11",
+   "he": "הוא אוכל ארוחת בוקר אחר כך הוא קורא עיתון.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:לקרוא:present",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.11:20",
+   "lesson": "0.11",
+   "he": "אחרי השיעור, הוא נח.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:לנוח:present"
+   ]
+  },
+  {
+   "id": "0.11:21",
+   "lesson": "0.11",
+   "he": "אחרי חודש הוא קורא יותר טוב.",
+   "elements": [
+    "mot:חודש",
+    "concept:0.11",
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.11:22",
+   "lesson": "0.11",
+   "he": "אחרי שהם שותים קפה הם הולכים לטייל.",
+   "elements": [
+    "concept:0.11",
+    "conjugaison:ללכת:present"
+   ]
+  },
+  {
+   "id": "0.12:0",
+   "lesson": "0.12",
+   "he": "היא מספרת לתלמידים מאיפה היא.",
+   "elements": [
+    "verbe_prep:לספר+ל",
+    "conjugaison:לספר:present"
+   ]
+  },
+  {
+   "id": "0.12:1",
+   "lesson": "0.12",
+   "he": "הם רוצים לאכול במסעדה.",
+   "elements": [
+    "mot:מסעדה",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.12:2",
+   "lesson": "0.12",
+   "he": "המורות פותחות את הספרים.",
+   "elements": [
+    "concept:0.14"
+   ]
+  },
+  {
+   "id": "0.12:3",
+   "lesson": "0.12",
+   "he": "אתם עובדים כל יום?",
+   "elements": [
+    "mot:כל",
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.12:4",
+   "lesson": "0.12",
+   "he": "היא מטיילת במרכז העיר.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.12:5",
+   "lesson": "0.12",
+   "he": "כל בוקר דוד קם ומתרחץ.",
+   "elements": [
+    "mot:כל",
+    "conjugaison:לקום:present",
+    "conjugaison:להתרחץ:present"
+   ]
+  },
+  {
+   "id": "0.12:6",
+   "lesson": "0.12",
+   "he": "אנחנו אוהבים לקרוא עיתון בעברית.",
+   "elements": [
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.12:7",
+   "lesson": "0.12",
+   "he": "היא טסה לישראל במטוס.",
+   "elements": [
+    "mot:מטוס",
+    "verbe_prep:לטוס+ל",
+    "concept:0.07",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.12:8",
+   "lesson": "0.12",
+   "he": "אני נוסע ברכבת לפריז.",
+   "elements": [
+    "verbe_prep:לנסוע+ב",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.12:9",
+   "lesson": "0.12",
+   "he": "הן רואות טלוויזיה ושומעות מוזיקה.",
+   "elements": [
+    "mot:טלוויזיה",
+    "mot:מוסיקה",
+    "conjugaison:לראות:present",
+    "conjugaison:לשמוע:present"
+   ]
+  },
+  {
+   "id": "0.12:10",
+   "lesson": "0.12",
+   "he": "התלמידים לומדים והמורים מלמדים.",
+   "elements": [
+    "conjugaison:ללמוד:present",
+    "conjugaison:ללמד:present"
+   ]
+  },
+  {
+   "id": "0.12:11",
+   "lesson": "0.12",
+   "he": "בבוקר אתה קם מוקדם.",
+   "elements": [
+    "mot:מוקדם",
+    "conjugaison:לקום:present"
+   ]
+  },
+  {
+   "id": "0.13:0",
+   "lesson": "0.13",
+   "he": "אנחנו לומדים עברית באולפן, בתל אביב.",
+   "elements": [
+    "conjugaison:ללמוד:present"
+   ]
+  },
+  {
+   "id": "0.13:1",
+   "lesson": "0.13",
+   "he": "הן מטיילות במרכז העיר עם חברים.",
+   "elements": [
+    "conjugaison:לטייל:present"
+   ]
+  },
+  {
+   "id": "0.13:2",
+   "lesson": "0.13",
+   "he": "איפה אתם גרים? אתם גרים בתל אביב או בחיפה?",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.13:3",
+   "lesson": "0.13",
+   "he": "לאן אתם הולכים?",
+   "elements": [
+    "verbe_prep:ללכת+ל",
+    "conjugaison:ללכת:present"
+   ]
+  },
+  {
+   "id": "0.13:4",
+   "lesson": "0.13",
+   "he": "מאיפה אתם מדברים עברית?",
+   "elements": [
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.13:5",
+   "lesson": "0.13",
+   "he": "אני רוצה לנסוע לפריז, אבל ברכבת, לא במטוס.",
+   "elements": [
+    "mot:מטוס",
+    "mot:אבל",
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.13:6",
+   "lesson": "0.13",
+   "he": "בבוקר, הוא אוכל ארוחת בוקר ובערב הוא מתרחץ.",
+   "elements": [
+    "mot:ערב",
+    "conjugaison:לאכול:present",
+    "conjugaison:להתרחץ:present"
+   ]
+  },
+  {
+   "id": "0.13:7",
+   "lesson": "0.13",
+   "he": "אתה נוסע לקולנוע באוטו?",
+   "elements": [
+    "mot:קולנוע",
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.13:8",
+   "lesson": "0.13",
+   "he": "אתה הולך למסעדה ואתה אוכל עוגה ופירות טובים.",
+   "elements": [
+    "mot:מסעדה",
+    "mot:פרי",
+    "verbe_prep:ללכת+ל",
+    "concept:0.07",
+    "conjugaison:ללכת:present",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.13:9",
+   "lesson": "0.13",
+   "he": "אתה נוסע באוטובוס היום?",
+   "elements": [
+    "mot:אוטובוס",
+    "verbe_prep:לנסוע+ב",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.13:10",
+   "lesson": "0.13",
+   "he": "אין לו הרבה זמן, הוא עובד הבוקר.",
+   "elements": [
+    "conjugaison:לעבוד:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.13:11",
+   "lesson": "0.13",
+   "he": "איפה יש בית קפה?",
+   "elements": []
+  },
+  {
+   "id": "0.13:12",
+   "lesson": "0.13",
+   "he": "יש בית קפה במרכז העיר ליד הקולנוע.",
+   "elements": [
+    "mot:קולנוע"
+   ]
+  },
+  {
+   "id": "0.13:13",
+   "lesson": "0.13",
+   "he": "אין הרבה חנויות בחיפה, אבל אני אוהב את העיר הזאת.",
+   "elements": [
+    "mot:אבל",
+    "mot:חנות",
+    "concept:0.14",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.13:14",
+   "lesson": "0.13",
+   "he": "אין לה סבלנות וכמובן אין לה חברים.",
+   "elements": [
+    "mot:סבלנות",
+    "mot:כמובן",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.13:15",
+   "lesson": "0.13",
+   "he": "לחנה אין הרבה זמן אבל יש לה הרבה סבלנות.",
+   "elements": [
+    "mot:אבל",
+    "mot:סבלנות",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.13:16",
+   "lesson": "0.13",
+   "he": "התלמיד לומד מהמורה אבל המורה מלמד את התלמיד.",
+   "elements": [
+    "mot:אבל",
+    "verbe_prep:ללמוד+מ",
+    "concept:0.14",
+    "conjugaison:ללמוד:present",
+    "conjugaison:ללמד:present"
+   ]
+  },
+  {
+   "id": "0.13:17",
+   "lesson": "0.13",
+   "he": "אחרי חודש באולפן, הוא מדבר עברית טוב.",
+   "elements": [
+    "mot:חודש",
+    "concept:0.11",
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.13:18",
+   "lesson": "0.13",
+   "he": "אני פותח את הספר, אני קורא את הטקסט, אני כותב את השיעור.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לקרוא:present",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.13:19",
+   "lesson": "0.13",
+   "he": "הוא רעב, הוא אוכל. הוא צמא, הוא שותה.",
+   "elements": [
+    "mot:רעב",
+    "mot:צמא",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.14:0",
+   "lesson": "0.14",
+   "he": "אני רואה את החברים במרכז העיר.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.14:1",
+   "lesson": "0.14",
+   "he": "אני אוהב עוגות.",
+   "elements": [
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.14:2",
+   "lesson": "0.14",
+   "he": "אנחנו שומעים את המוזיקה בחדר.",
+   "elements": [
+    "mot:מוסיקה",
+    "concept:0.14",
+    "conjugaison:לשמוע:present"
+   ]
+  },
+  {
+   "id": "0.14:3",
+   "lesson": "0.14",
+   "he": "היא אוכלת את העוגה הטעימה בדירה.",
+   "elements": [
+    "mot:טעים",
+    "concept:0.14",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.14:4",
+   "lesson": "0.14",
+   "he": "הוא נוסע לעיר הגדולה ברכבת.",
+   "elements": [
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.14:5",
+   "lesson": "0.14",
+   "he": "הן טסות לישראל במטוס הגדול והיפה.",
+   "elements": [
+    "mot:מטוס",
+    "mot:יפה",
+    "verbe_prep:לטוס+ל",
+    "concept:0.07",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.14:6",
+   "lesson": "0.14",
+   "he": "אתם נוסעים מוקדם במכונית הגדולה עם החברים הטובים.",
+   "elements": [
+    "mot:מוקדם",
+    "verbe_prep:לנסוע+ב",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.14:7",
+   "lesson": "0.14",
+   "he": "אתה כותב את המכתב לתלמידים הטובים.",
+   "elements": [
+    "verbe_prep:לכתוב+ל",
+    "concept:0.14",
+    "conjugaison:לכתוב:present"
+   ]
+  },
+  {
+   "id": "0.14:8",
+   "lesson": "0.14",
+   "he": "את יושבת בכיתה, לומדת את השיעור וקוראת את הספר הקטן.",
+   "elements": [
+    "mot:קטן",
+    "concept:0.14",
+    "conjugaison:ללמוד:present",
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.14:9",
+   "lesson": "0.14",
+   "he": "מי רוצה ללכת למסעדה הגדולה?",
+   "elements": [
+    "mot:מסעדה",
+    "verbe_prep:ללכת+ל",
+    "concept:0.07",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.15:0",
+   "lesson": "0.15",
+   "he": "איפה חנה גרה?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.15:1",
+   "lesson": "0.15",
+   "he": "מה אתם אוהבים לשתות?",
+   "elements": [
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.15:2",
+   "lesson": "0.15",
+   "he": "לאן אתה טס?",
+   "elements": [
+    "verbe_prep:לטוס+ל",
+    "conjugaison:לטוס:present"
+   ]
+  },
+  {
+   "id": "0.15:3",
+   "lesson": "0.15",
+   "he": "למה הם לא אוכלים?",
+   "elements": [
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.15:4",
+   "lesson": "0.15",
+   "he": "איך את נוסעת לאולפן?",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.15:5",
+   "lesson": "0.15",
+   "he": "לאיזו עיר את נוסעת?",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.15:6",
+   "lesson": "0.15",
+   "he": "את מי אתה רואה היום?",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.15:7",
+   "lesson": "0.15",
+   "he": "איזה פרי אתה רוצה לאכול?",
+   "elements": [
+    "mot:פרי",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.15:8",
+   "lesson": "0.15",
+   "he": "מאיפה הם באים?",
+   "elements": []
+  },
+  {
+   "id": "0.16:0",
+   "lesson": "0.16",
+   "he": "איך קוראים לך?",
+   "elements": [
+    "verbe_prep:לקרוא+ל",
+    "conjugaison:לקרוא:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:1",
+   "lesson": "0.16",
+   "he": "מתי אתן באות לבקר בישראל?",
+   "elements": []
+  },
+  {
+   "id": "0.16:2",
+   "lesson": "0.16",
+   "he": "מה הוא הכי אוהב בישראל?",
+   "elements": [
+    "mot:הכי",
+    "verbe_prep:לאהוב+ב",
+    "concept:0.16",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.16:3",
+   "lesson": "0.16",
+   "he": "איפה התלמידים גרים?",
+   "elements": [
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.16:4",
+   "lesson": "0.16",
+   "he": "איזה ספר את קוראת?",
+   "elements": [
+    "conjugaison:לקרוא:present"
+   ]
+  },
+  {
+   "id": "0.16:5",
+   "lesson": "0.16",
+   "he": "מתי הן נוסעות לישראל?",
+   "elements": [
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.16:6",
+   "lesson": "0.16",
+   "he": "דוד מישראל.",
+   "elements": []
+  },
+  {
+   "id": "0.16:7",
+   "lesson": "0.16",
+   "he": "הוא רופא.",
+   "elements": [
+    "mot:רופא"
+   ]
+  },
+  {
+   "id": "0.16:8",
+   "lesson": "0.16",
+   "he": "לחנה יש שלושה ילדים.",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.16:9",
+   "lesson": "0.16",
+   "he": "לא, דוד לא נשוי, הוא רווק.",
+   "elements": [
+    "mot:נשוי",
+    "mot:רווק"
+   ]
+  },
+  {
+   "id": "0.16:10",
+   "lesson": "0.16",
+   "he": "המשפחה של חנה גרה בירושלים.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.16:11",
+   "lesson": "0.16",
+   "he": "מאיפה דוד?",
+   "elements": []
+  },
+  {
+   "id": "0.16:12",
+   "lesson": "0.16",
+   "he": "במה הוא עובד?",
+   "elements": [
+    "verbe_prep:לעבוד+ב",
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.16:13",
+   "lesson": "0.16",
+   "he": "כמה ילדים יש לחנה?",
+   "elements": []
+  },
+  {
+   "id": "0.16:14",
+   "lesson": "0.16",
+   "he": "דוד נשוי?",
+   "elements": [
+    "mot:נשוי"
+   ]
+  },
+  {
+   "id": "0.16:15",
+   "lesson": "0.16",
+   "he": "באיזו עיר המשפחה של חנה גרה?",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present"
+   ]
+  },
+  {
+   "id": "0.16:16",
+   "lesson": "0.16",
+   "he": "חנה: שלום, קוראים לי חנה, איך קוראים לך?",
+   "elements": [
+    "verbe_prep:לקרוא+ל",
+    "conjugaison:לקרוא:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:17",
+   "lesson": "0.16",
+   "he": "דוד: קוראים לי דוד, נעים מאוד.",
+   "elements": [
+    "verbe_prep:לקרוא+ל",
+    "conjugaison:לקרוא:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:18",
+   "lesson": "0.16",
+   "he": "חנה: נעים מאוד דוד. מאיפה אתה?",
+   "elements": []
+  },
+  {
+   "id": "0.16:19",
+   "lesson": "0.16",
+   "he": "דוד: אני מישראל ואת חנה, מאיפה את?",
+   "elements": []
+  },
+  {
+   "id": "0.16:20",
+   "lesson": "0.16",
+   "he": "חנה: אני מצרפת.",
+   "elements": [
+    "mot:צרפת"
+   ]
+  },
+  {
+   "id": "0.16:21",
+   "lesson": "0.16",
+   "he": "דוד: את עובדת?",
+   "elements": [
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.16:22",
+   "lesson": "0.16",
+   "he": "חנה: כן, אני עובדת ואתה דוד אתה עובד?",
+   "elements": [
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.16:23",
+   "lesson": "0.16",
+   "he": "דוד: כן, אני עובד.",
+   "elements": [
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.16:24",
+   "lesson": "0.16",
+   "he": "חנה: במה אתה עובד?",
+   "elements": [
+    "verbe_prep:לעבוד+ב",
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.16:25",
+   "lesson": "0.16",
+   "he": "דוד: אני רופא. אני גר בתל אביב ועובד בחיפה.",
+   "elements": [
+    "mot:רופא",
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "conjugaison:לעבוד:present"
+   ]
+  },
+  {
+   "id": "0.16:26",
+   "lesson": "0.16",
+   "he": "חנה: זה רחוק. איך אתה נוסע לחיפה? ברכבת או באוטובוס?",
+   "elements": [
+    "mot:אוטובוס",
+    "mot:רחוק",
+    "verbe_prep:לנסוע+ל",
+    "concept:0.07",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.16:27",
+   "lesson": "0.16",
+   "he": "דוד: יש לי רכב. אני נוסע ברכב לעבודה. את נשואה?",
+   "elements": [
+    "mot:רכב",
+    "mot:נשוי",
+    "verbe_prep:לנסוע+ב",
+    "concept:0.07",
+    "conjugaison:לנסוע:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:28",
+   "lesson": "0.16",
+   "he": "חנה: כן, אני נשואה לשלמה ויש לנו שלושה ילדים קטנים וחמודים. ואתה דוד, גם אתה נשוי?",
+   "elements": [
+    "mot:קטן",
+    "mot:נשוי",
+    "mot:חמוד",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:29",
+   "lesson": "0.16",
+   "he": "דוד: לא, אני לא נשוי, אני רווק. חנה, יש לך משפחה בישראל?",
+   "elements": [
+    "mot:נשוי",
+    "mot:רווק",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:30",
+   "lesson": "0.16",
+   "he": "חנה: כן, יש לי משפחה גדולה שגרה בירושלים.",
+   "elements": [
+    "verbe_prep:לגור+ב",
+    "conjugaison:לגור:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:31",
+   "lesson": "0.16",
+   "he": "דוד: מתי את באה לבקר בישראל?",
+   "elements": []
+  },
+  {
+   "id": "0.16:32",
+   "lesson": "0.16",
+   "he": "חנה: אני באה לבקר בישראל באוגוסט, כשיש לי חופשה. אני מבקרת את המשפחה בירושלים.",
+   "elements": [
+    "mot:אוגוסט",
+    "mot:חופשה",
+    "concept:0.14",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:33",
+   "lesson": "0.16",
+   "he": "דוד: איזו עיר את הכי אוהבת בישראל?",
+   "elements": [
+    "mot:הכי",
+    "concept:0.16",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.16:34",
+   "lesson": "0.16",
+   "he": "חנה: אני הכי אוהבת את העיר ירושלים. היא יפה ומיוחדת.",
+   "elements": [
+    "mot:יפה",
+    "mot:הכי",
+    "mot:מיוחד",
+    "concept:0.14",
+    "concept:0.16",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.16:35",
+   "lesson": "0.16",
+   "he": "דוד: גם אני מאוד אוהב את ירושלים.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.16:36",
+   "lesson": "0.16",
+   "he": "חנה: איזה ספר אתה קורא כשיש לך זמן?",
+   "elements": [
+    "conjugaison:לקרוא:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.16:37",
+   "lesson": "0.16",
+   "he": "דוד: אני קורא את הספר החדש של עמוס עוז. הוא מאוד מעניין. אני מאוד אוהב את הספר הזה.",
+   "elements": [
+    "mot:מעניין",
+    "mot:חדש",
+    "concept:0.14",
+    "conjugaison:לקרוא:present",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.17:0",
+   "lesson": "0.17",
+   "he": "היא רוצה לגור בישראל, היא צריכה ללמוד עברית.",
+   "elements": [
+    "concept:0.17",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.17:1",
+   "lesson": "0.17",
+   "he": "היום, התלמידים צריכים לקרוא ולכתוב.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:2",
+   "lesson": "0.17",
+   "he": "אתה יכול לבוא בשבת?",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:3",
+   "lesson": "0.17",
+   "he": "לאן אתם צריכים ללכת?",
+   "elements": [
+    "verbe_prep:ללכת+ל",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:4",
+   "lesson": "0.17",
+   "he": "צריך לקנות תפוחים.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:5",
+   "lesson": "0.17",
+   "he": "אתה יכול לספר לי מאיפה אתה בא?",
+   "elements": [
+    "verbe_prep:לספר+ל",
+    "concept:0.17",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.17:6",
+   "lesson": "0.17",
+   "he": "בבוקר, הן צריכות לקום מוקדם.",
+   "elements": [
+    "mot:מוקדם",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:7",
+   "lesson": "0.17",
+   "he": "אתם יכולים לנסוע ברכבת.",
+   "elements": [
+    "verbe_prep:לנסוע+ב",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:8",
+   "lesson": "0.17",
+   "he": "אנחנו צריכים לנוח.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.17:9",
+   "lesson": "0.17",
+   "he": "הוא לא יכול לבוא, הוא צריך לעבוד.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:0",
+   "lesson": "0.18",
+   "he": "דנה חוזרת הביתה.",
+   "elements": []
+  },
+  {
+   "id": "0.18:1",
+   "lesson": "0.18",
+   "he": "הם צריכים לקנות ירקות.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:2",
+   "lesson": "0.18",
+   "he": "הוא מסדר את הבית.",
+   "elements": [
+    "concept:0.14"
+   ]
+  },
+  {
+   "id": "0.18:3",
+   "lesson": "0.18",
+   "he": "אין לנו זמן, אנחנו ממהרים.",
+   "elements": [
+    "conjugaison:למהר:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:4",
+   "lesson": "0.18",
+   "he": "איפה את פוגשת את חנה?",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לפגוש:present"
+   ]
+  },
+  {
+   "id": "0.18:5",
+   "lesson": "0.18",
+   "he": "דוד צריך לקנות בשר, דגים וירקות לשבת.",
+   "elements": [
+    "mot:בשר",
+    "mot:דג",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:6",
+   "lesson": "0.18",
+   "he": "דוד ממהר כי אין לו הרבה זמן.",
+   "elements": [
+    "conjugaison:למהר:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:7",
+   "lesson": "0.18",
+   "he": "דוד צריך לפגוש את חנה.",
+   "elements": [
+    "concept:0.14",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:8",
+   "lesson": "0.18",
+   "he": "הוא פוגש את חנה בבית קפה במרכז העיר.",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לפגוש:present"
+   ]
+  },
+  {
+   "id": "0.18:9",
+   "lesson": "0.18",
+   "he": "הם אוכלים ארוחה חמה, שותים משקה קר ומדברים.",
+   "elements": [
+    "mot:משקה",
+    "mot:קר",
+    "conjugaison:לאכול:present",
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.18:10",
+   "lesson": "0.18",
+   "he": "מה דוד צריך לקנות לשבת?",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:11",
+   "lesson": "0.18",
+   "he": "למה דוד ממהר?",
+   "elements": [
+    "conjugaison:למהר:present"
+   ]
+  },
+  {
+   "id": "0.18:12",
+   "lesson": "0.18",
+   "he": "את מי דוד צריך לפגוש?",
+   "elements": [
+    "concept:0.14",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:13",
+   "lesson": "0.18",
+   "he": "איפה הוא פוגש את חנה?",
+   "elements": [
+    "concept:0.14",
+    "conjugaison:לפגוש:present"
+   ]
+  },
+  {
+   "id": "0.18:14",
+   "lesson": "0.18",
+   "he": "מה דוד והחברים אוכלים ומה הם שותים?",
+   "elements": [
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.18:15",
+   "lesson": "0.18",
+   "he": "דוד מזמין חברים לשבת.",
+   "elements": [
+    "verbe_prep:להזמין+ל",
+    "conjugaison:להזמין:present"
+   ]
+  },
+  {
+   "id": "0.18:16",
+   "lesson": "0.18",
+   "he": "הוא צריך לקנות בשר, דגים וירקות ואחר כך הוא צריך לחזור הביתה לסדר ולבשל.",
+   "elements": [
+    "mot:בשר",
+    "mot:דג",
+    "concept:0.11",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:17",
+   "lesson": "0.18",
+   "he": "דוד ממהר כי אין לו הרבה זמן.",
+   "elements": [
+    "conjugaison:למהר:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:18",
+   "lesson": "0.18",
+   "he": "הוא גם צריך לפגוש את חנה בבית קפה במרכז העיר.",
+   "elements": [
+    "concept:0.14",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.18:19",
+   "lesson": "0.18",
+   "he": "הוא לא יכול לשבת עם חנה בבית הקפה הרבה זמן, יש לו הרבה דברים לעשות והוא צריך למהר.",
+   "elements": [
+    "mot:דבר",
+    "concept:0.17",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:20",
+   "lesson": "0.18",
+   "he": "החברים באים לבית של דוד בערב.",
+   "elements": [
+    "mot:ערב",
+    "concept:0.07"
+   ]
+  },
+  {
+   "id": "0.18:21",
+   "lesson": "0.18",
+   "he": "הם יושבים, אוכלים ארוחה חמה, שותים משקה קר ומדברים.",
+   "elements": [
+    "mot:משקה",
+    "mot:קר",
+    "conjugaison:לאכול:present",
+    "conjugaison:לדבר:present"
+   ]
+  },
+  {
+   "id": "0.18:22",
+   "lesson": "0.18",
+   "he": "-קר לך?",
+   "elements": [
+    "mot:קר",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:23",
+   "lesson": "0.18",
+   "he": "-לא, לא קר לי. חם לי!",
+   "elements": [
+    "mot:קר",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:24",
+   "lesson": "0.18",
+   "he": "-חם לכם?",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.18:25",
+   "lesson": "0.18",
+   "he": "-כן, חם לנו.",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.19:0",
+   "lesson": "0.19",
+   "he": "בדירה יש שבעה חלונות וארבע מיטות.",
+   "elements": [
+    "mot:חלון",
+    "mot:מיטה",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.19:1",
+   "lesson": "0.19",
+   "he": "אני רואה שני אוטובוסים ושלוש עשרה מכוניות.",
+   "elements": [
+    "mot:אוטובוס",
+    "concept:0.19",
+    "conjugaison:לראות:present"
+   ]
+  },
+  {
+   "id": "0.19:2",
+   "lesson": "0.19",
+   "he": "יש לה טלוויזיה אחת.",
+   "elements": [
+    "mot:טלוויזיה",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.19:3",
+   "lesson": "0.19",
+   "he": "יש אחד עשר כיסאות בכיתה וחמישה עשר ספרים.",
+   "elements": [
+    "mot:כיסא",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.19:4",
+   "lesson": "0.19",
+   "he": "יש לי שלושה מורים ושלוש מורות.",
+   "elements": [
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:0",
+   "lesson": "0.20",
+   "he": "חנה נותנת לדוד ספר",
+   "elements": [
+    "verbe_prep:לתת+ל",
+    "conjugaison:לתת:present"
+   ]
+  },
+  {
+   "id": "0.20:1",
+   "lesson": "0.20",
+   "he": "הילדים של איתן לומדים עברית",
+   "elements": []
+  },
+  {
+   "id": "0.20:2",
+   "lesson": "0.20",
+   "he": "התלמידים לא יכולים לבוא היום",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.20:3",
+   "lesson": "0.20",
+   "he": "לאיתן יש שני ספרים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:4",
+   "lesson": "0.20",
+   "he": "דוד צריך ספר אחד",
+   "elements": [
+    "concept:0.17",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:5",
+   "lesson": "0.20",
+   "he": "כי שלושה תלמידים חולים ושלוש תלמידות לא יכולות לבוא היום",
+   "elements": [
+    "mot:חולה",
+    "concept:0.17",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:6",
+   "lesson": "0.20",
+   "he": "לדוד יש שלושה בנים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:7",
+   "lesson": "0.20",
+   "he": "לאיתן יש שלוש בנות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:8",
+   "lesson": "0.20",
+   "he": "כמה ספרים יש לאיתן?",
+   "elements": []
+  },
+  {
+   "id": "0.20:9",
+   "lesson": "0.20",
+   "he": "כמה ספרים דוד צריך?",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.20:10",
+   "lesson": "0.20",
+   "he": "למה רק חמישה תלמידים באים לכיתה?",
+   "elements": [
+    "mot:רק",
+    "concept:0.07",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:11",
+   "lesson": "0.20",
+   "he": "כמה בנים יש לדוד?",
+   "elements": []
+  },
+  {
+   "id": "0.20:12",
+   "lesson": "0.20",
+   "he": "כמה בנות יש לאיתן?",
+   "elements": []
+  },
+  {
+   "id": "0.20:13",
+   "lesson": "0.20",
+   "he": "דוד: שלום איתן, כמה ספרים יש לך?",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:14",
+   "lesson": "0.20",
+   "he": "איתן: יש לי שני ספרים.",
+   "elements": [
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:15",
+   "lesson": "0.20",
+   "he": "דוד: אני צריך ספר. אין לי ספר, אתה יכול בבקשה לתת לי ספר אחד?",
+   "elements": [
+    "mot:בבקשה",
+    "verbe_prep:לתת+ל",
+    "concept:0.17",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:16",
+   "lesson": "0.20",
+   "he": "איתן: כמובן דוד, אני יכול לתת לך ספר אחד.",
+   "elements": [
+    "mot:כמובן",
+    "verbe_prep:לתת+ל",
+    "concept:0.17",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:17",
+   "lesson": "0.20",
+   "he": "דוד: תודה רבה.",
+   "elements": []
+  },
+  {
+   "id": "0.20:18",
+   "lesson": "0.20",
+   "he": "איתן: כמה תלמידים באים היום לכיתה?",
+   "elements": [
+    "concept:0.07"
+   ]
+  },
+  {
+   "id": "0.20:19",
+   "lesson": "0.20",
+   "he": "דוד: היום באים לכיתה רק חמישה תלמידים ושתי תלמידות.",
+   "elements": [
+    "mot:רק",
+    "concept:0.07",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:20",
+   "lesson": "0.20",
+   "he": "איתן: איפה כולם?",
+   "elements": [
+    "mot:כולם"
+   ]
+  },
+  {
+   "id": "0.20:21",
+   "lesson": "0.20",
+   "he": "דוד: שלושה תלמידים חולים ושלוש תלמידות לא יכולות לבוא היום.",
+   "elements": [
+    "mot:חולה",
+    "concept:0.17",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.20:22",
+   "lesson": "0.20",
+   "he": "איתן: כמה ילדים יש לך?",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:23",
+   "lesson": "0.20",
+   "he": "דוד: יש לי שלושה בנים ובת אחת. כמה ילדים יש לך?",
+   "elements": [
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.20:24",
+   "lesson": "0.20",
+   "he": "איתן: יש לי שלוש בנות ושני בנים וגם הם לומדים עברית.",
+   "elements": [
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.21:0",
+   "lesson": "0.21",
+   "he": "אחרי השיעור אני נח ואוכל ארוחת צהריים.",
+   "elements": [
+    "mot:צהרים",
+    "concept:0.11",
+    "concept:0.29",
+    "conjugaison:לאכול:present"
+   ]
+  },
+  {
+   "id": "0.21:1",
+   "lesson": "0.21",
+   "he": "באיזו עיר אתם מבקרים בישראל?",
+   "elements": []
+  },
+  {
+   "id": "0.21:2",
+   "lesson": "0.21",
+   "he": "כמה תלמידים בכיתה לומדים עברית?",
+   "elements": []
+  },
+  {
+   "id": "0.21:3",
+   "lesson": "0.21",
+   "he": "אני נשואה ואתה, אתה נשוי?",
+   "elements": [
+    "mot:נשוי"
+   ]
+  },
+  {
+   "id": "0.21:4",
+   "lesson": "0.21",
+   "he": "אתה נוסע ברכב לעבודה?",
+   "elements": [
+    "mot:רכב",
+    "verbe_prep:לנסוע+ב",
+    "conjugaison:לנסוע:present"
+   ]
+  },
+  {
+   "id": "0.21:5",
+   "lesson": "0.21",
+   "he": "יש לנו שלוש בנות וחמישה בנים, כולם כמעט נשואים.",
+   "elements": [
+    "mot:כמעט",
+    "mot:נשוי",
+    "mot:כולם",
+    "concept:0.19",
+    "concept:0.28",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.21:6",
+   "lesson": "0.21",
+   "he": "אני לומד עברית כשיש לי זמן. זה מאוד מעניין.",
+   "elements": [
+    "mot:מעניין",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.21:7",
+   "lesson": "0.21",
+   "he": "יש לך ארבעה ילדים אבל אתה רווק, נכון?",
+   "elements": [
+    "mot:רווק",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.21:8",
+   "lesson": "0.21",
+   "he": "איך אני יכול לבוא? אתה גר רחוק? אני לוקח אוטובוס או רכבת?",
+   "elements": [
+    "mot:רחוק",
+    "concept:0.17",
+    "conjugaison:לקחת:present"
+   ]
+  },
+  {
+   "id": "0.21:9",
+   "lesson": "0.21",
+   "he": "איזו מסעדה אתה הכי אוהב?",
+   "elements": [
+    "mot:מסעדה",
+    "mot:הכי",
+    "concept:0.16",
+    "conjugaison:לאהוב:present"
+   ]
+  },
+  {
+   "id": "0.22:0",
+   "lesson": "0.22",
+   "he": "אני קורא ספר ואחר כך אני מתקשר אליו.",
+   "elements": [
+    "verbe_prep:להתקשר+אל",
+    "conjugaison:לקרוא:present",
+    "conjugaison:להתקשר:present",
+    "preposition:אל"
+   ]
+  },
+  {
+   "id": "0.22:1",
+   "lesson": "0.22",
+   "he": "יש לי זמן הערב אני יכול לראות חברים.",
+   "elements": [
+    "mot:ערב",
+    "concept:0.17",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.22:2",
+   "lesson": "0.22",
+   "he": "היא לא יכולה לבוא היום, היא חולה.",
+   "elements": [
+    "mot:חולה",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.22:3",
+   "lesson": "0.22",
+   "he": "איתן צריך להזמין חברים לשבת אבל הוא לא רוצה לבשל.",
+   "elements": [
+    "verbe_prep:להזמין+ל",
+    "concept:0.17",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.22:4",
+   "lesson": "0.22",
+   "he": "חנה צריכה למהר לקנות דגים, ירקות, בשר ומשקאות.",
+   "elements": [
+    "mot:דג",
+    "mot:בשר",
+    "mot:משקה",
+    "verbe_prep:למהר+ל",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.22:5",
+   "lesson": "0.22",
+   "he": "צריך לבשל! אני מזמין עשרה חברים, אני ממהר, אין לי הרבה זמן, אני צריך לעשות מלא דברים.",
+   "elements": [
+    "mot:דבר",
+    "concept:0.17",
+    "concept:0.19",
+    "conjugaison:להזמין:present",
+    "conjugaison:למהר:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.22:6",
+   "lesson": "0.22",
+   "he": "בדירה שלי, יש לי רק שולחן אחד אבל יש לי ארבעה כיסאות ושתי מיטות כמובן!",
+   "elements": [
+    "mot:כמובן",
+    "mot:רק",
+    "concept:0.19",
+    "preposition:ל",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.22:7",
+   "lesson": "0.22",
+   "he": "לשלמה יש שישה בנים ובת אחת, אבל אין לו סבלנות.",
+   "elements": [
+    "mot:סבלנות",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.22:8",
+   "lesson": "0.22",
+   "he": "דוד וחנה רוצים לראות טלוויזיה אבל הם לא יכולים לעשות רעש.",
+   "elements": [
+    "mot:רעש",
+    "concept:0.17",
+    "conjugaison:לרצות:present"
+   ]
+  },
+  {
+   "id": "0.22:9",
+   "lesson": "0.22",
+   "he": "הן צריכות לחזור הביתה, לסדר ולבשל ארוחה חמה.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.23:0",
+   "lesson": "0.23",
+   "he": "אני בת שלושים וחמש והוא בן ארבעים ושמונה",
+   "elements": [
+    "concept:0.19",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.23:1",
+   "lesson": "0.23",
+   "he": "יש עשרים ואחד תלמידים ועשרים ושלוש תלמידות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.23:2",
+   "lesson": "0.23",
+   "he": "שלמה בן שישים ושתיים וחנה בת שישים ואחת",
+   "elements": [
+    "concept:0.19",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.23:3",
+   "lesson": "0.23",
+   "he": "יש לנו מאה ספרים!",
+   "elements": [
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.23:4",
+   "lesson": "0.23",
+   "he": "אני קונה עשרים ושניים פירות לשבת.",
+   "elements": [
+    "concept:0.19",
+    "conjugaison:לקנות:present"
+   ]
+  },
+  {
+   "id": "0.24:0",
+   "lesson": "0.24",
+   "he": "הם שואלים כמה זה עולה.",
+   "elements": [
+    "conjugaison:לעלות:present"
+   ]
+  },
+  {
+   "id": "0.24:1",
+   "lesson": "0.24",
+   "he": "סבא קונה פירות בשוק.",
+   "elements": [
+    "mot:סבא",
+    "mot:שוק",
+    "conjugaison:לקנות:present"
+   ]
+  },
+  {
+   "id": "0.24:2",
+   "lesson": "0.24",
+   "he": "סבתא משלמת במזומן.",
+   "elements": [
+    "mot:סבתא",
+    "verbe_prep:לשלם+ב",
+    "conjugaison:לשלם:present"
+   ]
+  },
+  {
+   "id": "0.24:3",
+   "lesson": "0.24",
+   "he": "אתם מוכרים עגבניות.",
+   "elements": [
+    "mot:עגבניה",
+    "conjugaison:למכור:present"
+   ]
+  },
+  {
+   "id": "0.24:4",
+   "lesson": "0.24",
+   "he": "כמה ילדים יש לתומר ועדן?",
+   "elements": []
+  },
+  {
+   "id": "0.24:5",
+   "lesson": "0.24",
+   "he": "בן כמה סבא שלמה?",
+   "elements": [
+    "mot:סבא",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.24:6",
+   "lesson": "0.24",
+   "he": "איפה גרים תומר ועדן?",
+   "elements": []
+  },
+  {
+   "id": "0.24:7",
+   "lesson": "0.24",
+   "he": "איך תומר ועדן משלמים?",
+   "elements": [
+    "conjugaison:לשלם:present"
+   ]
+  },
+  {
+   "id": "0.24:8",
+   "lesson": "0.24",
+   "he": "לתומר ועדן יש שלושה ילדים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.24:9",
+   "lesson": "0.24",
+   "he": "סבא שלמה בן שבעים ושתיים",
+   "elements": [
+    "mot:סבא",
+    "concept:0.19",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.24:10",
+   "lesson": "0.24",
+   "he": "תומר ועדן גרים בירושלים על יד שוק מחנה יהודה.",
+   "elements": [
+    "mot:שוק",
+    "mot:על",
+    "mot:יד",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.24:11",
+   "lesson": "0.24",
+   "he": "תומר ועדן משלמים במזומן.",
+   "elements": [
+    "verbe_prep:לשלם+ב",
+    "conjugaison:לשלם:present"
+   ]
+  },
+  {
+   "id": "0.24:12",
+   "lesson": "0.24",
+   "he": "לתומר ועדן יש שלושה ילדים.",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.24:13",
+   "lesson": "0.24",
+   "he": "שי, בן 36 (שלושים ושש) דוד בן 32 (שלושים ושתיים) ונועה הכי קטנה בת 23 (עשרים ושלוש).",
+   "elements": [
+    "mot:הכי",
+    "concept:0.16",
+    "concept:0.19",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.24:14",
+   "lesson": "0.24",
+   "he": "הילדים של תומר ועדן באים לבקר בשבת וגם הסבא והסבתא באים.",
+   "elements": [
+    "mot:סבא",
+    "mot:סבתא"
+   ]
+  },
+  {
+   "id": "0.24:15",
+   "lesson": "0.24",
+   "he": "סבא שלמה בן 72 (שבעים ושתיים) וסבתא חנה בת 68 (שישים ושמונה).",
+   "elements": [
+    "mot:סבא",
+    "mot:סבתא",
+    "concept:0.19",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.24:16",
+   "lesson": "0.24",
+   "he": "תומר ועדן גרים בירושלים על יד שוק מחנה יהודה.",
+   "elements": [
+    "mot:שוק",
+    "mot:על",
+    "mot:יד",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.24:17",
+   "lesson": "0.24",
+   "he": "ביום שישי לפני שבת הם הולכים לשוק לעשות קניות.",
+   "elements": [
+    "mot:שוק",
+    "mot:קניות",
+    "concept:0.31"
+   ]
+  },
+  {
+   "id": "0.24:18",
+   "lesson": "0.24",
+   "he": "הם צריכים לקנות פירות וירקות.",
+   "elements": [
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.24:19",
+   "lesson": "0.24",
+   "he": "בשוק הם שואלים את המוכר: כמה עולה שני קילו עגבניות?",
+   "elements": [
+    "mot:שוק",
+    "mot:מוכר",
+    "mot:עגבניה",
+    "concept:0.14",
+    "concept:0.19",
+    "concept:0.29",
+    "conjugaison:לעלות:present"
+   ]
+  },
+  {
+   "id": "0.24:20",
+   "lesson": "0.24",
+   "he": "והמוכר עונה להם: שנים עשר שקלים.",
+   "elements": [
+    "mot:מוכר",
+    "verbe_prep:לענות+ל",
+    "concept:0.19",
+    "conjugaison:לענות:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.24:21",
+   "lesson": "0.24",
+   "he": "וכמה זה שני קילו תפוחים?",
+   "elements": [
+    "concept:0.19",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.24:22",
+   "lesson": "0.24",
+   "he": "המוכר עונה: ארבעה עשר ש\"ח.",
+   "elements": [
+    "mot:מוכר",
+    "concept:0.19",
+    "conjugaison:לענות:present"
+   ]
+  },
+  {
+   "id": "0.24:23",
+   "lesson": "0.24",
+   "he": "הם מבקשים מהמוכר גם אבטיח, בננות, מלפפונים, פלפל ותפוחי אדמה.",
+   "elements": [
+    "mot:מוכר",
+    "verbe_prep:לבקש+מ",
+    "concept:0.29",
+    "conjugaison:לבקש:present"
+   ]
+  },
+  {
+   "id": "0.24:24",
+   "lesson": "0.24",
+   "he": "הם צריכים לשלם והם שואלים כמה סך הכול?",
+   "elements": [
+    "mot:כל",
+    "concept:0.17",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.24:25",
+   "lesson": "0.24",
+   "he": "המוכר עונה: תשעים ושניים ₪.",
+   "elements": [
+    "mot:מוכר",
+    "concept:0.19",
+    "conjugaison:לענות:present"
+   ]
+  },
+  {
+   "id": "0.24:26",
+   "lesson": "0.24",
+   "he": "הם מבקשים לשלם במזומן.",
+   "elements": [
+    "verbe_prep:לשלם+ב",
+    "conjugaison:לבקש:present"
+   ]
+  },
+  {
+   "id": "0.24:27",
+   "lesson": "0.24",
+   "he": "עכשיו הם צריכים לחזור הביתה לסדר, לנקות וגם כמובן לבשל.",
+   "elements": [
+    "mot:כמובן",
+    "mot:עכשיו",
+    "concept:0.17"
+   ]
+  },
+  {
+   "id": "0.25:0",
+   "lesson": "0.25",
+   "he": "אני בן עשרים ושמונה אבל היא בת עשרים וחמש.",
+   "elements": [
+    "concept:0.19",
+    "concept:0.23"
+   ]
+  },
+  {
+   "id": "0.25:1",
+   "lesson": "0.25",
+   "he": "המספר הוא אפס חמש ארבע ארבע אפס שש שלוש שתיים שתיים חמש.",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:2",
+   "lesson": "0.25",
+   "he": "חמישה תלמידים לא יכולים לבוא היום לכיתה.",
+   "elements": [
+    "concept:0.17",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:3",
+   "lesson": "0.25",
+   "he": "בגינה יש חמש עשרה ילדות וארבעה עשר ילדים. בסך הכל יש עשרים ותשעה תלמידים.",
+   "elements": [
+    "mot:כל",
+    "concept:0.19",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.25:4",
+   "lesson": "0.25",
+   "he": "יש לי רק חמישים ושניים שקלים אבל אני יכול לקנות ירקות ודג.",
+   "elements": [
+    "mot:דג",
+    "mot:רק",
+    "concept:0.17",
+    "concept:0.19",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.25:5",
+   "lesson": "0.25",
+   "he": "בשוק, סבתא קונה הרבה פירות ושלושה קילו עגבניות.",
+   "elements": [
+    "mot:שוק",
+    "mot:סבתא",
+    "mot:עגבניה",
+    "concept:0.19",
+    "concept:0.29",
+    "conjugaison:לקנות:present"
+   ]
+  },
+  {
+   "id": "0.25:6",
+   "lesson": "0.25",
+   "he": "האבטיח עולה רק חמישה שקלים. זה לא הרבה!",
+   "elements": [
+    "mot:רק",
+    "concept:0.19",
+    "conjugaison:לעלות:present"
+   ]
+  },
+  {
+   "id": "0.25:7",
+   "lesson": "0.25",
+   "he": "הם צריכים לשלם שבעים ושישה שקלים בסך הכל, נכון?",
+   "elements": [
+    "mot:כל",
+    "concept:0.17",
+    "concept:0.19",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.25:8",
+   "lesson": "0.25",
+   "he": "הם תשעים וכולם מבקשים לשתות ולאכול.",
+   "elements": [
+    "mot:כולם",
+    "concept:0.19",
+    "concept:0.28",
+    "conjugaison:לבקש:present"
+   ]
+  },
+  {
+   "id": "0.25:9",
+   "lesson": "0.25",
+   "he": "הם לא יכולים לשלם, אין להם מזומן.",
+   "elements": [
+    "concept:0.17",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.25:10",
+   "lesson": "0.25",
+   "he": "עשרים וחמש מיטות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:11",
+   "lesson": "0.25",
+   "he": "שמונה עשרה משפחות קטנות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:12",
+   "lesson": "0.25",
+   "he": "עשרה בנים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:13",
+   "lesson": "0.25",
+   "he": "חמישים ושישה רופאים",
+   "elements": [
+    "mot:רופא",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:14",
+   "lesson": "0.25",
+   "he": "מכתב אחד",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:15",
+   "lesson": "0.25",
+   "he": "שבעים ושישה משקאות",
+   "elements": [
+    "mot:משקה",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:16",
+   "lesson": "0.25",
+   "he": "שבעה עיתונים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:17",
+   "lesson": "0.25",
+   "he": "שישים וארבעה ירקות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:18",
+   "lesson": "0.25",
+   "he": "שלוש ערים גדולות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:19",
+   "lesson": "0.25",
+   "he": "שמונים ושתיים בננות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:20",
+   "lesson": "0.25",
+   "he": "שתים עשרה רכבות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:21",
+   "lesson": "0.25",
+   "he": "שלושים ואחת עגבניות",
+   "elements": [
+    "mot:עגבניה",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:22",
+   "lesson": "0.25",
+   "he": "שני מטוסים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:23",
+   "lesson": "0.25",
+   "he": "תשעים ותשעה תפוחי אדמה",
+   "elements": [
+    "concept:0.19",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.25:24",
+   "lesson": "0.25",
+   "he": "גינה אחת",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:25",
+   "lesson": "0.25",
+   "he": "שמונה עשר פלפלים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:26",
+   "lesson": "0.25",
+   "he": "תשעה חלונות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:27",
+   "lesson": "0.25",
+   "he": "ארבעים ושבעה מוכרים",
+   "elements": [
+    "mot:מוכר",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:28",
+   "lesson": "0.25",
+   "he": "שישה עשר כיסאות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:29",
+   "lesson": "0.25",
+   "he": "אפס חולים",
+   "elements": [
+    "mot:חולה",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:30",
+   "lesson": "0.25",
+   "he": "אחד עשר פירות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:31",
+   "lesson": "0.25",
+   "he": "חמישה עשר ספרים",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:32",
+   "lesson": "0.25",
+   "he": "עשרים ושניים רכבים",
+   "elements": [
+    "mot:רכב",
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.25:33",
+   "lesson": "0.25",
+   "he": "חמישים ושתיים עוגות",
+   "elements": [
+    "concept:0.19"
+   ]
+  },
+  {
+   "id": "0.26:0",
+   "lesson": "0.26",
+   "he": "חנה, המשפחה שלך גרה בצרפת?",
+   "elements": [
+    "mot:צרפת",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:1",
+   "lesson": "0.26",
+   "he": "דניאל ושרה, איפה המכונית שלכם?",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:2",
+   "lesson": "0.26",
+   "he": "דינה, אני חולה, איפה הרופא שלי?",
+   "elements": [
+    "mot:רופא",
+    "mot:חולה",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:3",
+   "lesson": "0.26",
+   "he": "בדירה של דוד יש שולחן. השולחן שלו גדול?",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:4",
+   "lesson": "0.26",
+   "he": "למוכר הזה יש ירקות טעימים. גם הפירות שלו טעימים?",
+   "elements": [
+    "mot:טעים",
+    "mot:מוכר",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:5",
+   "lesson": "0.26",
+   "he": "הם משלמים על השתייה שלהם ואני משלם על השתייה שלי.",
+   "elements": [
+    "mot:על",
+    "verbe_prep:לשלם+על",
+    "conjugaison:לשלם:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:6",
+   "lesson": "0.26",
+   "he": "לדוד יש דירה בישראל, הדירה שלו בירושלים.",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:7",
+   "lesson": "0.26",
+   "he": "הילדים של חנה ודוד גרים בישראל. הילדים שלהם גרים בתל אביב.",
+   "elements": [
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.26:8",
+   "lesson": "0.26",
+   "he": "לרותי ואתי יש ילדים, הילדים שלהן גדולים.",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:0",
+   "lesson": "0.27",
+   "he": "ענת גרה בתל אביב ולומדת עברית באולפן.",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.27:1",
+   "lesson": "0.27",
+   "he": "התלמידים מהכיתה של ענת הם מצרפת, אנגליה, ארצות הברית ורוסיה.",
+   "elements": [
+    "mot:צרפת",
+    "mot:אנגליה",
+    "mot:רוסיה",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.27:2",
+   "lesson": "0.27",
+   "he": "למורה שלהם קוראים שחר.",
+   "elements": [
+    "verbe_prep:לקרוא+ל",
+    "conjugaison:לקרוא:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:3",
+   "lesson": "0.27",
+   "he": "לדן ושי אין ספר בכיתה.",
+   "elements": []
+  },
+  {
+   "id": "0.27:4",
+   "lesson": "0.27",
+   "he": "הספר שלהם בבית.",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:5",
+   "lesson": "0.27",
+   "he": "איפה ענת גרה ומה היא לומדת?",
+   "elements": []
+  },
+  {
+   "id": "0.27:6",
+   "lesson": "0.27",
+   "he": "מאיפה התלמידים מהכיתה של ענת?",
+   "elements": []
+  },
+  {
+   "id": "0.27:7",
+   "lesson": "0.27",
+   "he": "איך קוראים למורה שלהם?",
+   "elements": [
+    "verbe_prep:לקרוא+ל",
+    "conjugaison:לקרוא:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:8",
+   "lesson": "0.27",
+   "he": "למי אין ספר בכיתה?",
+   "elements": []
+  },
+  {
+   "id": "0.27:9",
+   "lesson": "0.27",
+   "he": "לדן ושי אין ספר, איפה הספר שלהם?",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:10",
+   "lesson": "0.27",
+   "he": "ענת גרה בתל אביב ולומדת עברית באולפן.",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.27:11",
+   "lesson": "0.27",
+   "he": "יש לה הרבה חברים.",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.27:12",
+   "lesson": "0.27",
+   "he": "החברים שלה גם לומדים באולפן.",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:13",
+   "lesson": "0.27",
+   "he": "בכיתה שלהם יש תלמידים מהרבה מדינות; צרפת, אנגליה, ארצות הברית ורוסיה.",
+   "elements": [
+    "mot:מדינה",
+    "mot:צרפת",
+    "mot:אנגליה",
+    "mot:רוסיה",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:14",
+   "lesson": "0.27",
+   "he": "המורה שלהם ישראלי וקוראים לו שחר.",
+   "elements": [
+    "mot:ישראלי",
+    "verbe_prep:לקרוא+ל",
+    "conjugaison:לקרוא:present",
+    "preposition:ל",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:15",
+   "lesson": "0.27",
+   "he": "שחר, המורה מבקש מהתלמידים לקרוא בספר.",
+   "elements": [
+    "verbe_prep:לבקש+מ",
+    "verbe_prep:לקרוא+ב",
+    "conjugaison:לבקש:present"
+   ]
+  },
+  {
+   "id": "0.27:16",
+   "lesson": "0.27",
+   "he": "לדן ושי בכיתה אין ספר.",
+   "elements": []
+  },
+  {
+   "id": "0.27:17",
+   "lesson": "0.27",
+   "he": "הספר שלהם בבית.",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:18",
+   "lesson": "0.27",
+   "he": "המורה שואל את דן ושי: \"איפה הספר שלכם?\"",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:19",
+   "lesson": "0.27",
+   "he": "דן ושי עונים: \"הספר שלנו בבית\".",
+   "elements": [
+    "conjugaison:לענות:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:20",
+   "lesson": "0.27",
+   "he": "המורה שואל \"למה הספר שלכם בבית?\"",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:21",
+   "lesson": "0.27",
+   "he": "הם מבקשים מהמורה שלהם לתת להם ספר.",
+   "elements": [
+    "verbe_prep:לתת+ל",
+    "verbe_prep:לבקש+מ",
+    "conjugaison:לבקש:present",
+    "preposition:ל",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:22",
+   "lesson": "0.27",
+   "he": "המורה נותן להם את הספר שלו.",
+   "elements": [
+    "verbe_prep:לתת+ל",
+    "conjugaison:לתת:present",
+    "preposition:ל",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.27:23",
+   "lesson": "0.27",
+   "he": "עכשיו כולם יכולים לקרוא בספר.",
+   "elements": [
+    "mot:כולם",
+    "verbe_prep:לקרוא+ב",
+    "concept:0.17",
+    "concept:0.28"
+   ]
+  },
+  {
+   "id": "0.28:0",
+   "lesson": "0.28",
+   "he": "ההורים שלי מגלים מקומות חדשים.",
+   "elements": [
+    "mot:הורה",
+    "mot:מקום",
+    "mot:חדש",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:1",
+   "lesson": "0.28",
+   "he": "חנה מקווה לבקר בישראל.",
+   "elements": []
+  },
+  {
+   "id": "0.28:2",
+   "lesson": "0.28",
+   "he": "הם מבלים עם החברים שלהם.",
+   "elements": [
+    "verbe_prep:לבלות+עם",
+    "conjugaison:לבלות:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:3",
+   "lesson": "0.28",
+   "he": "אתם נמצאים בתל אביב?",
+   "elements": [
+    "verbe_prep:להמצא+ב",
+    "concept:0.29",
+    "conjugaison:להמצא:present"
+   ]
+  },
+  {
+   "id": "0.28:4",
+   "lesson": "0.28",
+   "he": "הן מתרגלות לחום בארץ.",
+   "elements": [
+    "verbe_prep:להתרגל+ל",
+    "conjugaison:להתרגל:present"
+   ]
+  },
+  {
+   "id": "0.28:5",
+   "lesson": "0.28",
+   "he": "דוד ושרה מאוד מתרגשים לנסוע לארץ.",
+   "elements": [
+    "conjugaison:להתרגש:present"
+   ]
+  },
+  {
+   "id": "0.28:6",
+   "lesson": "0.28",
+   "he": "ההורים של דוד גרים בדירה בתל אביב.",
+   "elements": [
+    "mot:הורה",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.28:7",
+   "lesson": "0.28",
+   "he": "הדירה שלהם נמצאת על יד הים.",
+   "elements": [
+    "mot:ים",
+    "mot:על",
+    "mot:יד",
+    "conjugaison:להמצא:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:8",
+   "lesson": "0.28",
+   "he": "בקיץ קשה לו כי חם והוא לא מתרגל לחום וללחות.",
+   "elements": [
+    "mot:קיץ",
+    "mot:לחות",
+    "verbe_prep:להתרגל+ל",
+    "conjugaison:להתרגל:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.28:9",
+   "lesson": "0.28",
+   "he": "בירושלים הוא אוהב לטייל בעיר ולגלות כל פעם מקומות חדשים.",
+   "elements": [
+    "mot:פעם",
+    "mot:מקום",
+    "mot:חדש",
+    "concept:0.28"
+   ]
+  },
+  {
+   "id": "0.28:10",
+   "lesson": "0.28",
+   "he": "בתל אביב הוא אוהב לבלות עם החברים שלו עד מאוחר וללכת לחוף הים ולהשתזף.",
+   "elements": [
+    "mot:עד",
+    "mot:חוף",
+    "mot:ים",
+    "verbe_prep:לבלות+עם",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:11",
+   "lesson": "0.28",
+   "he": "איפה ההורים של דוד גרים?",
+   "elements": [
+    "mot:הורה"
+   ]
+  },
+  {
+   "id": "0.28:12",
+   "lesson": "0.28",
+   "he": "איפה הדירה שלהם נמצאת?",
+   "elements": [
+    "conjugaison:להמצא:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:13",
+   "lesson": "0.28",
+   "he": "למה קשה לדוד בקיץ?",
+   "elements": [
+    "mot:קיץ"
+   ]
+  },
+  {
+   "id": "0.28:14",
+   "lesson": "0.28",
+   "he": "מה דוד אוהב לעשות בירושלים?",
+   "elements": []
+  },
+  {
+   "id": "0.28:15",
+   "lesson": "0.28",
+   "he": "מה דוד אוהב לעשות בתל אביב?",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.28:16",
+   "lesson": "0.28",
+   "he": "לדוד יש משפחה בישראל.",
+   "elements": []
+  },
+  {
+   "id": "0.28:17",
+   "lesson": "0.28",
+   "he": "ההורים שלו גרים בדירה בתל אביב.",
+   "elements": [
+    "mot:הורה",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:18",
+   "lesson": "0.28",
+   "he": "הדירה שלהם נמצאת על יד הים.",
+   "elements": [
+    "mot:ים",
+    "mot:על",
+    "mot:יד",
+    "conjugaison:להמצא:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:19",
+   "lesson": "0.28",
+   "he": "יש לו גם דוד ודודה שגרים בירושלים ויש להם ילדים גדולים.",
+   "elements": [
+    "mot:דוד",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.28:20",
+   "lesson": "0.28",
+   "he": "דוד רגיל לבקר את המשפחה כמה פעמים בשנה.",
+   "elements": [
+    "mot:רגיל",
+    "mot:פעם"
+   ]
+  },
+  {
+   "id": "0.28:21",
+   "lesson": "0.28",
+   "he": "בקיץ קשה לו כי חם והוא לא מתרגל לחום וללחות.",
+   "elements": [
+    "mot:קיץ",
+    "mot:לחות",
+    "verbe_prep:להתרגל+ל",
+    "conjugaison:להתרגל:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.28:22",
+   "lesson": "0.28",
+   "he": "כשהוא בירושלים הוא אוהב לטייל בעיר ולגלות כל פעם מקומות חדשים.",
+   "elements": [
+    "mot:פעם",
+    "mot:מקום",
+    "mot:חדש",
+    "concept:0.28"
+   ]
+  },
+  {
+   "id": "0.28:23",
+   "lesson": "0.28",
+   "he": "בתל אביב הוא אוהב לבלות עם החברים שלו עד מאוחר וללכת לחוף הים ולהשתזף.",
+   "elements": [
+    "mot:עד",
+    "mot:חוף",
+    "mot:ים",
+    "verbe_prep:לבלות+עם",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.28:24",
+   "lesson": "0.28",
+   "he": "בכל ביקור בארץ דוד מתרגש ותמיד קשה לו לחזור לפריז הביתה.",
+   "elements": [
+    "mot:ביקור",
+    "mot:תמיד",
+    "concept:0.28",
+    "conjugaison:להתרגש:present",
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.28:25",
+   "lesson": "0.28",
+   "he": "יום אחד הוא מקווה גם לעלות לישראל ולהיות שם עם המשפחה והחברים שלו.",
+   "elements": [
+    "verbe_prep:לעלות+ל",
+    "verbe_prep:להיות+עם",
+    "concept:0.19",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.29:0",
+   "lesson": "0.29",
+   "he": "חופשת הקיץ",
+   "elements": [
+    "mot:חופשה",
+    "mot:קיץ",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:1",
+   "lesson": "0.29",
+   "he": "בתי חולים",
+   "elements": [
+    "mot:חולה",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:2",
+   "lesson": "0.29",
+   "he": "שיעורי בית",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:3",
+   "lesson": "0.29",
+   "he": "ארוחת הערב",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:4",
+   "lesson": "0.29",
+   "he": "סרטי קולנוע",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:5",
+   "lesson": "0.29",
+   "he": "חלונות הדירה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:6",
+   "lesson": "0.29",
+   "he": "משפחת כהן חמודה",
+   "elements": [
+    "mot:חמוד",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:7",
+   "lesson": "0.29",
+   "he": "ארוחת צהריים קרה",
+   "elements": [
+    "mot:קר",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:8",
+   "lesson": "0.29",
+   "he": "רופאי משפחה חדשים",
+   "elements": [
+    "mot:רופא",
+    "mot:חדש",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:9",
+   "lesson": "0.29",
+   "he": "מטוסי ישראל גדולים",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:10",
+   "lesson": "0.29",
+   "he": "ארוחת שבת טעימה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:11",
+   "lesson": "0.29",
+   "he": "שיעורי בית מעניינים",
+   "elements": [
+    "mot:מעניין",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:12",
+   "lesson": "0.29",
+   "he": "ראש השנה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:13",
+   "lesson": "0.29",
+   "he": "ברכת המזון",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:14",
+   "lesson": "0.29",
+   "he": "בית הכנסת",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:15",
+   "lesson": "0.29",
+   "he": "יום העצמאות",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:16",
+   "lesson": "0.29",
+   "he": "ארץ ישראל",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:17",
+   "lesson": "0.29",
+   "he": "נטילת ידיים",
+   "elements": [
+    "mot:יד",
+    "concept:0.29",
+    "concept:0.32"
+   ]
+  },
+  {
+   "id": "0.29:18",
+   "lesson": "0.29",
+   "he": "תל אביב",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:19",
+   "lesson": "0.29",
+   "he": "ספר תורה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:20",
+   "lesson": "0.29",
+   "he": "גן ילדים",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:21",
+   "lesson": "0.29",
+   "he": "בית קפה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:22",
+   "lesson": "0.29",
+   "he": "מרכז העיר",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:23",
+   "lesson": "0.29",
+   "he": "ארוחת בוקר",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:24",
+   "lesson": "0.29",
+   "he": "ריבת חלב",
+   "elements": [
+    "mot:ריבה",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:25",
+   "lesson": "0.29",
+   "he": "עוגת שוקולד",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:26",
+   "lesson": "0.29",
+   "he": "תפוחי אדמה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:27",
+   "lesson": "0.29",
+   "he": "ספרי ילדים",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:28",
+   "lesson": "0.29",
+   "he": "בני ישראל",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:29",
+   "lesson": "0.29",
+   "he": "עוגות שוקולד",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:30",
+   "lesson": "0.29",
+   "he": "מיטות ילדים",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:31",
+   "lesson": "0.29",
+   "he": "ארצות הברית",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:32",
+   "lesson": "0.29",
+   "he": "ארוחת בוקר טעימה",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:33",
+   "lesson": "0.29",
+   "he": "בית קפה מיוחד",
+   "elements": [
+    "mot:מיוחד",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.29:34",
+   "lesson": "0.29",
+   "he": "שיעורי בית קשים",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:0",
+   "lesson": "0.30",
+   "he": "תומר פוגש את עדן במשרד שלה.",
+   "elements": [
+    "conjugaison:לפגוש:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:1",
+   "lesson": "0.30",
+   "he": "בבוקר אני מתרחצת ואוכלת ארוחת בוקר.",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:2",
+   "lesson": "0.30",
+   "he": "חנה ואני נפגשים כל יום.",
+   "elements": [
+    "concept:0.28",
+    "conjugaison:להיפגש:present"
+   ]
+  },
+  {
+   "id": "0.30:3",
+   "lesson": "0.30",
+   "he": "היא נכנסת לבית קפה.",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:4",
+   "lesson": "0.30",
+   "he": "שרה ודנה מגיעות לעבודה מוקדם.",
+   "elements": []
+  },
+  {
+   "id": "0.30:5",
+   "lesson": "0.30",
+   "he": "פרוסות לחם",
+   "elements": [
+    "mot:פרוסה",
+    "mot:לחם",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:6",
+   "lesson": "0.30",
+   "he": "מיץ התפוזים שלו",
+   "elements": [
+    "mot:מיץ",
+    "mot:תפוז",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:7",
+   "lesson": "0.30",
+   "he": "ריבת השזיפים של אמא שלי",
+   "elements": [
+    "mot:ריבה",
+    "mot:שזיף",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:8",
+   "lesson": "0.30",
+   "he": "שירי ילדים יפים",
+   "elements": [
+    "mot:שיר",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:9",
+   "lesson": "0.30",
+   "he": "נהגי האוטובוס",
+   "elements": [
+    "mot:נהג",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:10",
+   "lesson": "0.30",
+   "he": "עוגת השוקולד שלהם",
+   "elements": [
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:11",
+   "lesson": "0.30",
+   "he": "חדרי הילדים",
+   "elements": [
+    "mot:חדר",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:12",
+   "lesson": "0.30",
+   "he": "בית הכנסת של תל אביב",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:13",
+   "lesson": "0.30",
+   "he": "חביתת הירק הטובה שלי",
+   "elements": [
+    "mot:חביתה",
+    "concept:0.29",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:14",
+   "lesson": "0.30",
+   "he": "תפוחי האדמה הקטנים",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:15",
+   "lesson": "0.30",
+   "he": "חנה מעירה את הבן הקטן שלה בבוקר.",
+   "elements": [
+    "conjugaison:להעיר:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:16",
+   "lesson": "0.30",
+   "he": "חנה צריכה להזדרז כדי להגיע לעבודה בזמן ולפגוש את המנהל שלה.",
+   "elements": [
+    "mot:מנהל",
+    "concept:0.30",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:17",
+   "lesson": "0.30",
+   "he": "חנה והמנהל שלה צריכים להיפגש במשרד שלו.",
+   "elements": [
+    "mot:מנהל",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:18",
+   "lesson": "0.30",
+   "he": "חנה אוכלת ארוחת צהריים בבית קפה.",
+   "elements": [
+    "concept:0.29",
+    "concept:0.32"
+   ]
+  },
+  {
+   "id": "0.30:19",
+   "lesson": "0.30",
+   "he": "כשהיא חוזרת הביתה בערב, חנה נכנסת לחדר הילדים ושרה לבן שלה שיר ילדים.",
+   "elements": [
+    "mot:חדר",
+    "mot:שיר",
+    "verbe_prep:לשיר+ל",
+    "concept:0.29",
+    "conjugaison:לשיר:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:20",
+   "lesson": "0.30",
+   "he": "את מי חנה מעירה בבוקר?",
+   "elements": [
+    "conjugaison:להעיר:present"
+   ]
+  },
+  {
+   "id": "0.30:21",
+   "lesson": "0.30",
+   "he": "למה חנה צריכה להזדרז?",
+   "elements": []
+  },
+  {
+   "id": "0.30:22",
+   "lesson": "0.30",
+   "he": "איפה חנה והמנהל שלה צריכים להיפגש?",
+   "elements": [
+    "mot:מנהל",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:23",
+   "lesson": "0.30",
+   "he": "איפה חנה אוכלת ארוחת צהריים?",
+   "elements": [
+    "concept:0.29",
+    "concept:0.32"
+   ]
+  },
+  {
+   "id": "0.30:24",
+   "lesson": "0.30",
+   "he": "מה חנה עושה כשהיא חוזרת הביתה בערב?",
+   "elements": []
+  },
+  {
+   "id": "0.30:25",
+   "lesson": "0.30",
+   "he": "בבוקר חנה קמה מוקדם.",
+   "elements": []
+  },
+  {
+   "id": "0.30:26",
+   "lesson": "0.30",
+   "he": "היא מתרחצת ומעירה את הבן הקטן שלה.",
+   "elements": [
+    "conjugaison:להעיר:present",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:27",
+   "lesson": "0.30",
+   "he": "קשה לו להתעורר, הוא עייף.",
+   "elements": [
+    "preposition:ל"
+   ]
+  },
+  {
+   "id": "0.30:28",
+   "lesson": "0.30",
+   "he": "אחר כך הם אוכלים ארוחת בוקר טובה.",
+   "elements": [
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:29",
+   "lesson": "0.30",
+   "he": "בארוחת הבוקר יש עוגת שוקולד קטנה, מיץ תפוזים, פרוסת לחם עם ריבת שזיפים וחביתת ירק.",
+   "elements": [
+    "mot:מיץ",
+    "mot:תפוז",
+    "mot:פרוסה",
+    "mot:לחם",
+    "mot:ריבה",
+    "mot:שזיף",
+    "mot:חביתה",
+    "concept:0.29"
+   ]
+  },
+  {
+   "id": "0.30:30",
+   "lesson": "0.30",
+   "he": "היא צריכה להזדרז כדי להגיע לעבודה בזמן ולפגוש את המנהל שלה.",
+   "elements": [
+    "mot:מנהל",
+    "concept:0.30",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:31",
+   "lesson": "0.30",
+   "he": "הם צריכים להיפגש במשרד שלו.",
+   "elements": [
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:32",
+   "lesson": "0.30",
+   "he": "היא נוסעת לעבודה באוטובוס, משלמת לנהג האוטובוס ויושבת.",
+   "elements": [
+    "mot:נהג",
+    "verbe_prep:לשלם+ל",
+    "concept:0.29",
+    "conjugaison:לשלם:present"
+   ]
+  },
+  {
+   "id": "0.30:33",
+   "lesson": "0.30",
+   "he": "באחת היא הולכת לאכול ארוחת צהריים עם חברים בבית קפה.",
+   "elements": [
+    "concept:0.29",
+    "concept:0.32"
+   ]
+  },
+  {
+   "id": "0.30:34",
+   "lesson": "0.30",
+   "he": "בארוחת הצהריים היא מספרת לחברים שלה על הפגישה עם המנהל.",
+   "elements": [
+    "mot:פגישה",
+    "mot:מנהל",
+    "mot:על",
+    "concept:0.29",
+    "concept:0.32",
+    "preposition:של"
+   ]
+  },
+  {
+   "id": "0.30:35",
+   "lesson": "0.30",
+   "he": "בערב היא חוזרת הביתה נכנסת לחדר הילדים ושרה לבן שלה שיר ילדים שהוא אוהב.",
+   "elements": [
+    "mot:חדר",
+    "mot:שיר",
+    "verbe_prep:לשיר+ל",
+    "concept:0.29",
+    "conjugaison:לשיר:present",
+    "preposition:של"
+   ]
+  }
+ ]
+}

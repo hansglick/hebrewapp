@@ -1,0 +1,10568 @@
+{
+ "window": 15,
+ "phrases": {
+  "0.01:0": {
+   "he": "הן גרות בתל אביב ודוד גר בירושלים.",
+   "mots": [
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרות",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:1": {
+   "he": "- אתם לומדים בתל אביב ? - כן אנחנו לומדים בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:2": {
+   "he": "- חנה איפה את גרה ? - אני גרה בתל אביב.",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:3": {
+   "he": "חנה ושרה גרות בתל אביב. הן לומדות עברית.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרות",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:4": {
+   "he": "- דוד תלמיד ? - כן הוא תלמיד.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "תלמיד"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמיד"
+    }
+   ],
+   "verbes": []
+  },
+  "0.01:5": {
+   "he": "דוד וחנה לומדים עברית.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:6": {
+   "he": "דוד וחנה לומדים עברית בתל אביב.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:7": {
+   "he": "חנה גרה בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:8": {
+   "he": "דוד גר בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:9": {
+   "he": "כן, חנה תלמידה.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "תלמידה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.01:10": {
+   "he": "מה דוד וחנה לומדים ?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:11": {
+   "he": "איפה דוד וחנה לומדים עברית ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:12": {
+   "he": "איפה חנה גרה ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:13": {
+   "he": "איפה דוד גר ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:14": {
+   "he": "חנה תלמידה ?",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "תלמידה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.01:15": {
+   "he": "אלי: אני אלי, מי אתה? אתה רוני?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.01:16": {
+   "he": "איציק: לא, אני לא רוני, אני איציק.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.01:17": {
+   "he": "אלי: זה דוד, זאת חנה. הוא תלמיד, היא תלמידה.",
+   "mots": [
+    {
+     "key": "זה",
+     "surface": "זה"
+    },
+    {
+     "key": "זאת",
+     "surface": "זאת"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמיד"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמידה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.01:18": {
+   "he": "איציק: מה הם לומדים?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:19": {
+   "he": "אלי: הם לומדים עברית.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:20": {
+   "he": "איציק: חנה ודוד, איפה אתם לומדים עברית?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:21": {
+   "he": "חנה ודוד: אנחנו לומדים עברית בתל אביב.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:22": {
+   "he": "אלי: חנה, איפה את גרה?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:23": {
+   "he": "חנה: אני גרה בתל אביב. דוד, איפה אתה גר?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.01:24": {
+   "he": "דוד: גם אני גר בתל אביב.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:0": {
+   "he": "הוא קורא ספר בכיתה.",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:1": {
+   "he": "חנה ולאה קוראות עיתון וכותבות מכתב.",
+   "mots": [
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    },
+    {
+     "key": "מכתב",
+     "surface": "מכתב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "וכותבות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:2": {
+   "he": "דוד יושב בכיתה.",
+   "mots": [
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.02:3": {
+   "he": "הם לא גרים בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:4": {
+   "he": "- את לומדת עברית בתל אביב? - כן, אני לומדת עברית בתל אביב.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:5": {
+   "he": "- חנה ולאה תלמידות? - כן, הן תלמידות.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "תלמידות"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמידות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.02:6": {
+   "he": "רוני קורא עיתון.",
+   "mots": [
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:7": {
+   "he": "דוד כותב מכתב לחנה.",
+   "mots": [
+    {
+     "key": "מכתב",
+     "surface": "מכתב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:8": {
+   "he": "חנה גרה בישראל.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:9": {
+   "he": "רוני מישראל.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.02:10": {
+   "he": "יעל ושלמה גרים בישראל.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:11": {
+   "he": "יעל ושלמה לומדים עברית.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:12": {
+   "he": "מה רוני קורא ?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:13": {
+   "he": "מה דוד כותב ?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:14": {
+   "he": "איפה חנה גרה ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:15": {
+   "he": "מאיפה רוני ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.02:16": {
+   "he": "איפה יעל ושלמה גרים ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:17": {
+   "he": "מה יעל ושלמה לומדים ?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:18": {
+   "he": "דוד: שלום רוני, מה אתה קורא ?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:19": {
+   "he": "רוני: אני קורא עיתון, ואתה דוד מה אתה כותב ?",
+   "mots": [
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:20": {
+   "he": "דוד: אני כותב מכתב. המכתב לחנה, היא גרה בישראל.",
+   "mots": [
+    {
+     "key": "מכתב",
+     "surface": "מכתב"
+    },
+    {
+     "key": "מכתב",
+     "surface": "המכתב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.02:21": {
+   "he": "רוני: חנה מישראל ?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.02:22": {
+   "he": "דוד: כן, היא מישראל. ואתה רוני, מאיפה אתה ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.02:23": {
+   "he": "רוני: גם אני מישראל.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.02:24": {
+   "he": "דוד: רוני, מי אלה ?",
+   "mots": [
+    {
+     "key": "זה",
+     "surface": "אלה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.02:25": {
+   "he": "רוני: זה שלמה וזאת יעל. הם גם גרים בישראל. בישראל הם לומדים עברית. הם לומדים בכיתה. בכיתה הם יושבים, כותבים וקוראים. הכיתה בתל אביב.",
+   "mots": [
+    {
+     "key": "זה",
+     "surface": "זה"
+    },
+    {
+     "key": "זאת",
+     "surface": "וזאת"
+    },
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "כיתה",
+     "surface": "הכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "כותבים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "וקוראים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:0": {
+   "he": "איפה אתה גר?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:1": {
+   "he": "אני קורא ספר!",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:2": {
+   "he": "זה ספר, זה עיתון, זה מכתב.",
+   "mots": [
+    {
+     "key": "זה",
+     "surface": "זה"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "זה",
+     "surface": "זה"
+    },
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    },
+    {
+     "key": "זה",
+     "surface": "זה"
+    },
+    {
+     "key": "מכתב",
+     "surface": "מכתב"
+    }
+   ],
+   "verbes": []
+  },
+  "0.03:3": {
+   "he": "כן זאת שרה, זאת תלמידה.",
+   "mots": [
+    {
+     "key": "זאת",
+     "surface": "זאת"
+    },
+    {
+     "key": "זאת",
+     "surface": "זאת"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמידה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.03:4": {
+   "he": "היא לומדת עברית בכיתה, היא לא מישראל.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:5": {
+   "he": "התלמידים לומדים עברית, הם מתל אביב.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "התלמידים"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:6": {
+   "he": "דוד, מי הם? ומה הם כותבים?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותבים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:7": {
+   "he": "בתל אביב התלמידים יושבים וקוראים עיתון.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "התלמידים"
+    },
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "וקוראים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:8": {
+   "he": "אני לומד עברית, אני מתל אביב.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:9": {
+   "he": "אני קורא ספר ואתה כותב מכתב לחנה.",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "מכתב",
+     "surface": "מכתב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:10": {
+   "he": "- מאיפה אתה? - אני מישראל.",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.03:11": {
+   "he": "גם הם גרים בתל אביב ולומדים עברית.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "ולומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.03:12": {
+   "he": "איפה אתה יושב?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.03:13": {
+   "he": "גם אתם כותבים מכתבים?",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "מכתב",
+     "surface": "מכתבים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותבים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:0": {
+   "he": "לאן אתם טסים ?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טסים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:1": {
+   "he": "לאן אתן נוסעות ? - אנחנו נוסעות לפריז.",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    },
+    {
+     "key": "פריז",
+     "surface": "לפריז"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסעות",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "לנסוע",
+     "surface": "נוסעות",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:2": {
+   "he": "חנה מטיילת בפריז עם שלמה.",
+   "mots": [
+    {
+     "key": "פריז",
+     "surface": "בפריז"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטיילת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.04:3": {
+   "he": "מה אתה עושה בישראל ? - אני מטייל בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטייל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:4": {
+   "he": "שלמה טס לישראל.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:5": {
+   "he": "דוד נוסע לפריז.",
+   "mots": [
+    {
+     "key": "פריז",
+     "surface": "לפריז"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:6": {
+   "he": "דוד נוסע ברכבת.",
+   "mots": [
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:7": {
+   "he": "דוד נוסע עם חנה.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.04:8": {
+   "he": "שלמה מטייל בירושלים ובתל אביב.",
+   "mots": [
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטייל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:9": {
+   "he": "לאן שלמה טס ?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:10": {
+   "he": "לאן דוד נוסע ?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:11": {
+   "he": "דוד נוסע ברכבת או טס במטוס ?",
+   "mots": [
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    },
+    {
+     "key": "מטוס",
+     "surface": "במטוס"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "ב"
+    }
+   ]
+  },
+  "0.04:12": {
+   "he": "עם מי דוד נוסע ?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.04:13": {
+   "he": "מה שלמה עושה בישראל ?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.04:14": {
+   "he": "דוד: שלום שלמה, לאן אתה טס?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:15": {
+   "he": "שלמה: אני טס לישראל במטוס ואתה דוד לאן אתה נוסע?",
+   "mots": [
+    {
+     "key": "מטוס",
+     "surface": "במטוס"
+    },
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": "ב"
+    },
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:16": {
+   "he": "דוד: אני נוסע ברכבת לפריז.",
+   "mots": [
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    },
+    {
+     "key": "פריז",
+     "surface": "לפריז"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:17": {
+   "he": "שלמה: עם מי אתה נוסע?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.04:18": {
+   "he": "דוד: אני נוסע עם חנה.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.04:19": {
+   "he": "פריז זאת עיר גדולה ויפה.",
+   "mots": [
+    {
+     "key": "פריז",
+     "surface": "פריז"
+    },
+    {
+     "key": "זאת",
+     "surface": "זאת"
+    },
+    {
+     "key": "עיר",
+     "surface": "עיר"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדולה"
+    },
+    {
+     "key": "יפה",
+     "surface": "ויפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.04:20": {
+   "he": "שלמה: גם ירושלים זאת עיר גדולה ויפה.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "ירושלים"
+    },
+    {
+     "key": "זאת",
+     "surface": "זאת"
+    },
+    {
+     "key": "עיר",
+     "surface": "עיר"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדולה"
+    },
+    {
+     "key": "יפה",
+     "surface": "ויפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.04:21": {
+   "he": "דוד: שלמה, מה אתה עושה בישראל?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.04:22": {
+   "he": "שלמה: בישראל אני מטייל בירושלים ובתל-אביב.",
+   "mots": [
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטייל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:23": {
+   "he": "איפה אתה לומד?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:24": {
+   "he": "אני לומד בבית.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "בבית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:25": {
+   "he": "לאן אתה נוסע?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.04:26": {
+   "he": "אני נוסע לישראל.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:0": {
+   "he": "הן גרות בתל אביב ודוד גר בירושלים.",
+   "mots": [
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרות",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:1": {
+   "he": "-אתם לומדים בתל אביב? -כן אנחנו לומדים בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:2": {
+   "he": "חנה ושרה גרות בתל אביב. הן לומדות עברית.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרות",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:3": {
+   "he": "שלמה גר בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:4": {
+   "he": "לא, אין טלוויזיה בדירה.",
+   "mots": [
+    {
+     "key": "טלוויזיה",
+     "surface": "טלוויזיה"
+    },
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:5": {
+   "he": "שלמה לומד בדירה, קורא ספר ושומע מוסיקה.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "מוסיקה",
+     "surface": "מוסיקה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לשמוע",
+     "surface": "ושומע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:6": {
+   "he": "מהחלון בדירה הוא רואה מכוניות, אוטובוסים וגם גינה גדולה.",
+   "mots": [
+    {
+     "key": "חלון",
+     "surface": "מהחלון"
+    },
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "מכונית",
+     "surface": "מכוניות"
+    },
+    {
+     "key": "אוטובוס",
+     "surface": "אוטובוסים"
+    },
+    {
+     "key": "גם",
+     "surface": "וגם"
+    },
+    {
+     "key": "גינה",
+     "surface": "גינה"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדולה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:7": {
+   "he": "איפה שלמה גר ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:8": {
+   "he": "יש טלוויזיה בדירה ?",
+   "mots": [
+    {
+     "key": "טלוויזיה",
+     "surface": "טלוויזיה"
+    },
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:9": {
+   "he": "מה שלמה עושה בדירה ?",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:10": {
+   "he": "מה שלמה רואה מהחלון ?",
+   "mots": [
+    {
+     "key": "חלון",
+     "surface": "מהחלון"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:11": {
+   "he": "שלמה גר בתל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:12": {
+   "he": "הוא לומד עברית באולפן בתל אביב.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "אולפן",
+     "surface": "באולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:13": {
+   "he": "הוא גר על יד תל אביב בדירה קטנה.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "קטן",
+     "surface": "קטנה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": "על יד"
+    }
+   ]
+  },
+  "0.05:14": {
+   "he": "בדירה יש שולחן גדול כיסא ומיטה קטנה.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "שולחן",
+     "surface": "שולחן"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדול"
+    },
+    {
+     "key": "כיסא",
+     "surface": "כיסא"
+    },
+    {
+     "key": "מיטה",
+     "surface": "ומיטה"
+    },
+    {
+     "key": "קטן",
+     "surface": "קטנה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:15": {
+   "he": "בדירה יש ספרים אבל אין טלוויזיה.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    },
+    {
+     "key": "אבל",
+     "surface": "אבל"
+    },
+    {
+     "key": "טלוויזיה",
+     "surface": "טלוויזיה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:16": {
+   "he": "שלמה לומד בדירה, קורא ספר ושומע מוסיקה.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "מוסיקה",
+     "surface": "מוסיקה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לשמוע",
+     "surface": "ושומע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:17": {
+   "he": "מהחלון בדירה הוא רואה מכוניות, אוטובוסים וגם גינה גדולה.",
+   "mots": [
+    {
+     "key": "חלון",
+     "surface": "מהחלון"
+    },
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "מכונית",
+     "surface": "מכוניות"
+    },
+    {
+     "key": "אוטובוס",
+     "surface": "אוטובוסים"
+    },
+    {
+     "key": "גם",
+     "surface": "וגם"
+    },
+    {
+     "key": "גינה",
+     "surface": "גינה"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדולה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:18": {
+   "he": "בשבת, שלמה לא עובד ולא לומד הוא נח.",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לנוח",
+     "surface": "נח",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.05:19": {
+   "he": "אין ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:20": {
+   "he": "יש ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:21": {
+   "he": "אין תלמידים בכיתה",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "תלמידים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:22": {
+   "he": "יש תלמידים בכיתה",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "תלמידים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:23": {
+   "he": "אין עיתון",
+   "mots": [
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    }
+   ],
+   "verbes": []
+  },
+  "0.05:24": {
+   "he": "יש עיתון",
+   "mots": [
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:0": {
+   "he": "איפה אתה?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:1": {
+   "he": "לאן אתה טס?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.06:2": {
+   "he": "אני נוסע ברכבת לתל אביב.",
+   "mots": [
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.06:3": {
+   "he": "ירושלים, זאת עיר קטנה?",
+   "mots": [
+    {
+     "key": "ירושלים",
+     "surface": "ירושלים"
+    },
+    {
+     "key": "זאת",
+     "surface": "זאת"
+    },
+    {
+     "key": "עיר",
+     "surface": "עיר"
+    },
+    {
+     "key": "קטן",
+     "surface": "קטנה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:4": {
+   "he": "דוד, מה אתה עושה בפריז?",
+   "mots": [
+    {
+     "key": "פריז",
+     "surface": "בפריז"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:5": {
+   "he": "בדירה בתל אביב יש שולחן, כיסאות וטלוויזיה.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "שולחן",
+     "surface": "שולחן"
+    },
+    {
+     "key": "כיסא",
+     "surface": "כיסאות"
+    },
+    {
+     "key": "טלוויזיה",
+     "surface": "וטלוויזיה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:6": {
+   "he": "בשבת הם לא עובדים, הם נחים.",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לנוח",
+     "surface": "נחים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.06:7": {
+   "he": "אתה שומע מוזיקה והיא לומדת.",
+   "mots": [
+    {
+     "key": "מוסיקה",
+     "surface": "מוזיקה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשמוע",
+     "surface": "שומע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "לומדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.06:8": {
+   "he": "בגינה אין מכוניות.",
+   "mots": [
+    {
+     "key": "גינה",
+     "surface": "בגינה"
+    },
+    {
+     "key": "מכונית",
+     "surface": "מכוניות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:9": {
+   "he": "בפריז יש מכוניות וגם אוטובוסים.",
+   "mots": [
+    {
+     "key": "פריז",
+     "surface": "בפריז"
+    },
+    {
+     "key": "מכונית",
+     "surface": "מכוניות"
+    },
+    {
+     "key": "גם",
+     "surface": "וגם"
+    },
+    {
+     "key": "אוטובוס",
+     "surface": "אוטובוסים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:10": {
+   "he": "ליד השולחן יש מיטה גדולה ויפה.",
+   "mots": [
+    {
+     "key": "שולחן",
+     "surface": "השולחן"
+    },
+    {
+     "key": "מיטה",
+     "surface": "מיטה"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדולה"
+    },
+    {
+     "key": "יפה",
+     "surface": "ויפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.06:11": {
+   "he": "מהחלון של הדירה, הוא רואה גינה יפה.",
+   "mots": [
+    {
+     "key": "חלון",
+     "surface": "מהחלון"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "דירה",
+     "surface": "הדירה"
+    },
+    {
+     "key": "גינה",
+     "surface": "גינה"
+    },
+    {
+     "key": "יפה",
+     "surface": "יפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:0": {
+   "he": "בבוקר הם קמים מוקדם.",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    },
+    {
+     "key": "מוקדם",
+     "surface": "מוקדם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקום",
+     "surface": "קמים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:1": {
+   "he": "שרה מתרחצת בערב.",
+   "mots": [
+    {
+     "key": "ערב",
+     "surface": "בערב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להתרחץ",
+     "surface": "מתרחצת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:2": {
+   "he": "התלמידים מדברים בכיתה.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "התלמידים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לדבר",
+     "surface": "מדברים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:3": {
+   "he": "את אוכלת במסעדה בערב?",
+   "mots": [
+    {
+     "key": "מסעדה",
+     "surface": "במסעדה"
+    },
+    {
+     "key": "ערב",
+     "surface": "בערב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:4": {
+   "he": "שלמה לומד עברית בכיתה בירושלים.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:5": {
+   "he": "שלמה אוכל עוגה ופירות בבוקר.",
+   "mots": [
+    {
+     "key": "עוגה",
+     "surface": "עוגה"
+    },
+    {
+     "key": "פרי",
+     "surface": "ופירות"
+    },
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:6": {
+   "he": "שלמה שותה קפה בבוקר.",
+   "mots": [
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    },
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.07:7": {
+   "he": "שלמה יושב על יד חנה.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.07:8": {
+   "he": "איפה שלמה לומד עברית ?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:9": {
+   "he": "מה שלמה אוכל בבוקר ?",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:10": {
+   "he": "מה שלמה שותה בבוקר ?",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.07:11": {
+   "he": "על יד מי שלמה יושב ?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.07:12": {
+   "he": "שלמה לומד עברית בכיתה בירושלים.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:13": {
+   "he": "בבוקר הוא קם מוקדם, מתרחץ ואוכל ארוחת בוקר עוגה, פירות ושותה קפה.",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    },
+    {
+     "key": "מוקדם",
+     "surface": "מוקדם"
+    },
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    },
+    {
+     "key": "בוקר",
+     "surface": "בוקר"
+    },
+    {
+     "key": "עוגה",
+     "surface": "עוגה"
+    },
+    {
+     "key": "פרי",
+     "surface": "פירות"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקום",
+     "surface": "קם",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "להתרחץ",
+     "surface": "מתרחץ",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאכול",
+     "surface": "ואוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:14": {
+   "he": "הוא נוסע באוטובוס לאולפן.",
+   "mots": [
+    {
+     "key": "אוטובוס",
+     "surface": "באוטובוס"
+    },
+    {
+     "key": "אולפן",
+     "surface": "לאולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:15": {
+   "he": "בכיתה יש הרבה תלמידים.",
+   "mots": [
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמידים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.07:16": {
+   "he": "חנה באה גם ללמוד.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "ללמוד",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:17": {
+   "he": "שלמה יושב על יד חנה.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.07:18": {
+   "he": "בצהריים הוא הולך לאכול במסעדה ארוחת צהריים עם החברים בכיתה.",
+   "mots": [
+    {
+     "key": "צהרים",
+     "surface": "בצהריים"
+    },
+    {
+     "key": "מסעדה",
+     "surface": "במסעדה"
+    },
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    },
+    {
+     "key": "צהרים",
+     "surface": "צהריים"
+    },
+    {
+     "key": "חבר",
+     "surface": "החברים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "הולך",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאכול",
+     "surface": "לאכול",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:19": {
+   "he": "הם יושבים, אוכלים, ומדברים.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לדבר",
+     "surface": "ומדברים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:20": {
+   "he": "בערב הוא הולך לקולנוע עם חנה.",
+   "mots": [
+    {
+     "key": "ערב",
+     "surface": "בערב"
+    },
+    {
+     "key": "קולנוע",
+     "surface": "לקולנוע"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "הולך",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.07:21": {
+   "he": "הם רוצים לראות סרט טוב בקולנוע.",
+   "mots": [
+    {
+     "key": "סרט",
+     "surface": "סרט"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    },
+    {
+     "key": "קולנוע",
+     "surface": "בקולנוע"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לראות",
+     "surface": "לראות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.08:0": {
+   "he": "יש להם גינה יפה.",
+   "mots": [
+    {
+     "key": "גינה",
+     "surface": "גינה"
+    },
+    {
+     "key": "יפה",
+     "surface": "יפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:1": {
+   "he": "יש לו מיטה.",
+   "mots": [
+    {
+     "key": "מיטה",
+     "surface": "מיטה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:2": {
+   "he": "- שרה, יש לך חבר? - לא, אין לי חבר.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "חבר"
+    },
+    {
+     "key": "חבר",
+     "surface": "חבר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:3": {
+   "he": "אנחנו גרים בתל אביב ויש לנו מכונית.",
+   "mots": [
+    {
+     "key": "מכונית",
+     "surface": "מכונית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.08:4": {
+   "he": "אין לי ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:5": {
+   "he": "יש לי ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:6": {
+   "he": "יש לרוני ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:7": {
+   "he": "לרוני יש ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:8": {
+   "he": "אין לרוני ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.08:9": {
+   "he": "לרוני אין ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:0": {
+   "he": "אנחנו עושים הרבה דברים בשיעור.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "דבר",
+     "surface": "דברים"
+    },
+    {
+     "key": "שיעור",
+     "surface": "בשיעור"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:1": {
+   "he": "המורים מלמדים טוב.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "המורים"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמד",
+     "surface": "מלמדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:2": {
+   "he": "חנה אוהבת ללמוד עם דוד.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהבת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "ללמוד",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.09:3": {
+   "he": "הן מטיילות במרכז העיר.",
+   "mots": [
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטיילות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:4": {
+   "he": "דוד עושה הרבה דברים בשיעור, הוא לומד לקרוא לכתוב וגם כמובן לדבר.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "דבר",
+     "surface": "דברים"
+    },
+    {
+     "key": "שיעור",
+     "surface": "בשיעור"
+    },
+    {
+     "key": "גם",
+     "surface": "וגם"
+    },
+    {
+     "key": "כמובן",
+     "surface": "כמובן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "לקרוא",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "לכתוב",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לדבר",
+     "surface": "לדבר",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:5": {
+   "he": "דוד מספר לתלמידים מאיפה הוא בא.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "לתלמידים"
+    },
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לספר",
+     "surface": "מספר",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:6": {
+   "he": "כן, יש למורה הרבה הרבה סבלנות.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "למורה"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "סבלנות",
+     "surface": "סבלנות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:7": {
+   "he": "לא, בשבת אין לדוד שיעור.",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    },
+    {
+     "key": "שיעור",
+     "surface": "שיעור"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:8": {
+   "he": "דוד מטייל במרכז העיר.",
+   "mots": [
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטייל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:9": {
+   "he": "מה דוד עושה בשיעור?",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "בשיעור"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:10": {
+   "he": "מה דוד מספר לתלמידים בכיתה?",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "לתלמידים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לספר",
+     "surface": "מספר",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:11": {
+   "he": "יש למורה סבלנות?",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "למורה"
+    },
+    {
+     "key": "סבלנות",
+     "surface": "סבלנות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:12": {
+   "he": "לדוד יש שיעור בשבת?",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "שיעור"
+    },
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:13": {
+   "he": "איפה דוד מטייל בשבת?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    },
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטייל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:14": {
+   "he": "לדוד יש שיעור.",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "שיעור"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:15": {
+   "he": "בשיעור הוא עושה הרבה דברים, הוא לומד לקרוא לכתוב וגם כמובן לדבר.",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "בשיעור"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "דבר",
+     "surface": "דברים"
+    },
+    {
+     "key": "גם",
+     "surface": "וגם"
+    },
+    {
+     "key": "כמובן",
+     "surface": "כמובן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "לקרוא",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "לכתוב",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לדבר",
+     "surface": "לדבר",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:16": {
+   "he": "בכיתה הוא מספר לתלמידים מאיפה הוא בא.",
+   "mots": [
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "לתלמידים"
+    },
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לספר",
+     "surface": "מספר",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:17": {
+   "he": "לדוד יש מורה טובה.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "מורה"
+    },
+    {
+     "key": "טוב",
+     "surface": "טובה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:18": {
+   "he": "הוא אוהב ללמוד עם המורה והתלמידים.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "המורה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "והתלמידים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "ללמוד",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.09:19": {
+   "he": "יש לו גם חברים טובים בכיתה.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    },
+    {
+     "key": "טוב",
+     "surface": "טובים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:20": {
+   "he": "המורה מלמדת טוב ויש לה הרבה הרבה סבלנות.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "המורה"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "סבלנות",
+     "surface": "סבלנות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמד",
+     "surface": "מלמדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:21": {
+   "he": "בשבת דוד לא לומד, אין לו שיעור, יש לו זמן לטייל במרכז העיר.",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    },
+    {
+     "key": "שיעור",
+     "surface": "שיעור"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לטייל",
+     "surface": "לטייל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.09:22": {
+   "he": "במרכז העיר יש הרבה חנויות והרבה הרבה מכוניות ורעש.",
+   "mots": [
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "חנות",
+     "surface": "חנויות"
+    },
+    {
+     "key": "הרבה",
+     "surface": "והרבה"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "מכונית",
+     "surface": "מכוניות"
+    },
+    {
+     "key": "רעש",
+     "surface": "ורעש"
+    }
+   ],
+   "verbes": []
+  },
+  "0.09:23": {
+   "he": "אבל אין הרבה מסעדות.",
+   "mots": [
+    {
+     "key": "אבל",
+     "surface": "אבל"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "מסעדה",
+     "surface": "מסעדות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.10:0": {
+   "he": "אנחנו אוכלים פירות.",
+   "mots": [
+    {
+     "key": "פרי",
+     "surface": "פירות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:1": {
+   "he": "הם רוצים לראות את הסרט הזה.",
+   "mots": [
+    {
+     "key": "סרט",
+     "surface": "הסרט"
+    },
+    {
+     "key": "זה",
+     "surface": "הזה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לראות",
+     "surface": "לראות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:2": {
+   "he": "אתה אוהב את הספר הזה?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    },
+    {
+     "key": "זה",
+     "surface": "הזה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:3": {
+   "he": "היא שומעת את דוד.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לשמוע",
+     "surface": "שומעת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:4": {
+   "he": "אתם לא אוכלים את העוגה הזאת?",
+   "mots": [
+    {
+     "key": "עוגה",
+     "surface": "העוגה"
+    },
+    {
+     "key": "זאת",
+     "surface": "הזאת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:5": {
+   "he": "דוד רואה סרט. הוא רואה את הסרט עם חנה.",
+   "mots": [
+    {
+     "key": "סרט",
+     "surface": "סרט"
+    },
+    {
+     "key": "סרט",
+     "surface": "הסרט"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:6": {
+   "he": "המורה מלמדת תלמידים. המורה מלמדת את התלמידים בכיתה באולפן.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "המורה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "תלמידים"
+    },
+    {
+     "key": "מורה",
+     "surface": "המורה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "התלמידים"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "אולפן",
+     "surface": "באולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמד",
+     "surface": "מלמדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמד",
+     "surface": "מלמדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:7": {
+   "he": "דוד אוהב לטייל בתל אביב. הוא אוהב את תל אביב.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לטייל",
+     "surface": "לטייל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:8": {
+   "he": "דוד עושה קפה. הוא עושה את הקפה לחנה.",
+   "mots": [
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    },
+    {
+     "key": "קפה",
+     "surface": "הקפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.10:9": {
+   "he": "אני אוכל את התפוח",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:10": {
+   "he": "אני אוכל תפוח",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:11": {
+   "he": "אני לומד את השיעור",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:12": {
+   "he": "אני לומד שיעור",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "שיעור"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:13": {
+   "he": "אני כותבת את המכתב",
+   "mots": [
+    {
+     "key": "מכתב",
+     "surface": "המכתב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותבת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:14": {
+   "he": "אני כותבת מכתב",
+   "mots": [
+    {
+     "key": "מכתב",
+     "surface": "מכתב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותבת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:15": {
+   "he": "אני קורא את הספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:16": {
+   "he": "אני קורא ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:17": {
+   "he": "אני רוצה את העוגה הזאת",
+   "mots": [
+    {
+     "key": "עוגה",
+     "surface": "העוגה"
+    },
+    {
+     "key": "זאת",
+     "surface": "הזאת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:18": {
+   "he": "אני רוצה עוגה",
+   "mots": [
+    {
+     "key": "עוגה",
+     "surface": "עוגה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.10:19": {
+   "he": "אני אוהב את חנה",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:0": {
+   "he": "אחרי השיעור המורה נחה.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    },
+    {
+     "key": "מורה",
+     "surface": "המורה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנוח",
+     "surface": "נחה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:1": {
+   "he": "לאה וחנה פותחות את הספרים.",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "הספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.11:2": {
+   "he": "דוד רואה את חנה כמעט כל יום.",
+   "mots": [
+    {
+     "key": "כמעט",
+     "surface": "כמעט"
+    },
+    {
+     "key": "כל",
+     "surface": "כל"
+    },
+    {
+     "key": "יום",
+     "surface": "יום"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:3": {
+   "he": "הם נחים בבית.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "בבית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנוח",
+     "surface": "נחים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:4": {
+   "he": "אחרי חודש הוא מדבר יותר טוב.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "חודש",
+     "surface": "חודש"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לדבר",
+     "surface": "מדבר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:5": {
+   "he": "אחרי שאני קם אני מתרחץ.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקום",
+     "surface": "קם",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "להתרחץ",
+     "surface": "מתרחץ",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:6": {
+   "he": "בבוקר אנחנו הולכים לאולפן אחר כך אנחנו נחים.",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    },
+    {
+     "key": "אולפן",
+     "surface": "לאולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "הולכים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "לנוח",
+     "surface": "נחים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:7": {
+   "he": "אחרי היום הזה היא רוצה לטייל.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "יום",
+     "surface": "היום"
+    },
+    {
+     "key": "זה",
+     "surface": "הזה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לטייל",
+     "surface": "לטייל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:8": {
+   "he": "לדוד יש הרבה חברים.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.11:9": {
+   "he": "החברים של דוד לומדים גם באולפן.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "החברים"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "אולפן",
+     "surface": "באולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:10": {
+   "he": "הם רואים את דוד כמעט כל יום בכיתה.",
+   "mots": [
+    {
+     "key": "כמעט",
+     "surface": "כמעט"
+    },
+    {
+     "key": "כל",
+     "surface": "כל"
+    },
+    {
+     "key": "יום",
+     "surface": "יום"
+    },
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:11": {
+   "he": "בכיתה דוד לומד, פותח את הספר וקורא.",
+   "mots": [
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "וקורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:12": {
+   "he": "עכשיו, אחרי חודש הוא קורא יותר טוב.",
+   "mots": [
+    {
+     "key": "עכשיו",
+     "surface": "עכשיו"
+    },
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "חודש",
+     "surface": "חודש"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:13": {
+   "he": "אחרי השיעור הוא עייף צמא ורעב.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    },
+    {
+     "key": "עייף",
+     "surface": "עייף"
+    },
+    {
+     "key": "צמא",
+     "surface": "צמא"
+    },
+    {
+     "key": "רעב",
+     "surface": "ורעב"
+    }
+   ],
+   "verbes": []
+  },
+  "0.11:14": {
+   "he": "אחרי השיעור הוא אוכל בבית ונח.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    },
+    {
+     "key": "בית",
+     "surface": "בבית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לנוח",
+     "surface": "ונח",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:15": {
+   "he": "אחר כך הוא לומד את השיעור.",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:16": {
+   "he": "הוא רוצה ואוהב ללמוד את השיעור בבית קפה עם חנה.",
+   "mots": [
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    },
+    {
+     "key": "בית",
+     "surface": "בבית"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאהוב",
+     "surface": "ואוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמוד",
+     "surface": "ללמוד",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:17": {
+   "he": "הם שותים קפה ואוכלים עוגה טעימה ופירות.",
+   "mots": [
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    },
+    {
+     "key": "עוגה",
+     "surface": "עוגה"
+    },
+    {
+     "key": "טעים",
+     "surface": "טעימה"
+    },
+    {
+     "key": "פרי",
+     "surface": "ופירות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "ואוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:18": {
+   "he": "אחרי שהם לומדים ביחד הם הולכים לטייל במרכז העיר.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "ביחד",
+     "surface": "ביחד"
+    },
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללכת",
+     "surface": "הולכים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לטייל",
+     "surface": "לטייל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:19": {
+   "he": "הוא אוכל ארוחת בוקר אחר כך הוא קורא עיתון.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    },
+    {
+     "key": "בוקר",
+     "surface": "בוקר"
+    },
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:20": {
+   "he": "אחרי השיעור, הוא נח.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנוח",
+     "surface": "נח",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:21": {
+   "he": "אחרי חודש הוא קורא יותר טוב.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "חודש",
+     "surface": "חודש"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.11:22": {
+   "he": "אחרי שהם שותים קפה הם הולכים לטייל.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "הולכים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לטייל",
+     "surface": "לטייל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:0": {
+   "he": "היא מספרת לתלמידים מאיפה היא.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "לתלמידים"
+    },
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לספר",
+     "surface": "מספרת",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:1": {
+   "he": "הם רוצים לאכול במסעדה.",
+   "mots": [
+    {
+     "key": "מסעדה",
+     "surface": "במסעדה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאכול",
+     "surface": "לאכול",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:2": {
+   "he": "המורות פותחות את הספרים.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "המורות"
+    },
+    {
+     "key": "ספר",
+     "surface": "הספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.12:3": {
+   "he": "אתם עובדים כל יום?",
+   "mots": [
+    {
+     "key": "כל",
+     "surface": "כל"
+    },
+    {
+     "key": "יום",
+     "surface": "יום"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:4": {
+   "he": "היא מטיילת במרכז העיר.",
+   "mots": [
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטיילת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:5": {
+   "he": "כל בוקר דוד קם ומתרחץ.",
+   "mots": [
+    {
+     "key": "כל",
+     "surface": "כל"
+    },
+    {
+     "key": "בוקר",
+     "surface": "בוקר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקום",
+     "surface": "קם",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "להתרחץ",
+     "surface": "ומתרחץ",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:6": {
+   "he": "אנחנו אוהבים לקרוא עיתון בעברית.",
+   "mots": [
+    {
+     "key": "עיתון",
+     "surface": "עיתון"
+    },
+    {
+     "key": "עברית",
+     "surface": "בעברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהבים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "לקרוא",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:7": {
+   "he": "היא טסה לישראל במטוס.",
+   "mots": [
+    {
+     "key": "מטוס",
+     "surface": "במטוס"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טסה",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": "ב"
+    }
+   ]
+  },
+  "0.12:8": {
+   "he": "אני נוסע ברכבת לפריז.",
+   "mots": [
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    },
+    {
+     "key": "פריז",
+     "surface": "לפריז"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:9": {
+   "he": "הן רואות טלוויזיה ושומעות מוזיקה.",
+   "mots": [
+    {
+     "key": "טלוויזיה",
+     "surface": "טלוויזיה"
+    },
+    {
+     "key": "מוסיקה",
+     "surface": "מוזיקה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לשמוע",
+     "surface": "ושומעות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:10": {
+   "he": "התלמידים לומדים והמורים מלמדים.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "התלמידים"
+    },
+    {
+     "key": "מורה",
+     "surface": "והמורים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמד",
+     "surface": "מלמדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.12:11": {
+   "he": "בבוקר אתה קם מוקדם.",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    },
+    {
+     "key": "מוקדם",
+     "surface": "מוקדם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקום",
+     "surface": "קם",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:0": {
+   "he": "אנחנו לומדים עברית באולפן, בתל אביב.",
+   "mots": [
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "אולפן",
+     "surface": "באולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:1": {
+   "he": "הן מטיילות במרכז העיר עם חברים.",
+   "mots": [
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    },
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטייל",
+     "surface": "מטיילות",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "עם"
+    }
+   ]
+  },
+  "0.13:2": {
+   "he": "איפה אתם גרים? אתם גרים בתל אביב או בחיפה?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:3": {
+   "he": "לאן אתם הולכים?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "הולכים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:4": {
+   "he": "מאיפה אתם מדברים עברית?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לדבר",
+     "surface": "מדברים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:5": {
+   "he": "אני רוצה לנסוע לפריז, אבל ברכבת, לא במטוס.",
+   "mots": [
+    {
+     "key": "פריז",
+     "surface": "לפריז"
+    },
+    {
+     "key": "אבל",
+     "surface": "אבל"
+    },
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    },
+    {
+     "key": "מטוס",
+     "surface": "במטוס"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לנסוע",
+     "surface": "לנסוע",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:6": {
+   "he": "בבוקר, הוא אוכל ארוחת בוקר ובערב הוא מתרחץ.",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    },
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    },
+    {
+     "key": "בוקר",
+     "surface": "בוקר"
+    },
+    {
+     "key": "ערב",
+     "surface": "ובערב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "להתרחץ",
+     "surface": "מתרחץ",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:7": {
+   "he": "אתה נוסע לקולנוע באוטו?",
+   "mots": [
+    {
+     "key": "קולנוע",
+     "surface": "לקולנוע"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:8": {
+   "he": "אתה הולך למסעדה ואתה אוכל עוגה ופירות טובים.",
+   "mots": [
+    {
+     "key": "מסעדה",
+     "surface": "למסעדה"
+    },
+    {
+     "key": "עוגה",
+     "surface": "עוגה"
+    },
+    {
+     "key": "פרי",
+     "surface": "ופירות"
+    },
+    {
+     "key": "טוב",
+     "surface": "טובים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "הולך",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:9": {
+   "he": "אתה נוסע באוטובוס היום?",
+   "mots": [
+    {
+     "key": "אוטובוס",
+     "surface": "באוטובוס"
+    },
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:10": {
+   "he": "אין לו הרבה זמן, הוא עובד הבוקר.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "בוקר",
+     "surface": "הבוקר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:11": {
+   "he": "איפה יש בית קפה?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    },
+    {
+     "key": "בית",
+     "surface": "בית"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.13:12": {
+   "he": "יש בית קפה במרכז העיר ליד הקולנוע.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "בית"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    },
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    },
+    {
+     "key": "קולנוע",
+     "surface": "הקולנוע"
+    }
+   ],
+   "verbes": []
+  },
+  "0.13:13": {
+   "he": "אין הרבה חנויות בחיפה, אבל אני אוהב את העיר הזאת.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "חנות",
+     "surface": "חנויות"
+    },
+    {
+     "key": "אבל",
+     "surface": "אבל"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    },
+    {
+     "key": "זאת",
+     "surface": "הזאת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:14": {
+   "he": "אין לה סבלנות וכמובן אין לה חברים.",
+   "mots": [
+    {
+     "key": "סבלנות",
+     "surface": "סבלנות"
+    },
+    {
+     "key": "כמובן",
+     "surface": "וכמובן"
+    },
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.13:15": {
+   "he": "לחנה אין הרבה זמן אבל יש לה הרבה סבלנות.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "אבל",
+     "surface": "אבל"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "סבלנות",
+     "surface": "סבלנות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.13:16": {
+   "he": "התלמיד לומד מהמורה אבל המורה מלמד את התלמיד.",
+   "mots": [
+    {
+     "key": "תלמיד",
+     "surface": "התלמיד"
+    },
+    {
+     "key": "מורה",
+     "surface": "מהמורה"
+    },
+    {
+     "key": "אבל",
+     "surface": "אבל"
+    },
+    {
+     "key": "מורה",
+     "surface": "המורה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "התלמיד"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומד",
+     "tense": "present",
+     "preposition": "מ",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללמד",
+     "surface": "מלמד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:17": {
+   "he": "אחרי חודש באולפן, הוא מדבר עברית טוב.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "חודש",
+     "surface": "חודש"
+    },
+    {
+     "key": "אולפן",
+     "surface": "באולפן"
+    },
+    {
+     "key": "עברית",
+     "surface": "עברית"
+    },
+    {
+     "key": "טוב",
+     "surface": "טוב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לדבר",
+     "surface": "מדבר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:18": {
+   "he": "אני פותח את הספר, אני קורא את הטקסט, אני כותב את השיעור.",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.13:19": {
+   "he": "הוא רעב, הוא אוכל. הוא צמא, הוא שותה.",
+   "mots": [
+    {
+     "key": "רעב",
+     "surface": "רעב"
+    },
+    {
+     "key": "צמא",
+     "surface": "צמא"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:0": {
+   "he": "אני רואה את החברים במרכז העיר.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "החברים"
+    },
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:1": {
+   "he": "אני אוהב עוגות.",
+   "mots": [
+    {
+     "key": "עוגה",
+     "surface": "עוגות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:2": {
+   "he": "אנחנו שומעים את המוזיקה בחדר.",
+   "mots": [
+    {
+     "key": "מוסיקה",
+     "surface": "המוזיקה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשמוע",
+     "surface": "שומעים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:3": {
+   "he": "היא אוכלת את העוגה הטעימה בדירה.",
+   "mots": [
+    {
+     "key": "עוגה",
+     "surface": "העוגה"
+    },
+    {
+     "key": "טעים",
+     "surface": "הטעימה"
+    },
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:4": {
+   "he": "הוא נוסע לעיר הגדולה ברכבת.",
+   "mots": [
+    {
+     "key": "עיר",
+     "surface": "לעיר"
+    },
+    {
+     "key": "גדול",
+     "surface": "הגדולה"
+    },
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "ל, ב"
+    }
+   ]
+  },
+  "0.14:5": {
+   "he": "הן טסות לישראל במטוס הגדול והיפה.",
+   "mots": [
+    {
+     "key": "מטוס",
+     "surface": "במטוס"
+    },
+    {
+     "key": "גדול",
+     "surface": "הגדול"
+    },
+    {
+     "key": "יפה",
+     "surface": "והיפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טסות",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": "ב"
+    }
+   ]
+  },
+  "0.14:6": {
+   "he": "אתם נוסעים מוקדם במכונית הגדולה עם החברים הטובים.",
+   "mots": [
+    {
+     "key": "מוקדם",
+     "surface": "מוקדם"
+    },
+    {
+     "key": "מכונית",
+     "surface": "במכונית"
+    },
+    {
+     "key": "גדול",
+     "surface": "הגדולה"
+    },
+    {
+     "key": "חבר",
+     "surface": "החברים"
+    },
+    {
+     "key": "טוב",
+     "surface": "הטובים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסעים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:7": {
+   "he": "אתה כותב את המכתב לתלמידים הטובים.",
+   "mots": [
+    {
+     "key": "מכתב",
+     "surface": "המכתב"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "לתלמידים"
+    },
+    {
+     "key": "טוב",
+     "surface": "הטובים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לכתוב",
+     "surface": "כותב",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:8": {
+   "he": "את יושבת בכיתה, לומדת את השיעור וקוראת את הספר הקטן.",
+   "mots": [
+    {
+     "key": "כיתה",
+     "surface": "בכיתה"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    },
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    },
+    {
+     "key": "קטן",
+     "surface": "הקטן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללמוד",
+     "surface": "לומדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "וקוראת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.14:9": {
+   "he": "מי רוצה ללכת למסעדה הגדולה?",
+   "mots": [
+    {
+     "key": "מסעדה",
+     "surface": "למסעדה"
+    },
+    {
+     "key": "גדול",
+     "surface": "הגדולה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "ללכת",
+     "surface": "ללכת",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:0": {
+   "he": "איפה חנה גרה?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:1": {
+   "he": "מה אתם אוהבים לשתות?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהבים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:2": {
+   "he": "לאן אתה טס?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לטוס",
+     "surface": "טס",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:3": {
+   "he": "למה הם לא אוכלים?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:4": {
+   "he": "איך את נוסעת לאולפן?",
+   "mots": [
+    {
+     "key": "אולפן",
+     "surface": "לאולפן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסעת",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:5": {
+   "he": "לאיזו עיר את נוסעת?",
+   "mots": [
+    {
+     "key": "עיר",
+     "surface": "עיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסעת",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:6": {
+   "he": "את מי אתה רואה היום?",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:7": {
+   "he": "איזה פרי אתה רוצה לאכול?",
+   "mots": [
+    {
+     "key": "פרי",
+     "surface": "פרי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאכול",
+     "surface": "לאכול",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.15:8": {
+   "he": "מאיפה הם באים?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:0": {
+   "he": "איך קוראים לך?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:1": {
+   "he": "מתי אתן באות לבקר בישראל?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.16:2": {
+   "he": "מה הוא הכי אוהב בישראל?",
+   "mots": [
+    {
+     "key": "הכי",
+     "surface": "הכי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:3": {
+   "he": "איפה התלמידים גרים?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "איפה"
+    },
+    {
+     "key": "תלמיד",
+     "surface": "התלמידים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:4": {
+   "he": "איזה ספר את קוראת?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:5": {
+   "he": "מתי הן נוסעות לישראל?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסעות",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:6": {
+   "he": "דוד מישראל.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.16:7": {
+   "he": "הוא רופא.",
+   "mots": [
+    {
+     "key": "רופא",
+     "surface": "רופא"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:8": {
+   "he": "לחנה יש שלושה ילדים.",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:9": {
+   "he": "לא, דוד לא נשוי, הוא רווק.",
+   "mots": [
+    {
+     "key": "נשוי",
+     "surface": "נשוי"
+    },
+    {
+     "key": "רווק",
+     "surface": "רווק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:10": {
+   "he": "המשפחה של חנה גרה בירושלים.",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "המשפחה"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:11": {
+   "he": "מאיפה דוד?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:12": {
+   "he": "במה הוא עובד?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובד",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:13": {
+   "he": "כמה ילדים יש לחנה?",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:14": {
+   "he": "דוד נשוי?",
+   "mots": [
+    {
+     "key": "נשוי",
+     "surface": "נשוי"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:15": {
+   "he": "באיזו עיר המשפחה של חנה גרה?",
+   "mots": [
+    {
+     "key": "עיר",
+     "surface": "עיר"
+    },
+    {
+     "key": "משפחה",
+     "surface": "המשפחה"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:16": {
+   "he": "חנה: שלום, קוראים לי חנה, איך קוראים לך?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "קוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:17": {
+   "he": "דוד: קוראים לי דוד, נעים מאוד.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:18": {
+   "he": "חנה: נעים מאוד דוד. מאיפה אתה?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:19": {
+   "he": "דוד: אני מישראל ואת חנה, מאיפה את?",
+   "mots": [
+    {
+     "key": "איפה",
+     "surface": "מאיפה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:20": {
+   "he": "חנה: אני מצרפת.",
+   "mots": [
+    {
+     "key": "צרפת",
+     "surface": "מצרפת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:21": {
+   "he": "דוד: את עובדת?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:22": {
+   "he": "חנה: כן, אני עובדת ואתה דוד אתה עובד?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובדת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לעבוד",
+     "surface": "עובד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:23": {
+   "he": "דוד: כן, אני עובד.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:24": {
+   "he": "חנה: במה אתה עובד?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "עובד",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:25": {
+   "he": "דוד: אני רופא. אני גר בתל אביב ועובד בחיפה.",
+   "mots": [
+    {
+     "key": "רופא",
+     "surface": "רופא"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "גר",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    },
+    {
+     "key": "לעבוד",
+     "surface": "ועובד",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:26": {
+   "he": "חנה: זה רחוק. איך אתה נוסע לחיפה? ברכבת או באוטובוס?",
+   "mots": [
+    {
+     "key": "זה",
+     "surface": "זה"
+    },
+    {
+     "key": "רחוק",
+     "surface": "רחוק"
+    },
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    },
+    {
+     "key": "אוטובוס",
+     "surface": "באוטובוס"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:27": {
+   "he": "דוד: יש לי רכב. אני נוסע ברכב לעבודה. את נשואה?",
+   "mots": [
+    {
+     "key": "רכב",
+     "surface": "רכב"
+    },
+    {
+     "key": "רכב",
+     "surface": "ברכב"
+    },
+    {
+     "key": "נשוי",
+     "surface": "נשואה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:28": {
+   "he": "חנה: כן, אני נשואה לשלמה ויש לנו שלושה ילדים קטנים וחמודים. ואתה דוד, גם אתה נשוי?",
+   "mots": [
+    {
+     "key": "נשוי",
+     "surface": "נשואה"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    },
+    {
+     "key": "קטן",
+     "surface": "קטנים"
+    },
+    {
+     "key": "חמוד",
+     "surface": "וחמודים"
+    },
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "נשוי",
+     "surface": "נשוי"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:29": {
+   "he": "דוד: לא, אני לא נשוי, אני רווק. חנה, יש לך משפחה בישראל?",
+   "mots": [
+    {
+     "key": "נשוי",
+     "surface": "נשוי"
+    },
+    {
+     "key": "רווק",
+     "surface": "רווק"
+    },
+    {
+     "key": "משפחה",
+     "surface": "משפחה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:30": {
+   "he": "חנה: כן, יש לי משפחה גדולה שגרה בירושלים.",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "משפחה"
+    },
+    {
+     "key": "גדול",
+     "surface": "גדולה"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לגור",
+     "surface": "שגרה",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:31": {
+   "he": "דוד: מתי את באה לבקר בישראל?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.16:32": {
+   "he": "חנה: אני באה לבקר בישראל באוגוסט, כשיש לי חופשה. אני מבקרת את המשפחה בירושלים.",
+   "mots": [
+    {
+     "key": "אוגוסט",
+     "surface": "באוגוסט"
+    },
+    {
+     "key": "חופשה",
+     "surface": "חופשה"
+    },
+    {
+     "key": "משפחה",
+     "surface": "המשפחה"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "בירושלים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.16:33": {
+   "he": "דוד: איזו עיר את הכי אוהבת בישראל?",
+   "mots": [
+    {
+     "key": "עיר",
+     "surface": "עיר"
+    },
+    {
+     "key": "הכי",
+     "surface": "הכי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהבת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:34": {
+   "he": "חנה: אני הכי אוהבת את העיר ירושלים. היא יפה ומיוחדת.",
+   "mots": [
+    {
+     "key": "הכי",
+     "surface": "הכי"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "ירושלים"
+    },
+    {
+     "key": "יפה",
+     "surface": "יפה"
+    },
+    {
+     "key": "מיוחד",
+     "surface": "ומיוחדת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהבת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:35": {
+   "he": "דוד: גם אני מאוד אוהב את ירושלים.",
+   "mots": [
+    {
+     "key": "גם",
+     "surface": "גם"
+    },
+    {
+     "key": "ירושלים",
+     "surface": "ירושלים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:36": {
+   "he": "חנה: איזה ספר אתה קורא כשיש לך זמן?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.16:37": {
+   "he": "דוד: אני קורא את הספר החדש של עמוס עוז. הוא מאוד מעניין. אני מאוד אוהב את הספר הזה.",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    },
+    {
+     "key": "חדש",
+     "surface": "החדש"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "מעניין",
+     "surface": "מעניין"
+    },
+    {
+     "key": "ספר",
+     "surface": "הספר"
+    },
+    {
+     "key": "זה",
+     "surface": "הזה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:0": {
+   "he": "היא רוצה לגור בישראל, היא צריכה ללמוד עברית.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:1": {
+   "he": "היום, התלמידים צריכים לקרוא ולכתוב.",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "לקרוא",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לכתוב",
+     "surface": "ולכתוב",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:2": {
+   "he": "אתה יכול לבוא בשבת?",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.17:3": {
+   "he": "לאן אתם צריכים ללכת?",
+   "mots": [
+    {
+     "key": "לאן",
+     "surface": "לאן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "ללכת",
+     "surface": "ללכת",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:4": {
+   "he": "צריך לקנות תפוחים.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:5": {
+   "he": "אתה יכול לספר לי מאיפה אתה בא?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לספר",
+     "surface": "לספר",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:6": {
+   "he": "בבוקר, הן צריכות לקום מוקדם.",
+   "mots": [
+    {
+     "key": "בוקר",
+     "surface": "בבוקר"
+    },
+    {
+     "key": "מוקדם",
+     "surface": "מוקדם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקום",
+     "surface": "לקום",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:7": {
+   "he": "אתם יכולים לנסוע ברכבת.",
+   "mots": [
+    {
+     "key": "רכבת",
+     "surface": "ברכבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "לנסוע",
+     "tense": "infinitif",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:8": {
+   "he": "אנחנו צריכים לנוח.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לנוח",
+     "surface": "לנוח",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.17:9": {
+   "he": "הוא לא יכול לבוא, הוא צריך לעבוד.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעבוד",
+     "surface": "לעבוד",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:0": {
+   "he": "דנה חוזרת הביתה.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "הביתה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.18:1": {
+   "he": "הם צריכים לקנות ירקות.",
+   "mots": [
+    {
+     "key": "ירק",
+     "surface": "ירקות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:2": {
+   "he": "הוא מסדר את הבית.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "הבית"
+    }
+   ],
+   "verbes": []
+  },
+  "0.18:3": {
+   "he": "אין לנו זמן, אנחנו ממהרים.",
+   "mots": [
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "למהר",
+     "surface": "ממהרים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:4": {
+   "he": "איפה את פוגשת את חנה?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "פוגשת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:5": {
+   "he": "דוד צריך לקנות בשר, דגים וירקות לשבת.",
+   "mots": [
+    {
+     "key": "בשר",
+     "surface": "בשר"
+    },
+    {
+     "key": "דג",
+     "surface": "דגים"
+    },
+    {
+     "key": "ירק",
+     "surface": "וירקות"
+    },
+    {
+     "key": "שבת",
+     "surface": "לשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:6": {
+   "he": "דוד ממהר כי אין לו הרבה זמן.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "למהר",
+     "surface": "ממהר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:7": {
+   "he": "דוד צריך לפגוש את חנה.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "לפגוש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:8": {
+   "he": "הוא פוגש את חנה בבית קפה במרכז העיר.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "בבית"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    },
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "פוגש",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:9": {
+   "he": "הם אוכלים ארוחה חמה, שותים משקה קר ומדברים.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחה"
+    },
+    {
+     "key": "חם",
+     "surface": "חמה"
+    },
+    {
+     "key": "משקה",
+     "surface": "משקה"
+    },
+    {
+     "key": "קר",
+     "surface": "קר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לדבר",
+     "surface": "ומדברים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:10": {
+   "he": "מה דוד צריך לקנות לשבת?",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "לשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:11": {
+   "he": "למה דוד ממהר?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "למהר",
+     "surface": "ממהר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:12": {
+   "he": "את מי דוד צריך לפגוש?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "לפגוש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:13": {
+   "he": "איפה הוא פוגש את חנה?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "פוגש",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:14": {
+   "he": "מה דוד והחברים אוכלים ומה הם שותים?",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "והחברים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:15": {
+   "he": "דוד מזמין חברים לשבת.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    },
+    {
+     "key": "שבת",
+     "surface": "לשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להזמין",
+     "surface": "מזמין",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:16": {
+   "he": "הוא צריך לקנות בשר, דגים וירקות ואחר כך הוא צריך לחזור הביתה לסדר ולבשל.",
+   "mots": [
+    {
+     "key": "בשר",
+     "surface": "בשר"
+    },
+    {
+     "key": "דג",
+     "surface": "דגים"
+    },
+    {
+     "key": "ירק",
+     "surface": "וירקות"
+    },
+    {
+     "key": "בית",
+     "surface": "הביתה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לבשל",
+     "surface": "ולבשל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:17": {
+   "he": "דוד ממהר כי אין לו הרבה זמן.",
+   "mots": [
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "למהר",
+     "surface": "ממהר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:18": {
+   "he": "הוא גם צריך לפגוש את חנה בבית קפה במרכז העיר.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "בבית"
+    },
+    {
+     "key": "קפה",
+     "surface": "קפה"
+    },
+    {
+     "key": "מרכז",
+     "surface": "במרכז"
+    },
+    {
+     "key": "עיר",
+     "surface": "העיר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "לפגוש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:19": {
+   "he": "הוא לא יכול לשבת עם חנה בבית הקפה הרבה זמן, יש לו הרבה דברים לעשות והוא צריך למהר.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "בבית"
+    },
+    {
+     "key": "קפה",
+     "surface": "הקפה"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "דבר",
+     "surface": "דברים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "למהר",
+     "surface": "למהר",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:20": {
+   "he": "החברים באים לבית של דוד בערב.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "החברים"
+    },
+    {
+     "key": "בית",
+     "surface": "לבית"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "ערב",
+     "surface": "בערב"
+    }
+   ],
+   "verbes": []
+  },
+  "0.18:21": {
+   "he": "הם יושבים, אוכלים ארוחה חמה, שותים משקה קר ומדברים.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחה"
+    },
+    {
+     "key": "חם",
+     "surface": "חמה"
+    },
+    {
+     "key": "משקה",
+     "surface": "משקה"
+    },
+    {
+     "key": "קר",
+     "surface": "קר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "אוכלים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לדבר",
+     "surface": "ומדברים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.18:22": {
+   "he": "-קר לך?",
+   "mots": [
+    {
+     "key": "קר",
+     "surface": "קר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.18:23": {
+   "he": "-לא, לא קר לי. חם לי!",
+   "mots": [
+    {
+     "key": "קר",
+     "surface": "קר"
+    },
+    {
+     "key": "חם",
+     "surface": "חם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.18:24": {
+   "he": "-חם לכם?",
+   "mots": [
+    {
+     "key": "חם",
+     "surface": "חם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.18:25": {
+   "he": "-כן, חם לנו.",
+   "mots": [
+    {
+     "key": "חם",
+     "surface": "חם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.19:0": {
+   "he": "בדירה יש שבעה חלונות וארבע מיטות.",
+   "mots": [
+    {
+     "key": "דירה",
+     "surface": "בדירה"
+    },
+    {
+     "key": "חלון",
+     "surface": "חלונות"
+    },
+    {
+     "key": "מיטה",
+     "surface": "מיטות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.19:1": {
+   "he": "אני רואה שני אוטובוסים ושלוש עשרה מכוניות.",
+   "mots": [
+    {
+     "key": "אוטובוס",
+     "surface": "אוטובוסים"
+    },
+    {
+     "key": "מכונית",
+     "surface": "מכוניות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לראות",
+     "surface": "רואה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.19:2": {
+   "he": "יש לה טלוויזיה אחת.",
+   "mots": [
+    {
+     "key": "טלוויזיה",
+     "surface": "טלוויזיה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.19:3": {
+   "he": "יש אחד עשר כיסאות בכיתה וחמישה עשר ספרים.",
+   "mots": [
+    {
+     "key": "כיסא",
+     "surface": "כיסאות"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.19:4": {
+   "he": "יש לי שלושה מורים ושלוש מורות.",
+   "mots": [
+    {
+     "key": "מורה",
+     "surface": "מורים"
+    },
+    {
+     "key": "מורה",
+     "surface": "מורות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:0": {
+   "he": "חנה נותנת לדוד ספר",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לתת",
+     "surface": "נותנת",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.20:1": {
+   "he": "הילדים של איתן לומדים עברית",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:2": {
+   "he": "התלמידים לא יכולים לבוא היום",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:3": {
+   "he": "לאיתן יש שני ספרים",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:4": {
+   "he": "דוד צריך ספר אחד",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:5": {
+   "he": "כי שלושה תלמידים חולים ושלוש תלמידות לא יכולות לבוא היום",
+   "mots": [
+    {
+     "key": "חולה",
+     "surface": "חולים"
+    },
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:6": {
+   "he": "לדוד יש שלושה בנים",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בנים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:7": {
+   "he": "לאיתן יש שלוש בנות",
+   "mots": [
+    {
+     "key": "בת",
+     "surface": "בנות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:8": {
+   "he": "כמה ספרים יש לאיתן?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:9": {
+   "he": "כמה ספרים דוד צריך?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:10": {
+   "he": "למה רק חמישה תלמידים באים לכיתה?",
+   "mots": [
+    {
+     "key": "רק",
+     "surface": "רק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:11": {
+   "he": "כמה בנים יש לדוד?",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בנים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:12": {
+   "he": "כמה בנות יש לאיתן?",
+   "mots": [
+    {
+     "key": "בת",
+     "surface": "בנות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:13": {
+   "he": "דוד: שלום איתן, כמה ספרים יש לך?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:14": {
+   "he": "איתן: יש לי שני ספרים.",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:15": {
+   "he": "דוד: אני צריך ספר. אין לי ספר, אתה יכול בבקשה לתת לי ספר אחד?",
+   "mots": [
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    },
+    {
+     "key": "בבקשה",
+     "surface": "בבקשה"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לתת",
+     "surface": "לתת",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.20:16": {
+   "he": "איתן: כמובן דוד, אני יכול לתת לך ספר אחד.",
+   "mots": [
+    {
+     "key": "כמובן",
+     "surface": "כמובן"
+    },
+    {
+     "key": "ספר",
+     "surface": "ספר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לתת",
+     "surface": "לתת",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.20:17": {
+   "he": "דוד: תודה רבה.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.20:18": {
+   "he": "איתן: כמה תלמידים באים היום לכיתה?",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:19": {
+   "he": "דוד: היום באים לכיתה רק חמישה תלמידים ושתי תלמידות.",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    },
+    {
+     "key": "רק",
+     "surface": "רק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:20": {
+   "he": "איתן: איפה כולם?",
+   "mots": [
+    {
+     "key": "כולם",
+     "surface": "כולם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:21": {
+   "he": "דוד: שלושה תלמידים חולים ושלוש תלמידות לא יכולות לבוא היום.",
+   "mots": [
+    {
+     "key": "חולה",
+     "surface": "חולים"
+    },
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:22": {
+   "he": "איתן: כמה ילדים יש לך?",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:23": {
+   "he": "דוד: יש לי שלושה בנים ובת אחת. כמה ילדים יש לך?",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בנים"
+    },
+    {
+     "key": "בת",
+     "surface": "ובת"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.20:24": {
+   "he": "איתן: יש לי שלוש בנות ושני בנים וגם הם לומדים עברית.",
+   "mots": [
+    {
+     "key": "בת",
+     "surface": "בנות"
+    },
+    {
+     "key": "בן",
+     "surface": "בנים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.21:0": {
+   "he": "אחרי השיעור אני נח ואוכל ארוחת צהריים.",
+   "mots": [
+    {
+     "key": "אחרי",
+     "surface": "אחרי"
+    },
+    {
+     "key": "שיעור",
+     "surface": "השיעור"
+    },
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    },
+    {
+     "key": "צהרים",
+     "surface": "צהריים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאכול",
+     "surface": "ואוכל",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.21:1": {
+   "he": "באיזו עיר אתם מבקרים בישראל?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.21:2": {
+   "he": "כמה תלמידים בכיתה לומדים עברית?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.21:3": {
+   "he": "אני נשואה ואתה, אתה נשוי?",
+   "mots": [
+    {
+     "key": "נשוי",
+     "surface": "נשואה"
+    },
+    {
+     "key": "נשוי",
+     "surface": "נשוי"
+    }
+   ],
+   "verbes": []
+  },
+  "0.21:4": {
+   "he": "אתה נוסע ברכב לעבודה?",
+   "mots": [
+    {
+     "key": "רכב",
+     "surface": "ברכב"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנסוע",
+     "surface": "נוסע",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.21:5": {
+   "he": "יש לנו שלוש בנות וחמישה בנים, כולם כמעט נשואים.",
+   "mots": [
+    {
+     "key": "בת",
+     "surface": "בנות"
+    },
+    {
+     "key": "בן",
+     "surface": "בנים"
+    },
+    {
+     "key": "כולם",
+     "surface": "כולם"
+    },
+    {
+     "key": "כמעט",
+     "surface": "כמעט"
+    },
+    {
+     "key": "נשוי",
+     "surface": "נשואים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.21:6": {
+   "he": "אני לומד עברית כשיש לי זמן. זה מאוד מעניין.",
+   "mots": [
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "מעניין",
+     "surface": "מעניין"
+    }
+   ],
+   "verbes": []
+  },
+  "0.21:7": {
+   "he": "יש לך ארבעה ילדים אבל אתה רווק, נכון?",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    },
+    {
+     "key": "רווק",
+     "surface": "רווק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.21:8": {
+   "he": "איך אני יכול לבוא? אתה גר רחוק? אני לוקח אוטובוס או רכבת?",
+   "mots": [
+    {
+     "key": "רחוק",
+     "surface": "רחוק"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקחת",
+     "surface": "לוקח",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.21:9": {
+   "he": "איזו מסעדה אתה הכי אוהב?",
+   "mots": [
+    {
+     "key": "מסעדה",
+     "surface": "מסעדה"
+    },
+    {
+     "key": "הכי",
+     "surface": "הכי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לאהוב",
+     "surface": "אוהב",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.22:0": {
+   "he": "אני קורא ספר ואחר כך אני מתקשר אליו.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קורא",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "להתקשר",
+     "surface": "מתקשר",
+     "tense": "present",
+     "preposition": "אל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.22:1": {
+   "he": "יש לי זמן הערב אני יכול לראות חברים.",
+   "mots": [
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "ערב",
+     "surface": "הערב"
+    },
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.22:2": {
+   "he": "היא לא יכולה לבוא היום, היא חולה.",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    },
+    {
+     "key": "חולה",
+     "surface": "חולה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.22:3": {
+   "he": "איתן צריך להזמין חברים לשבת אבל הוא לא רוצה לבשל.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    },
+    {
+     "key": "שבת",
+     "surface": "לשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להזמין",
+     "surface": "להזמין",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "לרצות",
+     "surface": "רוצה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לבשל",
+     "surface": "לבשל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.22:4": {
+   "he": "חנה צריכה למהר לקנות דגים, ירקות, בשר ומשקאות.",
+   "mots": [
+    {
+     "key": "דג",
+     "surface": "דגים"
+    },
+    {
+     "key": "ירק",
+     "surface": "ירקות"
+    },
+    {
+     "key": "בשר",
+     "surface": "בשר"
+    },
+    {
+     "key": "משקה",
+     "surface": "ומשקאות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "למהר",
+     "surface": "למהר",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.22:5": {
+   "he": "צריך לבשל! אני מזמין עשרה חברים, אני ממהר, אין לי הרבה זמן, אני צריך לעשות מלא דברים.",
+   "mots": [
+    {
+     "key": "חבר",
+     "surface": "חברים"
+    },
+    {
+     "key": "הרבה",
+     "surface": "הרבה"
+    },
+    {
+     "key": "זמן",
+     "surface": "זמן"
+    },
+    {
+     "key": "דבר",
+     "surface": "דברים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לבשל",
+     "surface": "לבשל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "להזמין",
+     "surface": "מזמין",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "למהר",
+     "surface": "ממהר",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.22:6": {
+   "he": "בדירה שלי, יש לי רק שולחן אחד אבל יש לי ארבעה כיסאות ושתי מיטות כמובן!",
+   "mots": [
+    {
+     "key": "של",
+     "surface": "שלי"
+    },
+    {
+     "key": "רק",
+     "surface": "רק"
+    },
+    {
+     "key": "כמובן",
+     "surface": "כמובן"
+    }
+   ],
+   "verbes": []
+  },
+  "0.22:7": {
+   "he": "לשלמה יש שישה בנים ובת אחת, אבל אין לו סבלנות.",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בנים"
+    },
+    {
+     "key": "בת",
+     "surface": "ובת"
+    },
+    {
+     "key": "סבלנות",
+     "surface": "סבלנות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.22:8": {
+   "he": "דוד וחנה רוצים לראות טלוויזיה אבל הם לא יכולים לעשות רעש.",
+   "mots": [
+    {
+     "key": "רעש",
+     "surface": "רעש"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לרצות",
+     "surface": "רוצים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.22:9": {
+   "he": "הן צריכות לחזור הביתה, לסדר ולבשל ארוחה חמה.",
+   "mots": [
+    {
+     "key": "בית",
+     "surface": "הביתה"
+    },
+    {
+     "key": "ארוחה",
+     "surface": "ארוחה"
+    },
+    {
+     "key": "חם",
+     "surface": "חמה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לבשל",
+     "surface": "ולבשל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.23:0": {
+   "he": "אני בת שלושים וחמש והוא בן ארבעים ושמונה",
+   "mots": [
+    {
+     "key": "בת",
+     "surface": "בת"
+    },
+    {
+     "key": "בן",
+     "surface": "בן"
+    }
+   ],
+   "verbes": []
+  },
+  "0.23:1": {
+   "he": "יש עשרים ואחד תלמידים ועשרים ושלוש תלמידות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.23:2": {
+   "he": "שלמה בן שישים ושתיים וחנה בת שישים ואחת",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בן"
+    },
+    {
+     "key": "בת",
+     "surface": "בת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.23:3": {
+   "he": "יש לנו מאה ספרים!",
+   "mots": [],
+   "verbes": []
+  },
+  "0.23:4": {
+   "he": "אני קונה עשרים ושניים פירות לשבת.",
+   "mots": [
+    {
+     "key": "שבת",
+     "surface": "לשבת"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "קונה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:0": {
+   "he": "הם שואלים כמה זה עולה.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לעלות",
+     "surface": "עולה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:1": {
+   "he": "סבא קונה פירות בשוק.",
+   "mots": [
+    {
+     "key": "סבא",
+     "surface": "סבא"
+    },
+    {
+     "key": "שוק",
+     "surface": "בשוק"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "קונה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:2": {
+   "he": "סבתא משלמת במזומן.",
+   "mots": [
+    {
+     "key": "סבתא",
+     "surface": "סבתא"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "משלמת",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:3": {
+   "he": "אתם מוכרים עגבניות.",
+   "mots": [
+    {
+     "key": "עגבניה",
+     "surface": "עגבניות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "למכור",
+     "surface": "מוכרים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:4": {
+   "he": "כמה ילדים יש לתומר ועדן?",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:5": {
+   "he": "בן כמה סבא שלמה?",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בן"
+    },
+    {
+     "key": "סבא",
+     "surface": "סבא"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:6": {
+   "he": "איפה גרים תומר ועדן?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.24:7": {
+   "he": "איך תומר ועדן משלמים?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "משלמים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:8": {
+   "he": "לתומר ועדן יש שלושה ילדים",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:9": {
+   "he": "סבא שלמה בן שבעים ושתיים",
+   "mots": [
+    {
+     "key": "סבא",
+     "surface": "סבא"
+    },
+    {
+     "key": "בן",
+     "surface": "בן"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:10": {
+   "he": "תומר ועדן גרים בירושלים על יד שוק מחנה יהודה.",
+   "mots": [
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "יד",
+     "surface": "יד"
+    },
+    {
+     "key": "שוק",
+     "surface": "שוק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:11": {
+   "he": "תומר ועדן משלמים במזומן.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "משלמים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:12": {
+   "he": "לתומר ועדן יש שלושה ילדים.",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:13": {
+   "he": "שי, בן 36 (שלושים ושש) דוד בן 32 (שלושים ושתיים) ונועה הכי קטנה בת 23 (עשרים ושלוש).",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בן"
+    },
+    {
+     "key": "בן",
+     "surface": "בן"
+    },
+    {
+     "key": "הכי",
+     "surface": "הכי"
+    },
+    {
+     "key": "בת",
+     "surface": "בת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:14": {
+   "he": "הילדים של תומר ועדן באים לבקר בשבת וגם הסבא והסבתא באים.",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "שבת",
+     "surface": "בשבת"
+    },
+    {
+     "key": "סבא",
+     "surface": "הסבא"
+    },
+    {
+     "key": "סבתא",
+     "surface": "והסבתא"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:15": {
+   "he": "סבא שלמה בן 72 (שבעים ושתיים) וסבתא חנה בת 68 (שישים ושמונה).",
+   "mots": [
+    {
+     "key": "סבא",
+     "surface": "סבא"
+    },
+    {
+     "key": "בן",
+     "surface": "בן"
+    },
+    {
+     "key": "סבתא",
+     "surface": "וסבתא"
+    },
+    {
+     "key": "בת",
+     "surface": "בת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:16": {
+   "he": "תומר ועדן גרים בירושלים על יד שוק מחנה יהודה.",
+   "mots": [
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "יד",
+     "surface": "יד"
+    },
+    {
+     "key": "שוק",
+     "surface": "שוק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:17": {
+   "he": "ביום שישי לפני שבת הם הולכים לשוק לעשות קניות.",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "ביום"
+    },
+    {
+     "key": "שבת",
+     "surface": "שבת"
+    },
+    {
+     "key": "שוק",
+     "surface": "לשוק"
+    },
+    {
+     "key": "קניות",
+     "surface": "קניות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.24:18": {
+   "he": "הם צריכים לקנות פירות וירקות.",
+   "mots": [
+    {
+     "key": "ירק",
+     "surface": "וירקות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:19": {
+   "he": "בשוק הם שואלים את המוכר: כמה עולה שני קילו עגבניות?",
+   "mots": [
+    {
+     "key": "שוק",
+     "surface": "בשוק"
+    },
+    {
+     "key": "מוכר",
+     "surface": "המוכר"
+    },
+    {
+     "key": "עגבניה",
+     "surface": "עגבניות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעלות",
+     "surface": "עולה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:20": {
+   "he": "והמוכר עונה להם: שנים עשר שקלים.",
+   "mots": [
+    {
+     "key": "מוכר",
+     "surface": "והמוכר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לענות",
+     "surface": "עונה",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:21": {
+   "he": "וכמה זה שני קילו תפוחים?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.24:22": {
+   "he": "המוכר עונה: ארבעה עשר ש\"ח.",
+   "mots": [
+    {
+     "key": "מוכר",
+     "surface": "המוכר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לענות",
+     "surface": "עונה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:23": {
+   "he": "הם מבקשים מהמוכר גם אבטיח, בננות, מלפפונים, פלפל ותפוחי אדמה.",
+   "mots": [
+    {
+     "key": "מוכר",
+     "surface": "מהמוכר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לבקש",
+     "surface": "מבקשים",
+     "tense": "present",
+     "preposition": "מ",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:24": {
+   "he": "הם צריכים לשלם והם שואלים כמה סך הכול?",
+   "mots": [
+    {
+     "key": "כל",
+     "surface": "הכול"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "לשלם",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:25": {
+   "he": "המוכר עונה: תשעים ושניים ₪.",
+   "mots": [
+    {
+     "key": "מוכר",
+     "surface": "המוכר"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לענות",
+     "surface": "עונה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:26": {
+   "he": "הם מבקשים לשלם במזומן.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לבקש",
+     "surface": "מבקשים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לשלם",
+     "surface": "לשלם",
+     "tense": "infinitif",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.24:27": {
+   "he": "עכשיו הם צריכים לחזור הביתה לסדר, לנקות וגם כמובן לבשל.",
+   "mots": [
+    {
+     "key": "עכשיו",
+     "surface": "עכשיו"
+    },
+    {
+     "key": "בית",
+     "surface": "הביתה"
+    },
+    {
+     "key": "כמובן",
+     "surface": "כמובן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לנקות",
+     "surface": "לנקות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לבשל",
+     "surface": "לבשל",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:0": {
+   "he": "אני בן עשרים ושמונה אבל היא בת עשרים וחמש.",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בן"
+    },
+    {
+     "key": "בת",
+     "surface": "בת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:1": {
+   "he": "המספר הוא אפס חמש ארבע ארבע אפס שש שלוש שתיים שתיים חמש.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:2": {
+   "he": "חמישה תלמידים לא יכולים לבוא היום לכיתה.",
+   "mots": [
+    {
+     "key": "יום",
+     "surface": "היום"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:3": {
+   "he": "בגינה יש חמש עשרה ילדות וארבעה עשר ילדים. בסך הכל יש עשרים ותשעה תלמידים.",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדות"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    },
+    {
+     "key": "כל",
+     "surface": "הכל"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:4": {
+   "he": "יש לי רק חמישים ושניים שקלים אבל אני יכול לקנות ירקות ודג.",
+   "mots": [
+    {
+     "key": "רק",
+     "surface": "רק"
+    },
+    {
+     "key": "ירק",
+     "surface": "ירקות"
+    },
+    {
+     "key": "דג",
+     "surface": "ודג"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "לקנות",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:5": {
+   "he": "בשוק, סבתא קונה הרבה פירות ושלושה קילו עגבניות.",
+   "mots": [
+    {
+     "key": "שוק",
+     "surface": "בשוק"
+    },
+    {
+     "key": "סבתא",
+     "surface": "סבתא"
+    },
+    {
+     "key": "עגבניה",
+     "surface": "עגבניות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקנות",
+     "surface": "קונה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:6": {
+   "he": "האבטיח עולה רק חמישה שקלים. זה לא הרבה!",
+   "mots": [
+    {
+     "key": "רק",
+     "surface": "רק"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעלות",
+     "surface": "עולה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:7": {
+   "he": "הם צריכים לשלם שבעים ושישה שקלים בסך הכל, נכון?",
+   "mots": [
+    {
+     "key": "כל",
+     "surface": "הכל"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "לשלם",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:8": {
+   "he": "הם תשעים וכולם מבקשים לשתות ולאכול.",
+   "mots": [
+    {
+     "key": "כולם",
+     "surface": "וכולם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לבקש",
+     "surface": "מבקשים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לאכול",
+     "surface": "ולאכול",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:9": {
+   "he": "הם לא יכולים לשלם, אין להם מזומן.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "לשלם",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.25:10": {
+   "he": "עשרים וחמש מיטות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:11": {
+   "he": "שמונה עשרה משפחות קטנות",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "משפחות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:12": {
+   "he": "עשרה בנים",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בנים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:13": {
+   "he": "חמישים ושישה רופאים",
+   "mots": [
+    {
+     "key": "רופא",
+     "surface": "רופאים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:14": {
+   "he": "מכתב אחד",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:15": {
+   "he": "שבעים ושישה משקאות",
+   "mots": [
+    {
+     "key": "משקה",
+     "surface": "משקאות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:16": {
+   "he": "שבעה עיתונים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:17": {
+   "he": "שישים וארבעה ירקות",
+   "mots": [
+    {
+     "key": "ירק",
+     "surface": "ירקות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:18": {
+   "he": "שלוש ערים גדולות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:19": {
+   "he": "שמונים ושתיים בננות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:20": {
+   "he": "שתים עשרה רכבות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:21": {
+   "he": "שלושים ואחת עגבניות",
+   "mots": [
+    {
+     "key": "עגבניה",
+     "surface": "עגבניות"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:22": {
+   "he": "שני מטוסים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:23": {
+   "he": "תשעים ותשעה תפוחי אדמה",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:24": {
+   "he": "גינה אחת",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:25": {
+   "he": "שמונה עשר פלפלים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:26": {
+   "he": "תשעה חלונות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:27": {
+   "he": "ארבעים ושבעה מוכרים",
+   "mots": [
+    {
+     "key": "מוכר",
+     "surface": "מוכרים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:28": {
+   "he": "שישה עשר כיסאות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:29": {
+   "he": "אפס חולים",
+   "mots": [
+    {
+     "key": "חולה",
+     "surface": "חולים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:30": {
+   "he": "אחד עשר פירות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:31": {
+   "he": "חמישה עשר ספרים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.25:32": {
+   "he": "עשרים ושניים רכבים",
+   "mots": [
+    {
+     "key": "רכב",
+     "surface": "רכבים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.25:33": {
+   "he": "חמישים ושתיים עוגות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.26:0": {
+   "he": "חנה, המשפחה שלך גרה בצרפת?",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "המשפחה"
+    },
+    {
+     "key": "של",
+     "surface": "שלך"
+    },
+    {
+     "key": "צרפת",
+     "surface": "בצרפת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:1": {
+   "he": "דניאל ושרה, איפה המכונית שלכם?",
+   "mots": [
+    {
+     "key": "של",
+     "surface": "שלכם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:2": {
+   "he": "דינה, אני חולה, איפה הרופא שלי?",
+   "mots": [
+    {
+     "key": "חולה",
+     "surface": "חולה"
+    },
+    {
+     "key": "רופא",
+     "surface": "הרופא"
+    },
+    {
+     "key": "של",
+     "surface": "שלי"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:3": {
+   "he": "בדירה של דוד יש שולחן. השולחן שלו גדול?",
+   "mots": [
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "של",
+     "surface": "שלו"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:4": {
+   "he": "למוכר הזה יש ירקות טעימים. גם הפירות שלו טעימים?",
+   "mots": [
+    {
+     "key": "מוכר",
+     "surface": "למוכר"
+    },
+    {
+     "key": "ירק",
+     "surface": "ירקות"
+    },
+    {
+     "key": "טעים",
+     "surface": "טעימים"
+    },
+    {
+     "key": "של",
+     "surface": "שלו"
+    },
+    {
+     "key": "טעים",
+     "surface": "טעימים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:5": {
+   "he": "הם משלמים על השתייה שלהם ואני משלם על השתייה שלי.",
+   "mots": [
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "של",
+     "surface": "שלהם"
+    },
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "של",
+     "surface": "שלי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "משלמים",
+     "tense": "present",
+     "preposition": "על",
+     "hors_liste": ""
+    },
+    {
+     "key": "לשלם",
+     "surface": "משלם",
+     "tense": "present",
+     "preposition": "על",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.26:6": {
+   "he": "לדוד יש דירה בישראל, הדירה שלו בירושלים.",
+   "mots": [
+    {
+     "key": "של",
+     "surface": "שלו"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:7": {
+   "he": "הילדים של חנה ודוד גרים בישראל. הילדים שלהם גרים בתל אביב.",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "של",
+     "surface": "של"
+    },
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "של",
+     "surface": "שלהם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.26:8": {
+   "he": "לרותי ואתי יש ילדים, הילדים שלהן גדולים.",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    },
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "של",
+     "surface": "שלהן"
+    }
+   ],
+   "verbes": []
+  },
+  "0.27:0": {
+   "he": "ענת גרה בתל אביב ולומדת עברית באולפן.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:1": {
+   "he": "התלמידים מהכיתה של ענת הם מצרפת, אנגליה, ארצות הברית ורוסיה.",
+   "mots": [
+    {
+     "key": "צרפת",
+     "surface": "מצרפת"
+    },
+    {
+     "key": "אנגליה",
+     "surface": "אנגליה"
+    },
+    {
+     "key": "רוסיה",
+     "surface": "ורוסיה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.27:2": {
+   "he": "למורה שלהם קוראים שחר.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:3": {
+   "he": "לדן ושי אין ספר בכיתה.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:4": {
+   "he": "הספר שלהם בבית.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:5": {
+   "he": "איפה ענת גרה ומה היא לומדת?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:6": {
+   "he": "מאיפה התלמידים מהכיתה של ענת?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:7": {
+   "he": "איך קוראים למורה שלהם?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "קוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:8": {
+   "he": "למי אין ספר בכיתה?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:9": {
+   "he": "לדן ושי אין ספר, איפה הספר שלהם?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:10": {
+   "he": "ענת גרה בתל אביב ולומדת עברית באולפן.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:11": {
+   "he": "יש לה הרבה חברים.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:12": {
+   "he": "החברים שלה גם לומדים באולפן.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:13": {
+   "he": "בכיתה שלהם יש תלמידים מהרבה מדינות; צרפת, אנגליה, ארצות הברית ורוסיה.",
+   "mots": [
+    {
+     "key": "מדינה",
+     "surface": "מדינות"
+    },
+    {
+     "key": "צרפת",
+     "surface": "צרפת"
+    },
+    {
+     "key": "אנגליה",
+     "surface": "אנגליה"
+    },
+    {
+     "key": "רוסיה",
+     "surface": "ורוסיה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.27:14": {
+   "he": "המורה שלהם ישראלי וקוראים לו שחר.",
+   "mots": [
+    {
+     "key": "ישראלי",
+     "surface": "ישראלי"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "וקוראים",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:15": {
+   "he": "שחר, המורה מבקש מהתלמידים לקרוא בספר.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לבקש",
+     "surface": "מבקש",
+     "tense": "present",
+     "preposition": "מ",
+     "hors_liste": ""
+    },
+    {
+     "key": "לקרוא",
+     "surface": "לקרוא",
+     "tense": "infinitif",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:16": {
+   "he": "לדן ושי בכיתה אין ספר.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:17": {
+   "he": "הספר שלהם בבית.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:18": {
+   "he": "המורה שואל את דן ושי: \"איפה הספר שלכם?\"",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:19": {
+   "he": "דן ושי עונים: \"הספר שלנו בבית\".",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לענות",
+     "surface": "עונים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:20": {
+   "he": "המורה שואל \"למה הספר שלכם בבית?\"",
+   "mots": [],
+   "verbes": []
+  },
+  "0.27:21": {
+   "he": "הם מבקשים מהמורה שלהם לתת להם ספר.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לבקש",
+     "surface": "מבקשים",
+     "tense": "present",
+     "preposition": "מ",
+     "hors_liste": ""
+    },
+    {
+     "key": "לתת",
+     "surface": "לתת",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:22": {
+   "he": "המורה נותן להם את הספר שלו.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לתת",
+     "surface": "נותן",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.27:23": {
+   "he": "עכשיו כולם יכולים לקרוא בספר.",
+   "mots": [
+    {
+     "key": "כולם",
+     "surface": "כולם"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לקרוא",
+     "surface": "לקרוא",
+     "tense": "infinitif",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:0": {
+   "he": "ההורים שלי מגלים מקומות חדשים.",
+   "mots": [
+    {
+     "key": "הורה",
+     "surface": "ההורים"
+    },
+    {
+     "key": "מקום",
+     "surface": "מקומות"
+    },
+    {
+     "key": "חדש",
+     "surface": "חדשים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:1": {
+   "he": "חנה מקווה לבקר בישראל.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.28:2": {
+   "he": "הם מבלים עם החברים שלהם.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לבלות",
+     "surface": "מבלים",
+     "tense": "present",
+     "preposition": "עם",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:3": {
+   "he": "אתם נמצאים בתל אביב?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להמצא",
+     "surface": "נמצאים",
+     "tense": "present",
+     "preposition": "ב",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:4": {
+   "he": "הן מתרגלות לחום בארץ.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להתרגל",
+     "surface": "מתרגלות",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:5": {
+   "he": "דוד ושרה מאוד מתרגשים לנסוע לארץ.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להתרגש",
+     "surface": "מתרגשים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "ל"
+    }
+   ]
+  },
+  "0.28:6": {
+   "he": "ההורים של דוד גרים בדירה בתל אביב.",
+   "mots": [
+    {
+     "key": "הורה",
+     "surface": "ההורים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:7": {
+   "he": "הדירה שלהם נמצאת על יד הים.",
+   "mots": [
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "יד",
+     "surface": "יד"
+    },
+    {
+     "key": "ים",
+     "surface": "הים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להמצא",
+     "surface": "נמצאת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "על יד"
+    }
+   ]
+  },
+  "0.28:8": {
+   "he": "בקיץ קשה לו כי חם והוא לא מתרגל לחום וללחות.",
+   "mots": [
+    {
+     "key": "קיץ",
+     "surface": "בקיץ"
+    },
+    {
+     "key": "חם",
+     "surface": "חם"
+    },
+    {
+     "key": "לחות",
+     "surface": "וללחות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להתרגל",
+     "surface": "מתרגל",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:9": {
+   "he": "בירושלים הוא אוהב לטייל בעיר ולגלות כל פעם מקומות חדשים.",
+   "mots": [
+    {
+     "key": "פעם",
+     "surface": "פעם"
+    },
+    {
+     "key": "מקום",
+     "surface": "מקומות"
+    },
+    {
+     "key": "חדש",
+     "surface": "חדשים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:10": {
+   "he": "בתל אביב הוא אוהב לבלות עם החברים שלו עד מאוחר וללכת לחוף הים ולהשתזף.",
+   "mots": [
+    {
+     "key": "עד",
+     "surface": "עד"
+    },
+    {
+     "key": "חוף",
+     "surface": "לחוף"
+    },
+    {
+     "key": "ים",
+     "surface": "הים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לבלות",
+     "surface": "לבלות",
+     "tense": "infinitif",
+     "preposition": "עם",
+     "hors_liste": ""
+    },
+    {
+     "key": "להשתזף",
+     "surface": "ולהשתזף",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:11": {
+   "he": "איפה ההורים של דוד גרים?",
+   "mots": [
+    {
+     "key": "הורה",
+     "surface": "ההורים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:12": {
+   "he": "איפה הדירה שלהם נמצאת?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להמצא",
+     "surface": "נמצאת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:13": {
+   "he": "למה קשה לדוד בקיץ?",
+   "mots": [
+    {
+     "key": "קיץ",
+     "surface": "בקיץ"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:14": {
+   "he": "מה דוד אוהב לעשות בירושלים?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.28:15": {
+   "he": "מה דוד אוהב לעשות בתל אביב?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.28:16": {
+   "he": "לדוד יש משפחה בישראל.",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "משפחה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:17": {
+   "he": "ההורים שלו גרים בדירה בתל אביב.",
+   "mots": [
+    {
+     "key": "הורה",
+     "surface": "ההורים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:18": {
+   "he": "הדירה שלהם נמצאת על יד הים.",
+   "mots": [
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "יד",
+     "surface": "יד"
+    },
+    {
+     "key": "ים",
+     "surface": "הים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להמצא",
+     "surface": "נמצאת",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": "על יד"
+    }
+   ]
+  },
+  "0.28:19": {
+   "he": "יש לו גם דוד ודודה שגרים בירושלים ויש להם ילדים גדולים.",
+   "mots": [
+    {
+     "key": "דוד",
+     "surface": "דוד"
+    },
+    {
+     "key": "דוד",
+     "surface": "ודודה"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:20": {
+   "he": "דוד רגיל לבקר את המשפחה כמה פעמים בשנה.",
+   "mots": [
+    {
+     "key": "רגיל",
+     "surface": "רגיל"
+    },
+    {
+     "key": "משפחה",
+     "surface": "המשפחה"
+    },
+    {
+     "key": "פעם",
+     "surface": "פעמים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:21": {
+   "he": "בקיץ קשה לו כי חם והוא לא מתרגל לחום וללחות.",
+   "mots": [
+    {
+     "key": "קיץ",
+     "surface": "בקיץ"
+    },
+    {
+     "key": "חם",
+     "surface": "חם"
+    },
+    {
+     "key": "לחות",
+     "surface": "וללחות"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להתרגל",
+     "surface": "מתרגל",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:22": {
+   "he": "כשהוא בירושלים הוא אוהב לטייל בעיר ולגלות כל פעם מקומות חדשים.",
+   "mots": [
+    {
+     "key": "פעם",
+     "surface": "פעם"
+    },
+    {
+     "key": "מקום",
+     "surface": "מקומות"
+    },
+    {
+     "key": "חדש",
+     "surface": "חדשים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.28:23": {
+   "he": "בתל אביב הוא אוהב לבלות עם החברים שלו עד מאוחר וללכת לחוף הים ולהשתזף.",
+   "mots": [
+    {
+     "key": "עד",
+     "surface": "עד"
+    },
+    {
+     "key": "חוף",
+     "surface": "לחוף"
+    },
+    {
+     "key": "ים",
+     "surface": "הים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לבלות",
+     "surface": "לבלות",
+     "tense": "infinitif",
+     "preposition": "עם",
+     "hors_liste": ""
+    },
+    {
+     "key": "להשתזף",
+     "surface": "ולהשתזף",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:24": {
+   "he": "בכל ביקור בארץ דוד מתרגש ותמיד קשה לו לחזור לפריז הביתה.",
+   "mots": [
+    {
+     "key": "ביקור",
+     "surface": "ביקור"
+    },
+    {
+     "key": "תמיד",
+     "surface": "ותמיד"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להתרגש",
+     "surface": "מתרגש",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.28:25": {
+   "he": "יום אחד הוא מקווה גם לעלות לישראל ולהיות שם עם המשפחה והחברים שלו.",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "המשפחה"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לעלות",
+     "surface": "לעלות",
+     "tense": "infinitif",
+     "preposition": "ל",
+     "hors_liste": ""
+    },
+    {
+     "key": "להיות",
+     "surface": "ולהיות",
+     "tense": "infinitif",
+     "preposition": "עם",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.29:0": {
+   "he": "חופשת הקיץ",
+   "mots": [
+    {
+     "key": "חופשה",
+     "surface": "חופשת"
+    },
+    {
+     "key": "קיץ",
+     "surface": "הקיץ"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:1": {
+   "he": "בתי חולים",
+   "mots": [
+    {
+     "key": "חולה",
+     "surface": "חולים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:2": {
+   "he": "שיעורי בית",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:3": {
+   "he": "ארוחת הערב",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:4": {
+   "he": "סרטי קולנוע",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:5": {
+   "he": "חלונות הדירה",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:6": {
+   "he": "משפחת כהן חמודה",
+   "mots": [
+    {
+     "key": "משפחה",
+     "surface": "משפחת"
+    },
+    {
+     "key": "חמוד",
+     "surface": "חמודה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:7": {
+   "he": "ארוחת צהריים קרה",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    },
+    {
+     "key": "קר",
+     "surface": "קרה"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:8": {
+   "he": "רופאי משפחה חדשים",
+   "mots": [
+    {
+     "key": "רופא",
+     "surface": "רופאי"
+    },
+    {
+     "key": "משפחה",
+     "surface": "משפחה"
+    },
+    {
+     "key": "חדש",
+     "surface": "חדשים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:9": {
+   "he": "מטוסי ישראל גדולים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:10": {
+   "he": "ארוחת שבת טעימה",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:11": {
+   "he": "שיעורי בית מעניינים",
+   "mots": [
+    {
+     "key": "מעניין",
+     "surface": "מעניינים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:12": {
+   "he": "ראש השנה",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:13": {
+   "he": "ברכת המזון",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:14": {
+   "he": "בית הכנסת",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:15": {
+   "he": "יום העצמאות",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:16": {
+   "he": "ארץ ישראל",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:17": {
+   "he": "נטילת ידיים",
+   "mots": [
+    {
+     "key": "יד",
+     "surface": "ידיים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:18": {
+   "he": "תל אביב",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:19": {
+   "he": "ספר תורה",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:20": {
+   "he": "גן ילדים",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:21": {
+   "he": "בית קפה",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:22": {
+   "he": "מרכז העיר",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:23": {
+   "he": "ארוחת בוקר",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:24": {
+   "he": "ריבת חלב",
+   "mots": [
+    {
+     "key": "ריבה",
+     "surface": "ריבת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:25": {
+   "he": "עוגת שוקולד",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:26": {
+   "he": "תפוחי אדמה",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:27": {
+   "he": "ספרי ילדים",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:28": {
+   "he": "בני ישראל",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "בני"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:29": {
+   "he": "עוגות שוקולד",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:30": {
+   "he": "מיטות ילדים",
+   "mots": [
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:31": {
+   "he": "ארצות הברית",
+   "mots": [],
+   "verbes": []
+  },
+  "0.29:32": {
+   "he": "ארוחת בוקר טעימה",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:33": {
+   "he": "בית קפה מיוחד",
+   "mots": [
+    {
+     "key": "מיוחד",
+     "surface": "מיוחד"
+    }
+   ],
+   "verbes": []
+  },
+  "0.29:34": {
+   "he": "שיעורי בית קשים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:0": {
+   "he": "תומר פוגש את עדן במשרד שלה.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "לפגוש",
+     "surface": "פוגש",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:1": {
+   "he": "בבוקר אני מתרחצת ואוכלת ארוחת בוקר.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:2": {
+   "he": "חנה ואני נפגשים כל יום.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להיפגש",
+     "surface": "נפגשים",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:3": {
+   "he": "היא נכנסת לבית קפה.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:4": {
+   "he": "שרה ודנה מגיעות לעבודה מוקדם.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:5": {
+   "he": "פרוסות לחם",
+   "mots": [
+    {
+     "key": "פרוסה",
+     "surface": "פרוסות"
+    },
+    {
+     "key": "לחם",
+     "surface": "לחם"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:6": {
+   "he": "מיץ התפוזים שלו",
+   "mots": [
+    {
+     "key": "מיץ",
+     "surface": "מיץ"
+    },
+    {
+     "key": "תפוז",
+     "surface": "התפוזים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:7": {
+   "he": "ריבת השזיפים של אמא שלי",
+   "mots": [
+    {
+     "key": "ריבה",
+     "surface": "ריבת"
+    },
+    {
+     "key": "שזיף",
+     "surface": "השזיפים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:8": {
+   "he": "שירי ילדים יפים",
+   "mots": [
+    {
+     "key": "שיר",
+     "surface": "שירי"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:9": {
+   "he": "נהגי האוטובוס",
+   "mots": [
+    {
+     "key": "נהג",
+     "surface": "נהגי"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:10": {
+   "he": "עוגת השוקולד שלהם",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:11": {
+   "he": "חדרי הילדים",
+   "mots": [
+    {
+     "key": "חדר",
+     "surface": "חדרי"
+    },
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:12": {
+   "he": "בית הכנסת של תל אביב",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:13": {
+   "he": "חביתת הירק הטובה שלי",
+   "mots": [
+    {
+     "key": "חביתה",
+     "surface": "חביתת"
+    },
+    {
+     "key": "ירק",
+     "surface": "הירק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:14": {
+   "he": "תפוחי האדמה הקטנים",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:15": {
+   "he": "חנה מעירה את הבן הקטן שלה בבוקר.",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "הבן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להעיר",
+     "surface": "מעירה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:16": {
+   "he": "חנה צריכה להזדרז כדי להגיע לעבודה בזמן ולפגוש את המנהל שלה.",
+   "mots": [
+    {
+     "key": "מנהל",
+     "surface": "המנהל"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להזדרז",
+     "surface": "להזדרז",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לפגוש",
+     "surface": "ולפגוש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:17": {
+   "he": "חנה והמנהל שלה צריכים להיפגש במשרד שלו.",
+   "mots": [
+    {
+     "key": "מנהל",
+     "surface": "והמנהל"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להיפגש",
+     "surface": "להיפגש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:18": {
+   "he": "חנה אוכלת ארוחת צהריים בבית קפה.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:19": {
+   "he": "כשהיא חוזרת הביתה בערב, חנה נכנסת לחדר הילדים ושרה לבן שלה שיר ילדים.",
+   "mots": [
+    {
+     "key": "חדר",
+     "surface": "לחדר"
+    },
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "בן",
+     "surface": "לבן"
+    },
+    {
+     "key": "שיר",
+     "surface": "שיר"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשיר",
+     "surface": "ושרה",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:20": {
+   "he": "את מי חנה מעירה בבוקר?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להעיר",
+     "surface": "מעירה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:21": {
+   "he": "למה חנה צריכה להזדרז?",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להזדרז",
+     "surface": "להזדרז",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:22": {
+   "he": "איפה חנה והמנהל שלה צריכים להיפגש?",
+   "mots": [
+    {
+     "key": "מנהל",
+     "surface": "והמנהל"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להיפגש",
+     "surface": "להיפגש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:23": {
+   "he": "איפה חנה אוכלת ארוחת צהריים?",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:24": {
+   "he": "מה חנה עושה כשהיא חוזרת הביתה בערב?",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:25": {
+   "he": "בבוקר חנה קמה מוקדם.",
+   "mots": [],
+   "verbes": []
+  },
+  "0.30:26": {
+   "he": "היא מתרחצת ומעירה את הבן הקטן שלה.",
+   "mots": [
+    {
+     "key": "בן",
+     "surface": "הבן"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להעיר",
+     "surface": "ומעירה",
+     "tense": "present",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:27": {
+   "he": "קשה לו להתעורר, הוא עייף.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להתעורר",
+     "surface": "להתעורר",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:28": {
+   "he": "אחר כך הם אוכלים ארוחת בוקר טובה.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:29": {
+   "he": "בארוחת הבוקר יש עוגת שוקולד קטנה, מיץ תפוזים, פרוסת לחם עם ריבת שזיפים וחביתת ירק.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "בארוחת"
+    },
+    {
+     "key": "מיץ",
+     "surface": "מיץ"
+    },
+    {
+     "key": "תפוז",
+     "surface": "תפוזים"
+    },
+    {
+     "key": "פרוסה",
+     "surface": "פרוסת"
+    },
+    {
+     "key": "לחם",
+     "surface": "לחם"
+    },
+    {
+     "key": "ריבה",
+     "surface": "ריבת"
+    },
+    {
+     "key": "שזיף",
+     "surface": "שזיפים"
+    },
+    {
+     "key": "חביתה",
+     "surface": "וחביתת"
+    },
+    {
+     "key": "ירק",
+     "surface": "ירק"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:30": {
+   "he": "היא צריכה להזדרז כדי להגיע לעבודה בזמן ולפגוש את המנהל שלה.",
+   "mots": [
+    {
+     "key": "מנהל",
+     "surface": "המנהל"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "להזדרז",
+     "surface": "להזדרז",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    },
+    {
+     "key": "לפגוש",
+     "surface": "ולפגוש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:31": {
+   "he": "הם צריכים להיפגש במשרד שלו.",
+   "mots": [],
+   "verbes": [
+    {
+     "key": "להיפגש",
+     "surface": "להיפגש",
+     "tense": "infinitif",
+     "preposition": "",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:32": {
+   "he": "היא נוסעת לעבודה באוטובוס, משלמת לנהג האוטובוס ויושבת.",
+   "mots": [
+    {
+     "key": "נהג",
+     "surface": "לנהג"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשלם",
+     "surface": "משלמת",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  },
+  "0.30:33": {
+   "he": "באחת היא הולכת לאכול ארוחת צהריים עם חברים בבית קפה.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "ארוחת"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:34": {
+   "he": "בארוחת הצהריים היא מספרת לחברים שלה על הפגישה עם המנהל.",
+   "mots": [
+    {
+     "key": "ארוחה",
+     "surface": "בארוחת"
+    },
+    {
+     "key": "על",
+     "surface": "על"
+    },
+    {
+     "key": "פגישה",
+     "surface": "הפגישה"
+    },
+    {
+     "key": "מנהל",
+     "surface": "המנהל"
+    }
+   ],
+   "verbes": []
+  },
+  "0.30:35": {
+   "he": "בערב היא חוזרת הביתה נכנסת לחדר הילדים ושרה לבן שלה שיר ילדים שהוא אוהב.",
+   "mots": [
+    {
+     "key": "חדר",
+     "surface": "לחדר"
+    },
+    {
+     "key": "ילד",
+     "surface": "הילדים"
+    },
+    {
+     "key": "בן",
+     "surface": "לבן"
+    },
+    {
+     "key": "שיר",
+     "surface": "שיר"
+    },
+    {
+     "key": "ילד",
+     "surface": "ילדים"
+    }
+   ],
+   "verbes": [
+    {
+     "key": "לשיר",
+     "surface": "ושרה",
+     "tense": "present",
+     "preposition": "ל",
+     "hors_liste": ""
+    }
+   ]
+  }
+ }
+}

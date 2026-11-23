@@ -1,0 +1,6995 @@
+{
+ "recap:hifil:present": {
+  "binyan": "hifil",
+  "temps": "present",
+  "concepts": [
+   "0.35",
+   "1.37",
+   "1.39",
+   "3.06"
+  ],
+  "intro": "Au présent de הפעיל, tu utilises le préfixe מ, avec généralement une voyelle i dans le radical. Le verbe ne change pas selon la personne : il s'accorde seulement en genre et en nombre avec le sujet. Dans le moule courant, le masculin singulier sert de base, puis tu ajoutes ה au féminin singulier, ים au masculin pluriel et ות au féminin pluriel. Avec certains verbes comme להגן et להקל, tu prononces une voyelle « é » au masculin singulier du présent (מגן, מקל), mais le procédé écrit du moule courant reste valable.",
+  "moules": [
+   {
+    "nom": "Le moule courant en מ",
+    "reperage": "Tu reconnais ce moule en remplaçant le לה initial de l'infinitif par מ : tu retrouves directement le masculin singulier donné dans la liste.",
+    "regle": "Remplace לה par מ, sans changer les autres lettres : להחליף donne מחליף. Ajoute ensuite ה, ים ou ות à cette base : מחליפה, מחליפים, מחליפות. Ce même procédé écrit fonctionne pour tous les verbes regroupés ici, même si la prononciation du début peut varier.",
+    "representatif": "להחליף",
+    "verbes": [
+     "להבטיח",
+     "להביא",
+     "להבין",
+     "להגיע",
+     "להגיש",
+     "להודיע",
+     "להוציא",
+     "להזכיר",
+     "להזמין",
+     "להחזיר",
+     "להחליט",
+     "להחליף",
+     "להכיר",
+     "להמליץ",
+     "להמשיך",
+     "להסביר",
+     "להסכים",
+     "להעדיף",
+     "להעיר",
+     "להפעיל",
+     "להפקיד",
+     "להציע",
+     "להצליח",
+     "להרגיע",
+     "להרגיש",
+     "להתאים",
+     "להתחיל",
+     "להעריך",
+     "להחזיק",
+     "להשאיר",
+     "להספיק",
+     "להכין",
+     "להמתין",
+     "להעמיס",
+     "להאשים",
+     "להציל",
+     "להציג",
+     "להקשיב",
+     "להבריא",
+     "להגזים",
+     "להמציא",
+     "להפסיק",
+     "להחמיא",
+     "להעניש",
+     "להאמין",
+     "להקל",
+     "להגן",
+     "להקפיד"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מחליף",
+      "pointed": "מַחֲלִיף",
+      "phonetic": "makhalif"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מחליפה",
+      "pointed": "מַחֲלִיפָה",
+      "phonetic": "makhalifa"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מחליפים",
+      "pointed": "מַחֲלִיפִים",
+      "phonetic": "makhalifim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מחליפות",
+      "pointed": "מַחֲלִיפוֹת",
+      "phonetic": "makhalifot"
+     }
+    ],
+    "ajout": [
+     "להעריך",
+     "להחזיק",
+     "להשאיר",
+     "להספיק",
+     "להכין",
+     "להמתין",
+     "להעמיס",
+     "להאשים",
+     "להציל",
+     "להציג",
+     "להקשיב",
+     "להבריא",
+     "להגזים",
+     "להמציא",
+     "להפסיק",
+     "להחמיא",
+     "להעניש",
+     "להאמין",
+     "להקל",
+     "להגן",
+     "להקפיד"
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "להודות",
+    "explication": "Tu ne peux pas simplement remplacer לה par מ : la fin ות de l'infinitif disparaît, les deux genres du singulier s'écrivent מודה, et les pluriels sont מודים et מודות.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מודה",
+      "pointed": "מוֹדֶה",
+      "phonetic": "mode"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מודה",
+      "pointed": "מוֹדָה",
+      "phonetic": "moda"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מודים",
+      "pointed": "מוֹדִים",
+      "phonetic": "modim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מודות",
+      "pointed": "מוֹדוֹת",
+      "phonetic": "modot"
+     }
+    ]
+   },
+   {
+    "verbe": "להראות",
+    "explication": "Tu ne peux pas simplement remplacer לה par מ : la fin ות de l'infinitif disparaît, les deux genres du singulier s'écrivent מראה, et les pluriels sont מראים et מראות.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מראה",
+      "pointed": "מַרְאֶה",
+      "phonetic": "mare"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מראה",
+      "pointed": "מַרְאָה",
+      "phonetic": "mara"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מראים",
+      "pointed": "מַרְאִים",
+      "phonetic": "marim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מראות",
+      "pointed": "מַרְאוֹת",
+      "phonetic": "marot"
+     }
+    ]
+   },
+   {
+    "verbe": "להרשות",
+    "explication": "Pour להרשות, tu retiens מרשה aux deux genres du singulier, puis tu remplaces le ה final par ים au masculin pluriel (מרשים) ou par ות au féminin pluriel (מרשות).",
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מרשה",
+      "pointed": "מַרְשֶׁה",
+      "phonetic": "marshe"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מרשה",
+      "pointed": "מַרְשָׁה",
+      "phonetic": "marsha"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מרשים",
+      "pointed": "מַרְשִׁים",
+      "phonetic": "marshim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מרשות",
+      "pointed": "מַרְשׁוֹת",
+      "phonetic": "marshot"
+     }
+    ]
+   }
+  ],
+  "intro_ajout": "Avec certains verbes comme להגן et להקל, tu prononces une voyelle « é » au masculin singulier du présent (מגן, מקל), mais le procédé écrit du moule courant reste valable.",
+  "statut": "enrichie"
+ },
+ "recap:pual:passe": {
+  "binyan": "pual",
+  "temps": "passe",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.35",
+   "2.36",
+   "3.07"
+  ],
+  "intro": "Au passé, le פועל exprime une action subie : c’est le passif du פיעל. Tu retrouves les consonnes de la racine, avec le son « ou », généralement écrit ו après la première consonne, puis les terminaisons du passé selon la personne.",
+  "moules": [
+   {
+    "nom": "Racines à trois consonnes",
+    "reperage": "Tu reconnais ce moule aux trois consonnes de la racine, même si l’orthographe de l’infinitif actif comporte parfois deux י.",
+    "regle": "La base passive contient un ו après la première consonne : טופל, סודר, סוכם. Les formes de לפטר illustrent plusieurs terminaisons : פוטר au masculin singulier, פוטרה au féminin singulier, פוטרו au pluriel et פוטרתי pour « j’ai été licencié(e) ». Les verbes לציין et לצייר suivent aussi ce moule : צוינה et צויר.",
+    "representatif": "לפטר",
+    "verbes": [
+     "לבטל",
+     "לטפל",
+     "לסדר",
+     "לסכם",
+     "לפטר",
+     "לציין",
+     "לצייר",
+     "לקצר",
+     "לשלם",
+     "לשפר",
+     "לתקן"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "פוטרתי",
+      "pointed": "אֲנִי פֻּטַּרְתִּי",
+      "phonetic": "ani putarti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "פוטרת",
+      "pointed": "אַתָּה פֻּטַּרְתָּ",
+      "phonetic": "ata putarta"
+     },
+     {
+      "personne": "את",
+      "forme": "פוטרת",
+      "pointed": "אַתְּ פֻּטַּרְתְּ",
+      "phonetic": "at putart"
+     },
+     {
+      "personne": "הוא",
+      "forme": "פוטר",
+      "pointed": "הוּא פֻּטַּר",
+      "phonetic": "hu putar"
+     },
+     {
+      "personne": "היא",
+      "forme": "פוטרה",
+      "pointed": "הִיא פֻּטְּרָה",
+      "phonetic": "hi putra"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "פוטרנו",
+      "pointed": "אֲנַחְנוּ פֻּטַּרְנוּ",
+      "phonetic": "anakhnu putarnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "פוטרתם",
+      "pointed": "אַתֶּם פֻּטַּרְתֶּם",
+      "phonetic": "atem putartem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "פוטרתן",
+      "pointed": "אַתֶּן פֻּטַּרְתֶּן",
+      "phonetic": "aten putarten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "פוטרו",
+      "pointed": "הֵם/הֵן פֻּטְּרוּ",
+      "phonetic": "hem/hen putru"
+     }
+    ]
+   },
+   {
+    "nom": "Racines à quatre consonnes",
+    "reperage": "Tu reconnais ce moule aux quatre consonnes de la racine, parfois organisées en deux groupes répétés, comme dans לצמצם et לטשטש.",
+    "regle": "Tu conserves les quatre consonnes et tu retrouves le ו après la première : צומצם, חושמלו, טושטשו. Les terminaisons s’ajoutent à cette base : שוכנעו au pluriel, שוכנעתי pour « j’ai été convaincu(e) » et שוכנעת pour « tu as été convaincu(e) ».",
+    "representatif": "לצמצם",
+    "verbes": [
+     "לחשמל",
+     "לטשטש",
+     "לצמצם",
+     "לשכנע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "צומצמתי",
+      "pointed": "אֲנִי צֻמְצַמְתִּי",
+      "phonetic": "ani tsumtsamti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "צומצמת",
+      "pointed": "אַתָּה צֻמְצַמְתָּ",
+      "phonetic": "ata tsumtsamta"
+     },
+     {
+      "personne": "את",
+      "forme": "צומצמת",
+      "pointed": "אַתְּ צֻמְצַמְתְּ",
+      "phonetic": "at tsumtsamt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "צומצם",
+      "pointed": "הוּא צֻמְצַם",
+      "phonetic": "hu tsumtsam"
+     },
+     {
+      "personne": "היא",
+      "forme": "צומצמה",
+      "pointed": "הִיא צֻמְצְמָה",
+      "phonetic": "hi tsumtsema"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "צומצמנו",
+      "pointed": "אֲנַחְנוּ צֻמְצַמְנוּ",
+      "phonetic": "anakhnu tsumtsamnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "צומצמתם",
+      "pointed": "אַתֶּם צֻמְצַמְתֶּם",
+      "phonetic": "atem tsumtsamtem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "צומצמתן",
+      "pointed": "אַתֶּן צֻמְצַמְתֶּן",
+      "phonetic": "aten tsumtsamten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "צומצמו",
+      "pointed": "הֵם/הֵן צֻמְצְמוּ",
+      "phonetic": "hem/hen tsumtsemu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Le פועל n’a pas d’infinitif : les infinitifs utilisés ici pour identifier les verbes sont ceux du פיעל actif. Dans l’usage courant, tu rencontres surtout les formes passives à la troisième personne, mais les formes פוטרתי et שוכנעתי montrent que les autres personnes existent aussi."
+ },
+ "recap:paal:futur": {
+  "binyan": "paal",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.02",
+   "2.03",
+   "2.04",
+   "2.06",
+   "2.08",
+   "2.13",
+   "2.49"
+  ],
+  "intro": "Au futur de פעל, tu ajoutes à la base du verbe un préfixe : א avec אני, נ avec אנחנו, י avec הוא et הם/הן, et ת avec les autres personnes. Tu ajoutes aussi י avec את et ו avec אתם, אתן et הם/הן ; dans les formes données, le masculin et le féminin du pluriel sont identiques. Le moule régulier a une voyelle o, mais certains verbes prennent une voyelle a ou une base particulière : tu dois donc repérer leur moule.",
+  "moules": [
+   {
+    "nom": "Les verbes à finale ה",
+    "reperage": "Tu reconnais généralement ces verbes à leur infinitif en ות et à leur racine terminée par ה, comme לקנות ; להיות appartient aussi à ce groupe.",
+    "regle": "Contrairement au moule régulier, la base se termine par ה lorsqu’il n’y a pas de suffixe : אקנה, תקנה, יקנה, נקנה. Devant les terminaisons י et ו, ce ה disparaît : תקני, תקנו, יקנו. Mémorise bien les graphies particulières données pour להיות, notamment תהיי et תהיו, et pour לקרות avec את : תקריי.",
+    "representatif": "לקנות",
+    "verbes": [
+     "להיות",
+     "לעשות",
+     "לראות",
+     "לרצות",
+     "לקנות",
+     "לשתות",
+     "לעלות",
+     "לדחות",
+     "לענות",
+     "לקרות",
+     "לאפות",
+     "לזכות",
+     "לחלות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אקנה",
+      "pointed": "אֲנִי אֶקְנֶה",
+      "phonetic": "ani ekne"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תקנה",
+      "pointed": "אַתָּה תִּקְנֶה",
+      "phonetic": "ata tikne"
+     },
+     {
+      "personne": "את",
+      "forme": "תקני",
+      "pointed": "אַתְּ תִּקְנִי",
+      "phonetic": "at tikni"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יקנה",
+      "pointed": "הוּא יִקְנֶה",
+      "phonetic": "hu yikne"
+     },
+     {
+      "personne": "היא",
+      "forme": "תקנה",
+      "pointed": "הִיא תִּקְנֶה",
+      "phonetic": "hi tikne"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נקנה",
+      "pointed": "אֲנַחְנוּ נִקְנֶה",
+      "phonetic": "anakhnu nikne"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תקנו",
+      "pointed": "אַתֶּם תִּקְנוּ",
+      "phonetic": "atem tiknu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תקנו",
+      "pointed": "אַתֶּן תִּקְנוּ",
+      "phonetic": "aten tiknu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יקנו",
+      "pointed": "הֵם/הֵן יִקְנוּ",
+      "phonetic": "hem/hen yiknu"
+     }
+    ]
+   },
+   {
+    "nom": "Le moule en a",
+    "reperage": "Tu repères généralement une gutturale א, ה, ח ou ע en deuxième ou troisième position de la racine, comme ע dans לשמוע.",
+    "regle": "La voyelle de la base est a au lieu du o régulier : אשמע, תשמע, ישמע. Tu gardes les préfixes et les terminaisons habituels : תשמעי, תשמעו, ישמעו. ללמוד, לרכוב et לישון suivent aussi ce moule malgré l’absence de gutturale ; retiens notamment אישן et יישן pour לישון.",
+    "representatif": "לשמוע",
+    "verbes": [
+     "לשמוע",
+     "לשכוח",
+     "לשאול",
+     "למצוא",
+     "לדאוג",
+     "לשמוח",
+     "לשלוח",
+     "לצחוק",
+     "לנעול",
+     "לנהוג",
+     "לכאוב",
+     "לבחור",
+     "לטעום",
+     "לקבוע",
+     "לבלוע",
+     "לכעוס",
+     "לקרוא",
+     "לנחות",
+     "לפתוח",
+     "ללחוש",
+     "למנוע",
+     "לפרוח",
+     "ללמוד",
+     "לרכוב",
+     "לישון"
+    ],
+    "exceptions": [
+     "ללמוד",
+     "לרכוב",
+     "לישון"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אשמע",
+      "pointed": "אֲנִי אֶשְׁמַע",
+      "phonetic": "ani eshma"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תשמע",
+      "pointed": "אַתָּה תִּשְׁמַע",
+      "phonetic": "ata tishma"
+     },
+     {
+      "personne": "את",
+      "forme": "תשמעי",
+      "pointed": "אַתְּ תִּשְׁמְעִי",
+      "phonetic": "at tishmei"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ישמע",
+      "pointed": "הוּא יִשְׁמַע",
+      "phonetic": "hu yishma"
+     },
+     {
+      "personne": "היא",
+      "forme": "תשמע",
+      "pointed": "הִיא תִּשְׁמַע",
+      "phonetic": "hi tishma"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נשמע",
+      "pointed": "אֲנַחְנוּ נִשְׁמַע",
+      "phonetic": "anakhnu nishma"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תשמעו",
+      "pointed": "אַתֶּם תִּשְׁמְעוּ",
+      "phonetic": "atem tishmeu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תשמעו",
+      "pointed": "אַתֶּן תִּשְׁמְעוּ",
+      "phonetic": "aten tishmeu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ישמעו",
+      "pointed": "הֵם/הֵן יִשְׁמְעוּ",
+      "phonetic": "hem/hen yishmeu"
+     }
+    ]
+   },
+   {
+    "nom": "Le moule régulier en o",
+    "reperage": "Tu repères une racine à trois consonnes conservées au futur, sans particularité des autres groupes, comme dans לכתוב ; l’infinitif seul ne suffit pas toujours à confirmer ce moule.",
+    "regle": "Tu ajoutes les préfixes à la racine avec une voyelle o dans les formes sans suffixe : אכתוב, תכתוב, יכתוב, נכתוב. Devant י et ו, cette voyelle disparaît, ainsi que le ו qui la note : תכתבי, תכתבו, יכתבו.",
+    "representatif": "לכתוב",
+    "verbes": [
+     "לרקוד",
+     "לפגוש",
+     "לרשום",
+     "לסגור",
+     "לבדוק",
+     "לסמוך",
+     "לזכור",
+     "לכתוב",
+     "לשמור",
+     "למדוד",
+     "לגמור",
+     "לפתור",
+     "לגרום",
+     "למכור",
+     "למשוך",
+     "למסור",
+     "לשכור",
+     "לשבור",
+     "לפלוט",
+     "לרמוז",
+     "לצלול",
+     "לקרוס",
+     "לנזוף",
+     "לדפוק",
+     "לנשוך"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אכתוב",
+      "pointed": "אֲנִי אֶכְתּוֹב",
+      "phonetic": "ani ekhtov"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תכתוב",
+      "pointed": "אַתָּה תִּכְתּוֹב",
+      "phonetic": "ata tikhtov"
+     },
+     {
+      "personne": "את",
+      "forme": "תכתבי",
+      "pointed": "אַתְּ תִּכְתְּבִי",
+      "phonetic": "at tikhtevi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יכתוב",
+      "pointed": "הוּא יִכְתּוֹב",
+      "phonetic": "hu yikhtov"
+     },
+     {
+      "personne": "היא",
+      "forme": "תכתוב",
+      "pointed": "הִיא תִּכְתּוֹב",
+      "phonetic": "hi tikhtov"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נכתוב",
+      "pointed": "אֲנַחְנוּ נִכְתּוֹב",
+      "phonetic": "anakhnu nikhtov"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תכתבו",
+      "pointed": "אַתֶּם תִּכְתְּבוּ",
+      "phonetic": "atem tikhtevu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תכתבו",
+      "pointed": "אַתֶּן תִּכְתְּבוּ",
+      "phonetic": "aten tikhtevu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יכתבו",
+      "pointed": "הֵם/הֵן יִכְתְּבוּ",
+      "phonetic": "hem/hen yikhtevu"
+     }
+    ]
+   },
+   {
+    "nom": "La voyelle centrale conservée",
+    "reperage": "Après le ל de l’infinitif, tu vois une base courte de trois lettres dont celle du milieu est ו ou י, comme dans לגור ou לשיר.",
+    "regle": "Tu retires seulement le ל de l’infinitif, puis tu ajoutes les préfixes et les terminaisons habituels : אגור, תגורי, יגורו. Contrairement au moule régulier, tu conserves la voyelle centrale et sa lettre même devant un suffixe : תשירי, תשירו.",
+    "representatif": "לגור",
+    "verbes": [
+     "לבוא",
+     "לקום",
+     "לגור",
+     "לנוח",
+     "לטוס",
+     "לשים",
+     "לשיר",
+     "לרוץ",
+     "לריב"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אגור",
+      "pointed": "אֲנִי אָגוּר",
+      "phonetic": "ani agur"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תגור",
+      "pointed": "אַתָּה תָּגוּר",
+      "phonetic": "ata tagur"
+     },
+     {
+      "personne": "את",
+      "forme": "תגורי",
+      "pointed": "אַתְּ תָּגוּרִי",
+      "phonetic": "at taguri"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יגור",
+      "pointed": "הוּא יָגוּר",
+      "phonetic": "hu yagur"
+     },
+     {
+      "personne": "היא",
+      "forme": "תגור",
+      "pointed": "הִיא תָּגוּר",
+      "phonetic": "hi tagur"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נגור",
+      "pointed": "אֲנַחְנוּ נָגוּר",
+      "phonetic": "anakhnu nagur"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תגורו",
+      "pointed": "אַתֶּם תָּגוּרוּ",
+      "phonetic": "atem taguru"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תגורו",
+      "pointed": "אַתֶּן תָּגוּרוּ",
+      "phonetic": "aten taguru"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יגורו",
+      "pointed": "הֵם/הֵן יָגוּרוּ",
+      "phonetic": "hem/hen yaguru"
+     }
+    ]
+   },
+   {
+    "nom": "La première lettre disparaît",
+    "reperage": "Ces verbes ont une racine commençant par י ou נ, mais cette lettre peut déjà être absente de l’infinitif, comme dans לרדת ou לשבת.",
+    "regle": "Contrairement au moule régulier, la première consonne de la racine disparaît de la base du futur : ארד, אשב, אסע, אפול. Tu ajoutes les terminaisons habituelles, mais tu dois mémoriser les voyelles et les graphies de chaque verbe, notamment תיסע, ייסע, תיפול et ייפול.",
+    "representatif": "לרדת",
+    "verbes": [
+     "לרדת",
+     "לנסוע",
+     "לצאת",
+     "לדעת",
+     "לשבת",
+     "ליפול"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "ארד",
+      "pointed": "אֲנִי אֵרֵד",
+      "phonetic": "ani ered"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תרד",
+      "pointed": "אַתָּה תֵּרֵד",
+      "phonetic": "ata tered"
+     },
+     {
+      "personne": "את",
+      "forme": "תרדי",
+      "pointed": "אַתְּ תֵּרְדִי",
+      "phonetic": "at terdi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ירד",
+      "pointed": "הוּא יֵרֵד",
+      "phonetic": "hu yered"
+     },
+     {
+      "personne": "היא",
+      "forme": "תרד",
+      "pointed": "הִיא תֵּרֵד",
+      "phonetic": "hi tered"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נרד",
+      "pointed": "אֲנַחְנוּ נֵרֵד",
+      "phonetic": "anakhnu nered"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תרדו",
+      "pointed": "אַתֶּם תֵּרְדוּ",
+      "phonetic": "atem terdu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תרדו",
+      "pointed": "אַתֶּן תֵּרְדוּ",
+      "phonetic": "aten terdu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ירדו",
+      "pointed": "הֵם/הֵן יֵרְדוּ",
+      "phonetic": "hem/hen yerdu"
+     }
+    ]
+   },
+   {
+    "nom": "Une gutturale au début",
+    "reperage": "Tu repères une gutturale א, ה, ח ou ע au début de la racine, juste après le ל de l’infinitif dans les verbes de cette liste.",
+    "regle": "La gutturale reste présente, mais elle modifie la voyelle du préfixe, souvent prononcée a ou e plutôt que le i habituel. Pour le reste, ces verbes suivent ici le moule en o : אעבוד, תעבוד, puis תעבדי et תעבדו ; la différence de voyelle du préfixe n’est pas visible sans signes de voyelles.",
+    "representatif": "לעבוד",
+    "verbes": [
+     "לעזור",
+     "לחזור",
+     "לעבוד",
+     "לחשוב",
+     "לעצום",
+     "לארוז",
+     "לחתוך",
+     "לחטוף",
+     "לחגוג",
+     "להפוך",
+     "לחלוק"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אעבוד",
+      "pointed": "אֲנִי אֶעֱבוֹד",
+      "phonetic": "ani eevod"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תעבוד",
+      "pointed": "אַתָּה תַּעֲבוֹד",
+      "phonetic": "ata taavod"
+     },
+     {
+      "personne": "את",
+      "forme": "תעבדי",
+      "pointed": "אַתְּ תַּעַבְדִי",
+      "phonetic": "at taavdi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יעבוד",
+      "pointed": "הוּא יַעֲבוֹד",
+      "phonetic": "hu yaavod"
+     },
+     {
+      "personne": "היא",
+      "forme": "תעבוד",
+      "pointed": "הִיא תַּעֲבוֹד",
+      "phonetic": "hi taavod"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נעבוד",
+      "pointed": "אֲנַחְנוּ נַעֲבוֹד",
+      "phonetic": "anakhnu naavod"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תעבדו",
+      "pointed": "אַתֶּם תַּעַבְדוּ",
+      "phonetic": "atem taavdu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תעבדו",
+      "pointed": "אַתֶּן תַּעַבְדוּ",
+      "phonetic": "aten taavdu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יעבדו",
+      "pointed": "הֵם/הֵן יַעַבְדוּ",
+      "phonetic": "hem/hen yaavdu"
+     }
+    ]
+   },
+   {
+    "nom": "Les trois verbes à א muet",
+    "reperage": "Tu apprends ensemble לאכול, לומר et לאהוב, trois verbes dont la racine commence par א, même si cette lettre n’apparaît pas dans l’infinitif לומר.",
+    "regle": "Le א de la racine ne se prononce pas comme une consonne distincte au futur. Avec אני, retiens les formes particulières אוכל, אומר et אוהב : elles commencent par un seul א et ont une voyelle o. Aux autres personnes, tu retrouves une base en a avec les terminaisons habituelles : תאכל, תאכלי, יאכלו.",
+    "representatif": "לאכול",
+    "verbes": [
+     "לאהוב",
+     "לומר",
+     "לאכול"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אוכל",
+      "pointed": "אֲנִי אֹכַל",
+      "phonetic": "ani okhal"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תאכל",
+      "pointed": "אַתָּה תֹּאכַל",
+      "phonetic": "ata tokhal"
+     },
+     {
+      "personne": "את",
+      "forme": "תאכלי",
+      "pointed": "אַתְּ תֹּאכְלִי",
+      "phonetic": "at tokhli"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יאכל",
+      "pointed": "הוּא יֹאכַל",
+      "phonetic": "hu yokhal"
+     },
+     {
+      "personne": "היא",
+      "forme": "תאכל",
+      "pointed": "הִיא תֹּאכַל",
+      "phonetic": "hi tokhal"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נאכל",
+      "pointed": "אֲנַחְנוּ נֹאכַל",
+      "phonetic": "anakhnu nokhal"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תאכלו",
+      "pointed": "אַתֶּם תֹּאכְלוּ",
+      "phonetic": "atem tokhlu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תאכלו",
+      "pointed": "אַתֶּן תֹּאכְלוּ",
+      "phonetic": "aten tokhlu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יאכלו",
+      "pointed": "הֵם/הֵן יֹאכְלוּ",
+      "phonetic": "hem/hen yokhlu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "ללכת",
+    "explication": "Tu dois retenir sa base courte לך au futur, différente de l’infinitif : אלך, תלכי, ילכו.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אלך",
+      "pointed": "אֲנִי אֵלֵךְ",
+      "phonetic": "ani elekh"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תלך",
+      "pointed": "אַתָּה תֵּלֵךְ",
+      "phonetic": "ata telekh"
+     },
+     {
+      "personne": "את",
+      "forme": "תלכי",
+      "pointed": "אַתְּ תֵּלְכִי",
+      "phonetic": "at telkhi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ילך",
+      "pointed": "הוּא יֵלֵךְ",
+      "phonetic": "hu yelekh"
+     },
+     {
+      "personne": "היא",
+      "forme": "תלך",
+      "pointed": "הִיא תֵּלֵךְ",
+      "phonetic": "hi telekh"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נלך",
+      "pointed": "אֲנַחְנוּ נֵלֵךְ",
+      "phonetic": "anakhnu nelekh"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תלכו",
+      "pointed": "אַתֶּם תֵּלְכוּ",
+      "phonetic": "atem telkhu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תלכו",
+      "pointed": "אַתֶּן תֵּלְכוּ",
+      "phonetic": "aten telkhu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ילכו",
+      "pointed": "הֵם/הֵן יֵלְכוּ",
+      "phonetic": "hem/hen yelkhu"
+     }
+    ]
+   },
+   {
+    "verbe": "לקחת",
+    "explication": "Le ל initial de la racine disparaît au futur : retiens אקח et les graphies avec י comme תיקח et ייקחו.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אקח",
+      "pointed": "אֲנִי אֶקַּח",
+      "phonetic": "ani ekakh"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תיקח",
+      "pointed": "אַתָּה תִּקַּח",
+      "phonetic": "ata tikakh"
+     },
+     {
+      "personne": "את",
+      "forme": "תיקחי",
+      "pointed": "אַתְּ תִּקְחִי",
+      "phonetic": "at tikkhi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ייקח",
+      "pointed": "הוּא יִקַּח",
+      "phonetic": "hu yikakh"
+     },
+     {
+      "personne": "היא",
+      "forme": "תיקח",
+      "pointed": "הִיא תִּקַּח",
+      "phonetic": "hi tikakh"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "ניקח",
+      "pointed": "אֲנַחְנוּ נִקַּח",
+      "phonetic": "anakhnu nikakh"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תיקחו",
+      "pointed": "אַתֶּם תִּקְחוּ",
+      "phonetic": "atem tikkhu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תיקחו",
+      "pointed": "אַתֶּן תִּקְחוּ",
+      "phonetic": "aten tikkhu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ייקחו",
+      "pointed": "הֵם/הֵן יִקְחוּ",
+      "phonetic": "hem/hen yikkhu"
+     }
+    ]
+   },
+   {
+    "verbe": "לתת",
+    "explication": "Le futur utilise une base particulière תן, avec un נ final absent de l’infinitif : אתן, תיתן, תיתני, ייתנו.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אתן",
+      "pointed": "אֲנִי אֶתֵּן",
+      "phonetic": "ani eten"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תיתן",
+      "pointed": "אַתָּה תִּתֵּן",
+      "phonetic": "ata titen"
+     },
+     {
+      "personne": "את",
+      "forme": "תיתני",
+      "pointed": "אַתְּ תִּתְּנִי",
+      "phonetic": "at titni"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ייתן",
+      "pointed": "הוּא יִתֵּן",
+      "phonetic": "hu yiten"
+     },
+     {
+      "personne": "היא",
+      "forme": "תיתן",
+      "pointed": "הִיא תִּתֵּן",
+      "phonetic": "hi titen"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "ניתן",
+      "pointed": "אֲנַחְנוּ נִתֵּן",
+      "phonetic": "anakhnu niten"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תיתנו",
+      "pointed": "אַתֶּם תִּתְּנוּ",
+      "phonetic": "atem titnu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תיתנו",
+      "pointed": "אַתֶּן תִּתְּנוּ",
+      "phonetic": "aten titnu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ייתנו",
+      "pointed": "הֵם/הֵן יִתְּנוּ",
+      "phonetic": "hem/hen yitnu"
+     }
+    ]
+   }
+  ],
+  "note": "Pour choisir un moule, regarde la racine autant que l’infinitif : un ו dans l’infinitif ne suffit pas à reconnaître le groupe « ו ou י au milieu ». Plusieurs particularités peuvent se cumuler : לעשות commence par une gutturale, mais tu le classes ici avec les verbes à finale ה."
+ },
+ "recap:paal:passe": {
+  "binyan": "paal",
+  "temps": "passe",
+  "concepts": [
+   "0.45",
+   "0.46",
+   "0.48",
+   "1.04",
+   "1.06",
+   "1.11",
+   "1.13",
+   "1.37",
+   "1.39"
+  ],
+  "intro": "Au passé de פעל, tu pars d’une base et tu ajoutes des terminaisons, sans préfixe de conjugaison ; dans le moule régulier, les voyelles sont généralement de timbre « a », avec des changements de prononciation selon la terminaison. Tu ajoutes תי pour אני, ת pour אתה et את, נו pour אנחנו, תם pour אתם et תן pour אתן ; les formes de אתה et את s’écrivent pareil, mais se prononcent différemment. À la troisième personne, הוא n’a pas de terminaison, היא prend ה et הם ou הן prennent ו ; certains moules modifient aussi la base.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ce moule à une racine de trois lettres qui restent présentes au passé, même si certaines ne sont pas visibles dans l’infinitif.",
+    "regle": "Tu ajoutes les terminaisons habituelles à la base de trois lettres : רקד, רקדתי, רקדה, רקדו. Le ו que tu vois dans beaucoup d’infinitifs, comme לרקוד, ne fait pas partie de cette base ; les lettres finales changent de graphie lorsqu’une terminaison suit, comme dans אסף et אספתי.",
+    "representatif": "לרקוד",
+    "verbes": [
+     "לאהוב",
+     "לאכול",
+     "לאסוף",
+     "לבדוק",
+     "לבחור",
+     "לדאוג",
+     "לדחוף",
+     "לדעת",
+     "לומר",
+     "לחגוג",
+     "לחזור",
+     "לחסוך",
+     "לחשוב",
+     "ליפול",
+     "לישון",
+     "לכאוב",
+     "לכעוס",
+     "לכתוב",
+     "ללבוש",
+     "ללכת",
+     "ללמוד",
+     "למכור",
+     "למצוא",
+     "למשוך",
+     "לנסוע",
+     "לנעול",
+     "לסחוב",
+     "לסמוך",
+     "לעבוד",
+     "לעזוב",
+     "לעזור",
+     "לעמוד",
+     "לעצור",
+     "לערוך",
+     "לפגוש",
+     "לפתוח",
+     "לצאת",
+     "לקבוע",
+     "לקחת",
+     "לקרוא",
+     "לרדת",
+     "לרחוץ",
+     "לרקוד",
+     "לרשום",
+     "לשאול",
+     "לשבור",
+     "לשבת",
+     "לשכוח",
+     "לשכור",
+     "לשלוח",
+     "לשמוח",
+     "לשמוע",
+     "לבלוע",
+     "לגרום",
+     "לחתוך",
+     "לנשום",
+     "לעצום",
+     "לקרוס",
+     "להפוך",
+     "לפצוע",
+     "לרמוז",
+     "לכבוש",
+     "לזכור",
+     "לסגור",
+     "לצדוק",
+     "למסור",
+     "למנוע",
+     "ללחוץ",
+     "לחשוש",
+     "לשנוא",
+     "לרכוש",
+     "לחשוף",
+     "לפרוח",
+     "לצלול",
+     "לשמור",
+     "לנזוף",
+     "לצלוח",
+     "לזרוק",
+     "לחדול"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "רקדתי",
+      "pointed": "אֲנִי רָקַדְתִּי",
+      "phonetic": "ani rakadti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "רקדת",
+      "pointed": "אַתָּה רָקַדְתָּ",
+      "phonetic": "ata rakadta"
+     },
+     {
+      "personne": "את",
+      "forme": "רקדת",
+      "pointed": "אַתְּ רָקַדְתְּ",
+      "phonetic": "at rakadt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "רקד",
+      "pointed": "הוּא רָקַד",
+      "phonetic": "hu rakad"
+     },
+     {
+      "personne": "היא",
+      "forme": "רקדה",
+      "pointed": "הִיא רָקְדָה",
+      "phonetic": "hi rakda"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "רקדנו",
+      "pointed": "אֲנַחְנוּ רָקַדְנוּ",
+      "phonetic": "anakhnu rakadnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "רקדתם",
+      "pointed": "אַתֶּם רְקַדְתֶּם",
+      "phonetic": "atem rekadtem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "רקדתן",
+      "pointed": "אַתֶּן רְקַדְתֶּן",
+      "phonetic": "aten rekadten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "רקדו",
+      "pointed": "הֵם/הֵן רָקְדוּ",
+      "phonetic": "hem/hen rakdu"
+     }
+    ],
+    "ajout": [
+     "לבלוע",
+     "לגרום",
+     "לחתוך",
+     "לנשום",
+     "לעצום",
+     "לקרוס",
+     "להפוך",
+     "לפצוע",
+     "לרמוז",
+     "לכבוש",
+     "לזכור",
+     "לסגור",
+     "לצדוק",
+     "למסור",
+     "למנוע",
+     "ללחוץ",
+     "לחשוש",
+     "לשנוא",
+     "לרכוש",
+     "לחשוף",
+     "לפרוח",
+     "לצלול",
+     "לשמור",
+     "לנזוף",
+     "לצלוח",
+     "לזרוק",
+     "לחדול"
+    ]
+   },
+   {
+    "nom": "Les verbes en ות à racine terminée par ה",
+    "reperage": "Tu les reconnais à leur infinitif terminé par ות et à leur racine terminée par ה, comme לקנות et לעלות ; להיות et לחיות sont à retenir à part.",
+    "regle": "Devant תי, ת, נו, תם et תן, le ה final de la racine est remplacé par י : קניתי, קנית, קנינו, קניתם, קניתן. Avec הוא, tu gardes ה ; avec היא, la fin devient תה ; avec הם ou הן, le ה disparaît devant ו : קנה, קנתה, קנו.",
+    "representatif": "לקנות",
+    "verbes": [
+     "לעלות",
+     "לענות",
+     "לעשות",
+     "לקנות",
+     "לקרות",
+     "לראות",
+     "לרצות",
+     "לשתות",
+     "לחלות",
+     "לדחות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "קניתי",
+      "pointed": "אֲנִי קָנִיתִי",
+      "phonetic": "ani kaniti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "קנית",
+      "pointed": "אַתָּה קָנִיתָ",
+      "phonetic": "ata kanita"
+     },
+     {
+      "personne": "את",
+      "forme": "קנית",
+      "pointed": "אַתְּ קָנִית",
+      "phonetic": "at kanit"
+     },
+     {
+      "personne": "הוא",
+      "forme": "קנה",
+      "pointed": "הוּא קָנָה",
+      "phonetic": "hu kana"
+     },
+     {
+      "personne": "היא",
+      "forme": "קנתה",
+      "pointed": "הִיא קָנְתָה",
+      "phonetic": "hi kanta"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "קנינו",
+      "pointed": "אֲנַחְנוּ קָנִינוּ",
+      "phonetic": "anakhnu kaninu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "קניתם",
+      "pointed": "אַתֶּם קְנִיתֶם",
+      "phonetic": "atem knitem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "קניתן",
+      "pointed": "אַתֶּן קְנִיתֶן",
+      "phonetic": "aten kniten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "קנו",
+      "pointed": "הֵם/הֵן קָנוּ",
+      "phonetic": "hem/hen kanu"
+     }
+    ],
+    "ajout": [
+     "לחלות",
+     "לדחות"
+    ]
+   },
+   {
+    "nom": "Les verbes creux : une base courte",
+    "reperage": "Tu repères une racine dont la lettre centrale faible, ו ou י, apparaît dans l’infinitif mais disparaît au passé, comme dans לקום ou לשים.",
+    "regle": "Contrairement au moule régulier, la base du passé ne garde que deux lettres : קם, טס, רץ. Tu ajoutes directement les terminaisons habituelles à cette base courte, comme dans קמתי, קמה et קמו.",
+    "representatif": "לקום",
+    "verbes": [
+     "לבוא",
+     "לגור",
+     "לטוס",
+     "לקום",
+     "לרוץ",
+     "לשים",
+     "לשיר"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "קמתי",
+      "pointed": "אֲנִי קַמְתִּי",
+      "phonetic": "ani kamti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "קמת",
+      "pointed": "אַתָּה קַמְתָּ",
+      "phonetic": "ata kamta"
+     },
+     {
+      "personne": "את",
+      "forme": "קמת",
+      "pointed": "אַתְּ קַמְתְּ",
+      "phonetic": "at kamt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "קם",
+      "pointed": "הוּא קָם",
+      "phonetic": "hu kam"
+     },
+     {
+      "personne": "היא",
+      "forme": "קמה",
+      "pointed": "הִיא קָמָה",
+      "phonetic": "hi kama"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "קמנו",
+      "pointed": "אֲנַחְנוּ קַמְנוּ",
+      "phonetic": "anakhnu kamnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "קמתם",
+      "pointed": "אַתֶּם קַמְתֶּם",
+      "phonetic": "atem kamtem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "קמתן",
+      "pointed": "אַתֶּן קַמְתֶּן",
+      "phonetic": "aten kamten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "קמו",
+      "pointed": "הֵם/הֵן קָמוּ",
+      "phonetic": "hem/hen kamu"
+     }
+    ],
+    "ajout": [
+     "לשיר"
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "להיות",
+    "explication": "Tu dois retenir sa série particulière הייתי, היית, היה, הייתה, היינו, הייתם, הייתן, היו, notamment הייתה qui ne suit pas le modèle קנתה.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הייתי",
+      "pointed": "אֲנִי הָיִיתִי",
+      "phonetic": "ani hayiti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "היית",
+      "pointed": "אַתָּה הָיִיתָ",
+      "phonetic": "ata hayita"
+     },
+     {
+      "personne": "את",
+      "forme": "היית",
+      "pointed": "אַתְּ הָיִית",
+      "phonetic": "at hayit"
+     },
+     {
+      "personne": "הוא",
+      "forme": "היה",
+      "pointed": "הוּא הָיָה",
+      "phonetic": "hu haya"
+     },
+     {
+      "personne": "היא",
+      "forme": "הייתה",
+      "pointed": "הִיא הָיְתָה",
+      "phonetic": "hi hayta"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "היינו",
+      "pointed": "אֲנַחְנוּ הָיִינוּ",
+      "phonetic": "anakhnu hayinu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הייתם",
+      "pointed": "אַתֶּם הֱיִיתֶם",
+      "phonetic": "atem heyitem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הייתן",
+      "pointed": "אַתֶּן הֱיִיתֶן",
+      "phonetic": "aten heyiten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "היו",
+      "pointed": "הֵם/הֵן הָיוּ",
+      "phonetic": "hem/hen hayu"
+     }
+    ]
+   },
+   {
+    "verbe": "לחיות",
+    "explication": "Tu dois retenir les formes courtes חי, חיה et חיו à la troisième personne, tandis que les autres formes gardent une base en י, comme חייתי et חיינו.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "חייתי",
+      "pointed": "אֲנִי חָיִיתִי",
+      "phonetic": "ani khayiti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "חיית",
+      "pointed": "אַתָּה חָיִיתָ",
+      "phonetic": "ata khayita"
+     },
+     {
+      "personne": "את",
+      "forme": "חיית",
+      "pointed": "אַתְּ חָיִית",
+      "phonetic": "at khayit"
+     },
+     {
+      "personne": "הוא",
+      "forme": "חי",
+      "pointed": "הוּא חַי",
+      "phonetic": "hu khay"
+     },
+     {
+      "personne": "היא",
+      "forme": "חיה",
+      "pointed": "הִיא חַיָּה",
+      "phonetic": "hi khaya"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "חיינו",
+      "pointed": "אֲנַחְנוּ חָיִינוּ",
+      "phonetic": "anakhnu khayinu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "חייתם",
+      "pointed": "אַתֶּם חֲיִיתֶם",
+      "phonetic": "atem khayitem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "חייתן",
+      "pointed": "אַתֶּן חֲיִיתֶן",
+      "phonetic": "aten khayiten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "חיו",
+      "pointed": "הֵם/הֵן חָיוּ",
+      "phonetic": "hem/hen khayu"
+     }
+    ]
+   },
+   {
+    "verbe": "לתת",
+    "explication": "La base נתן, visible dans נתן, נתנה et נתנו, perd son נ final devant les terminaisons commençant par ת ou נ, comme dans נתתי et נתנו.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "נתתי",
+      "pointed": "אֲנִי נָתַתִּי",
+      "phonetic": "ani natati"
+     },
+     {
+      "personne": "אתה",
+      "forme": "נתת",
+      "pointed": "אַתָּה נָתַתָּ",
+      "phonetic": "ata natata"
+     },
+     {
+      "personne": "את",
+      "forme": "נתת",
+      "pointed": "אַתְּ נָתַתְּ",
+      "phonetic": "at natat"
+     },
+     {
+      "personne": "הוא",
+      "forme": "נתן",
+      "pointed": "הוּא נָתַן",
+      "phonetic": "hu natan"
+     },
+     {
+      "personne": "היא",
+      "forme": "נתנה",
+      "pointed": "הִיא נָתְנָה",
+      "phonetic": "hi natna"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נתנו",
+      "pointed": "אֲנַחְנוּ נָתַנּוּ",
+      "phonetic": "anakhnu natanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "נתתם",
+      "pointed": "אַתֶּם נְתַתֶּם",
+      "phonetic": "atem netatem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "נתתן",
+      "pointed": "אַתֶּן נְתַתֶּן",
+      "phonetic": "aten netaten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "נתנו",
+      "pointed": "הֵם/הֵן נָתְנוּ",
+      "phonetic": "hem/hen natnu"
+     }
+    ]
+   }
+  ],
+  "statut": "enrichie"
+ },
+ "recap:piel:present": {
+  "binyan": "piel",
+  "temps": "present",
+  "concepts": [
+   "0.09",
+   "0.12",
+   "0.24",
+   "0.35",
+   "1.32"
+  ],
+  "intro": "Au présent de פיעל, tu remplaces le ל initial de l’infinitif par le préfixe מ ; dans le modèle régulier, les voyelles du masculin singulier sont généralement « é–a–è ». Le verbe s’accorde seulement en genre et en nombre, jamais selon la personne : le féminin singulier prend généralement ת, le masculin pluriel ים et le féminin pluriel ות.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Dans cette liste de verbes de פיעל, tu reconnais ce moule aux infinitifs qui ne se terminent pas par ות.",
+    "regle": "À l’écrit, tu remplaces le ל initial par מ pour obtenir le masculin singulier, puis tu ajoutes ת, ים ou ות pour les trois autres formes. Tu retrouves ainsi le modèle מדבר, מדברת, מדברים, מדברות, même lorsque la racine comporte quatre lettres.",
+    "representatif": "לדבר",
+    "verbes": [
+     "לאחר",
+     "לבקר",
+     "לבקש",
+     "לבשל",
+     "לדבר",
+     "לחמם",
+     "לחפש",
+     "לטייל",
+     "לטלפן",
+     "לטפל",
+     "לכוון",
+     "ללכלך",
+     "ללמד",
+     "למהר",
+     "לסדר",
+     "לסיים",
+     "לספר",
+     "לעדכן",
+     "לעניין",
+     "לעשן",
+     "לפטפט",
+     "לפרסם",
+     "לצלם",
+     "לצלצל",
+     "לרהט",
+     "לשלם",
+     "לקבל",
+     "לאפשר",
+     "לשחק",
+     "לנגן",
+     "לפחד",
+     "לאחל",
+     "לתאר",
+     "לצייר",
+     "לתקן",
+     "להסס",
+     "לספק",
+     "לשגע",
+     "לארגן",
+     "לנצל",
+     "לפספס",
+     "לשעמם",
+     "לחייך",
+     "לאלץ",
+     "לוותר",
+     "לשגשג",
+     "לחבר",
+     "לוודא",
+     "לנער"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מדבר",
+      "pointed": "מְדַבֵּר",
+      "phonetic": "medaber"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מדברת",
+      "pointed": "מְדַבֶּרֶת",
+      "phonetic": "medaberet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מדברים",
+      "pointed": "מְדַבְּרִים",
+      "phonetic": "medabrim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מדברות",
+      "pointed": "מְדַבְּרוֹת",
+      "phonetic": "medabrot"
+     }
+    ],
+    "ajout": [
+     "לקבל",
+     "לאפשר",
+     "לשחק",
+     "לנגן",
+     "לפחד",
+     "לאחל",
+     "לתאר",
+     "לצייר",
+     "לתקן",
+     "להסס",
+     "לספק",
+     "לשגע",
+     "לארגן",
+     "לנצל",
+     "לפספס",
+     "לשעמם",
+     "לחייך",
+     "לאלץ",
+     "לוותר",
+     "לשגשג",
+     "לחבר",
+     "לוודא",
+     "לנער"
+    ]
+   },
+   {
+    "nom": "Les verbes en ות à l’infinitif",
+    "reperage": "Tu reconnais ces verbes de פיעל à leur infinitif terminé par ות, comme לחכות.",
+    "regle": "Contrairement au moule régulier, le masculin et le féminin singuliers se terminent tous deux par ה à l’écrit, mais leurs voyelles finales se prononcent différemment. Au pluriel, ce ה disparaît devant ים ou ות : מחכה, מחכה, מחכים, מחכות.",
+    "representatif": "לחכות",
+    "verbes": [
+     "לבלות",
+     "לגלות",
+     "לחכות",
+     "לנסות",
+     "לקוות",
+     "לצפות",
+     "לכבות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מחכה",
+      "pointed": "מְחַכֶּה",
+      "phonetic": "mekhake"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מחכה",
+      "pointed": "מְחַכָּה",
+      "phonetic": "mekhaka"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מחכים",
+      "pointed": "מְחַכִּים",
+      "phonetic": "mekhakim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מחכות",
+      "pointed": "מְחַכּוֹת",
+      "phonetic": "mekhakot"
+     }
+    ],
+    "ajout": [
+     "לצפות",
+     "לכבות"
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "statut": "enrichie"
+ },
+ "recap:nifal:present": {
+  "binyan": "nifal",
+  "temps": "present",
+  "concepts": [
+   "1.33",
+   "1.37",
+   "3.02"
+  ],
+  "intro": "Au présent, le binyan נפעל se forme avec un נ initial et, le plus souvent, les sons « i » puis « a » au masculin singulier. Tu fais varier la terminaison selon le genre et le nombre : généralement ת au féminin singulier, ים au masculin pluriel et ות au féminin pluriel, avec parfois un changement de voyelle. La personne ne change pas la forme : tu utilises la même pour « je », « tu » ou « il », par exemple, si le genre et le nombre sont identiques. Tu peux utiliser le נפעל pour exprimer une action subie : lorsque la racine commence par י, cette lettre devient généralement ו dans la conjugaison, notamment au présent.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Dans cette liste, tu reconnais ce moule aux infinitifs commençant par להי et ne se terminant pas par ות.",
+    "regle": "Tu remplaces le début להי de l’infinitif par נ pour obtenir les consonnes du masculin singulier, comme dans להיכנס → נכנס. Tu ajoutes ensuite ת au féminin singulier, ים au masculin pluriel et ות au féminin pluriel : נכנסת, נכנסים, נכנסות. Les voyelles peuvent varier, notamment au féminin singulier, mais ces terminaisons restent les mêmes.",
+    "representatif": "להיכנס",
+    "verbes": [
+     "להיזכר",
+     "להיכנס",
+     "להילחץ",
+     "להימצא",
+     "להינעל",
+     "להיסגר",
+     "להיעזר",
+     "להיפגש",
+     "להירגע",
+     "להישאר",
+     "להיתקל",
+     "להירדם",
+     "להיאלץ",
+     "להיאשם",
+     "להיחשף",
+     "להיפרד",
+     "להימנע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "נכנס",
+      "pointed": "נִכְנָס",
+      "phonetic": "nikhnas"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "נכנסת",
+      "pointed": "נִכְנֶסֶת",
+      "phonetic": "nikhneset"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "נכנסים",
+      "pointed": "נִכְנָסִים",
+      "phonetic": "nikhnasim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "נכנסות",
+      "pointed": "נִכְנָסוֹת",
+      "phonetic": "nikhnasot"
+     }
+    ],
+    "ajout": [
+     "להיתקל",
+     "להירדם",
+     "להיאלץ",
+     "להיאשם",
+     "להיחשף",
+     "להיפרד",
+     "להימנע"
+    ]
+   },
+   {
+    "nom": "Le moule de להיראות",
+    "reperage": "Tu reconnais להיראות à son infinitif en ות et à sa racine ראה, qui se termine par ה.",
+    "regle": "Contrairement au moule régulier, le masculin singulier se termine par ה et le féminin singulier par ית : נראה, נראית. Au pluriel, le ה final du masculin singulier disparaît devant les terminaisons ים et ות : נראים, נראות.",
+    "representatif": "להיראות",
+    "verbes": [
+     "להיראות",
+     "ליהנות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "נראה",
+      "pointed": "נִרְאֶה",
+      "phonetic": "nire"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "נראית",
+      "pointed": "נִרְאֵית",
+      "phonetic": "niret"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "נראים",
+      "pointed": "נִרְאִים",
+      "phonetic": "nirim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "נראות",
+      "pointed": "נִרְאוֹת",
+      "phonetic": "nirot"
+     }
+    ],
+    "ajout": [
+     "ליהנות"
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "intro_ajout": "Tu peux utiliser le נפעל pour exprimer une action subie : lorsque la racine commence par י, cette lettre devient généralement ו dans la conjugaison, notamment au présent.",
+  "statut": "enrichie"
+ },
+ "recap:paal:present": {
+  "binyan": "paal",
+  "temps": "present",
+  "concepts": [
+   "0.01",
+   "0.09",
+   "0.12",
+   "0.20",
+   "0.24",
+   "0.35",
+   "0.37"
+  ],
+  "intro": "Au présent de פעל, tu n'ajoutes pas de préfixe de conjugaison : tu retrouves généralement les voyelles « o–é », avec des variantes selon la racine. Le verbe ne varie pas selon la personne, mais seulement selon le genre et le nombre : masculin singulier, féminin singulier, masculin pluriel et féminin pluriel. Les terminaisons habituelles sont ת au féminin singulier, ים au masculin pluriel et ות au féminin pluriel.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu repères généralement une racine à trois consonnes, sans ה, ח ou ע final et sans raccourcissement du radical au présent.",
+    "regle": "Le modèle est לומד, לומדת, לומדים, לומדות, avec les voyelles « o–é » au masculin singulier et un ו après la première consonne de la racine. Le féminin singulier prend ת et les pluriels prennent ים et ות. Certains infinitifs particuliers, comme ללכת ou לתת, suivent bien ce moule au présent.",
+    "representatif": "ללמוד",
+    "verbes": [
+     "לאהוב",
+     "לאכול",
+     "לאסוף",
+     "לבדוק",
+     "לבחור",
+     "לדאוג",
+     "לומר",
+     "לזכור",
+     "לחגוג",
+     "לחזור",
+     "לחסוך",
+     "לחשוב",
+     "לכאוב",
+     "לכעוס",
+     "לכתוב",
+     "ללבוש",
+     "ללכת",
+     "ללמוד",
+     "למדוד",
+     "למכור",
+     "למצוא",
+     "לנהוג",
+     "לנעול",
+     "לסבול",
+     "לסמוך",
+     "לעבוד",
+     "לעזור",
+     "לעצור",
+     "לפגוש",
+     "לצאת",
+     "לצחוק",
+     "לקרוא",
+     "לרדת",
+     "לרחוץ",
+     "לרקוד",
+     "לרשום",
+     "לשאול",
+     "לשבת",
+     "לשכור",
+     "לתת",
+     "לסגור",
+     "לגרום",
+     "לרמוז",
+     "לשנוא",
+     "לעמוד",
+     "לשבור",
+     "לפעול",
+     "לחשוש",
+     "לקלוט",
+     "ליפול",
+     "לדרוש",
+     "לנשוך",
+     "לקפוץ",
+     "ללחוש",
+     "לנחות",
+     "לקרוס",
+     "לטעום",
+     "לדחוף",
+     "לחלוק",
+     "לחשוף",
+     "לצדוק",
+     "לשמור"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "לומד",
+      "pointed": "לוֹמֵד",
+      "phonetic": "lomed"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "לומדת",
+      "pointed": "לוֹמֶדֶת",
+      "phonetic": "lomedet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "לומדים",
+      "pointed": "לוֹמְדִים",
+      "phonetic": "lomdim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "לומדות",
+      "pointed": "לוֹמְדוֹת",
+      "phonetic": "lomdot"
+     }
+    ],
+    "ajout": [
+     "לסגור",
+     "לגרום",
+     "לרמוז",
+     "לשנוא",
+     "לעמוד",
+     "לשבור",
+     "לפעול",
+     "לחשוש",
+     "לקלוט",
+     "ליפול",
+     "לדרוש",
+     "לנשוך",
+     "לקפוץ",
+     "ללחוש",
+     "לנחות",
+     "לקרוס",
+     "לטעום",
+     "לדחוף",
+     "לחלוק",
+     "לחשוף",
+     "לצדוק",
+     "לשמור"
+    ]
+   },
+   {
+    "nom": "Les verbes courts comme לגור",
+    "reperage": "Tu reconnais ces verbes à leur racine contenant un ו ou un י central et à leur masculin singulier très court, comme גר.",
+    "regle": "Le radical se raccourcit et fait entendre « a », sans le ו du moule régulier : גר, גרה, גרים, גרות. Le féminin singulier prend ה au lieu de ת ; au pluriel, tu ajoutes ים ou ות au même radical court.",
+    "representatif": "לגור",
+    "verbes": [
+     "לבוא",
+     "לגור",
+     "לטוס",
+     "למות",
+     "לנוח",
+     "לקום",
+     "לרוץ",
+     "לשים",
+     "לשיר"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "גר",
+      "pointed": "גָּר",
+      "phonetic": "gar"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "גרה",
+      "pointed": "גָּרָה",
+      "phonetic": "gara"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "גרים",
+      "pointed": "גָּרִים",
+      "phonetic": "garim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "גרות",
+      "pointed": "גָּרוֹת",
+      "phonetic": "garot"
+     }
+    ]
+   },
+   {
+    "nom": "Les racines terminées par ה",
+    "reperage": "Tu repères une racine terminée par ה, dont l'infinitif finit généralement par ות, comme לשתות.",
+    "regle": "Au singulier, les deux genres s'écrivent de la même façon avec ה, mais la voyelle finale se prononce « é » au masculin et « a » au féminin. Au pluriel, le ה disparaît devant ים ou ות : שותה, שותה, שותים, שותות.",
+    "representatif": "לשתות",
+    "verbes": [
+     "לעלות",
+     "לענות",
+     "לעשות",
+     "לקנות",
+     "לקרות",
+     "לראות",
+     "לרצות",
+     "לשתות",
+     "לאפות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "שותה",
+      "pointed": "שׁוֹתֶה",
+      "phonetic": "shote"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "שותה",
+      "pointed": "שׁוֹתָה",
+      "phonetic": "shota"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "שותים",
+      "pointed": "שׁוֹתִים",
+      "phonetic": "shotim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "שותות",
+      "pointed": "שׁוֹתוֹת",
+      "phonetic": "shotot"
+     }
+    ],
+    "ajout": [
+     "לאפות"
+    ]
+   },
+   {
+    "nom": "Les finales gutturales ח et ע",
+    "reperage": "Tu repères un ח ou un ע à la fin de la racine, en dehors du moule court illustré par לנוח.",
+    "regle": "Par rapport au moule régulier, tu entends un « a » supplémentaire devant la gutturale au masculin singulier, et des voyelles « a » au féminin singulier : פותח, פותחת. Les terminaisons restent ת, ים et ות, et le « a » supplémentaire du masculin singulier disparaît au pluriel : פותחים, פותחות.",
+    "representatif": "לפתוח",
+    "verbes": [
+     "לגעת",
+     "לדעת",
+     "לנסוע",
+     "לפתוח",
+     "לקחת",
+     "לשכוח",
+     "לשלוח",
+     "לשמוע",
+     "למנוע",
+     "לפרוח"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "פותח",
+      "pointed": "פּוֹתֵחַ",
+      "phonetic": "poteakh"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "פותחת",
+      "pointed": "פּוֹתַחַת",
+      "phonetic": "potakhat"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "פותחים",
+      "pointed": "פּוֹתְחִים",
+      "phonetic": "potkhim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "פותחות",
+      "pointed": "פּוֹתְחוֹת",
+      "phonetic": "potkhot"
+     }
+    ],
+    "ajout": [
+     "למנוע",
+     "לפרוח"
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "לחיות",
+    "explication": "Malgré sa racine terminée par ה, tu obtiens les formes courtes חי, חיה, חיים, חיות, avec une voyelle « i » qui le distingue aussi du moule de לגור.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "חי",
+      "pointed": "חַי",
+      "phonetic": "khay"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "חיה",
+      "pointed": "חַיָּה",
+      "phonetic": "khaya"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "חיים",
+      "pointed": "חַיִּים",
+      "phonetic": "khayim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "חיות",
+      "pointed": "חַיּוֹת",
+      "phonetic": "khayot"
+     }
+    ]
+   },
+   {
+    "verbe": "לישון",
+    "explication": "Tu dois retenir ישן, ישנה, ישנים, ישנות : le masculin singulier n'a pas les voyelles « o–é » du moule régulier et le féminin singulier prend ה au lieu de ת.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "ישן",
+      "pointed": "יָשֵׁן",
+      "phonetic": "yashen"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "ישנה",
+      "pointed": "יְשֵׁנָה",
+      "phonetic": "yeshena"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "ישנים",
+      "pointed": "יְשֵׁנִים",
+      "phonetic": "yeshenim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "ישנות",
+      "pointed": "יְשֵׁנוֹת",
+      "phonetic": "yeshenot"
+     }
+    ]
+   }
+  ],
+  "statut": "enrichie"
+ },
+ "recap:imperatif": {
+  "binyan": "",
+  "temps": "imperatif",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.05",
+   "2.18",
+   "2.49",
+   "4.01"
+  ],
+  "intro": "Pour former l’impératif positif, pars généralement du futur à la deuxième personne et retire le préfixe ת ; certains verbes demandent toutefois une modification supplémentaire. Travaille séparément les trois formes : masculin singulier, féminin singulier et pluriel, car la base peut changer. À l’oral, tu entendras aussi très souvent le futur à la place de l’impératif.",
+  "moules": [
+   {
+    "nom": "Base stable à l’écrit",
+    "reperage": "Ces verbes gardent la même base écrite dans les trois formes de l’impératif.",
+    "regle": "Retire le premier ת du futur de chaque personne : תדבר donne דבר, תדברי donne דברי et תדברו donne דברו. Tu retrouves ainsi une base sans terminaison au masculin, suivie de י au féminin et de ו au pluriel. Pour לתאר, garde bien le ת de la racine : תתאר donne תאר.",
+    "representatif": "לדבר",
+    "verbes": [
+     "לדבר",
+     "לחדול",
+     "לספר",
+     "לקבל",
+     "לבוא",
+     "לשים",
+     "לשמוע",
+     "לתאר"
+    ],
+    "conjugaison": [
+     {
+      "personne": "tu (masculin)",
+      "forme": "דבר",
+      "pointed": "דַּבֵּר",
+      "phonetic": "daber"
+     },
+     {
+      "personne": "tu (féminin)",
+      "forme": "דברי",
+      "pointed": "דַּבְּרִי",
+      "phonetic": "dabri"
+     },
+     {
+      "personne": "vous (masculin)",
+      "forme": "דברו",
+      "pointed": "דַּבְּרוּ",
+      "phonetic": "dabru"
+     }
+    ]
+   },
+   {
+    "nom": "Petites formes fréquentes",
+    "reperage": "Ces cinq verbes très courants ont un impératif masculin réduit à deux lettres, à mémoriser.",
+    "regle": "Retiens les bases לך, קח, רד, שב et תן, respectivement pour ללכת, לקחת, לרדת, לשבת et לתת. Ajoute ensuite י pour le féminin et ו pour le pluriel : קח, קחי, קחו. Pour לקחת et לתת, retirer seulement le ת du futur ne suffit donc pas.",
+    "representatif": "ללכת",
+    "verbes": [
+     "ללכת",
+     "לקחת",
+     "לרדת",
+     "לשבת",
+     "לתת"
+    ],
+    "conjugaison": [
+     {
+      "personne": "tu (masculin)",
+      "forme": "לך",
+      "pointed": "לֵךְ",
+      "phonetic": "lekh"
+     },
+     {
+      "personne": "tu (féminin)",
+      "forme": "לכי",
+      "pointed": "לְכִי",
+      "phonetic": "lekhi"
+     },
+     {
+      "personne": "vous (masculin)",
+      "forme": "לכו",
+      "pointed": "לְכוּ",
+      "phonetic": "lekhu"
+     }
+    ]
+   },
+   {
+    "nom": "Le ו disparaît devant la terminaison",
+    "reperage": "Dans לסמוך, le ו présent au masculin singulier disparaît au féminin et au pluriel.",
+    "regle": "Retiens la série סמוך, סמכי, סמכו : n’ajoute pas simplement les terminaisons à סמוך. Tu peux aussi retrouver chaque forme en retirant le ת du futur correspondant.",
+    "representatif": "לסמוך",
+    "verbes": [
+     "לסמוך"
+    ],
+    "conjugaison": [
+     {
+      "personne": "tu (masculin)",
+      "forme": "סמוך",
+      "pointed": "סְמוֹךְ",
+      "phonetic": "semokh"
+     },
+     {
+      "personne": "tu (féminin)",
+      "forme": "סמכי",
+      "pointed": "סִמְכִי",
+      "phonetic": "simkhi"
+     },
+     {
+      "personne": "vous (masculin)",
+      "forme": "סמכו",
+      "pointed": "סִמְכוּ",
+      "phonetic": "simkhu"
+     }
+    ]
+   },
+   {
+    "nom": "Finale en ה",
+    "reperage": "לחכות présente une forme masculine en ה, qui ne se conserve pas devant les terminaisons.",
+    "regle": "Retiens חכה au masculin, puis חכי au féminin et חכו au pluriel. Le ה final laisse donc place à י ou à ו.",
+    "representatif": "לחכות",
+    "verbes": [
+     "לחכות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "tu (masculin)",
+      "forme": "חכה",
+      "pointed": "חַכֵּה",
+      "phonetic": "khake"
+     },
+     {
+      "personne": "tu (féminin)",
+      "forme": "חכי",
+      "pointed": "חַכִּי",
+      "phonetic": "khaki"
+     },
+     {
+      "personne": "vous (masculin)",
+      "forme": "חכו",
+      "pointed": "חַכּוּ",
+      "phonetic": "khaku"
+     }
+    ]
+   },
+   {
+    "nom": "הפעיל : début en ה",
+    "reperage": "להקפיד appartient au binyan הפעיל et son impératif commence par ה.",
+    "regle": "Remplace le ת initial du futur par ה. Au masculin singulier, le י intérieur disparaît aussi : תקפיד donne הקפד ; au féminin et au pluriel, il reste dans הקפידי et הקפידו.",
+    "representatif": "להקפיד",
+    "verbes": [
+     "להקפיד"
+    ],
+    "conjugaison": [
+     {
+      "personne": "tu (masculin)",
+      "forme": "הקפד",
+      "pointed": "הַקְפֵּד",
+      "phonetic": "hakped"
+     },
+     {
+      "personne": "tu (féminin)",
+      "forme": "הקפידי",
+      "pointed": "הַקְפִּידִי",
+      "phonetic": "hakpidi"
+     },
+     {
+      "personne": "vous (masculin)",
+      "forme": "הקפידו",
+      "pointed": "הַקְפִּידוּ",
+      "phonetic": "hakpidu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Pour une interdiction, utilise אל suivi du futur, et non l’impératif positif : אל תדאג, אל תדאגי, אל תדאגו. Pour proposer une action à faire ensemble, utilise בואו suivi du futur à la première personne du pluriel : בואו נלך ביחד."
+ },
+ "recap:piel:futur": {
+  "binyan": "piel",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.14",
+   "2.15",
+   "2.16",
+   "2.20",
+   "2.49"
+  ],
+  "intro": "Au futur du פיעל, tu pars généralement de l’infinitif : tu retires le ל initial et tu le remplaces par א avec אני, נ avec אנחנו, י avec הוא et הם/הן, ou ת avec les autres personnes. Tu ajoutes י avec את et ו avec אתם, אתן et הם/הן ; les autres personnes n’ont pas de terminaison ajoutée. Tu conserves globalement la mélodie de l’infinitif, avec les adaptations propres aux moules ci-dessous.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ce moule à une racine de trois lettres qui ne se termine pas par ה, comme dans לדבר ; un י doublé à l’écrit, comme dans לסיים, ne suffit pas à indiquer une racine de quatre lettres.",
+    "regle": "Tu remplaces simplement le ל initial par le préfixe voulu et tu ajoutes la terminaison éventuelle : לדבר donne אדבר, תדברי et ידברו. La mélodie habituelle comporte un son « a » puis un son « è », mais les particularités de racine signalées pour לנצח, למהר, לגהץ, לאחר, לפחד, לארח, לשחק, לקרר et לנער peuvent modifier la prononciation sans changer cette construction.",
+    "representatif": "לדבר",
+    "verbes": [
+     "לקבל",
+     "לסדר",
+     "לסיים",
+     "לחפש",
+     "לבשל",
+     "לדבר",
+     "לספר",
+     "לבקש",
+     "לשלם",
+     "לטפל",
+     "לאחר",
+     "לבקר",
+     "לנצח",
+     "לטייל",
+     "ללמד",
+     "לכבס",
+     "לקפל",
+     "למהר",
+     "לגהץ",
+     "לעכב",
+     "לצלם",
+     "לבטל",
+     "לחמם",
+     "לתקן",
+     "לפחד",
+     "לארח",
+     "לשחק",
+     "לקיים",
+     "לקרר",
+     "לנער"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אדבר",
+      "pointed": "אֲנִי אֲדַבֵּר",
+      "phonetic": "ani adaber"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תדבר",
+      "pointed": "אַתָּה תְּדַבֵּר",
+      "phonetic": "ata tedaber"
+     },
+     {
+      "personne": "את",
+      "forme": "תדברי",
+      "pointed": "אַתְּ תְּדַבְּרִי",
+      "phonetic": "at tedabri"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ידבר",
+      "pointed": "הוּא יְדַבֵּר",
+      "phonetic": "hu yedaber"
+     },
+     {
+      "personne": "היא",
+      "forme": "תדבר",
+      "pointed": "הִיא תְּדַבֵּר",
+      "phonetic": "hi tedaber"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נדבר",
+      "pointed": "אֲנַחְנוּ נְדַבֵּר",
+      "phonetic": "anakhnu nedaber"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תדברו",
+      "pointed": "אַתֶּם תְּדַבְּרוּ",
+      "phonetic": "atem tedabru"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תדברו",
+      "pointed": "אַתֶּן תְּדַבְּרוּ",
+      "phonetic": "aten tedabru"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ידברו",
+      "pointed": "הֵם/הֵן יְדַבְּרוּ",
+      "phonetic": "hem/hen yedabru"
+     }
+    ]
+   },
+   {
+    "nom": "Les racines à quatre lettres",
+    "reperage": "Tu reconnais ce moule aux quatre lettres de la racine, comme פרסם dans לפרסם, sans compter le ל de l’infinitif.",
+    "regle": "Tu utilises exactement les mêmes préfixes et terminaisons que dans le moule régulier, en conservant les quatre lettres de la racine : לפרסם donne אפרסם, תפרסמי et יפרסמו. La différence se situe à l’intérieur du verbe : la deuxième lettre de la racine ne porte pas de voyelle.",
+    "representatif": "לפרסם",
+    "verbes": [
+     "לעדכן",
+     "לפרסם",
+     "לפספס",
+     "לפטפט",
+     "לאכזב",
+     "לארגן",
+     "לבזבז",
+     "לשכנע",
+     "לצלצל",
+     "ללכלך",
+     "לטלפן",
+     "לעניין",
+     "לקשקש",
+     "לשעמם",
+     "לשגשג",
+     "למחזר"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אפרסם",
+      "pointed": "אֲנִי אֲפַרְסֵם",
+      "phonetic": "ani afarsem"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תפרסם",
+      "pointed": "אַתָּה תְּפַרְסֵם",
+      "phonetic": "ata tefarsem"
+     },
+     {
+      "personne": "את",
+      "forme": "תפרסמי",
+      "pointed": "אַתְּ תְּפַרְסְמִי",
+      "phonetic": "at tefarsemi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יפרסם",
+      "pointed": "הוּא יְפַרְסֵם",
+      "phonetic": "hu yefarsem"
+     },
+     {
+      "personne": "היא",
+      "forme": "תפרסם",
+      "pointed": "הִיא תְּפַרְסֵם",
+      "phonetic": "hi tefarsem"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נפרסם",
+      "pointed": "אֲנַחְנוּ נְפַרְסֵם",
+      "phonetic": "anakhnu nefarsem"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תפרסמו",
+      "pointed": "אַתֶּם תְּפַרְסְמוּ",
+      "phonetic": "atem tefarsemu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תפרסמו",
+      "pointed": "אַתֶּן תְּפַרְסְמוּ",
+      "phonetic": "aten tefarsemu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יפרסמו",
+      "pointed": "הֵם/הֵן יְפַרְסְמוּ",
+      "phonetic": "hem/hen yefarsemu"
+     }
+    ]
+   },
+   {
+    "nom": "Les racines terminées par ה",
+    "reperage": "Tu reconnais ces verbes à leur racine terminée par ה, même si leur infinitif se termine par ות, comme לחכות.",
+    "regle": "Tu gardes les préfixes habituels, mais tu ne peux pas simplement remplacer le ל de l’infinitif : la fin ות laisse place à ה lorsqu’aucune terminaison n’est ajoutée, comme dans אחכה et נחכה. Ce ה final correspond à un son « é » et disparaît devant les terminaisons י et ו : תחכי, תחכו, יחכו.",
+    "representatif": "לחכות",
+    "verbes": [
+     "לנסות",
+     "לגלות",
+     "לחכות",
+     "לצפות",
+     "לכבות",
+     "לבלות",
+     "לנקות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אחכה",
+      "pointed": "אֲנִי אֲחַכֶּה",
+      "phonetic": "ani akhake"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תחכה",
+      "pointed": "אַתָּה תְּחַכֶּה",
+      "phonetic": "ata tekhake"
+     },
+     {
+      "personne": "את",
+      "forme": "תחכי",
+      "pointed": "אַתְּ תְּחַכִּי",
+      "phonetic": "at tekhaki"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יחכה",
+      "pointed": "הוּא יְחַכֶּה",
+      "phonetic": "hu yekhake"
+     },
+     {
+      "personne": "היא",
+      "forme": "תחכה",
+      "pointed": "הִיא תְּחַכֶּה",
+      "phonetic": "hi tekhake"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נחכה",
+      "pointed": "אֲנַחְנוּ נְחַכֶּה",
+      "phonetic": "anakhnu nekhake"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תחכו",
+      "pointed": "אַתֶּם תְּחַכּוּ",
+      "phonetic": "atem tekhaku"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תחכו",
+      "pointed": "אַתֶּן תְּחַכּוּ",
+      "phonetic": "aten tekhaku"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יחכו",
+      "pointed": "הֵם/הֵן יְחַכּוּ",
+      "phonetic": "hem/hen yekhaku"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Dans les formes données, אתם et אתן ont la même conjugaison, tout comme הם et הן ; אנחנו ne prend pas de terminaison ו. Aucun verbe n’est fourni dans une liste séparée d’irréguliers."
+ },
+ "recap:hifil:futur": {
+  "binyan": "hifil",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.30",
+   "2.31"
+  ],
+  "intro": "Au futur de הפעיל, tu pars de l’infinitif sans ל et tu remplaces le ה initial par א pour « je », ת pour « tu », « elle » et « vous », י pour « il » et « ils/elles », ou נ pour « nous ». Dans le moule régulier, tu conserves le son a du préfixe et le son i intérieur, généralement écrit י ; certains moules modifient cette structure. Tu ajoutes י pour « tu » au féminin et ו pour « vous » et « ils/elles » ; les autres formes n’ont pas de terminaison ajoutée.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ce moule aux infinitifs comme להזמין : après לה, les trois lettres de la racine restent présentes, avec un י intérieur caractéristique.",
+    "regle": "Tu remplaces le ה par le préfixe du futur, sans modifier le reste de la base : להזמין donne אזמין, תזמין et תזמיני. Le son i intérieur se conserve aussi devant les terminaisons, comme dans תזמינו. Les particularités signalées pour להחליט, להצליח, להעמיס, להאמין, להבטיח, להמציא, להעסיק et להחזיק touchent la prononciation, mais ne changent pas ce procédé de formation.",
+    "representatif": "להזמין",
+    "verbes": [
+     "להמשיך",
+     "להתחיל",
+     "להפסיק",
+     "להחליט",
+     "להזכיר",
+     "להקשיב",
+     "להצליח",
+     "להזמין",
+     "להאמין",
+     "להגשים",
+     "להחזיק",
+     "להפקיד",
+     "להעמיס",
+     "להלחיץ",
+     "להבטיח",
+     "להפעיל",
+     "להמציא",
+     "להעסיק",
+     "להרגיש",
+     "להספיק"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אזמין",
+      "pointed": "אֲנִי אַזְמִין",
+      "phonetic": "ani azmin"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תזמין",
+      "pointed": "אַתָּה תַּזְמִין",
+      "phonetic": "ata tazmin"
+     },
+     {
+      "personne": "את",
+      "forme": "תזמיני",
+      "pointed": "אַתְּ תַּזְמִינִי",
+      "phonetic": "at tazmini"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יזמין",
+      "pointed": "הוּא יַזְמִין",
+      "phonetic": "hu yazmin"
+     },
+     {
+      "personne": "היא",
+      "forme": "תזמין",
+      "pointed": "הִיא תַּזְמִין",
+      "phonetic": "hi tazmin"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נזמין",
+      "pointed": "אֲנַחְנוּ נַזְמִין",
+      "phonetic": "anakhnu nazmin"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תזמינו",
+      "pointed": "אַתֶּם תַּזְמִינוּ",
+      "phonetic": "atem tazminu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תזמינו",
+      "pointed": "אַתֶּן תַּזְמִינוּ",
+      "phonetic": "aten tazminu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יזמינו",
+      "pointed": "הֵם/הֵן יַזְמִינוּ",
+      "phonetic": "hem/hen yazminu"
+     }
+    ]
+   },
+   {
+    "nom": "Les verbes dont le נ initial tombe",
+    "reperage": "Tu reconnais ce moule en connaissant la racine : son premier נ n’apparaît déjà plus dans l’infinitif, comme dans להגיע.",
+    "regle": "Le נ de la racine reste absent au futur : להגיע donne אגיע et יגיע. Pour conjuguer, tu procèdes donc comme dans le moule régulier à partir de l’infinitif, sans rétablir ce נ, et tu conserves les mêmes terminaisons.",
+    "representatif": "להגיע",
+    "verbes": [
+     "להגיד",
+     "להגיע",
+     "להציל",
+     "להגיש",
+     "להשיג"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אגיע",
+      "pointed": "אֲנִי אַגִּיעַ",
+      "phonetic": "ani agia"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תגיע",
+      "pointed": "אַתָּה תַּגִּיעַ",
+      "phonetic": "ata tagia"
+     },
+     {
+      "personne": "את",
+      "forme": "תגיעי",
+      "pointed": "אַתְּ תַּגִּיעִי",
+      "phonetic": "at tagii"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יגיע",
+      "pointed": "הוּא יַגִּיעַ",
+      "phonetic": "hu yagia"
+     },
+     {
+      "personne": "היא",
+      "forme": "תגיע",
+      "pointed": "הִיא תַּגִּיעַ",
+      "phonetic": "hi tagia"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נגיע",
+      "pointed": "אֲנַחְנוּ נַגִּיעַ",
+      "phonetic": "anakhnu nagia"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תגיעו",
+      "pointed": "אַתֶּם תַּגִּיעוּ",
+      "phonetic": "atem tagiu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תגיעו",
+      "pointed": "אַתֶּן תַּגִּיעוּ",
+      "phonetic": "aten tagiu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יגיעו",
+      "pointed": "הֵם/הֵן יַגִּיעוּ",
+      "phonetic": "hem/hen yagiu"
+     }
+    ]
+   },
+   {
+    "nom": "Les racines à lettre médiane faible",
+    "reperage": "Tu repères ce moule grâce à une racine dont la lettre centrale est ו ou י ; dans l’infinitif, cette lettre peut rester visible ou se fondre dans la voyelle.",
+    "regle": "Contrairement au moule régulier, la lettre centrale de la racine ne se présente pas toujours comme une consonne distincte : retiens la base visible dans chaque infinitif. Au futur, tu retrouves ainsi אבין pour להבין, אביא pour להביא et ארוויח pour להרוויח, avec les préfixes et terminaisons habituels.",
+    "representatif": "להבין",
+    "verbes": [
+     "להרוויח",
+     "להבין",
+     "להביא"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אבין",
+      "pointed": "אֲנִי אָבִין",
+      "phonetic": "ani avin"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תבין",
+      "pointed": "אַתָּה תָּבִין",
+      "phonetic": "ata tavin"
+     },
+     {
+      "personne": "את",
+      "forme": "תביני",
+      "pointed": "אַתְּ תָּבִינִי",
+      "phonetic": "at tavini"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יבין",
+      "pointed": "הוּא יָבִין",
+      "phonetic": "hu yavin"
+     },
+     {
+      "personne": "היא",
+      "forme": "תבין",
+      "pointed": "הִיא תָּבִין",
+      "phonetic": "hi tavin"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נבין",
+      "pointed": "אֲנַחְנוּ נָבִין",
+      "phonetic": "anakhnu navin"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תבינו",
+      "pointed": "אַתֶּם תָּבִינוּ",
+      "phonetic": "atem tavinu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תבינו",
+      "pointed": "אַתֶּן תָּבִינוּ",
+      "phonetic": "aten tavinu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יבינו",
+      "pointed": "הֵם/הֵן יָבִינוּ",
+      "phonetic": "hem/hen yavinu"
+     }
+    ]
+   },
+   {
+    "nom": "Les infinitifs en להו",
+    "reperage": "Tu reconnais ces verbes à leur début להו : le ו correspond au י initial de leur racine.",
+    "regle": "Tu conserves le ו et le son o qu’il représente après le préfixe du futur, au lieu du début habituel du moule régulier : להוריד donne אוריד et תוריד. Le son i intérieur et les terminaisons habituelles restent présents, comme dans תורידי et תורידו.",
+    "representatif": "להוריד",
+    "verbes": [
+     "להופיע",
+     "להוציא",
+     "להוריד"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אוריד",
+      "pointed": "אֲנִי אוֹרִיד",
+      "phonetic": "ani orid"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תוריד",
+      "pointed": "אַתָּה תּוֹרִיד",
+      "phonetic": "ata torid"
+     },
+     {
+      "personne": "את",
+      "forme": "תורידי",
+      "pointed": "אַתְּ תּוֹרִידִי",
+      "phonetic": "at toridi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יוריד",
+      "pointed": "הוּא יוֹרִיד",
+      "phonetic": "hu yorid"
+     },
+     {
+      "personne": "היא",
+      "forme": "תוריד",
+      "pointed": "הִיא תּוֹרִיד",
+      "phonetic": "hi torid"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נוריד",
+      "pointed": "אֲנַחְנוּ נוֹרִיד",
+      "phonetic": "anakhnu norid"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תורידו",
+      "pointed": "אַתֶּם תּוֹרִידוּ",
+      "phonetic": "atem toridu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תורידו",
+      "pointed": "אַתֶּן תּוֹרִידוּ",
+      "phonetic": "aten toridu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יורידו",
+      "pointed": "הֵם/הֵן יוֹרִידוּ",
+      "phonetic": "hem/hen yoridu"
+     }
+    ]
+   },
+   {
+    "nom": "La racine à ה final",
+    "reperage": "Tu reconnais ce moule à une racine terminée par ה, même si l’infinitif להפנות se termine par ות.",
+    "regle": "Contrairement au moule régulier, להפנות ne conserve pas un י intérieur : tu obtiens אפנה, avec un son e final. Le ה final apparaît dans les formes sans terminaison ajoutée, comme תפנה, mais disparaît devant י et ו, comme dans תפני et תפנו.",
+    "representatif": "להפנות",
+    "verbes": [
+     "להפנות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אפנה",
+      "pointed": "אֲנִי אֶפְנֶה",
+      "phonetic": "ani efne"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תפנה",
+      "pointed": "אַתָּה תִּפְנֶה",
+      "phonetic": "ata tifne"
+     },
+     {
+      "personne": "את",
+      "forme": "תפני",
+      "pointed": "אַתְּ תִּפְנִי",
+      "phonetic": "at tifni"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יפנה",
+      "pointed": "הוּא יִפְנֶה",
+      "phonetic": "hu yifne"
+     },
+     {
+      "personne": "היא",
+      "forme": "תפנה",
+      "pointed": "הִיא תִּפְנֶה",
+      "phonetic": "hi tifne"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נפנה",
+      "pointed": "אֲנַחְנוּ נִפְנֶה",
+      "phonetic": "anakhnu nifne"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תפנו",
+      "pointed": "אַתֶּם תִּפְנוּ",
+      "phonetic": "atem tifnu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תפנו",
+      "pointed": "אַתֶּן תִּפְנוּ",
+      "phonetic": "aten tifnu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יפנו",
+      "pointed": "הֵם/הֵן יִפְנוּ",
+      "phonetic": "hem/hen yifnu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Dans les formes données, « vous » se conjugue de la même façon au masculin et au féminin, et « ils » et « elles » aussi. Le נ de « nous » est un préfixe de conjugaison : dans נגיד, il ne marque pas le retour du נ disparu de la racine."
+ },
+ "recap:nifal:passe": {
+  "binyan": "nifal",
+  "temps": "passe",
+  "concepts": [
+   "1.26",
+   "1.33",
+   "1.37",
+   "1.45",
+   "3.02"
+  ],
+  "intro": "Au passé du נפעל, tu retrouves le préfixe נ devant la racine, à la place du début להי de l’infinitif. Dans le moule régulier, les voyelles sont généralement « i » puis « a » au masculin singulier. Tu ajoutes les terminaisons du passé selon la personne, le genre et le nombre : תי avec אני, ת avec אתה ou את, aucune terminaison avec הוא, ה avec היא, נו avec אנחנו, תם avec אתם, תן avec אתן et ו avec הם ou הן. Le נפעל peut te servir à exprimer le passif d’un verbe du פעל ; lorsque la racine commence par י, cette lettre devient généralement ו après le préfixe נ au passé.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ici les infinitifs commençant par להי dont les trois lettres de la racine restent visibles au passé, sans ה final dans la racine.",
+    "regle": "Tu gardes נ et les trois lettres de la racine, puis tu ajoutes la terminaison : נכנס, נכנסתי, נכנסה, נכנסו. Les formes avec אתה et את s’écrivent de la même façon sans nikkoud, mais leur prononciation diffère.",
+    "representatif": "להיכנס",
+    "verbes": [
+     "להיבדק",
+     "להיזכר",
+     "להיכנס",
+     "להילחץ",
+     "להיסגר",
+     "להיפגש",
+     "להיפרד",
+     "להירגע",
+     "להישאר",
+     "להישבר",
+     "להיעלם",
+     "להיפצע",
+     "להיבהל",
+     "להירדם",
+     "להיכבש",
+     "להיאלץ",
+     "להיחתך",
+     "להירשם",
+     "להיכשל",
+     "להיקלע",
+     "להיחשף",
+     "להיתקע",
+     "להישקל",
+     "להיתקל",
+     "להיאשם",
+     "להיענש",
+     "להיזהר",
+     "להישבע",
+     "להינעל"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "נכנסתי",
+      "pointed": "אֲנִי נִכְנַסְתִּי",
+      "phonetic": "ani nikhnasti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "נכנסת",
+      "pointed": "אַתָּה נִכְנַסְתָּ",
+      "phonetic": "ata nikhnasta"
+     },
+     {
+      "personne": "את",
+      "forme": "נכנסת",
+      "pointed": "אַתְּ נִכְנַסְתְּ",
+      "phonetic": "at nikhnast"
+     },
+     {
+      "personne": "הוא",
+      "forme": "נכנס",
+      "pointed": "הוּא נִכְנַס",
+      "phonetic": "hu nikhnas"
+     },
+     {
+      "personne": "היא",
+      "forme": "נכנסה",
+      "pointed": "הִיא נִכְנְסָה",
+      "phonetic": "hi nikhnesa"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נכנסנו",
+      "pointed": "אֲנַחְנוּ נִכְנַסְנוּ",
+      "phonetic": "anakhnu nikhnasnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "נכנסתם",
+      "pointed": "אַתֶּם נִכְנַסְתֶּם",
+      "phonetic": "atem nikhnastem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "נכנסתן",
+      "pointed": "אַתֶּן נִכְנַסְתֶּן",
+      "phonetic": "aten nikhnasten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "נכנסו",
+      "pointed": "הֵם/הֵן נִכְנְסוּ",
+      "phonetic": "hem/hen nikhnesu"
+     }
+    ],
+    "ajout": [
+     "להיעלם",
+     "להיפצע",
+     "להיבהל",
+     "להירדם",
+     "להיכבש",
+     "להיאלץ",
+     "להיחתך",
+     "להירשם",
+     "להיכשל",
+     "להיקלע",
+     "להיחשף",
+     "להיתקע",
+     "להישקל",
+     "להיתקל",
+     "להיאשם",
+     "להיענש",
+     "להיזהר",
+     "להישבע",
+     "להינעל"
+    ]
+   },
+   {
+    "nom": "Le moule de להיראות",
+    "reperage": "Tu reconnais להיראות à sa fin en ות et à sa racine ר-א-ה, qui se termine par ה.",
+    "regle": "Contrairement au moule régulier, la dernière lettre de la racine change selon la terminaison : tu trouves י dans נראיתי, נראית, נראינו, נראיתם et נראיתן. Avec הוא, la forme est נראה ; avec היא, elle est נראתה ; avec הם ou הן, elle est נראו.",
+    "representatif": "להיראות",
+    "verbes": [
+     "להיראות",
+     "ליהנות",
+     "להידחות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "נראיתי",
+      "pointed": "אֲנִי נִרְאֵיתִי",
+      "phonetic": "ani nireti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "נראית",
+      "pointed": "אַתָּה נִרְאֵיתָ",
+      "phonetic": "ata nireta"
+     },
+     {
+      "personne": "את",
+      "forme": "נראית",
+      "pointed": "אַתְּ נִרְאֵית",
+      "phonetic": "at niret"
+     },
+     {
+      "personne": "הוא",
+      "forme": "נראה",
+      "pointed": "הוּא נִרְאָה",
+      "phonetic": "hu nira"
+     },
+     {
+      "personne": "היא",
+      "forme": "נראתה",
+      "pointed": "הִיא נִרְאֲתָה",
+      "phonetic": "hi nirata"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נראינו",
+      "pointed": "אֲנַחְנוּ נִרְאִינוּ",
+      "phonetic": "anakhnu nirinu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "נראיתם",
+      "pointed": "אַתֶּם נִרְאֵיתֶם",
+      "phonetic": "atem niretem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "נראיתן",
+      "pointed": "אַתֶּן נִרְאֵיתֶן",
+      "phonetic": "aten nireten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "נראו",
+      "pointed": "הֵם/הֵן נִרְאוּ",
+      "phonetic": "hem/hen niru"
+     }
+    ],
+    "ajout": [
+     "ליהנות",
+     "להידחות"
+    ]
+   },
+   {
+    "nom": "Les racines commençant par י",
+    "reperage": "Tu repères une racine dont la première lettre est י, comme dans להיווצר.",
+    "regle": "Au passé, tu remplaces le י initial de la racine par ו après le préfixe נ, puis tu ajoutes les terminaisons habituelles : נוצר, נוצרתי, נוצרת, נוצרה, נוצרנו, נוצרתם, נוצרתן, נוצרו.",
+    "representatif": "להיווצר",
+    "verbes": [
+     "להיווצר"
+    ],
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "נוצרתי",
+      "pointed": "אֲנִי נוֹצַרְתִּי",
+      "phonetic": "ani notsarti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "נוצרת",
+      "pointed": "אַתָּה נוֹצַרְתָּ",
+      "phonetic": "ata notsarta"
+     },
+     {
+      "personne": "את",
+      "forme": "נוצרת",
+      "pointed": "אַתְּ נוֹצַרְתְּ",
+      "phonetic": "at notsart"
+     },
+     {
+      "personne": "הוא",
+      "forme": "נוצר",
+      "pointed": "הוּא נוֹצַר",
+      "phonetic": "hu notsar"
+     },
+     {
+      "personne": "היא",
+      "forme": "נוצרה",
+      "pointed": "הִיא נוֹצְרָה",
+      "phonetic": "hi notsra"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נוצרנו",
+      "pointed": "אֲנַחְנוּ נוֹצַרְנוּ",
+      "phonetic": "anakhnu notsarnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "נוצרתם",
+      "pointed": "אַתֶּם נוֹצַרְתֶּם",
+      "phonetic": "atem notsartem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "נוצרתן",
+      "pointed": "אַתֶּן נוֹצַרְתֶּן",
+      "phonetic": "aten notsarten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "נוצרו",
+      "pointed": "הֵם/הֵן נוֹצְרוּ",
+      "phonetic": "hem/hen notsru"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "intro_ajout": "Le נפעל peut te servir à exprimer le passif d’un verbe du פעל ; lorsque la racine commence par י, cette lettre devient généralement ו après le préfixe נ au passé.",
+  "statut": "enrichie"
+ },
+ "recap:hitpael:futur": {
+  "binyan": "hitpael",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.27",
+   "2.28",
+   "2.29",
+   "2.31"
+  ],
+  "intro": "Au futur de התפעל, tu remplaces le début להת de l’infinitif régulier par את avec אני, תת avec אתה, את ou היא, ית avec הוא, ils ou elles, et נת avec אנחנו. Le préfixe se prononce généralement avec la voyelle « i », mais avec « è » pour אני ; dans le moule régulier, les voyelles de la base sont généralement « a » puis « è », avec des adaptations selon la racine et la terminaison. Tu ajoutes י pour את et ו pour vous, ils ou elles ; les autres personnes n’ont pas de terminaison ajoutée.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ce moule à l’infinitif en להת, dont le ת reste devant les lettres de la racine.",
+    "regle": "Tu conserves la base après להת et tu places devant elle את, תת, ית ou נת selon la personne : להתקשר donne ainsi אתקשר, תתקשר, יתקשר et נתקשר. Les terminaisons s’ajoutent à cette base : תתקשרי pour את, תתקשרו pour vous et יתקשרו pour ils ou elles. Les particularités de racine signalées pour להתפלא, להתקלח, להתגלח, להתגעגע, להתייחס, להתייעץ, להתייאש et להתפתח touchent la prononciation, sans modifier ce mécanisme à l’écrit.",
+    "representatif": "להתקשר",
+    "verbes": [
+     "להתקשר",
+     "להתפלא",
+     "להתקבל",
+     "להתייחס",
+     "להתעניין",
+     "להתלבש",
+     "להתחבר",
+     "להתגעגע",
+     "להתגבר",
+     "להתעורר",
+     "להתרגש",
+     "להתנצל",
+     "להתאמץ",
+     "להתקלח",
+     "להתגלח",
+     "להתכונן",
+     "להתקדם",
+     "להתעלם",
+     "להתאכזב",
+     "להתייעץ",
+     "להתייאש",
+     "להתפתח",
+     "להתרסק",
+     "להתרוצץ",
+     "להתמוטט",
+     "להתבגר",
+     "להתפנק"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אתקשר",
+      "pointed": "אֲנִי אֶתְקַשֵּׁר",
+      "phonetic": "ani etkasher"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תתקשר",
+      "pointed": "אַתָּה תִּתְקַשֵּׁר",
+      "phonetic": "ata titkasher"
+     },
+     {
+      "personne": "את",
+      "forme": "תתקשרי",
+      "pointed": "אַתְּ תִּתְקַשְּׁרִי",
+      "phonetic": "at titkashri"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יתקשר",
+      "pointed": "הוּא יִתְקַשֵּׁר",
+      "phonetic": "hu yitkasher"
+     },
+     {
+      "personne": "היא",
+      "forme": "תתקשר",
+      "pointed": "הִיא תִּתְקַשֵּׁר",
+      "phonetic": "hi titkasher"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נתקשר",
+      "pointed": "אֲנַחְנוּ נִתְקַשֵּׁר",
+      "phonetic": "anakhnu nitkasher"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תתקשרו",
+      "pointed": "אַתֶּם תִּתְקַשְּׁרוּ",
+      "phonetic": "atem titkashru"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תתקשרו",
+      "pointed": "אַתֶּן תִּתְקַשְּׁרוּ",
+      "phonetic": "aten titkashru"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יתקשרו",
+      "pointed": "הֵם/הֵן יִתְקַשְּׁרוּ",
+      "phonetic": "hem/hen yitkashru"
+     }
+    ]
+   },
+   {
+    "nom": "Le ת déplacé ou transformé",
+    "reperage": "Tu repères une racine commençant par ש, ס, צ, ז ou ד et, à l’infinitif, un début modifié comme להשת, להסת, להצט ou להזד au lieu de להת.",
+    "regle": "Avec ש ou ס, le ת passe après la première lettre de la racine, et cet ordre se conserve au futur : להסתדר donne אסתדר et תסתדר. Avec צ, ce ת déplacé devient ט, comme dans אצטרף ; avec ז, il devient ד, comme dans אזדרז ; devant ד, il se fond dans le ד de la racine et ne s’écrit plus séparément. Tu gardes les mêmes préfixes personnels et terminaisons que dans le moule régulier, mais remarque aussi la fin de להשתנות : אשתנה, תשתני et תשתנו.",
+    "representatif": "להסתדר",
+    "verbes": [
+     "להצטרף",
+     "להשתדל",
+     "להסתדר",
+     "להשתנות",
+     "להזדרז",
+     "להשתגע",
+     "להסתובב",
+     "להשתמש",
+     "להשתפר",
+     "להסתפק"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אסתדר",
+      "pointed": "אֲנִי אֶסְתַּדֵּר",
+      "phonetic": "ani estader"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תסתדר",
+      "pointed": "אַתָּה תִּסְתַּדֵּר",
+      "phonetic": "ata tistader"
+     },
+     {
+      "personne": "את",
+      "forme": "תסתדרי",
+      "pointed": "אַתְּ תִּסְתַּדְּרִי",
+      "phonetic": "at tistadri"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יסתדר",
+      "pointed": "הוּא יִסְתַּדֵּר",
+      "phonetic": "hu yistader"
+     },
+     {
+      "personne": "היא",
+      "forme": "תסתדר",
+      "pointed": "הִיא תִּסְתַּדֵּר",
+      "phonetic": "hi tistader"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נסתדר",
+      "pointed": "אֲנַחְנוּ נִסְתַּדֵּר",
+      "phonetic": "anakhnu nistader"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תסתדרו",
+      "pointed": "אַתֶּם תִּסְתַּדְּרוּ",
+      "phonetic": "atem tistadru"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תסתדרו",
+      "pointed": "אַתֶּן תִּסְתַּדְּרוּ",
+      "phonetic": "aten tistadru"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יסתדרו",
+      "pointed": "הֵם/הֵן יִסְתַּדְּרוּ",
+      "phonetic": "hem/hen yistadru"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Dans les formes fournies, vous au masculin et au féminin se conjuguent de la même façon, tout comme ils et elles. Les déplacements et transformations du ת sont des règles du second moule, pas des irrégularités à apprendre verbe par verbe."
+ },
+ "recap:nifal:futur": {
+  "binyan": "nifal",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.24",
+   "2.27",
+   "2.49",
+   "3.02"
+  ],
+  "intro": "Au futur de נפעל, tu utilises les préfixes א avec אני, נ avec אנחנו, י avec הוא et הם/הן, et ת avec les autres personnes. Tu entends généralement un son « i » au début et un son « è » dans la dernière syllabe sans terminaison, mais les lettres de la racine peuvent modifier ces voyelles. Tu ajoutes י avec את et ו avec אתם, אתן et הם/הן ; les autres personnes n’ont pas de terminaison.",
+  "moules": [
+   {
+    "nom": "le moule régulier",
+    "reperage": "Tu reconnais généralement ces verbes à leur infinitif commençant par להי, avec une graphie particulière pour ליהנות.",
+    "regle": "Tu remplaces le début de l’infinitif par le préfixe du futur et tu ajoutes la terminaison nécessaire : להיכנס donne אכנס, תיכנסי et ייכנסו. La première lettre de la racine reçoit normalement un daguech, qui rend notamment ב, כ et פ occlusives, mais les gutturales et ר ne le prennent pas. Les gutturales signalées dans les remarques peuvent modifier la prononciation ; retiens aussi que ליהנות a un ה final sans terminaison, comme dans איהנה, mais le perd devant י ou ו, comme dans תיהני et תיהנו.",
+    "representatif": "להיכנס",
+    "verbes": [
+     "להיזהר",
+     "להיפגש",
+     "להיכנס",
+     "להירגע",
+     "להישאר",
+     "להילחץ",
+     "להיבדק",
+     "להיאלץ",
+     "להירדם",
+     "להימנע",
+     "ליהנות",
+     "להירשם",
+     "להישבר",
+     "להיקלע",
+     "להיתקע",
+     "להיערך",
+     "להיפרד",
+     "להיסגר",
+     "להישקל",
+     "להיתקל",
+     "להיכשל",
+     "להיפצע",
+     "להישבע",
+     "להיעלם"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אכנס",
+      "pointed": "אֲנִי אֶכָּנֵס",
+      "phonetic": "ani ekanes"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תיכנס",
+      "pointed": "אַתָּה תִּכָּנֵס",
+      "phonetic": "ata tikanes"
+     },
+     {
+      "personne": "את",
+      "forme": "תיכנסי",
+      "pointed": "אַתְּ תִּכָּנְסִי",
+      "phonetic": "at tikansi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ייכנס",
+      "pointed": "הוּא יִכָּנֵס",
+      "phonetic": "hu yikanes"
+     },
+     {
+      "personne": "היא",
+      "forme": "תיכנס",
+      "pointed": "הִיא תִּכָּנֵס",
+      "phonetic": "hi tikanes"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "ניכנס",
+      "pointed": "אֲנַחְנוּ נִכָּנֵס",
+      "phonetic": "anakhnu nikanes"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תיכנסו",
+      "pointed": "אַתֶּם תִּכָּנְסוּ",
+      "phonetic": "atem tikansu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תיכנסו",
+      "pointed": "אַתֶּן תִּכָּנְסוּ",
+      "phonetic": "aten tikansu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ייכנסו",
+      "pointed": "הֵם/הֵן יִכָּנְסוּ",
+      "phonetic": "hem/hen yikansu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Le daguech et la plupart des voyelles ne se voient pas dans l’écriture sans nikkoud : appuie-toi sur la prononciation apprise et conserve l’orthographe des formes données."
+ },
+ "recap:pual:present": {
+  "binyan": "pual",
+  "temps": "present",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.35",
+   "2.36"
+  ],
+  "intro": "Le binyan פועל exprime le passif du binyan פיעל : le sujet subit l’action. Au présent, ses formes commencent par מ et servent souvent d’adjectifs pour décrire un état.",
+  "moules": [
+   {
+    "nom": "Présent régulier",
+    "reperage": "Tu reconnais ce moule à une forme comme מצולם, avec מ au début et ו après la première consonne de la racine.",
+    "regle": "Dans מצולם, le préfixe מ marque le présent et le ו note le son « ou » caractéristique du passif. La forme fournie est au masculin singulier et signifie « photographié ».",
+    "representatif": "לצלם",
+    "verbes": [
+     "לצלם"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מצולם",
+      "pointed": "מְצוּלָּם",
+      "phonetic": "metsulam"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מצולמת",
+      "pointed": "מְצוּלֶּמֶת",
+      "phonetic": "metsulemet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מצולמים",
+      "pointed": "מְצוּלָּמִים",
+      "phonetic": "metsulamim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מצולמות",
+      "pointed": "מְצוּלָּמוֹת",
+      "phonetic": "metsulamot"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Le פועל n’a pas d’infinitif propre : לצלם est l’infinitif actif correspondant, conservé ici comme entrée du cours. Seul le masculin singulier est fourni ; les autres formes ne sont donc pas détaillées."
+ },
+ "recap:houfal:present": {
+  "binyan": "houfal",
+  "temps": "present",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.39",
+   "3.05"
+  ],
+  "intro": "Le הופעל est le passif du הפעיל : le sujet subit l’action au lieu de l’accomplir. Au présent, les formes de ta liste commencent par מו et s’accordent avec le sujet ; elles peuvent aussi s’employer comme adjectifs.",
+  "moules": [
+   {
+    "nom": "Présent en מו",
+    "reperage": "Tu reconnais ce moule au début מו des formes passives : les quatre verbes de ta liste le suivent.",
+    "regle": "Les formes masculines singulières données sont מוזכר, מומלץ et מוצג. Au féminin singulier, la forme se termine par ת : מוזכר devient מוזכרת ; מוגשת présente aussi cette terminaison.",
+    "representatif": "להזכיר",
+    "verbes": [
+     "להגיש",
+     "להזכיר",
+     "להמליץ",
+     "להציג"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מוזכר",
+      "pointed": "מוּזְכָּר",
+      "phonetic": "muzkar"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מוזכרת",
+      "pointed": "מוּזְכֶּרֶת",
+      "phonetic": "muzkeret"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מוזכרים",
+      "pointed": "מוּזְכָּרִים",
+      "phonetic": "muzkarim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מוזכרות",
+      "pointed": "מוּזְכָּרוֹת",
+      "phonetic": "muzkarot"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Le הופעל n’a pas d’infinitif : les infinitifs utilisés ici pour identifier les verbes sont ceux du הפעיל actif."
+ },
+ "recap:piel:passe": {
+  "binyan": "piel",
+  "temps": "passe",
+  "concepts": [
+   "1.18",
+   "1.25",
+   "1.32"
+  ],
+  "intro": "Au passé de פיעל, tu n'ajoutes pas de préfixe : tu pars du radical et tu ajoutes une terminaison selon la personne, le genre et le nombre. Les terminaisons sont תי avec אני, ת avec אתה et את, aucune avec הוא, ה avec היא, נו avec אנחנו, תם avec אתם, תן avec אתן et ו avec הם ou הן. Dans le moule régulier, tu retrouves généralement un son « i » au début du radical, écrit avec י, et un son « è » dans la forme de הוא ; certaines lettres de la racine peuvent modifier ces voyelles.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ce moule à une racine de trois lettres qui ne se termine pas par ה, même si elle contient un י, comme dans לחייך, לטייל ou לסיים.",
+    "regle": "Tu conserves les trois lettres de la racine et tu ajoutes les terminaisons du passé : לדבר donne ainsi דיבר, דיברתי et דיברנו. Le י qui note habituellement la première voyelle apparaît dans les formes conjuguées ; lorsque la racine contient elle-même un י central, tu observes des graphies comme חייך, טייל et סיים. Certaines lettres, notamment les gutturales, peuvent modifier les voyelles sans changer les terminaisons ni créer un autre moule.",
+    "representatif": "לדבר",
+    "verbes": [
+     "לאחר",
+     "לבטל",
+     "לבקר",
+     "לבקש",
+     "לבשל",
+     "לדבר",
+     "לחייך",
+     "לחפש",
+     "לטייל",
+     "לטפל",
+     "ללמד",
+     "למהר",
+     "לסדר",
+     "לסיים",
+     "לספר",
+     "לצלם",
+     "לקבל",
+     "לרהט",
+     "לשלם",
+     "לתאר",
+     "לתקן",
+     "לאבד",
+     "לשחק",
+     "להסס",
+     "לוותר",
+     "לפטר",
+     "לנצל",
+     "לצייר",
+     "לסכם",
+     "לנצח",
+     "למלא",
+     "לקלח",
+     "לחמם",
+     "לפחד",
+     "לייעץ",
+     "לפנק",
+     "לטפס",
+     "לחלץ",
+     "לציין",
+     "לנער",
+     "לוודא"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "דיברתי",
+      "pointed": "אֲנִי דִּבַּרְתִּי",
+      "phonetic": "ani dibarti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "דיברת",
+      "pointed": "אַתָּה דִּבַּרְתָּ",
+      "phonetic": "ata dibarta"
+     },
+     {
+      "personne": "את",
+      "forme": "דיברת",
+      "pointed": "אַתְּ דִּבַּרְתְּ",
+      "phonetic": "at dibart"
+     },
+     {
+      "personne": "הוא",
+      "forme": "דיבר",
+      "pointed": "הוּא דִּבֵּר",
+      "phonetic": "hu diber"
+     },
+     {
+      "personne": "היא",
+      "forme": "דיברה",
+      "pointed": "הִיא דִּבְּרָה",
+      "phonetic": "hi dibra"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "דיברנו",
+      "pointed": "אֲנַחְנוּ דִּבַּרְנוּ",
+      "phonetic": "anakhnu dibarnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "דיברתם",
+      "pointed": "אַתֶּם דִּבַּרְתֶּם",
+      "phonetic": "atem dibartem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "דיברתן",
+      "pointed": "אַתֶּן דִּבַּרְתֶּן",
+      "phonetic": "aten dibarten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "דיברו",
+      "pointed": "הֵם/הֵן דִּבְּרוּ",
+      "phonetic": "hem/hen dibru"
+     }
+    ],
+    "ajout": [
+     "לאבד",
+     "לשחק",
+     "להסס",
+     "לוותר",
+     "לפטר",
+     "לנצל",
+     "לצייר",
+     "לסכם",
+     "לנצח",
+     "למלא",
+     "לקלח",
+     "לחמם",
+     "לפחד",
+     "לייעץ",
+     "לפנק",
+     "לטפס",
+     "לחלץ",
+     "לציין",
+     "לנער",
+     "לוודא"
+    ]
+   },
+   {
+    "nom": "Les racines à quatre lettres",
+    "reperage": "Tu reconnais ce moule à ses quatre lettres de racine, comme טלפן dans לטלפן, en faisant attention à לעניין dont la racine comporte un י.",
+    "regle": "Tu conserves les quatre lettres de la racine et tu ajoutes les mêmes terminaisons que dans le moule régulier : טלפן, טלפנתי, טלפנו. Contrairement au moule régulier, tu n'ajoutes pas de י après la première lettre de la racine ; cela n'empêche pas un י appartenant à la racine d'apparaître, comme dans עניין.",
+    "representatif": "לטלפן",
+    "verbes": [
+     "לטלפן",
+     "ללכלך",
+     "לעדכן",
+     "לעניין",
+     "לפטפט",
+     "לפספס",
+     "לפרסם",
+     "לצלצל",
+     "לארגן",
+     "לאפשר",
+     "לשגשג",
+     "לחשמל"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "טלפנתי",
+      "pointed": "אֲנִי טִלְפַּנְתִּי",
+      "phonetic": "ani tilpanti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "טלפנת",
+      "pointed": "אַתָּה טִלְפַּנְתָּ",
+      "phonetic": "ata tilpanta"
+     },
+     {
+      "personne": "את",
+      "forme": "טלפנת",
+      "pointed": "אַתְּ טִלְפַּנְתְּ",
+      "phonetic": "at tilpant"
+     },
+     {
+      "personne": "הוא",
+      "forme": "טלפן",
+      "pointed": "הוּא טִלְפֵּן",
+      "phonetic": "hu tilpen"
+     },
+     {
+      "personne": "היא",
+      "forme": "טלפנה",
+      "pointed": "הִיא טִלְפְּנָה",
+      "phonetic": "hi tilpena"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "טלפננו",
+      "pointed": "אֲנַחְנוּ טִלְפַּנְנוּ",
+      "phonetic": "anakhnu tilpanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "טלפנתם",
+      "pointed": "אַתֶּם טִלְפַּנְתֶּם",
+      "phonetic": "atem tilpantem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "טלפנתן",
+      "pointed": "אַתֶּן טִלְפַּנְתֶּן",
+      "phonetic": "aten tilpanten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "טלפנו",
+      "pointed": "הֵם/הֵן טִלְפְּנוּ",
+      "phonetic": "hem/hen tilpenu"
+     }
+    ],
+    "ajout": [
+     "לארגן",
+     "לאפשר",
+     "לשגשג",
+     "לחשמל"
+    ]
+   },
+   {
+    "nom": "Les verbes en ות à l'infinitif",
+    "reperage": "Tu reconnais ces verbes à leur infinitif terminé par ות, qui correspond ici à une racine dont la dernière lettre est ה.",
+    "regle": "Par rapport au moule régulier, la fin du radical change selon la personne : avec לנסות, tu obtiens ניסה pour הוא, ניסתה pour היא et ניסו pour הם ou הן. Devant les terminaisons תי, ת, נו, תם et תן, le ה final de la racine laisse place à un י avec un son « i », comme dans ניסיתי, ניסית et ניסינו.",
+    "representatif": "לנסות",
+    "verbes": [
+     "לבלות",
+     "לגלות",
+     "לחכות",
+     "לכבות",
+     "לנסות",
+     "לפנות",
+     "לצפות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "ניסיתי",
+      "pointed": "אֲנִי נִסִּיתִי",
+      "phonetic": "ani nisiti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "ניסית",
+      "pointed": "אַתָּה נִסִּיתָ",
+      "phonetic": "ata nisita"
+     },
+     {
+      "personne": "את",
+      "forme": "ניסית",
+      "pointed": "אַתְּ נִסִּית",
+      "phonetic": "at nisit"
+     },
+     {
+      "personne": "הוא",
+      "forme": "ניסה",
+      "pointed": "הוּא נִסָּה",
+      "phonetic": "hu nisa"
+     },
+     {
+      "personne": "היא",
+      "forme": "ניסתה",
+      "pointed": "הִיא נִסְּתָה",
+      "phonetic": "hi nista"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "ניסינו",
+      "pointed": "אֲנַחְנוּ נִסִּינוּ",
+      "phonetic": "anakhnu nisinu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "ניסיתם",
+      "pointed": "אַתֶּם נִסִּיתֶם",
+      "phonetic": "atem nisitem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "ניסיתן",
+      "pointed": "אַתֶּן נִסִּיתֶן",
+      "phonetic": "aten nisiten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "ניסו",
+      "pointed": "הֵם/הֵן נִסּוּ",
+      "phonetic": "hem/hen nisu"
+     }
+    ],
+    "ajout": [
+     "לצפות"
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "לעצבן",
+    "explication": "Dans les formes fournies, tu conserves les quatre lettres de la racine עצבן, mais tu ajoutes un י après ע, comme dans עיצבן et עיצבנתי, contrairement à la règle du moule des racines à quatre lettres.",
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "עיצבנתי",
+      "pointed": "אֲנִי עִצְבַּנְתִּי",
+      "phonetic": "ani itsbanti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "עיצבנת",
+      "pointed": "אַתָּה עִצְבַּנְתָּ",
+      "phonetic": "ata itsbanta"
+     },
+     {
+      "personne": "את",
+      "forme": "עיצבנת",
+      "pointed": "אַתְּ עִצְבַּנְתְּ",
+      "phonetic": "at itsbant"
+     },
+     {
+      "personne": "הוא",
+      "forme": "עיצבן",
+      "pointed": "הוּא עִצְבֵּן",
+      "phonetic": "hu itsben"
+     },
+     {
+      "personne": "היא",
+      "forme": "עיצבנה",
+      "pointed": "הִיא עִצְבְּנָה",
+      "phonetic": "hi itsbena"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "עיצבנו",
+      "pointed": "אֲנַחְנוּ עִצְבַּנּוּ",
+      "phonetic": "anakhnu itsbanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "עיצבנתם",
+      "pointed": "אַתֶּם עִצְבַּנְתֶּם",
+      "phonetic": "atem itsbantem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "עיצבנתן",
+      "pointed": "אַתֶּן עִצְבַּנְתֶּן",
+      "phonetic": "aten itsbanten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "עיצבנו",
+      "pointed": "הֵם/הֵן עִצְבְּנוּ",
+      "phonetic": "hem/hen itsbenu"
+     }
+    ]
+   }
+  ],
+  "statut": "enrichie"
+ },
+ "recap:hifil:passe": {
+  "binyan": "hifil",
+  "temps": "passe",
+  "concepts": [
+   "1.37",
+   "1.38",
+   "1.39",
+   "1.45"
+  ],
+  "intro": "Au passé du הפעיל, tu remplaces le לה de l’infinitif par ה, qui reste à toutes les personnes. La voyelle « i » caractéristique de la troisième personne laisse généralement place à « a » aux première et deuxième personnes. Tu ajoutes les terminaisons du passé : תי avec אני, ת avec אתה et את, נו avec אנחנו, תם avec אתם, תן avec אתן ; à la troisième personne, aucune terminaison au masculin singulier, ה au féminin singulier et ו au pluriel.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais les trois consonnes de la racine dans l’infinitif, après לה, avec un י caractéristique avant la dernière consonne.",
+    "regle": "Les trois consonnes de la racine restent présentes à toutes les personnes. Le י caractéristique reste à la troisième personne, mais disparaît devant les terminaisons des première et deuxième personnes : הגזים, הגזימה, הגזימו, mais הגזמתי et הגזמנו.",
+    "representatif": "להגזים",
+    "verbes": [
+     "להגזים",
+     "להדאיג",
+     "להזמין",
+     "להחזיר",
+     "להחליט",
+     "להכעיס",
+     "להמליץ",
+     "להמשיך",
+     "להסביר",
+     "להסכים",
+     "להפעיל",
+     "להפקיד",
+     "להרגיש",
+     "להשמין",
+     "להתאים",
+     "להתחיל",
+     "להספיק",
+     "להבטיח",
+     "להאשים",
+     "להפחיד",
+     "להצליח",
+     "להרדים",
+     "להעניש",
+     "להבהיל",
+     "להזהיר",
+     "להסמיק",
+     "להחמיא",
+     "להקריב",
+     "להמתין",
+     "להחליף",
+     "להגשים",
+     "להעמיס",
+     "להבריא",
+     "להעליב",
+     "להשקיע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הגזמתי",
+      "pointed": "אֲנִי הִגְזַמְתִּי",
+      "phonetic": "ani higzamti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הגזמת",
+      "pointed": "אַתָּה הִגְזַמְתָּ",
+      "phonetic": "ata higzamta"
+     },
+     {
+      "personne": "את",
+      "forme": "הגזמת",
+      "pointed": "אַתְּ הִגְזַמְתְּ",
+      "phonetic": "at higzamt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הגזים",
+      "pointed": "הוּא הִגְזִים",
+      "phonetic": "hu higzim"
+     },
+     {
+      "personne": "היא",
+      "forme": "הגזימה",
+      "pointed": "הִיא הִגְזִימָה",
+      "phonetic": "hi higzima"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הגזמנו",
+      "pointed": "אֲנַחְנוּ הִגְזַמְנוּ",
+      "phonetic": "anakhnu higzamnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הגזמתם",
+      "pointed": "אַתֶּם הִגְזַמְתֶּם",
+      "phonetic": "atem higzamtem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הגזמתן",
+      "pointed": "אַתֶּן הִגְזַמְתֶּן",
+      "phonetic": "aten higzamten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הגזימו",
+      "pointed": "הֵם/הֵן הִגְזִימוּ",
+      "phonetic": "hem/hen higzimu"
+     }
+    ],
+    "ajout": [
+     "להספיק",
+     "להבטיח",
+     "להאשים",
+     "להפחיד",
+     "להצליח",
+     "להרדים",
+     "להעניש",
+     "להבהיל",
+     "להזהיר",
+     "להסמיק",
+     "להחמיא",
+     "להקריב",
+     "להמתין",
+     "להחליף",
+     "להגשים",
+     "להעמיס",
+     "להבריא",
+     "להעליב",
+     "להשקיע"
+    ]
+   },
+   {
+    "nom": "Les racines à première lettre effacée",
+    "reperage": "Si tu regardes la racine de להגיע, להכיר ou להציג, tu constates que sa première lettre n’apparaît plus dans les formes données.",
+    "regle": "La première consonne de la racine, notamment נ dans certains verbes, s’efface : tu ne la rétablis pas au passé. Tu appliques ensuite les mêmes alternances et terminaisons que dans le moule régulier : הכיר, הכירה, הכירו, mais הכרתי et הכרנו.",
+    "representatif": "להכיר",
+    "verbes": [
+     "להגיע",
+     "להכיר",
+     "להציג",
+     "להציל",
+     "להציע",
+     "להגיש"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הכרתי",
+      "pointed": "אֲנִי הִכַּרְתִּי",
+      "phonetic": "ani hikarti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הכרת",
+      "pointed": "אַתָּה הִכַּרְתָּ",
+      "phonetic": "ata hikarta"
+     },
+     {
+      "personne": "את",
+      "forme": "הכרת",
+      "pointed": "אַתְּ הִכַּרְתְּ",
+      "phonetic": "at hikart"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הכיר",
+      "pointed": "הוּא הִכִּיר",
+      "phonetic": "hu hikir"
+     },
+     {
+      "personne": "היא",
+      "forme": "הכירה",
+      "pointed": "הִיא הִכִּירָה",
+      "phonetic": "hi hikira"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הכרנו",
+      "pointed": "אֲנַחְנוּ הִכַּרְנוּ",
+      "phonetic": "anakhnu hikarnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הכרתם",
+      "pointed": "אַתֶּם הִכַּרְתֶּם",
+      "phonetic": "atem hikartem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הכרתן",
+      "pointed": "אַתֶּן הִכַּרְתֶּן",
+      "phonetic": "aten hikarten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הכירו",
+      "pointed": "הֵם/הֵן הִכִּירוּ",
+      "phonetic": "hem/hen hikiru"
+     }
+    ],
+    "ajout": [
+     "להציל",
+     "להציע",
+     "להגיש"
+    ]
+   },
+   {
+    "nom": "Les racines raccourcies au milieu",
+    "reperage": "Dans להבין, להכין et להעיר, tu ne vois que deux consonnes de racine autour du י, car la lettre faible du milieu, ו ou י, ne se maintient pas comme une consonne ordinaire.",
+    "regle": "La base est plus courte que dans le moule régulier et le ה initial se prononce avec une voyelle « é ». Le י reste à la troisième personne, mais disparaît aux première et deuxième personnes : הבין, הבינה, הבינו, mais הבנתי et הבנו.",
+    "representatif": "להבין",
+    "verbes": [
+     "להבין",
+     "להכין",
+     "להעיר",
+     "להקים",
+     "להביך"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הבנתי",
+      "pointed": "אֲנִי הֵבַנְתִּי",
+      "phonetic": "ani hevanti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הבנת",
+      "pointed": "אַתָּה הֵבַנְתָּ",
+      "phonetic": "ata hevanta"
+     },
+     {
+      "personne": "את",
+      "forme": "הבנת",
+      "pointed": "אַתְּ הֵבַנְתְּ",
+      "phonetic": "at hevant"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הבין",
+      "pointed": "הוּא הֵבִין",
+      "phonetic": "hu hevin"
+     },
+     {
+      "personne": "היא",
+      "forme": "הבינה",
+      "pointed": "הִיא הֵבִינָה",
+      "phonetic": "hi hevina"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הבנו",
+      "pointed": "אֲנַחְנוּ הֵבַנּוּ",
+      "phonetic": "anakhnu hevanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הבנתם",
+      "pointed": "אַתֶּם הֲבַנְתֶּם",
+      "phonetic": "atem havantem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הבנתן",
+      "pointed": "אַתֶּן הֲבַנְתֶּן",
+      "phonetic": "aten havanten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הבינו",
+      "pointed": "הֵם/הֵן הֵבִינוּ",
+      "phonetic": "hem/hen hevinu"
+     }
+    ],
+    "ajout": [
+     "להקים",
+     "להביך"
+    ]
+   },
+   {
+    "nom": "Les verbes en להו",
+    "reperage": "Tu les reconnais au début להו de leur infinitif : להודיע et להוציא.",
+    "regle": "Contrairement au moule régulier, tu gardes un ו après le ה à toutes les personnes, avec une voyelle « o ». Le י intérieur suit l’alternance habituelle : הודיע, הודיעה, הודיעו, mais הודעתי et הודענו.",
+    "representatif": "להודיע",
+    "verbes": [
+     "להודיע",
+     "להוציא",
+     "להופיע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הודעתי",
+      "pointed": "אֲנִי הוֹדַעְתִּי",
+      "phonetic": "ani hodati"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הודעת",
+      "pointed": "אַתָּה הוֹדַעְתָּ",
+      "phonetic": "ata hodata"
+     },
+     {
+      "personne": "את",
+      "forme": "הודעת",
+      "pointed": "אַתְּ הוֹדַעַתְּ",
+      "phonetic": "at hodaat"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הודיע",
+      "pointed": "הוּא הוֹדִיעַ",
+      "phonetic": "hu hodia"
+     },
+     {
+      "personne": "היא",
+      "forme": "הודיעה",
+      "pointed": "הִיא הוֹדִיעָה",
+      "phonetic": "hi hodia"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הודענו",
+      "pointed": "אֲנַחְנוּ הוֹדַעְנוּ",
+      "phonetic": "anakhnu hodanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הודעתם",
+      "pointed": "אַתֶּם הוֹדַעְתֶּם",
+      "phonetic": "atem hodatem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הודעתן",
+      "pointed": "אַתֶּן הוֹדַעְתֶּן",
+      "phonetic": "aten hodaten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הודיעו",
+      "pointed": "הֵם/הֵן הוֹדִיעוּ",
+      "phonetic": "hem/hen hodiu"
+     }
+    ],
+    "ajout": [
+     "להופיע"
+    ]
+   },
+   {
+    "nom": "Les racines à finale ה",
+    "reperage": "Les verbes להראות, להודות et להפנות ont une racine terminée par ה et un infinitif en אות ou ות.",
+    "regle": "À la troisième personne du masculin singulier, tu trouves un ה final, sans le י caractéristique du moule régulier : הראה, הודה, הפנה. Au féminin singulier, la finale devient תה : הראתה, הודתה, הפנתה ; au pluriel, elle devient ו : הראו, הודו, הפנו. Aux première et deuxième personnes, tu remplaces le ה final par י avant d'ajouter la terminaison : הראיתי, הראית, הראינו, הראיתם, הראיתן ; de même, הודיתי et הפניתי. Dans להודות, tu gardes aussi le ו après le ה initial à toutes les personnes.",
+    "representatif": "להראות",
+    "verbes": [
+     "להראות",
+     "להודות",
+     "להפנות"
+    ],
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הראיתי",
+      "pointed": "אֲנִי הֶרְאֵיתִי",
+      "phonetic": "ani hereti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הראית",
+      "pointed": "אַתָּה הֶרְאֵיתָ",
+      "phonetic": "ata hereta"
+     },
+     {
+      "personne": "את",
+      "forme": "הראית",
+      "pointed": "אַתְּ הֶרְאֵית",
+      "phonetic": "at heret"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הראה",
+      "pointed": "הוּא הֶרְאָה",
+      "phonetic": "hu hera"
+     },
+     {
+      "personne": "היא",
+      "forme": "הראתה",
+      "pointed": "הִיא הֶרְאֲתָה",
+      "phonetic": "hi herata"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הראינו",
+      "pointed": "אֲנַחְנוּ הֶרְאֵינוּ",
+      "phonetic": "anakhnu herenu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הראיתם",
+      "pointed": "אַתֶּם הֶרְאֵיתֶם",
+      "phonetic": "atem heretem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הראיתן",
+      "pointed": "אַתֶּן הֶרְאֵיתֶן",
+      "phonetic": "aten hereten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הראו",
+      "pointed": "הֵם/הֵן הֶרְאוּ",
+      "phonetic": "hem/hen heru"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "statut": "enrichie"
+ },
+ "recap:pual:futur": {
+  "binyan": "pual",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.35",
+   "2.36"
+  ],
+  "intro": "Au futur, le פועל exprime une action subie : être renouvelé, être réparé, etc. Dans les formes que tu as vues, un préfixe י ou ת précède le radical, qui contient un ו après sa première consonne ; la terminaison ו marque le pluriel dans les formes données.",
+  "moules": [
+   {
+    "nom": "Radical à trois consonnes",
+    "reperage": "Tu reconnais ce moule aux trois consonnes du radical, par exemple ס, ד, ר dans לסדר.",
+    "regle": "Place le préfixe du futur devant le radical et un ו après la première consonne : יסודר, יחודש. Les formes données montrent aussi le préfixe ת, comme dans תפוטר, et la terminaison plurielle ו, comme dans יפוטרו.",
+    "representatif": "לפטר",
+    "verbes": [
+     "לבשל",
+     "לחדש",
+     "לסדר",
+     "לפטר",
+     "לצרף",
+     "לשדר",
+     "לשלם",
+     "לתקן"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אפוטר",
+      "pointed": "אֲנִי אֲפֻטַּר",
+      "phonetic": "ani afutar"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תפוטר",
+      "pointed": "אַתָּה תְּפֻטַּר",
+      "phonetic": "ata tefutar"
+     },
+     {
+      "personne": "את",
+      "forme": "תפוטרי",
+      "pointed": "אַתְּ תְּפֻטְּרִי",
+      "phonetic": "at tefutri"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יפוטר",
+      "pointed": "הוּא יְפֻטַּר",
+      "phonetic": "hu yefutar"
+     },
+     {
+      "personne": "היא",
+      "forme": "תפוטר",
+      "pointed": "הִיא תְּפֻטַּר",
+      "phonetic": "hi tefutar"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נפוטר",
+      "pointed": "אֲנַחְנוּ נְפֻטַּר",
+      "phonetic": "anakhnu nefutar"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תפוטרו",
+      "pointed": "אַתֶּם תְּפֻטְּרוּ",
+      "phonetic": "atem tefutru"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תפוטרו",
+      "pointed": "אַתֶּן תְּפֻטְּרוּ",
+      "phonetic": "aten tefutru"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יפוטרו",
+      "pointed": "הֵם/הֵן יְפֻטְּרוּ",
+      "phonetic": "hem/hen yefutru"
+     }
+    ]
+   },
+   {
+    "nom": "Radical à quatre consonnes",
+    "reperage": "Tu reconnais ce moule aux quatre consonnes du radical : פ, ר, ס, מ dans לפרסם ou צ, מ, צ, מ dans לצמצם.",
+    "regle": "Les quatre consonnes sont conservées, avec le préfixe du futur et un ו après la première consonne : יפורסם, יצומצם. Au pluriel, la forme donnée ajoute un ו final : יצומצמו.",
+    "representatif": "לצמצם",
+    "verbes": [
+     "לפרסם",
+     "לצמצם"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אצומצם",
+      "pointed": "אֲנִי אֲצֻמְצַם",
+      "phonetic": "ani atsumtsam"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תצומצם",
+      "pointed": "אַתָּה תְּצֻמְצַם",
+      "phonetic": "ata tetsumtsam"
+     },
+     {
+      "personne": "את",
+      "forme": "תצומצמי",
+      "pointed": "אַתְּ תְּצֻמְצְמִי",
+      "phonetic": "at tetsumtsemi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יצומצם",
+      "pointed": "הוּא יְצֻמְצַם",
+      "phonetic": "hu yetsumtsam"
+     },
+     {
+      "personne": "היא",
+      "forme": "תצומצם",
+      "pointed": "הִיא תְּצֻמְצַם",
+      "phonetic": "hi tetsumtsam"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נצומצם",
+      "pointed": "אֲנַחְנוּ נְצֻמְצַם",
+      "phonetic": "anakhnu netsumtsam"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תצומצמו",
+      "pointed": "אַתֶּם תְּצֻמְצְמוּ",
+      "phonetic": "atem tetsumtsemu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תצומצמו",
+      "pointed": "אַתֶּן תְּצֻמְצְמוּ",
+      "phonetic": "aten tetsumtsemu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יצומצמו",
+      "pointed": "הֵם/הֵן יְצֻמְצְמוּ",
+      "phonetic": "hem/hen yetsumtsemu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Le פועל n’a pas d’infinitif : les infinitifs de cette fiche sont ceux des verbes actifs correspondants au פיעל. Attention dans תתוקן : le premier ת est le préfixe du futur, le second appartient au radical de לתקן."
+ },
+ "recap:hitpael:passe": {
+  "binyan": "hitpael",
+  "temps": "passe",
+  "concepts": [
+   "1.44",
+   "1.45"
+  ],
+  "intro": "Au passé du התפעל, tu retrouves normalement le préfixe הת devant la racine, avec les voyelles caractéristiques i, a et é, qui varient selon la forme. Les terminaisons indiquent la personne, le genre et le nombre : תי pour « je », ת pour « tu », aucune terminaison pour « il », ה pour « elle », נו pour « nous », תם ou תן pour « vous », et ו pour « ils » ou « elles ». Certaines lettres de la racine modifient l'ordre ou la forme du préfixe.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ces verbes à leur infinitif en להת suivi d'une racine de trois lettres, sans inversion du ת.",
+    "regle": "Le préfixe הת reste devant la racine et tu ajoutes les terminaisons habituelles du passé. Par exemple, להתלבש donne התלבש pour « il », התלבשתי pour « je » et התלבשה pour « elle ».",
+    "representatif": "להתלבש",
+    "verbes": [
+     "להתאפר",
+     "להתגלח",
+     "להתחתן",
+     "להתלבש",
+     "להתנצל",
+     "להתקלח",
+     "להתקשר",
+     "להתרגש",
+     "להתקבל",
+     "להתייאש",
+     "להתגבר",
+     "להתעכב",
+     "להתלבט",
+     "להתארח",
+     "להתפנק",
+     "להתכוון",
+     "להתעקש",
+     "להתאמץ",
+     "להתפלא",
+     "להתחמק",
+     "להתייעץ",
+     "להתקדם",
+     "להתלהב",
+     "להתרסק"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "התלבשתי",
+      "pointed": "אֲנִי הִתְלַבַּשְׁתִּי",
+      "phonetic": "ani hitlabashti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "התלבשת",
+      "pointed": "אַתָּה הִתְלַבַּשְׁתָּ",
+      "phonetic": "ata hitlabashta"
+     },
+     {
+      "personne": "את",
+      "forme": "התלבשת",
+      "pointed": "אַתְּ הִתְלַבַּשְׁתְּ",
+      "phonetic": "at hitlabasht"
+     },
+     {
+      "personne": "הוא",
+      "forme": "התלבש",
+      "pointed": "הוּא הִתְלַבֵּשׁ",
+      "phonetic": "hu hitlabesh"
+     },
+     {
+      "personne": "היא",
+      "forme": "התלבשה",
+      "pointed": "הִיא הִתְלַבְּשָׁה",
+      "phonetic": "hi hitlabsha"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "התלבשנו",
+      "pointed": "אֲנַחְנוּ הִתְלַבַּשְׁנוּ",
+      "phonetic": "anakhnu hitlabashnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "התלבשתם",
+      "pointed": "אַתֶּם הִתְלַבַּשְׁתֶּם",
+      "phonetic": "atem hitlabashtem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "התלבשתן",
+      "pointed": "אַתֶּן הִתְלַבַּשְׁתֶּן",
+      "phonetic": "aten hitlabashten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "התלבשו",
+      "pointed": "הֵם/הֵן הִתְלַבְּשׁוּ",
+      "phonetic": "hem/hen hitlabshu"
+     }
+    ],
+    "ajout": [
+     "להתקבל",
+     "להתייאש",
+     "להתגבר",
+     "להתעכב",
+     "להתלבט",
+     "להתארח",
+     "להתפנק",
+     "להתכוון",
+     "להתעקש",
+     "להתאמץ",
+     "להתפלא",
+     "להתחמק",
+     "להתייעץ",
+     "להתקדם",
+     "להתלהב",
+     "להתרסק"
+    ]
+   },
+   {
+    "nom": "L'inversion avec ש ou ס",
+    "reperage": "Quand la racine commence par ש ou ס, tu repères normalement un infinitif en להשת ou להסת plutôt qu'en להת.",
+    "regle": "Le ת passe après la première lettre de la racine ; les terminaisons restent celles du moule régulier. Ainsi, להשתדל donne השתדל, השתדלתי et השתדלו.",
+    "representatif": "להשתדל",
+    "verbes": [
+     "להשתדל",
+     "להסתכל",
+     "להשתגע",
+     "להסתדר",
+     "להסתפר",
+     "להשתמש"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "השתדלתי",
+      "pointed": "אֲנִי הִשְׁתַּדַּלְתִּי",
+      "phonetic": "ani hishtadalti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "השתדלת",
+      "pointed": "אַתָּה הִשְׁתַּדַּלְתָּ",
+      "phonetic": "ata hishtadalta"
+     },
+     {
+      "personne": "את",
+      "forme": "השתדלת",
+      "pointed": "אַתְּ הִשְׁתַּדַּלְתְּ",
+      "phonetic": "at hishtadalt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "השתדל",
+      "pointed": "הוּא הִשְׁתַּדֵּל",
+      "phonetic": "hu hishtadel"
+     },
+     {
+      "personne": "היא",
+      "forme": "השתדלה",
+      "pointed": "הִיא הִשְׁתַּדְּלָה",
+      "phonetic": "hi hishtadla"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "השתדלנו",
+      "pointed": "אֲנַחְנוּ הִשְׁתַּדַּלְנוּ",
+      "phonetic": "anakhnu hishtadalnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "השתדלתם",
+      "pointed": "אַתֶּם הִשְׁתַּדַּלְתֶּם",
+      "phonetic": "atem hishtadaltem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "השתדלתן",
+      "pointed": "אַתֶּן הִשְׁתַּדַּלְתֶּן",
+      "phonetic": "aten hishtadalten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "השתדלו",
+      "pointed": "הֵם/הֵן הִשְׁתַּדְּלוּ",
+      "phonetic": "hem/hen hishtadlu"
+     }
+    ],
+    "ajout": [
+     "להסתכל",
+     "להשתגע",
+     "להסתדר",
+     "להסתפר",
+     "להשתמש"
+    ]
+   },
+   {
+    "nom": "L'inversion avec צ",
+    "reperage": "Tu reconnais ce moule à la racine commençant par צ et à l'infinitif en להצט.",
+    "regle": "Le ת passe après le צ et devient ט : le début du passé est donc הצט au lieu de התצ. Les terminaisons restent régulières, comme dans הצטרף, הצטרפתי et הצטרפו.",
+    "representatif": "להצטרף",
+    "verbes": [
+     "להצטרף"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הצטרפתי",
+      "pointed": "אֲנִי הִצְטָרַפְתִּי",
+      "phonetic": "ani hitstarafti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הצטרפת",
+      "pointed": "אַתָּה הִצְטָרַפְתָּ",
+      "phonetic": "ata hitstarafta"
+     },
+     {
+      "personne": "את",
+      "forme": "הצטרפת",
+      "pointed": "אַתְּ הִצְטָרַפְתְּ",
+      "phonetic": "at hitstaraft"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הצטרף",
+      "pointed": "הוּא הִצְטָרֵף",
+      "phonetic": "hu hitstaref"
+     },
+     {
+      "personne": "היא",
+      "forme": "הצטרפה",
+      "pointed": "הִיא הִצְטָרְפָה",
+      "phonetic": "hi hitstarfa"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הצטרפנו",
+      "pointed": "אֲנַחְנוּ הִצְטָרַפְנוּ",
+      "phonetic": "anakhnu hitstarafnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הצטרפתם",
+      "pointed": "אַתֶּם הִצְטָרַפְתֶּם",
+      "phonetic": "atem hitstaraftem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הצטרפתן",
+      "pointed": "אַתֶּן הִצְטָרַפְתֶּן",
+      "phonetic": "aten hitstaraften"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הצטרפו",
+      "pointed": "הֵם/הֵן הִצְטָרְפוּ",
+      "phonetic": "hem/hen hitstarfu"
+     }
+    ]
+   },
+   {
+    "nom": "Les racines à quatre lettres",
+    "reperage": "Dans להתעניין, tu reconnais la racine à quatre lettres ענין, avec un י au milieu.",
+    "regle": "Tu conserves les quatre lettres de la racine après הת, avec une répartition des voyelles adaptée à cette racine plus longue. Les terminaisons restent habituelles : התעניין, התעניינתי, התעניינה et התעניינו.",
+    "representatif": "להתעניין",
+    "verbes": [
+     "להתעניין",
+     "להתקלקל",
+     "להתאכזב"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "התעניינתי",
+      "pointed": "אֲנִי הִתְעַנְיַנְתִּי",
+      "phonetic": "ani hitanyanti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "התעניינת",
+      "pointed": "אַתָּה הִתְעַנְיַנְתָּ",
+      "phonetic": "ata hitanyanta"
+     },
+     {
+      "personne": "את",
+      "forme": "התעניינת",
+      "pointed": "אַתְּ הִתְעַנְיַנְתְּ",
+      "phonetic": "at hitanyant"
+     },
+     {
+      "personne": "הוא",
+      "forme": "התעניין",
+      "pointed": "הוּא הִתְעַנְיֵן",
+      "phonetic": "hu hitanyen"
+     },
+     {
+      "personne": "היא",
+      "forme": "התעניינה",
+      "pointed": "הִיא הִתְעַנְיְנָה",
+      "phonetic": "hi hitanyena"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "התעניינו",
+      "pointed": "אֲנַחְנוּ הִתְעַנְיַנּוּ",
+      "phonetic": "anakhnu hitanyanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "התעניינתם",
+      "pointed": "אַתֶּם הִתְעַנְיַנְתֶּם",
+      "phonetic": "atem hitanyantem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "התעניינתן",
+      "pointed": "אַתֶּן הִתְעַנְיַנְתֶּן",
+      "phonetic": "aten hitanyanten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "התעניינו",
+      "pointed": "הֵם/הֵן הִתְעַנְיְנוּ",
+      "phonetic": "hem/hen hitanyenu"
+     }
+    ],
+    "ajout": [
+     "להתקלקל",
+     "להתאכזב"
+    ]
+   },
+   {
+    "nom": "Les racines à quatre lettres avec inversion de ש",
+    "reperage": "Tu reconnais une racine à quatre lettres commençant par ש, comme שכנע dans להשתכנע ou שעמם dans להשתעמם.",
+    "regle": "Tu conserves les quatre lettres de la racine, mais le ת du préfixe passe après le ש initial : le passé commence donc par השת ; tu ajoutes les terminaisons habituelles, comme dans השתכנע, השתכנעתי, השתכנעה et השתכנעו.",
+    "representatif": "להשתכנע",
+    "verbes": [
+     "להשתכנע",
+     "להשתעמם"
+    ],
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "השתכנעתי",
+      "pointed": "אֲנִי הִשְׁתַּכְנַעְתִּי",
+      "phonetic": "ani hishtakhnati"
+     },
+     {
+      "personne": "אתה",
+      "forme": "השתכנעת",
+      "pointed": "אַתָּה הִשְׁתַּכְנַעְתָּ",
+      "phonetic": "ata hishtakhnata"
+     },
+     {
+      "personne": "את",
+      "forme": "השתכנעת",
+      "pointed": "אַתְּ הִשְׁתַּכְנַעַתְּ",
+      "phonetic": "at hishtakhnaat"
+     },
+     {
+      "personne": "הוא",
+      "forme": "השתכנע",
+      "pointed": "הוּא הִשְׁתַּכְנֵעַ",
+      "phonetic": "hu hishtakhnea"
+     },
+     {
+      "personne": "היא",
+      "forme": "השתכנעה",
+      "pointed": "הִיא הִשְׁתַּכְנְעָה",
+      "phonetic": "hi hishtakhnea"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "השתכנענו",
+      "pointed": "אֲנַחְנוּ הִשְׁתַּכְנַעְנוּ",
+      "phonetic": "anakhnu hishtakhnanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "השתכנעתם",
+      "pointed": "אַתֶּם הִשְׁתַּכְנַעְתֶּם",
+      "phonetic": "atem hishtakhnatem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "השתכנעתן",
+      "pointed": "אַתֶּן הִשְׁתַּכְנַעְתֶּן",
+      "phonetic": "aten hishtakhnaten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "השתכנעו",
+      "pointed": "הֵם/הֵן הִשְׁתַּכְנְעוּ",
+      "phonetic": "hem/hen hishtakhneu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "להסתובב",
+    "explication": "En plus de l'inversion après ס, ce verbe présente une voyelle o et un ב répété dans הסתובב : il ne suit donc pas entièrement les moules décrits ici.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הסתובבתי",
+      "pointed": "אֲנִי הִסְתּוֹבַבְתִּי",
+      "phonetic": "ani histovavti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הסתובבת",
+      "pointed": "אַתָּה הִסְתּוֹבַבְתָּ",
+      "phonetic": "ata histovavta"
+     },
+     {
+      "personne": "את",
+      "forme": "הסתובבת",
+      "pointed": "אַתְּ הִסְתּוֹבַבְתְּ",
+      "phonetic": "at histovavt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הסתובב",
+      "pointed": "הוּא הִסְתּוֹבֵב",
+      "phonetic": "hu histovev"
+     },
+     {
+      "personne": "היא",
+      "forme": "הסתובבה",
+      "pointed": "הִיא הִסְתּוֹבְבָה",
+      "phonetic": "hi histoveva"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הסתובבנו",
+      "pointed": "אֲנַחְנוּ הִסְתּוֹבַבְנוּ",
+      "phonetic": "anakhnu histovavnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הסתובבתם",
+      "pointed": "אַתֶּם הִסְתּוֹבַבְתֶּם",
+      "phonetic": "atem histovavtem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הסתובבתן",
+      "pointed": "אַתֶּן הִסְתּוֹבַבְתֶּן",
+      "phonetic": "aten histovavten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הסתובבו",
+      "pointed": "הֵם/הֵן הִסְתּוֹבְבוּ",
+      "phonetic": "hem/hen histovevu"
+     }
+    ]
+   },
+   {
+    "verbe": "להתכונן",
+    "explication": "Ce verbe présente une voyelle o et un נ répété dans התכונן, au lieu de la structure vocalique du moule régulier.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "התכוננתי",
+      "pointed": "אֲנִי הִתְכּוֹנַנְתִּי",
+      "phonetic": "ani hitkonanti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "התכוננת",
+      "pointed": "אַתָּה הִתְכּוֹנַנְתָּ",
+      "phonetic": "ata hitkonanta"
+     },
+     {
+      "personne": "את",
+      "forme": "התכוננת",
+      "pointed": "אַתְּ הִתְכּוֹנַנְתְּ",
+      "phonetic": "at hitkonant"
+     },
+     {
+      "personne": "הוא",
+      "forme": "התכונן",
+      "pointed": "הוּא הִתְכּוֹנֵן",
+      "phonetic": "hu hitkonen"
+     },
+     {
+      "personne": "היא",
+      "forme": "התכוננה",
+      "pointed": "הִיא הִתְכּוֹנְנָה",
+      "phonetic": "hi hitkonena"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "התכוננו",
+      "pointed": "אֲנַחְנוּ הִתְכּוֹנַנּוּ",
+      "phonetic": "anakhnu hitkonanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "התכוננתם",
+      "pointed": "אַתֶּם הִתְכּוֹנַנְתֶּם",
+      "phonetic": "atem hitkonantem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "התכוננתן",
+      "pointed": "אַתֶּן הִתְכּוֹנַנְתֶּן",
+      "phonetic": "aten hitkonanten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "התכוננו",
+      "pointed": "הֵם/הֵן הִתְכּוֹנְנוּ",
+      "phonetic": "hem/hen hitkonenu"
+     }
+    ]
+   },
+   {
+    "verbe": "להתעורר",
+    "explication": "Ce verbe présente une voyelle o et un ר répété dans התעורר, au lieu de la structure vocalique du moule régulier.",
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "התעוררתי",
+      "pointed": "אֲנִי הִתְעוֹרַרְתִּי",
+      "phonetic": "ani hitorarti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "התעוררת",
+      "pointed": "אַתָּה הִתְעוֹרַרְתָּ",
+      "phonetic": "ata hitorarta"
+     },
+     {
+      "personne": "את",
+      "forme": "התעוררת",
+      "pointed": "אַתְּ הִתְעוֹרַרְתְּ",
+      "phonetic": "at hitorart"
+     },
+     {
+      "personne": "הוא",
+      "forme": "התעורר",
+      "pointed": "הוּא הִתְעוֹרֵר",
+      "phonetic": "hu hitorer"
+     },
+     {
+      "personne": "היא",
+      "forme": "התעוררה",
+      "pointed": "הִיא הִתְעוֹרְרָה",
+      "phonetic": "hi hitorera"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "התעוררנו",
+      "pointed": "אֲנַחְנוּ הִתְעוֹרַרְנוּ",
+      "phonetic": "anakhnu hitorarnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "התעוררתם",
+      "pointed": "אַתֶּם הִתְעוֹרַרְתֶּם",
+      "phonetic": "atem hitorartem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "התעוררתן",
+      "pointed": "אַתֶּן הִתְעוֹרַרְתֶּן",
+      "phonetic": "aten hitorarten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "התעוררו",
+      "pointed": "הֵם/הֵן הִתְעוֹרְרוּ",
+      "phonetic": "hem/hen hitoreru"
+     }
+    ]
+   },
+   {
+    "verbe": "להשתולל",
+    "explication": "En plus de l'inversion après ש, tu retrouves une structure particulière avec ו et deux ל, que tu conserves au passé : השתולל, השתוללתי, השתוללה et השתוללו.",
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "השתוללתי",
+      "pointed": "אֲנִי הִשְׁתּוֹלַלְתִּי",
+      "phonetic": "ani hishtolalti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "השתוללת",
+      "pointed": "אַתָּה הִשְׁתּוֹלַלְתָּ",
+      "phonetic": "ata hishtolalta"
+     },
+     {
+      "personne": "את",
+      "forme": "השתוללת",
+      "pointed": "אַתְּ הִשְׁתּוֹלַלְתְּ",
+      "phonetic": "at hishtolalt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "השתולל",
+      "pointed": "הוּא הִשְׁתּוֹלֵל",
+      "phonetic": "hu hishtolel"
+     },
+     {
+      "personne": "היא",
+      "forme": "השתוללה",
+      "pointed": "הִיא הִשְׁתּוֹלְלָה",
+      "phonetic": "hi hishtolela"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "השתוללנו",
+      "pointed": "אֲנַחְנוּ הִשְׁתּוֹלַלְנוּ",
+      "phonetic": "anakhnu hishtolalnu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "השתוללתם",
+      "pointed": "אַתֶּם הִשְׁתּוֹלַלְתֶּם",
+      "phonetic": "atem hishtolaltem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "השתוללתן",
+      "pointed": "אַתֶּן הִשְׁתּוֹלַלְתֶּן",
+      "phonetic": "aten hishtolalten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "השתוללו",
+      "pointed": "הֵם/הֵן הִשְׁתּוֹלְלוּ",
+      "phonetic": "hem/hen hishtolelu"
+     }
+    ]
+   },
+   {
+    "verbe": "להשתנות",
+    "explication": "En plus de l'inversion après ש, tu dois retenir les changements de la fin du radical : השתנה pour « il », השתנתה pour « elle », השתניתי pour « je », השתנינו pour « nous » et השתנו pour « ils » ou « elles ».",
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "השתניתי",
+      "pointed": "אֲנִי הִשְׁתַּנִּיתִי",
+      "phonetic": "ani hishtaniti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "השתנית",
+      "pointed": "אַתָּה הִשְׁתַּנִּיתָ",
+      "phonetic": "ata hishtanita"
+     },
+     {
+      "personne": "את",
+      "forme": "השתנית",
+      "pointed": "אַתְּ הִשְׁתַּנִּית",
+      "phonetic": "at hishtanit"
+     },
+     {
+      "personne": "הוא",
+      "forme": "השתנה",
+      "pointed": "הוּא הִשְׁתַּנָּה",
+      "phonetic": "hu hishtana"
+     },
+     {
+      "personne": "היא",
+      "forme": "השתנתה",
+      "pointed": "הִיא הִשְׁתַּנְּתָה",
+      "phonetic": "hi hishtanta"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "השתנינו",
+      "pointed": "אֲנַחְנוּ הִשְׁתַּנִּינוּ",
+      "phonetic": "anakhnu hishtaninu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "השתניתם",
+      "pointed": "אַתֶּם הִשְׁתַּנִּיתֶם",
+      "phonetic": "atem hishtanitem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "השתניתן",
+      "pointed": "אַתֶּן הִשְׁתַּנִּיתֶן",
+      "phonetic": "aten hishtaniten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "השתנו",
+      "pointed": "הֵם/הֵן הִשְׁתַּנּוּ",
+      "phonetic": "hem/hen hishtanu"
+     }
+    ]
+   }
+  ],
+  "statut": "enrichie"
+ },
+ "recap:hitpael:present": {
+  "binyan": "hitpael",
+  "temps": "present",
+  "concepts": [
+   "1.15",
+   "1.44"
+  ],
+  "intro": "Au présent de התפעל, tu remplaces généralement le début לה de l’infinitif par מ : le ת reste présent, parfois déplacé ou transformé en ט. La base comporte généralement une voyelle « é » dans sa dernière syllabe ; les terminaisons habituelles sont sans ajout au masculin singulier, ת au féminin singulier, ים au masculin pluriel et ות au féminin pluriel. Tu choisis donc la forme selon le genre et le nombre, sans changement selon la personne.",
+  "moules": [
+   {
+    "nom": "Le moule régulier",
+    "reperage": "Tu reconnais ces verbes à leur infinitif en להת, suivi d’une racine de trois lettres qui ne demande pas de transformation particulière.",
+    "regle": "Le présent commence par מת, suivi de la racine. Tu retrouves les quatre formes illustrées par מתלבש, מתלבשת, מתלבשים, מתלבשות.",
+    "representatif": "להתלבש",
+    "verbes": [
+     "להתחבר",
+     "להתחרט",
+     "להתלבש",
+     "להתלהב",
+     "להתנצל",
+     "להתקשר",
+     "להתרגל",
+     "להתרגש",
+     "להתרחץ",
+     "להתכוון",
+     "להתלבט",
+     "להתחייב",
+     "להתפלא",
+     "להתקלח",
+     "להתעקש",
+     "להתקדם",
+     "להתחמק",
+     "להתייחס"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מתלבש",
+      "pointed": "מִתְלַבֵּשׁ",
+      "phonetic": "mitlabesh"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מתלבשת",
+      "pointed": "מִתְלַבֶּשֶׁת",
+      "phonetic": "mitlabeshet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מתלבשים",
+      "pointed": "מִתְלַבְּשִׁים",
+      "phonetic": "mitlabshim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מתלבשות",
+      "pointed": "מִתְלַבְּשׁוֹת",
+      "phonetic": "mitlabshot"
+     }
+    ],
+    "ajout": [
+     "להתכוון",
+     "להתלבט",
+     "להתחייב",
+     "להתפלא",
+     "להתקלח",
+     "להתעקש",
+     "להתקדם",
+     "להתחמק",
+     "להתייחס"
+    ]
+   },
+   {
+    "nom": "L’inversion avec ס ou ש",
+    "reperage": "La racine commence par ס ou ש, et tu vois déjà l’inversion dans les infinitifs en להסת ou להשת.",
+    "regle": "Le ת passe après la première lettre de la racine : le présent commence donc par מסת ou משת, au lieu de מת suivi de cette lettre. Les terminaisons restent régulières, comme dans מסתדר, מסתדרת, מסתדרים, מסתדרות.",
+    "representatif": "להסתדר",
+    "verbes": [
+     "להסתדר",
+     "להסתכל",
+     "להשתדל",
+     "להשתזף",
+     "להשתמש",
+     "להשתעמם"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מסתדר",
+      "pointed": "מִסְתַּדֵּר",
+      "phonetic": "mistader"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מסתדרת",
+      "pointed": "מִסְתַּדֶּרֶת",
+      "phonetic": "mistaderet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מסתדרים",
+      "pointed": "מִסְתַּדְּרִים",
+      "phonetic": "mistadrim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מסתדרות",
+      "pointed": "מִסְתַּדְּרוֹת",
+      "phonetic": "mistadrot"
+     }
+    ],
+    "ajout": [
+     "להשתעמם"
+    ]
+   },
+   {
+    "nom": "L’inversion avec צ",
+    "reperage": "La racine commence par צ et l’infinitif commence par להצט.",
+    "regle": "Le ת passe après צ et devient ט : le présent commence donc par מצט. Tu ajoutes les mêmes terminaisons que dans le moule régulier : מצטלם, מצטלמת, מצטלמים, מצטלמות.",
+    "representatif": "להצטלם",
+    "verbes": [
+     "להצטלם",
+     "להצטער",
+     "להצטרך",
+     "להצטרף"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מצטלם",
+      "pointed": "מִצְטַלֵּם",
+      "phonetic": "mitstalem"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מצטלמת",
+      "pointed": "מִצְטַלֶּמֶת",
+      "phonetic": "mitstalemet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מצטלמים",
+      "pointed": "מִצְטַלְּמִים",
+      "phonetic": "mitstalmim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מצטלמות",
+      "pointed": "מִצְטַלְּמוֹת",
+      "phonetic": "mitstalmot"
+     }
+    ]
+   },
+   {
+    "nom": "La racine à quatre lettres",
+    "reperage": "Dans להתעניין, tu reconnais une racine à quatre lettres, ענינ, dont le י est doublé dans l’écriture courante de ce verbe.",
+    "regle": "Le préfixe reste מת, mais la base accueille les quatre lettres de la racine. Les terminaisons restent habituelles : מתעניין, מתעניינת, מתעניינים, מתעניינות.",
+    "representatif": "להתעניין",
+    "verbes": [
+     "להתעניין",
+     "להתגעגע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מתעניין",
+      "pointed": "מִתְעַנְיֵן",
+      "phonetic": "mitanyen"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מתעניינת",
+      "pointed": "מִתְעַנְיֶנֶת",
+      "phonetic": "mitanyenet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מתעניינים",
+      "pointed": "מִתְעַנְיְנִים",
+      "phonetic": "mitanyenim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מתעניינות",
+      "pointed": "מִתְעַנְיְנוֹת",
+      "phonetic": "mitanyenot"
+     }
+    ],
+    "ajout": [
+     "להתגעגע"
+    ]
+   },
+   {
+    "nom": "La base en ו avec consonne finale répétée",
+    "reperage": "Tu repères une base contenant ו et une consonne finale répétée : רוצץ dans להתרוצץ, לונן dans להתלונן et שולל dans להשתולל.",
+    "regle": "Tu remplaces לה par מ en conservant cette base : מתרוצץ, מתלונן, משתולל ; avec ש, le ת reste placé après ש. Tu ajoutes les terminaisons habituelles : מתרוצץ, מתרוצצת, מתרוצצים, מתרוצצות.",
+    "representatif": "להתרוצץ",
+    "verbes": [
+     "להתרוצץ",
+     "להשתולל",
+     "להתלונן"
+    ],
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מתרוצץ",
+      "pointed": "מִתְרוֹצֵץ",
+      "phonetic": "mitrotsets"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מתרוצצת",
+      "pointed": "מִתְרוֹצֶצֶת",
+      "phonetic": "mitrotsetset"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מתרוצצים",
+      "pointed": "מִתְרוֹצְצִים",
+      "phonetic": "mitrotsetsim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מתרוצצות",
+      "pointed": "מִתְרוֹצְצוֹת",
+      "phonetic": "mitrotsetsot"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [
+   {
+    "verbe": "להסתובב",
+    "explication": "En plus de l’inversion avec ס, ce verbe utilise la base particulière סובב, avec une voyelle « o » et une répétition du ב, un fonctionnement que les leçons ne présentent pas comme moule.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מסתובב",
+      "pointed": "מִסְתּוֹבֵב",
+      "phonetic": "mistovev"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מסתובבת",
+      "pointed": "מִסְתּוֹבֶבֶת",
+      "phonetic": "mistovevet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מסתובבים",
+      "pointed": "מִסְתּוֹבְבִים",
+      "phonetic": "mistovevim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מסתובבות",
+      "pointed": "מִסְתּוֹבְבוֹת",
+      "phonetic": "mistovevot"
+     }
+    ]
+   },
+   {
+    "verbe": "להתכונן",
+    "explication": "Ce verbe utilise la base particulière כונן, avec une voyelle « o » et une répétition du נ, au lieu de la base du moule régulier.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מתכונן",
+      "pointed": "מִתְכּוֹנֵן",
+      "phonetic": "mitkonen"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מתכוננת",
+      "pointed": "מִתְכּוֹנֶנֶת",
+      "phonetic": "mitkonenet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מתכוננים",
+      "pointed": "מִתְכּוֹנְנִים",
+      "phonetic": "mitkonenim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מתכוננות",
+      "pointed": "מִתְכּוֹנְנוֹת",
+      "phonetic": "mitkonenot"
+     }
+    ]
+   },
+   {
+    "verbe": "להתעורר",
+    "explication": "Ce verbe utilise la base particulière עורר, avec une voyelle « o » et une répétition du ר, au lieu de la base du moule régulier.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מתעורר",
+      "pointed": "מִתְעוֹרֵר",
+      "phonetic": "mitorer"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מתעוררת",
+      "pointed": "מִתְעוֹרֶרֶת",
+      "phonetic": "mitoreret"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מתעוררים",
+      "pointed": "מִתְעוֹרְרִים",
+      "phonetic": "mitorerim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מתעוררות",
+      "pointed": "מִתְעוֹרְרוֹת",
+      "phonetic": "mitorerot"
+     }
+    ]
+   },
+   {
+    "verbe": "להתראות",
+    "explication": "Ce verbe a la même forme מתראה aux deux genres du singulier, sans ajout de ת au féminin, puis les formes מתראים et מתראות au pluriel.",
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מתראה",
+      "pointed": "מִתְרָאֶה",
+      "phonetic": "mitrae"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מתראה",
+      "pointed": "מִתְרָאָה",
+      "phonetic": "mitraa"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מתראים",
+      "pointed": "מִתְרָאִים",
+      "phonetic": "mitraim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מתראות",
+      "pointed": "מִתְרָאוֹת",
+      "phonetic": "mitraot"
+     }
+    ]
+   },
+   {
+    "verbe": "להזדרז",
+    "explication": "Tu retrouves le ת après ז, transformé en ד : le présent commence par מזד et garde les terminaisons habituelles, comme dans מזדרז, מזדרזת, מזדרזים, מזדרזות.",
+    "ajout": true,
+    "conjugaison": [
+     {
+      "personne": "masculin singulier",
+      "forme": "מזדרז",
+      "pointed": "מִזְדָּרֵז",
+      "phonetic": "mizdarez"
+     },
+     {
+      "personne": "féminin singulier",
+      "forme": "מזדרזת",
+      "pointed": "מִזְדָּרֶזֶת",
+      "phonetic": "mizdarezet"
+     },
+     {
+      "personne": "masculin pluriel",
+      "forme": "מזדרזים",
+      "pointed": "מִזְדָּרְזִים",
+      "phonetic": "mizdarzim"
+     },
+     {
+      "personne": "féminin pluriel",
+      "forme": "מזדרזות",
+      "pointed": "מִזְדָּרְזוֹת",
+      "phonetic": "mizdarzot"
+     }
+    ]
+   }
+  ],
+  "statut": "enrichie"
+ },
+ "recap:houfal:futur": {
+  "binyan": "houfal",
+  "temps": "futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.39",
+   "3.05"
+  ],
+  "intro": "Au futur, le הופעל indique que le sujet subit l’action exprimée à l’actif par le הפעיל. Le ה caractéristique disparaît devant le préfixe de personne ; dans les formes données, tu reconnais ce préfixe suivi de ו, comme dans יופסק ou תודבק.",
+  "moules": [
+   {
+    "nom": "Trois consonnes conservées",
+    "reperage": "Tu retrouves les trois consonnes de la racine après le préfixe suivi de ו : par exemple, פסק dans יופסק.",
+    "regle": "La base conserve ses trois consonnes : יופסק, תודבק, יוחלט, תופתע. Au pluriel, les formes données ajoutent ו à la fin : יוגשמו et תופתעו.",
+    "representatif": "להפסיק",
+    "verbes": [
+     "להגשים",
+     "להדביק",
+     "להחליט",
+     "להפסיק",
+     "להפתיע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אופסק",
+      "pointed": "אֲנִי אוּפְסַק",
+      "phonetic": "ani ufsak"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תופסק",
+      "pointed": "אַתָּה תּוּפְסַק",
+      "phonetic": "ata tufsak"
+     },
+     {
+      "personne": "את",
+      "forme": "תופסקי",
+      "pointed": "אַתְּ תּוּפְסְקִי",
+      "phonetic": "at tufseki"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יופסק",
+      "pointed": "הוּא יוּפְסַק",
+      "phonetic": "hu yufsak"
+     },
+     {
+      "personne": "היא",
+      "forme": "תופסק",
+      "pointed": "הִיא תּוּפְסַק",
+      "phonetic": "hi tufsak"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נופסק",
+      "pointed": "אֲנַחְנוּ נוּפְסַק",
+      "phonetic": "anakhnu nufsak"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תופסקו",
+      "pointed": "אַתֶּם תּוּפְסְקוּ",
+      "phonetic": "atem tufseku"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תופסקו",
+      "pointed": "אַתֶּן תּוּפְסְקוּ",
+      "phonetic": "aten tufseku"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יופסקו",
+      "pointed": "הֵם/הֵן יוּפְסְקוּ",
+      "phonetic": "hem/hen yufseku"
+     }
+    ]
+   },
+   {
+    "nom": "Base raccourcie",
+    "reperage": "Tu reconnais ici להציע, dont la forme passive ne garde que צע après le préfixe suivi de ו.",
+    "regle": "La forme donnée est יוצע : retiens cette base courte, sans chercher à conserver toutes les lettres de l’infinitif actif.",
+    "representatif": "להציע",
+    "verbes": [
+     "להציע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אוצע",
+      "pointed": "אֲנִי אוּצַּע",
+      "phonetic": "ani utsa"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תוצע",
+      "pointed": "אַתָּה תּוּצַּע",
+      "phonetic": "ata tutsa"
+     },
+     {
+      "personne": "את",
+      "forme": "תוצעי",
+      "pointed": "אַתְּ תּוּצְעִי",
+      "phonetic": "at tutsi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יוצע",
+      "pointed": "הוּא יוּצַּע",
+      "phonetic": "hu yutsa"
+     },
+     {
+      "personne": "היא",
+      "forme": "תוצע",
+      "pointed": "הִיא תּוּצַּע",
+      "phonetic": "hi tutsa"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נוצע",
+      "pointed": "אֲנַחְנוּ נוּצַּע",
+      "phonetic": "anakhnu nutsa"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תוצעו",
+      "pointed": "אַתֶּם תּוּצְעוּ",
+      "phonetic": "atem tutsu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תוצעו",
+      "pointed": "אַתֶּן תּוּצְעוּ",
+      "phonetic": "aten tutsu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יוצעו",
+      "pointed": "הֵם/הֵן יוּצְעוּ",
+      "phonetic": "hem/hen yutsu"
+     }
+    ]
+   },
+   {
+    "nom": "Finale ה",
+    "reperage": "L’infinitif actif להרשות se termine par ות, mais la forme passive donnée se termine par ה.",
+    "regle": "Dans תורשה, tu retrouves le préfixe ת suivi de ו et la base רשה. Pour cette forme, retiens donc la finale ה plutôt que la terminaison ות de l’infinitif actif.",
+    "representatif": "להרשות",
+    "verbes": [
+     "להרשות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "אורשה",
+      "pointed": "אֲנִי אֻרְשֶׁה",
+      "phonetic": "ani urshe"
+     },
+     {
+      "personne": "אתה",
+      "forme": "תורשה",
+      "pointed": "אַתָּה תֻּרְשֶׁה",
+      "phonetic": "ata turshe"
+     },
+     {
+      "personne": "את",
+      "forme": "תורשי",
+      "pointed": "אַתְּ תֻּרְשִׁי",
+      "phonetic": "at turshi"
+     },
+     {
+      "personne": "הוא",
+      "forme": "יורשה",
+      "pointed": "הוּא יֻרְשֶׁה",
+      "phonetic": "hu yurshe"
+     },
+     {
+      "personne": "היא",
+      "forme": "תורשה",
+      "pointed": "הִיא תֻּרְשֶׁה",
+      "phonetic": "hi turshe"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נורשה",
+      "pointed": "אֲנַחְנוּ נֻרְשֶׁה",
+      "phonetic": "anakhnu nurshe"
+     },
+     {
+      "personne": "אתם",
+      "forme": "תורשו",
+      "pointed": "אַתֶּם תֻּרְשׁוּ",
+      "phonetic": "atem turshu"
+     },
+     {
+      "personne": "אתן",
+      "forme": "תורשו",
+      "pointed": "אַתֶּן תֻּרְשׁוּ",
+      "phonetic": "aten turshu"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "יורשו",
+      "pointed": "הֵם/הֵן יֻרְשׁוּ",
+      "phonetic": "hem/hen yurshu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Le הופעל n’a pas d’infinitif : les verbes sont donc classés ici sous l’infinitif de leur correspondant actif au הפעיל."
+ },
+ "recap:houfal:passe": {
+  "binyan": "houfal",
+  "temps": "passe",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.39",
+   "3.05"
+  ],
+  "intro": "Le הופעל exprime le passif du הפעיל : le sujet subit l’action. Au passé, les formes commencent par הו et prennent les terminaisons de personne, comme dans הופתעתי (« j’ai été surpris »). Ce binyan n’a pas d’infinitif : les verbes sont donc classés ici sous l’infinitif actif fourni dans ta liste.",
+  "moules": [
+   {
+    "nom": "Base à trois consonnes",
+    "reperage": "Après לה, tu repères dans l’infinitif deux consonnes, puis י et une consonne finale.",
+    "regle": "Dans les formes données, tu remplaces לה par הו et tu retires le י de l’infinitif : les trois consonnes restent présentes. Tu retrouves notamment la terminaison ה au féminin singulier dans הובטחה, תי pour « je » dans הוזמנתי et ו au pluriel dans הועסקו.",
+    "representatif": "להעסיק",
+    "verbes": [
+     "להבטיח",
+     "להזמין",
+     "להחליט",
+     "להכריז",
+     "להמציא",
+     "להעליב",
+     "להעסיק",
+     "להפתיע",
+     "להקריב",
+     "להשמיד",
+     "להשקיע"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הועסקתי",
+      "pointed": "אֲנִי הוּעֲסַקְתִּי",
+      "phonetic": "ani huasakti"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הועסקת",
+      "pointed": "אַתָּה הוּעֲסַקְתָּ",
+      "phonetic": "ata huasakta"
+     },
+     {
+      "personne": "את",
+      "forme": "הועסקת",
+      "pointed": "אַתְּ הוּעֲסַקְתְּ",
+      "phonetic": "at huasakt"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הועסק",
+      "pointed": "הוּא הוּעֲסַק",
+      "phonetic": "hu huasak"
+     },
+     {
+      "personne": "היא",
+      "forme": "הועסקה",
+      "pointed": "הִיא הוּעַסְקָה",
+      "phonetic": "hi huaska"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הועסקנו",
+      "pointed": "אֲנַחְנוּ הוּעֲסַקְנוּ",
+      "phonetic": "anakhnu huasaknu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הועסקתם",
+      "pointed": "אַתֶּם הוּעֲסַקְתֶּם",
+      "phonetic": "atem huasaktem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הועסקתן",
+      "pointed": "אַתֶּן הוּעֲסַקְתֶּן",
+      "phonetic": "aten huasakten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הועסקו",
+      "pointed": "הֵם/הֵן הוּעַסְקוּ",
+      "phonetic": "hem/hen huasku"
+     }
+    ]
+   },
+   {
+    "nom": "Base courte à deux consonnes",
+    "reperage": "Après לה, tu repères dans l’infinitif une seule consonne, puis י et une consonne finale.",
+    "regle": "Dans les formes données, tu remplaces également לה par הו et tu retires le י : il reste seulement deux consonnes avant l’éventuelle terminaison, comme dans הוגש et הוצע. Les terminaisons restent les mêmes : ה dans הוקמה, תי dans הובכתי et ו dans הוקפו.",
+    "representatif": "להציע",
+    "verbes": [
+     "להביך",
+     "להגיש",
+     "להציע",
+     "להקים",
+     "להקיף"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הוצעתי",
+      "pointed": "אֲנִי הוּצַּעְתִּי",
+      "phonetic": "ani hutsati"
+     },
+     {
+      "personne": "אתה",
+      "forme": "הוצעת",
+      "pointed": "אַתָּה הוּצַּעְתָּ",
+      "phonetic": "ata hutsata"
+     },
+     {
+      "personne": "את",
+      "forme": "הוצעת",
+      "pointed": "אַתְּ הוּצַּעַתְּ",
+      "phonetic": "at hutsaat"
+     },
+     {
+      "personne": "הוא",
+      "forme": "הוצע",
+      "pointed": "הוּא הוּצַּע",
+      "phonetic": "hu hutsa"
+     },
+     {
+      "personne": "היא",
+      "forme": "הוצעה",
+      "pointed": "הִיא הוּצְּעָה",
+      "phonetic": "hi hutsa"
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הוצענו",
+      "pointed": "אֲנַחְנוּ הוּצַּעְנוּ",
+      "phonetic": "anakhnu hutsanu"
+     },
+     {
+      "personne": "אתם",
+      "forme": "הוצעתם",
+      "pointed": "אַתֶּם הוּצַּעְתֶּם",
+      "phonetic": "atem hutsatem"
+     },
+     {
+      "personne": "אתן",
+      "forme": "הוצעתן",
+      "pointed": "אַתֶּן הוּצַּעְתֶּן",
+      "phonetic": "aten hutsaten"
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הוצעו",
+      "pointed": "הֵם/הֵן הוּצְּעוּ",
+      "phonetic": "hem/hen hutsu"
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Ces deux moules te donnent un repère visuel pour les formes étudiées, mais l’écriture sans nikkoud ne montre pas toutes les voyelles : apprends aussi leur prononciation avec les exemples du cours."
+ },
+ "recap:passe_futur": {
+  "binyan": "",
+  "temps": "passe_futur",
+  "statut": "nouvelle",
+  "concepts": [
+   "2.15",
+   "3.08",
+   "3.09"
+  ],
+  "intro": "Pour passer du passé au futur, commence par reconnaître le binyan de ton verbe et par retrouver sa forme « il » au passé. Le passé marque surtout la personne par des suffixes, tandis que le futur utilise surtout des préfixes, parfois accompagnés de suffixes. Les exemples ci-dessous comparent les formes « il » : au futur, le préfixe est י.",
+  "moules": [
+   {
+    "cle": "paal",
+    "nom": "au פעל",
+    "reperage": "Au passé, la forme « il » est souvent courte, sans préfixe caractéristique du binyan, comme כתב ; ce repère ne suffit toutefois pas toujours.",
+    "regle": "Pour beaucoup de verbes, ajoute י au début et adapte l'intérieur du mot : כתב devient יכתוב, tandis que למד devient ילמד. Ne rajoute donc pas systématiquement ו : appuie-toi sur le modèle du verbe. Certains verbes changent davantage, comme הלך qui devient ילך.",
+    "representatif": "לכתוב",
+    "verbes": [
+     "לאהוב",
+     "לאכול",
+     "לאפות",
+     "לארוז",
+     "לבדוק",
+     "לבוא",
+     "לבחור",
+     "לבלוע",
+     "לגור",
+     "לגמור",
+     "לגרום",
+     "לדאוג",
+     "לדחות",
+     "לדעת",
+     "לדפוק",
+     "להיות",
+     "להפוך",
+     "לומר",
+     "לזכור",
+     "לזכות",
+     "לזרוק",
+     "לחגוג",
+     "לחדול",
+     "לחזור",
+     "לחטוף",
+     "לחלוק",
+     "לחלות",
+     "לחשוב",
+     "לחשוף",
+     "לחשוש",
+     "לחתוך",
+     "לטוס",
+     "לטעום",
+     "ליפול",
+     "לישון",
+     "לכאוב",
+     "לכבוש",
+     "לכעוס",
+     "לכתוב",
+     "ללחוץ",
+     "ללחוש",
+     "ללכת",
+     "ללמוד",
+     "למדוד",
+     "למכור",
+     "למנוע",
+     "למסור",
+     "למצוא",
+     "למשוך",
+     "לנהוג",
+     "לנוח",
+     "לנזוף",
+     "לנחות",
+     "לנסוע",
+     "לנעול",
+     "לנשוך",
+     "לנשום",
+     "לסגור",
+     "לסמוך",
+     "לעבוד",
+     "לעזוב",
+     "לעזור",
+     "לעלות",
+     "לעמוד",
+     "לענות",
+     "לעצום",
+     "לעשות",
+     "לפגוש",
+     "לפלוט",
+     "לפצוע",
+     "לפרוח",
+     "לפתוח",
+     "לפתור",
+     "לצאת",
+     "לצדוק",
+     "לצחוק",
+     "לצלוח",
+     "לצלול",
+     "לקבוע",
+     "לקום",
+     "לקחת",
+     "לקנות",
+     "לקרוא",
+     "לקרוס",
+     "לקרות",
+     "לראות",
+     "לרדת",
+     "לרוץ",
+     "לריב",
+     "לרכוב",
+     "לרכוש",
+     "לרמוז",
+     "לרצות",
+     "לרקוד",
+     "לרשום",
+     "לשאול",
+     "לשבור",
+     "לשבת",
+     "לשים",
+     "לשיר",
+     "לשכוח",
+     "לשכור",
+     "לשלוח",
+     "לשמוח",
+     "לשמוע",
+     "לשמור",
+     "לשנוא",
+     "לשתות",
+     "לתת"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "כתבתי",
+      "pointed": "אֲנִי כָּתַבְתִּי",
+      "phonetic": "ani katavti",
+      "futur": {
+       "forme": "אכתוב",
+       "pointed": "אֲנִי אֶכְתּוֹב",
+       "phonetic": "ani ekhtov"
+      }
+     },
+     {
+      "personne": "אתה",
+      "forme": "כתבת",
+      "pointed": "אַתָּה כָּתַבְתָּ",
+      "phonetic": "ata katavta",
+      "futur": {
+       "forme": "תכתוב",
+       "pointed": "אַתָּה תִּכְתּוֹב",
+       "phonetic": "ata tikhtov"
+      }
+     },
+     {
+      "personne": "את",
+      "forme": "כתבת",
+      "pointed": "אַתְּ כָּתַבְתְּ",
+      "phonetic": "at katavt",
+      "futur": {
+       "forme": "תכתבי",
+       "pointed": "אַתְּ תִּכְתְּבִי",
+       "phonetic": "at tikhtevi"
+      }
+     },
+     {
+      "personne": "הוא",
+      "forme": "כתב",
+      "pointed": "הוּא כָּתַב",
+      "phonetic": "hu katav",
+      "futur": {
+       "forme": "יכתוב",
+       "pointed": "הוּא יִכְתּוֹב",
+       "phonetic": "hu yikhtov"
+      }
+     },
+     {
+      "personne": "היא",
+      "forme": "כתבה",
+      "pointed": "הִיא כָּתְבָה",
+      "phonetic": "hi katva",
+      "futur": {
+       "forme": "תכתוב",
+       "pointed": "הִיא תִּכְתּוֹב",
+       "phonetic": "hi tikhtov"
+      }
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "כתבנו",
+      "pointed": "אֲנַחְנוּ כָּתַבְנוּ",
+      "phonetic": "anakhnu katavnu",
+      "futur": {
+       "forme": "נכתוב",
+       "pointed": "אֲנַחְנוּ נִכְתּוֹב",
+       "phonetic": "anakhnu nikhtov"
+      }
+     },
+     {
+      "personne": "אתם",
+      "forme": "כתבתם",
+      "pointed": "אַתֶּם כְּתַבְתֶּם",
+      "phonetic": "atem ktavtem",
+      "futur": {
+       "forme": "תכתבו",
+       "pointed": "אַתֶּם תִּכְתְּבוּ",
+       "phonetic": "atem tikhtevu"
+      }
+     },
+     {
+      "personne": "אתן",
+      "forme": "כתבתן",
+      "pointed": "אַתֶּן כְּתַבְתֶּן",
+      "phonetic": "aten ktavten",
+      "futur": {
+       "forme": "תכתבו",
+       "pointed": "אַתֶּן תִּכְתְּבוּ",
+       "phonetic": "aten tikhtevu"
+      }
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "כתבו",
+      "pointed": "הֵם/הֵן כָּתְבוּ",
+      "phonetic": "hem/hen katvu",
+      "futur": {
+       "forme": "יכתבו",
+       "pointed": "הֵם/הֵן יִכְתְּבוּ",
+       "phonetic": "hem/hen yikhtevu"
+      }
+     }
+    ]
+   },
+   {
+    "cle": "piel",
+    "nom": "au פיעל",
+    "reperage": "Au passé, tu repères souvent un י après la première consonne, comme dans דיבר, mais certains verbes, comme טלפן, n'en ont pas.",
+    "regle": "Ajoute י au début et, dans le modèle courant, enlève le י intérieur du passé : דיבר devient ידבר. Pour les autres modèles, suis la forme donnée : טלפן devient יטלפן, tandis que טייל devient יטייל.",
+    "representatif": "לדבר",
+    "verbes": [
+     "לאבד",
+     "לאחר",
+     "לאכזב",
+     "לאפשר",
+     "לארגן",
+     "לארח",
+     "לבזבז",
+     "לבטל",
+     "לבלות",
+     "לבקר",
+     "לבקש",
+     "לבשל",
+     "לגהץ",
+     "לגלות",
+     "לדבר",
+     "להסס",
+     "לוודא",
+     "לוותר",
+     "לחייך",
+     "לחכות",
+     "לחלץ",
+     "לחמם",
+     "לחפש",
+     "לחשמל",
+     "לטייל",
+     "לטלפן",
+     "לטפל",
+     "לטפס",
+     "לייעץ",
+     "לכבות",
+     "לכבס",
+     "ללכלך",
+     "ללמד",
+     "למהר",
+     "למחזר",
+     "למלא",
+     "לנסות",
+     "לנער",
+     "לנצח",
+     "לנצל",
+     "לנקות",
+     "לסדר",
+     "לסיים",
+     "לסכם",
+     "לספר",
+     "לעדכן",
+     "לעכב",
+     "לעניין",
+     "לעצבן",
+     "לפחד",
+     "לפטפט",
+     "לפטר",
+     "לפנות",
+     "לפנק",
+     "לפספס",
+     "לפרסם",
+     "לציין",
+     "לצייר",
+     "לצלם",
+     "לצלצל",
+     "לצפות",
+     "לקבל",
+     "לקיים",
+     "לקלח",
+     "לקפל",
+     "לקרר",
+     "לקשקש",
+     "לשגשג",
+     "לשחק",
+     "לשכנע",
+     "לשלם",
+     "לשעמם",
+     "לתקן"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "דיברתי",
+      "pointed": "אֲנִי דִּבַּרְתִּי",
+      "phonetic": "ani dibarti",
+      "futur": {
+       "forme": "אדבר",
+       "pointed": "אֲנִי אֲדַבֵּר",
+       "phonetic": "ani adaber"
+      }
+     },
+     {
+      "personne": "אתה",
+      "forme": "דיברת",
+      "pointed": "אַתָּה דִּבַּרְתָּ",
+      "phonetic": "ata dibarta",
+      "futur": {
+       "forme": "תדבר",
+       "pointed": "אַתָּה תְּדַבֵּר",
+       "phonetic": "ata tedaber"
+      }
+     },
+     {
+      "personne": "את",
+      "forme": "דיברת",
+      "pointed": "אַתְּ דִּבַּרְתְּ",
+      "phonetic": "at dibart",
+      "futur": {
+       "forme": "תדברי",
+       "pointed": "אַתְּ תְּדַבְּרִי",
+       "phonetic": "at tedabri"
+      }
+     },
+     {
+      "personne": "הוא",
+      "forme": "דיבר",
+      "pointed": "הוּא דִּבֵּר",
+      "phonetic": "hu diber",
+      "futur": {
+       "forme": "ידבר",
+       "pointed": "הוּא יְדַבֵּר",
+       "phonetic": "hu yedaber"
+      }
+     },
+     {
+      "personne": "היא",
+      "forme": "דיברה",
+      "pointed": "הִיא דִּבְּרָה",
+      "phonetic": "hi dibra",
+      "futur": {
+       "forme": "תדבר",
+       "pointed": "הִיא תְּדַבֵּר",
+       "phonetic": "hi tedaber"
+      }
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "דיברנו",
+      "pointed": "אֲנַחְנוּ דִּבַּרְנוּ",
+      "phonetic": "anakhnu dibarnu",
+      "futur": {
+       "forme": "נדבר",
+       "pointed": "אֲנַחְנוּ נְדַבֵּר",
+       "phonetic": "anakhnu nedaber"
+      }
+     },
+     {
+      "personne": "אתם",
+      "forme": "דיברתם",
+      "pointed": "אַתֶּם דִּבַּרְתֶּם",
+      "phonetic": "atem dibartem",
+      "futur": {
+       "forme": "תדברו",
+       "pointed": "אַתֶּם תְּדַבְּרוּ",
+       "phonetic": "atem tedabru"
+      }
+     },
+     {
+      "personne": "אתן",
+      "forme": "דיברתן",
+      "pointed": "אַתֶּן דִּבַּרְתֶּן",
+      "phonetic": "aten dibarten",
+      "futur": {
+       "forme": "תדברו",
+       "pointed": "אַתֶּן תְּדַבְּרוּ",
+       "phonetic": "aten tedabru"
+      }
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "דיברו",
+      "pointed": "הֵם/הֵן דִּבְּרוּ",
+      "phonetic": "hem/hen dibru",
+      "futur": {
+       "forme": "ידברו",
+       "pointed": "הֵם/הֵן יְדַבְּרוּ",
+       "phonetic": "hem/hen yedabru"
+      }
+     }
+    ]
+   },
+   {
+    "cle": "hifil",
+    "nom": "au הפעיל",
+    "reperage": "Au passé, la forme « il » commence par ה et comporte souvent un י intérieur, comme הזמין.",
+    "regle": "Dans les formes données, remplace le ה initial par י en conservant le reste du mot : הזמין devient יזמין. Le même passage se retrouve dans הכין qui devient יכין et הפנה qui devient יפנה.",
+    "representatif": "להזמין",
+    "verbes": [
+     "להאמין",
+     "להאשים",
+     "להבהיל",
+     "להבטיח",
+     "להביא",
+     "להביך",
+     "להבין",
+     "להבריא",
+     "להגזים",
+     "להגיד",
+     "להגיע",
+     "להגיש",
+     "להגשים",
+     "להודות",
+     "להודיע",
+     "להופיע",
+     "להוציא",
+     "להוריד",
+     "להזהיר",
+     "להזכיר",
+     "להזמין",
+     "להחזיק",
+     "להחליט",
+     "להחליף",
+     "להחמיא",
+     "להכין",
+     "להלחיץ",
+     "להמליץ",
+     "להמציא",
+     "להמשיך",
+     "להמתין",
+     "להסכים",
+     "להסמיק",
+     "להספיק",
+     "להעליב",
+     "להעמיס",
+     "להעניש",
+     "להעסיק",
+     "להפחיד",
+     "להפנות",
+     "להפסיק",
+     "להפעיל",
+     "להפקיד",
+     "להציל",
+     "להציע",
+     "להצליח",
+     "להקים",
+     "להקריב",
+     "להקשיב",
+     "להראות",
+     "להרגיש",
+     "להרדים",
+     "להרוויח",
+     "להשיג",
+     "להשקיע",
+     "להתחיל"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "הזמנתי",
+      "pointed": "אֲנִי הִזְמַנְתִּי",
+      "phonetic": "ani hizmanti",
+      "futur": {
+       "forme": "אזמין",
+       "pointed": "אֲנִי אַזְמִין",
+       "phonetic": "ani azmin"
+      }
+     },
+     {
+      "personne": "אתה",
+      "forme": "הזמנת",
+      "pointed": "אַתָּה הִזְמַנְתָּ",
+      "phonetic": "ata hizmanta",
+      "futur": {
+       "forme": "תזמין",
+       "pointed": "אַתָּה תַּזְמִין",
+       "phonetic": "ata tazmin"
+      }
+     },
+     {
+      "personne": "את",
+      "forme": "הזמנת",
+      "pointed": "אַתְּ הִזְמַנְתְּ",
+      "phonetic": "at hizmant",
+      "futur": {
+       "forme": "תזמיני",
+       "pointed": "אַתְּ תַּזְמִינִי",
+       "phonetic": "at tazmini"
+      }
+     },
+     {
+      "personne": "הוא",
+      "forme": "הזמין",
+      "pointed": "הוּא הִזְמִין",
+      "phonetic": "hu hizmin",
+      "futur": {
+       "forme": "יזמין",
+       "pointed": "הוּא יַזְמִין",
+       "phonetic": "hu yazmin"
+      }
+     },
+     {
+      "personne": "היא",
+      "forme": "הזמינה",
+      "pointed": "הִיא הִזְמִינָה",
+      "phonetic": "hi hizmina",
+      "futur": {
+       "forme": "תזמין",
+       "pointed": "הִיא תַּזְמִין",
+       "phonetic": "hi tazmin"
+      }
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "הזמנו",
+      "pointed": "אֲנַחְנוּ הִזְמַנּוּ",
+      "phonetic": "anakhnu hizmanu",
+      "futur": {
+       "forme": "נזמין",
+       "pointed": "אֲנַחְנוּ נַזְמִין",
+       "phonetic": "anakhnu nazmin"
+      }
+     },
+     {
+      "personne": "אתם",
+      "forme": "הזמנתם",
+      "pointed": "אַתֶּם הִזְמַנְתֶּם",
+      "phonetic": "atem hizmantem",
+      "futur": {
+       "forme": "תזמינו",
+       "pointed": "אַתֶּם תַּזְמִינוּ",
+       "phonetic": "atem tazminu"
+      }
+     },
+     {
+      "personne": "אתן",
+      "forme": "הזמנתן",
+      "pointed": "אַתֶּן הִזְמַנְתֶּן",
+      "phonetic": "aten hizmanten",
+      "futur": {
+       "forme": "תזמינו",
+       "pointed": "אַתֶּן תַּזְמִינוּ",
+       "phonetic": "aten tazminu"
+      }
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "הזמינו",
+      "pointed": "הֵם/הֵן הִזְמִינוּ",
+      "phonetic": "hem/hen hizminu",
+      "futur": {
+       "forme": "יזמינו",
+       "pointed": "הֵם/הֵן יַזְמִינוּ",
+       "phonetic": "hem/hen yazminu"
+      }
+     }
+    ]
+   },
+   {
+    "cle": "hitpael",
+    "nom": "au התפעל",
+    "reperage": "Au passé, tu reconnais généralement le début הת, comme dans התלבש, ou ses variantes visibles dans הסתדר, השתמש, הצטרף et הזדרז.",
+    "regle": "Remplace le ה initial par י et conserve le reste : התלבש devient יתלבש. Garde aussi l'ordre particulier des consonnes dans les variantes : הסתדר devient יסתדר et הצטרף devient יצטרף.",
+    "representatif": "להתלבש",
+    "verbes": [
+     "להזדרז",
+     "להסתדר",
+     "להסתובב",
+     "להסתכל",
+     "להסתפק",
+     "להסתפר",
+     "להצטרף",
+     "להשתגע",
+     "להשתדל",
+     "להשתולל",
+     "להשתכנע",
+     "להשתמש",
+     "להשתנות",
+     "להשתעמם",
+     "להשתפר",
+     "להתאכזב",
+     "להתאמץ",
+     "להתאפר",
+     "להתארח",
+     "להתבגר",
+     "להתגבר",
+     "להתגלח",
+     "להתגעגע",
+     "להתחבר",
+     "להתחמק",
+     "להתייאש",
+     "להתייחס",
+     "להתייעץ",
+     "להתכוון",
+     "להתכונן",
+     "להתלבט",
+     "להתלבש",
+     "להתלהב",
+     "להתמוטט",
+     "להתנצל",
+     "להתעורר",
+     "להתעכב",
+     "להתעלם",
+     "להתעניין",
+     "להתעקש",
+     "להתפלא",
+     "להתפנק",
+     "להתפתח",
+     "להתקבל",
+     "להתקדם",
+     "להתקלח",
+     "להתקלקל",
+     "להתקשר",
+     "להתרגש",
+     "להתרוצץ",
+     "להתרסק"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "התלבשתי",
+      "pointed": "אֲנִי הִתְלַבַּשְׁתִּי",
+      "phonetic": "ani hitlabashti",
+      "futur": {
+       "forme": "אתלבש",
+       "pointed": "אֲנִי אֶתְלַבֵּשׁ",
+       "phonetic": "ani etlabesh"
+      }
+     },
+     {
+      "personne": "אתה",
+      "forme": "התלבשת",
+      "pointed": "אַתָּה הִתְלַבַּשְׁתָּ",
+      "phonetic": "ata hitlabashta",
+      "futur": {
+       "forme": "תתלבש",
+       "pointed": "אַתָּה תִּתְלַבֵּשׁ",
+       "phonetic": "ata titlabesh"
+      }
+     },
+     {
+      "personne": "את",
+      "forme": "התלבשת",
+      "pointed": "אַתְּ הִתְלַבַּשְׁתְּ",
+      "phonetic": "at hitlabasht",
+      "futur": {
+       "forme": "תתלבשי",
+       "pointed": "אַתְּ תִּתְלַבְּשִׁי",
+       "phonetic": "at titlabshi"
+      }
+     },
+     {
+      "personne": "הוא",
+      "forme": "התלבש",
+      "pointed": "הוּא הִתְלַבֵּשׁ",
+      "phonetic": "hu hitlabesh",
+      "futur": {
+       "forme": "יתלבש",
+       "pointed": "הוּא יִתְלַבֵּשׁ",
+       "phonetic": "hu yitlabesh"
+      }
+     },
+     {
+      "personne": "היא",
+      "forme": "התלבשה",
+      "pointed": "הִיא הִתְלַבְּשָׁה",
+      "phonetic": "hi hitlabsha",
+      "futur": {
+       "forme": "תתלבש",
+       "pointed": "הִיא תִּתְלַבֵּשׁ",
+       "phonetic": "hi titlabesh"
+      }
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "התלבשנו",
+      "pointed": "אֲנַחְנוּ הִתְלַבַּשְׁנוּ",
+      "phonetic": "anakhnu hitlabashnu",
+      "futur": {
+       "forme": "נתלבש",
+       "pointed": "אֲנַחְנוּ נִתְלַבֵּשׁ",
+       "phonetic": "anakhnu nitlabesh"
+      }
+     },
+     {
+      "personne": "אתם",
+      "forme": "התלבשתם",
+      "pointed": "אַתֶּם הִתְלַבַּשְׁתֶּם",
+      "phonetic": "atem hitlabashtem",
+      "futur": {
+       "forme": "תתלבשו",
+       "pointed": "אַתֶּם תִּתְלַבְּשׁוּ",
+       "phonetic": "atem titlabshu"
+      }
+     },
+     {
+      "personne": "אתן",
+      "forme": "התלבשתן",
+      "pointed": "אַתֶּן הִתְלַבַּשְׁתֶּן",
+      "phonetic": "aten hitlabashten",
+      "futur": {
+       "forme": "תתלבשו",
+       "pointed": "אַתֶּן תִּתְלַבְּשׁוּ",
+       "phonetic": "aten titlabshu"
+      }
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "התלבשו",
+      "pointed": "הֵם/הֵן הִתְלַבְּשׁוּ",
+      "phonetic": "hem/hen hitlabshu",
+      "futur": {
+       "forme": "יתלבשו",
+       "pointed": "הֵם/הֵן יִתְלַבְּשׁוּ",
+       "phonetic": "hem/hen yitlabshu"
+      }
+     }
+    ]
+   },
+   {
+    "cle": "nifal",
+    "nom": "au נפעל",
+    "reperage": "Au passé, la forme « il » commence généralement par נ, comme נכנס, mais un נ initial ne suffit pas à lui seul pour identifier ce binyan.",
+    "regle": "Dans le modèle courant, enlève le נ initial et écris יי au début : נכנס devient ייכנס et נשבר devient יישבר. Vérifie toutefois l'orthographe donnée pour chaque verbe : נזהר devient יזהר et נתקל devient יתקל, avec un seul י initial.",
+    "representatif": "להיכנס",
+    "verbes": [
+     "להיאלץ",
+     "להיאשם",
+     "להיבדק",
+     "להיבהל",
+     "להידחות",
+     "להיווצר",
+     "להיזהר",
+     "להיזכר",
+     "להיחשף",
+     "להיחתך",
+     "להיכבש",
+     "להיכנס",
+     "להיכשל",
+     "להילחץ",
+     "להימנע",
+     "להינעל",
+     "להיסגר",
+     "להיעלם",
+     "להיענש",
+     "להיערך",
+     "להיפגש",
+     "להיפצע",
+     "להיפרד",
+     "להיקלע",
+     "להירגע",
+     "להירדם",
+     "להירשם",
+     "להישאר",
+     "להישבע",
+     "להישבר",
+     "להישקל",
+     "להיתקל",
+     "להיתקע",
+     "ליהנות"
+    ],
+    "conjugaison": [
+     {
+      "personne": "אני",
+      "forme": "נכנסתי",
+      "pointed": "אֲנִי נִכְנַסְתִּי",
+      "phonetic": "ani nikhnasti",
+      "futur": {
+       "forme": "אכנס",
+       "pointed": "אֲנִי אֶכָּנֵס",
+       "phonetic": "ani ekanes"
+      }
+     },
+     {
+      "personne": "אתה",
+      "forme": "נכנסת",
+      "pointed": "אַתָּה נִכְנַסְתָּ",
+      "phonetic": "ata nikhnasta",
+      "futur": {
+       "forme": "תיכנס",
+       "pointed": "אַתָּה תִּיכָּנֵס",
+       "phonetic": "ata tikanes"
+      }
+     },
+     {
+      "personne": "את",
+      "forme": "נכנסת",
+      "pointed": "אַתְּ נִכְנַסְתְּ",
+      "phonetic": "at nikhnast",
+      "futur": {
+       "forme": "תיכנסי",
+       "pointed": "אַתְּ תִּיכָּנְסִי",
+       "phonetic": "at tikansi"
+      }
+     },
+     {
+      "personne": "הוא",
+      "forme": "נכנס",
+      "pointed": "הוּא נִכְנַס",
+      "phonetic": "hu nikhnas",
+      "futur": {
+       "forme": "ייכנס",
+       "pointed": "הוּא יִיכָּנֵס",
+       "phonetic": "hu yikanes"
+      }
+     },
+     {
+      "personne": "היא",
+      "forme": "נכנסה",
+      "pointed": "הִיא נִכְנְסָה",
+      "phonetic": "hi nikhnesa",
+      "futur": {
+       "forme": "תיכנס",
+       "pointed": "הִיא תִּיכָּנֵס",
+       "phonetic": "hi tikanes"
+      }
+     },
+     {
+      "personne": "אנחנו",
+      "forme": "נכנסנו",
+      "pointed": "אֲנַחְנוּ נִכְנַסְנוּ",
+      "phonetic": "anakhnu nikhnasnu",
+      "futur": {
+       "forme": "ניכנס",
+       "pointed": "אֲנַחְנוּ נִיכָּנֵס",
+       "phonetic": "anakhnu nikanes"
+      }
+     },
+     {
+      "personne": "אתם",
+      "forme": "נכנסתם",
+      "pointed": "אַתֶּם נִכְנַסְתֶּם",
+      "phonetic": "atem nikhnastem",
+      "futur": {
+       "forme": "תיכנסו",
+       "pointed": "אַתֶּם תִּיכָּנְסוּ",
+       "phonetic": "atem tikansu"
+      }
+     },
+     {
+      "personne": "אתן",
+      "forme": "נכנסתן",
+      "pointed": "אַתֶּן נִכְנַסְתֶּן",
+      "phonetic": "aten nikhnasten",
+      "futur": {
+       "forme": "תיכנסו",
+       "pointed": "אַתֶּן תִּיכָּנְסוּ",
+       "phonetic": "aten tikansu"
+      }
+     },
+     {
+      "personne": "הם/הן",
+      "forme": "נכנסו",
+      "pointed": "הֵם/הֵן נִכְנְסוּ",
+      "phonetic": "hem/hen nikhnesu",
+      "futur": {
+       "forme": "ייכנסו",
+       "pointed": "הֵם/הֵן יִיכָּנְסוּ",
+       "phonetic": "hem/hen yikansu"
+      }
+     }
+    ]
+   }
+  ],
+  "irreguliers": [],
+  "note": "Un verbe reste dans le même binyan quand tu passes du passé au futur. Sans nikkoud, deux formes peuvent s'écrire exactement de la même façon : ידע est ainsi donné au passé comme au futur ; le contexte t'aide à reconnaître le temps."
+ }
+}

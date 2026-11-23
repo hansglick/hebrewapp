@@ -1,0 +1,4660 @@
+{
+ "1.01:2": {
+  "he": "למה את לא מנסה להתקשר למלון אחר?",
+  "fr": "Pourquoi n'essaies-tu pas d'appeler un autre hôtel ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:14": {
+  "he": "באיזו עיר אייל מזמין חדר?",
+  "fr": "Dans quelle ville Eyal réserve-t-il une chambre ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:15": {
+  "he": "מה הוא מבקש מהפקיד בטלפון?",
+  "fr": "Que demande-t-il à l'employé au téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:16": {
+  "he": "למה הוא מתקשר למלון אחר?",
+  "fr": "Pourquoi appelle-t-il un autre hôtel ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:17": {
+  "he": "מה אייל רוצה לקבל בקבלה?",
+  "fr": "Que veut recevoir Eyal à la réception ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:18": {
+  "he": "למה אייל מחכה בקבלה?",
+  "fr": "Pourquoi Eyal attend-il à la réception ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:19": {
+  "he": "על שם מי ההזמנה?",
+  "fr": "Au nom de qui est la réservation ?",
+  "interrogatifs": [
+   {
+    "expression": "על שם מי",
+    "element": "על שם מי",
+    "nouveau": true,
+    "traduction": "au nom de qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:20": {
+  "he": "אפשר לעשן בחדר?",
+  "fr": "Est-il possible de fumer dans la chambre ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.01:21": {
+  "he": "מה אייל למד בתל אביב?",
+  "fr": "Qu'est-ce qu'Eyal a appris à Tel Aviv ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:22": {
+  "he": "את מי אייל פגש בתל אביב?",
+  "fr": "Qui Eyal a-t-il rencontré à Tel Aviv ?",
+  "interrogatifs": [
+   {
+    "expression": "את מי",
+    "element": "את מי",
+    "nouveau": false,
+    "traduction": "qui ? (complément direct)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:32": {
+  "he": "אייל: שלום! אפשר בבקשה לקבל את המפתחות של החדר שלי?",
+  "fr": "Eyal : Bonjour ! Est-il possible s'il vous plaît d'avoir les clés de ma chambre ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.01:33": {
+  "he": "הפקיד: בוודאי, על שם מי ההזמנה?",
+  "fr": "Le réceptionniste : Bien sûr, à quel nom est la réservation ?",
+  "interrogatifs": [
+   {
+    "expression": "על שם מי",
+    "element": "על שם מי",
+    "nouveau": true,
+    "traduction": "au nom de qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.01:36": {
+  "he": "אייל: אפשר לעשן בחדר?",
+  "fr": "Eyal : Est-il possible de fumer dans la chambre ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.03:0": {
+  "he": "אנחנו הולכים לאכול. אתה רוצה להצטרף אלינו?",
+  "fr": "Nous allons manger. Veux-tu te joindre à nous ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.03:15": {
+  "he": "אתה מצטרף אלינו ליום ההולדת של ליהיא?",
+  "fr": "Tu te joins à nous à l'anniversaire de Lihi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.04:0": {
+  "he": "מתי אתה מחזיר לי את הספר?",
+  "fr": "Quand me rends-tu le livre ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:2": {
+  "he": "דוד מה נתת לדוד שלך?",
+  "fr": "David, qu'as-tu donné à ton oncle ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:10": {
+  "he": "למה נועה לא עונה כשדור מתקשר אליה?",
+  "fr": "Pourquoi Noa ne répond-elle pas quand Dor l'appelle ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:11": {
+  "he": "למי נועה צריכה להתקשר?",
+  "fr": "À qui Noa doit-elle téléphoner ?",
+  "interrogatifs": [
+   {
+    "expression": "למי",
+    "element": "למי",
+    "nouveau": false,
+    "traduction": "à qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:12": {
+  "he": "מה גליה צריכה להחזיר לדור?",
+  "fr": "Que doit rendre Galia à Dor ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:13": {
+  "he": "למה גליה לא צריכה לצלצל בדלת?",
+  "fr": "Pourquoi Galia n'a-t-elle pas besoin de sonner à la porte ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:14": {
+  "he": "מתי גליה אמורה להגיע לבית של דור?",
+  "fr": "Quand Galia est-elle censée arriver chez Dor ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:15": {
+  "he": "מה נועה מבקשת מדור להביא לארוחה?",
+  "fr": "Que demande Noa à Dor d'apporter pour le repas ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:20": {
+  "he": "נועה : מה קרה?",
+  "fr": "Noa : Que s'est-il passé ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:23": {
+  "he": "את יכולה בבקשה להתקשר אליה ולבקש ממנה לא לצלצל בדלת כשהיא מגיעה אליי?",
+  "fr": "Peux-tu s'il te plaît l'appeler et lui demander de ne pas sonner à la porte quand elle arrive chez moi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.04:29": {
+  "he": "נועה : מתי היא אמורה להגיע אליך?",
+  "fr": "Noa : Quand est-elle censée arriver chez toi ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.04:31": {
+  "he": "נועה : אוקיי. אתה רוצה לבוא אליי עם שרית הערב לארוחה?",
+  "fr": "Noa : D'accord. Veux-tu venir chez moi avec Sarit ce soir pour le dîner ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.04:37": {
+  "he": "דור : נועה, מה להביא לך הערב לארוחה?",
+  "fr": "Dor : Noa, que dois-je t'apporter ce soir pour le dîner ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.06:7": {
+  "he": "איזה סרט ראיתם אתמול?",
+  "fr": "Quel film avez-vous vu hier ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.06:13": {
+  "he": "כמה תלמידים הייתם אתמול בכיתה?",
+  "fr": "Combien d’élèves étiez-vous hier dans la classe ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:12": {
+  "he": "באיזו עיר היה שי בקיץ שעבר?",
+  "fr": "Dans quelle ville était Shaï l'été dernier ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:13": {
+  "he": "את מי הוא פגש שם?",
+  "fr": "Qui a-t-il rencontré là-bas ?",
+  "interrogatifs": [
+   {
+    "expression": "את מי",
+    "element": "את מי",
+    "nouveau": false,
+    "traduction": "qui ? (complément direct)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:14": {
+  "he": "לאן שי הלך לטייל עם החברים שלו?",
+  "fr": "Où Shaï est-il allé se promener avec ses amis ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:15": {
+  "he": "מה קנה שי בירושלים?",
+  "fr": "Qu'a acheté Shaï à Jérusalem ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:16": {
+  "he": "למה שי קנה מזכרות?",
+  "fr": "Pourquoi Shaï a-t-il acheté des souvenirs ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:17": {
+  "he": "מה שי אוהב בירושלים?",
+  "fr": "Qu'est-ce que Shaï aime à Jérusalem ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.07:27": {
+  "he": "בירושלים שאלו אותי החברים : איזו עיר אני הכי אוהב בישראל?",
+  "fr": "À Jérusalem, mes amis m'ont demandé : quelle ville j'aime le plus en Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "איזו",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.09:16": {
+  "he": "למה אייל עבר דירה?",
+  "fr": "Pourquoi Eyal a-t-il déménagé ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.09:17": {
+  "he": "למה הוא היה צריך לרהט את הדירה החדשה שלו?",
+  "fr": "Pourquoi devait-il meubler son nouvel appartement ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.09:18": {
+  "he": "למי הוא פנה בחנות?",
+  "fr": "À qui s'est-il adressé dans le magasin ?",
+  "interrogatifs": [
+   {
+    "expression": "למי",
+    "element": "למי",
+    "nouveau": false,
+    "traduction": "à qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.09:19": {
+  "he": "איזה רהיטים הוא קנה?",
+  "fr": "Quels meubles a-t-il achetés ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.09:20": {
+  "he": "מה הוא קנה למטבח?",
+  "fr": "Qu'a-t-il acheté pour la cuisine ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.09:21": {
+  "he": "מי היה בחנוכת הבית של אייל?",
+  "fr": "Qui était à la pendaison de crémaillère d'Eyal ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.10:9": {
+  "he": "לא אכפת לך ממה שאומרים לך?",
+  "fr": "Tu te fiches de ce qu'on te dit ?",
+  "interrogatifs": [],
+  "controle": "ok (vérifié : sans valeur de question)"
+ },
+ "1.10:10": {
+  "he": "הפקיד שואל: על שם מי ההזמנה?",
+  "fr": "L'employé demande : au nom de qui est la réservation ?",
+  "interrogatifs": [
+   {
+    "expression": "על שם מי",
+    "element": "על שם מי",
+    "nouveau": true,
+    "traduction": "au nom de qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.10:18": {
+  "he": "אתה יכול לסגור את הדלת בבקשה?",
+  "fr": "Peux-tu fermer la porte s'il te plaît ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.10:28": {
+  "he": "רוני, מה להביא לך לארוחת ערב?",
+  "fr": "Roni, que t'apporter pour le dîner ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.10:33": {
+  "he": "סליחה אפשר לשבת פה? הכיסא הזה פנוי?",
+  "fr": "Pardon, est-il possible de s'asseoir ici ? Cette chaise est-elle libre ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.11:1": {
+  "he": "אתם אהבתם את הסרט?",
+  "fr": "Avez-vous aimé le film ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.11:2": {
+  "he": "רחצתם את הכלים המלוכלכים?",
+  "fr": "Avez-vous lavé la vaisselle sale ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.11:14": {
+  "he": "הדלת של המטבח סגורה, זה מפריע לך אם אני פותח אותה?",
+  "fr": "La porte de la cuisine est fermée, ça t'embête si je l'ouvre ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.11:15": {
+  "he": "כמה חדרים היו בדירה של נועה בפריז?",
+  "fr": "Combien de pièces y avait-il dans l'appartement de Noa à Paris ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.11:16": {
+  "he": "למה נועה רצתה למכור את הדירה בפריז?",
+  "fr": "Pourquoi Noa voulait-elle vendre l'appartement à Paris ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.11:17": {
+  "he": "איפה נועה קנתה דירה בישראל?",
+  "fr": "Où Noa a-t-elle acheté un appartement en Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.11:18": {
+  "he": "למה נועה הלכה לחנות רהיטים?",
+  "fr": "Pourquoi Noa est-elle allée dans un magasin de meubles ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.11:19": {
+  "he": "איזה רהיטים קנתה נועה לדירה החדשה בתל אביב?",
+  "fr": "Quels meubles Noa a-t-elle achetés pour le nouvel appartement à Tel Aviv ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.11:20": {
+  "he": "למה היה קשה לנועה להתרגל לחיים בארץ?",
+  "fr": "Pourquoi était-il difficile pour Noa de s'habituer à la vie en Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.12:2": {
+  "he": "מיכל, הספר שלי אצלך?",
+  "fr": "Michal, mon livre est chez toi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.12:3": {
+  "he": "שרה, את רוצה לאכול אצלך או אצלי?",
+  "fr": "Sarah, tu veux manger chez toi ou chez moi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.12:5": {
+  "he": "דוד, אנחנו נפגשים אצלך היום?",
+  "fr": "David, nous nous rencontrons chez toi aujourd'hui ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.12:10": {
+  "he": "מה אתם עושים הערב? אתם רוצים לבוא אלינו?",
+  "fr": "Que faites-vous ce soir ? Vous voulez venir chez nous ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.12:13": {
+  "he": "אצל מי את אוכלת הערב?",
+  "fr": "Chez qui manges-tu ce soir ?",
+  "interrogatifs": [
+   {
+    "expression": "אצל מי",
+    "element": "אצל מי",
+    "nouveau": true,
+    "traduction": "chez qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.12:18": {
+  "he": "הוא מביא את הקניות אליך. אתה אצלך?",
+  "fr": "Il ramène les courses chez toi. Tu es chez toi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.12:19": {
+  "he": "אתה יודע איך לבוא אלינו?",
+  "fr": "Tu sais comment venir chez nous ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.13:10": {
+  "he": "לאן ברק טס בשנה שעברה?",
+  "fr": "Où Barak a-t-il voyagé l'année dernière ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.13:11": {
+  "he": "כמה זמן החבר של ברק גר שם?",
+  "fr": "Depuis combien de temps l'ami de Barak habite-t-il là-bas ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.13:12": {
+  "he": "למה היה קשה לברק לישון בלילות הראשונים?",
+  "fr": "Pourquoi était-il difficile pour Barak de dormir les premières nuits ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.13:13": {
+  "he": "כמה זמן הוא ישן אצל החבר שלו?",
+  "fr": "Combien de temps a-t-il dormi chez son ami ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.13:14": {
+  "he": "איפה ברק רץ?",
+  "fr": "Où Barak court-il ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.13:15": {
+  "he": "מה ברק משתדל לעשות כשהוא בניו יורק?",
+  "fr": "Que s'efforce de faire Barak quand il est à New York ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.14:10": {
+  "he": "אני נשארת בבית הערב אתם רוצים לבוא אלי?",
+  "fr": "Je reste à la maison ce soir, vous voulez venir chez moi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.14:13": {
+  "he": "זה סרט ממש טוב. שמעת עליו?",
+  "fr": "C'est un très bon film. Tu en as entendu parler ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.15:3": {
+  "he": "אני רוצה לתת כמה בגדים. זה מעניין אותך?",
+  "fr": "Je veux donner quelques vêtements. Ça t'intéresse ?",
+  "interrogatifs": [],
+  "controle": "ok (vérifié : sans valeur de question)"
+ },
+ "1.15:13": {
+  "he": "מה רן מחליט לעשות?",
+  "fr": "Que décide de faire Ran ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.15:14": {
+  "he": "איפה רן מפרסם מודעה?",
+  "fr": "Où Ran publie-t-il une annonce ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.15:15": {
+  "he": "איך קוראים לאיש שמתקשר לרן?",
+  "fr": "Comment s'appelle l'homme qui appelle Ran ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.15:16": {
+  "he": "באיזה מחיר רן רוצה למכור את המכונית שלו?",
+  "fr": "À quel prix Ran veut-il vendre sa voiture ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.15:17": {
+  "he": "מה רן מסכים לעשות?",
+  "fr": "Que Ran accepte-t-il de faire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.15:24": {
+  "he": "כמה אתה רוצה עליה?",
+  "fr": "Combien en voulez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.15:26": {
+  "he": "אילן: אתה צוחק עליי?",
+  "fr": "Ilan : Vous vous moquez de moi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.17:7": {
+  "he": "כבר כמה זמן את מכירה אותו?",
+  "fr": "Depuis combien de temps le connais-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:8": {
+  "he": "לפני כמה זמן פגשת אותו?",
+  "fr": "Il y a combien de temps que tu l'as rencontré ?",
+  "interrogatifs": [
+   {
+    "expression": "לפני כמה",
+    "element": "לפני כמה",
+    "nouveau": true,
+    "traduction": "il y a combien (de temps) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:14": {
+  "he": "לפני כמה זמן ענת עלתה לארץ?",
+  "fr": "Il y a combien de temps qu'Anat a immigré en Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "לפני כמה",
+    "element": "לפני כמה",
+    "nouveau": true,
+    "traduction": "il y a combien (de temps) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:15": {
+  "he": "כבר כמה זמן היא מדברת עברית?",
+  "fr": "Depuis combien de temps parle-t-elle hébreu ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:16": {
+  "he": "מה עוד ענת למדה?",
+  "fr": "Qu'a appris d'autre Anat ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:17": {
+  "he": "מה היה מספר העולים בעלייה השלישית?",
+  "fr": "Quel était le nombre d'immigrants lors de la troisième alya ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:18": {
+  "he": "ענת מתחרטת שהיא עלתה לישראל ?",
+  "fr": "Anat regrette-t-elle d'avoir immigré en Israël ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.17:28": {
+  "he": "לפני כמה זמן עלית לארץ?",
+  "fr": "Il y a combien de temps que (depuis combien de temps) tu as fait ton Alyah ?",
+  "interrogatifs": [
+   {
+    "expression": "לפני כמה",
+    "element": "לפני כמה",
+    "nouveau": true,
+    "traduction": "il y a combien (de temps) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.17:30": {
+  "he": "כבר כמה זמן אתה גר בארץ?",
+  "fr": "Cela fait combien de temps que (depuis combien de temps) tu habites en Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.18:5": {
+  "he": "למה את לא טיילת איתי?",
+  "fr": "Pourquoi ne t'es-tu pas promenée avec moi ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.18:7": {
+  "he": "כמה אתם שילמתם כל חודש?",
+  "fr": "Combien avez-vous payé chaque mois ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.19:19": {
+  "he": "למה רותם קמה מאוחר?",
+  "fr": "Pourquoi Rotem s'est-elle levée tard ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.19:20": {
+  "he": "באיזו שעה היא הייתה צריכה להתעורר?",
+  "fr": "À quelle heure devait-elle se réveiller ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.19:21": {
+  "he": "מי עזר לרותם בעבודה?",
+  "fr": "Qui a aidé Rotem au travail ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.19:22": {
+  "he": "למה רותם ביקשה להחזיר את הפסטה?",
+  "fr": "Pourquoi Rotem a-t-elle demandé à renvoyer les pâtes ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.19:23": {
+  "he": "לפני כמה זמן רחל טיילה בתאילנד?",
+  "fr": "Il y a combien de temps Rachel a-t-elle voyagé en Thaïlande ?",
+  "interrogatifs": [
+   {
+    "expression": "לפני כמה",
+    "element": "לפני כמה",
+    "nouveau": true,
+    "traduction": "il y a combien (de temps) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.19:24": {
+  "he": "מה רותם עשתה כשהיא חזרה הביתה?",
+  "fr": "Qu'a fait Rotem quand elle est rentrée à la maison ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:3": {
+  "he": "איתן, ראית את אחותי?",
+  "fr": "Eitan, as-tu vu ma sœur ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.21:6": {
+  "he": "מצאת את השטיח שרצית?",
+  "fr": "As-tu trouvé le tapis que tu voulais ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.21:9": {
+  "he": "עם איזה רופא אתה רוצה לקבוע תור?",
+  "fr": "Avec quel médecin veux-tu prendre rendez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "עם איזה",
+    "element": "עם איזה",
+    "nouveau": false,
+    "traduction": "avec quel(le)(s) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:15": {
+  "he": "למה ערן מתקשר לרופא?",
+  "fr": "Pourquoi Eran appelle-t-il le médecin ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:16": {
+  "he": "מי עונה לערן בטלפון?",
+  "fr": "Qui répond à Eran au téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:17": {
+  "he": "למה ערן לא יכול לקבוע תור היום?",
+  "fr": "Pourquoi Eran ne peut-il pas prendre rendez-vous aujourd'hui ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:18": {
+  "he": "באיזו שעה הוא הולך להיבדק אצל הרופא?",
+  "fr": "À quelle heure va-t-il se faire examiner chez le médecin ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:19": {
+  "he": "מה הרופא נותן לערן אחרי שהוא בדק אותו?",
+  "fr": "Que donne le médecin à Eran après l'avoir examiné ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:26": {
+  "he": "מזכירה: כן בבקשה, מתי?",
+  "fr": "Secrétaire : Oui bien sûr, quand ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.21:27": {
+  "he": "ערן: אפשר היום?",
+  "fr": "Eran : Est-ce possible aujourd'hui ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.21:29": {
+  "he": "ערן: ומחר?",
+  "fr": "Eran : Et demain ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.21:32": {
+  "he": "מזכירה: מה יש לך?",
+  "fr": "Secrétaire : Qu'avez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:0": {
+  "he": "בחמש וחצי זה לא מתאים לי כי יש לי פגישה. אפשר מאוחר יותר?",
+  "fr": "À cinq heures et demie, ça ne me convient pas car j'ai une réunion. Est-ce possible plus tard ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.23:2": {
+  "he": "תמרה, באיזו שעה את אוספת את הבן שלך מבית הספר היום?",
+  "fr": "Tamara, à quelle heure récupères-tu ton fils de l'école aujourd'hui ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:4": {
+  "he": "מי רוצה להצטרף אלינו לארוחת ערב?",
+  "fr": "Qui veut se joindre à nous pour le dîner ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:15": {
+  "he": "למה נועה לא יכולה לפגוש את עומר ברבע לחמש?",
+  "fr": "Pourquoi Noa ne peut-elle pas rencontrer Omer à cinq heures moins le quart ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:16": {
+  "he": "מה עומר צריך לבטל?",
+  "fr": "Que doit annuler Omer ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:17": {
+  "he": "את מי נועה רוצה לצרף?",
+  "fr": "Qui Noa veut-elle ajouter ?",
+  "interrogatifs": [
+   {
+    "expression": "את מי",
+    "element": "את מי",
+    "nouveau": false,
+    "traduction": "qui ? (complément direct)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:18": {
+  "he": "לאן הם רוצים ללכת בשמונה ורבע?",
+  "fr": "Où veulent-ils aller à huit heures et quart ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:19": {
+  "he": "מאיפה הם צריכים לאסוף את יוסי?",
+  "fr": "D'où doivent-ils aller chercher Yossi ?",
+  "interrogatifs": [
+   {
+    "expression": "מאיפה",
+    "element": "מאיפה",
+    "nouveau": false,
+    "traduction": "d'où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:20": {
+  "he": "עומר: היי נועה, מה שלומך?",
+  "fr": "Omer : Salut Noa, comment vas-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:21": {
+  "he": "נועה: טוב תודה עומר, מה איתך?",
+  "fr": "Noa : Bien merci Omer, et toi ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.23:22": {
+  "he": "עומר: בסדר גמור. את רוצה להיפגש היום ברבע לחמש (16:45) לשתות קפה?",
+  "fr": "Omer : Très bien. Veux-tu qu'on se rencontre aujourd'hui à cinq heures moins le quart (16:45) pour boire un café ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.23:24": {
+  "he": "ברבע לשבע (18:45) מתאים לך?",
+  "fr": "À sept heures moins le quart (18:45), ça te convient ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.23:26": {
+  "he": "נועה: אפשר גם לצרף את טלי ושירה?",
+  "fr": "Noa : Peut-on aussi joindre Tali et Shira ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.24:2": {
+  "he": "את יודעת איפה אפשר להחנות את הרכב?",
+  "fr": "Sais-tu où il est possible de garer la voiture ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:5": {
+  "he": "למה יובל עצמאי עכשיו?",
+  "fr": "Pourquoi Yuval est-il indépendant maintenant ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:6": {
+  "he": "מה יובל מחליט לקנות?",
+  "fr": "Que décide d'acheter Yuval ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:7": {
+  "he": "מה אימא של יובל מבקשת ממנו?",
+  "fr": "Que lui demande la mère de Yuval ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:8": {
+  "he": "מה יובל פתאום מגלה?",
+  "fr": "Que découvre soudainement Yuval ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:9": {
+  "he": "מה הוא מחליט לעשות בסוף?",
+  "fr": "Que décide-t-il de faire à la fin ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:10": {
+  "he": "למה יובל עצמאי עכשיו?",
+  "fr": "Pourquoi Yuval est-il indépendant maintenant ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:11": {
+  "he": "מה יובל מחליט לקנות?",
+  "fr": "Que décide d'acheter Yuval ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:12": {
+  "he": "מה אימא של יובל מבקשת ממנו?",
+  "fr": "Que lui demande la mère de Yuval ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:13": {
+  "he": "מה יובל פתאום מגלה?",
+  "fr": "Que découvre soudainement Yuval ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.24:14": {
+  "he": "מה הוא מחליט לעשות בסוף?",
+  "fr": "Que décide-t-il de faire à la fin ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:12": {
+  "he": "נראה שבילית אתמול?",
+  "fr": "Il parait que tu t'es éclaté hier ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.25:14": {
+  "he": "למה דן דאג?",
+  "fr": "Pourquoi Dan s'est-il inquiété ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:15": {
+  "he": "אחרי כמה זמן הוא ראה אותה מגיעה?",
+  "fr": "Après combien de temps l'a-t-il vue arriver ?",
+  "interrogatifs": [
+   {
+    "expression": "אחרי כמה",
+    "element": "אחרי כמה",
+    "nouveau": true,
+    "traduction": "après combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:16": {
+  "he": "למה שרית לא ענתה לטלפון?",
+  "fr": "Pourquoi Sarit n'a-t-elle pas répondu au téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:17": {
+  "he": "למה שרית לא רוצה לבלות במועדון החדש?",
+  "fr": "Pourquoi Sarit ne veut-elle pas sortir au nouveau club ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:18": {
+  "he": "לאן הם הלכו בסוף?",
+  "fr": "Où sont-ils allés à la fin ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:19": {
+  "he": "מה המלצרית עשתה בסוף הארוחה?",
+  "fr": "Qu'a fait la serveuse à la fin du repas ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:25": {
+  "he": "דן: \"אוף\" שרית, ממש דאגתי! למה לא ענית לטלפון?",
+  "fr": "Dan : \"Ouf\" Sarit, je me suis vraiment inquiété ! Pourquoi n'as-tu pas répondu au téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.25:28": {
+  "he": "בא לך ללכת למועדון החדש?",
+  "fr": "Ça te dit d'aller au nouveau club ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.25:31": {
+  "he": "דן: בא לך ללכת למסעדה החדשה?",
+  "fr": "Dan : Ça te dit d'aller au nouveau restaurant ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.25:32": {
+  "he": "ניסית פעם את המסעדה פה על יד העירייה?",
+  "fr": "As-tu déjà essayé le restaurant ici à côté de la mairie ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.26:5": {
+  "he": "אתן לא נשארתן איתנו היום?",
+  "fr": "Vous n'êtes pas restées avec nous aujourd'hui ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.27:1": {
+  "he": "דן נעל את הדלת של בית?",
+  "fr": "Dan a-t-il verrouillé la porte de la maison ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.27:14": {
+  "he": "באיזו שעה הייתה לדני בדיקה?",
+  "fr": "À quelle heure Dani avait-il un examen médical ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.27:15": {
+  "he": "מה הוא לקח לפני שהוא יצא?",
+  "fr": "Qu'a-t-il pris avant de sortir ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.27:16": {
+  "he": "מה הוא ניסה לעשות?",
+  "fr": "Qu'a-t-il essayé de faire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.27:17": {
+  "he": "למה הוא מתקשר לשכן שלו?",
+  "fr": "Pourquoi appelle-t-il son voisin ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.27:18": {
+  "he": "המנעולן מצליח לתקן את הדלת?",
+  "fr": "Le serrurier réussit-il à réparer la porte ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.27:24": {
+  "he": "מה לעשות?",
+  "fr": "Que faire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.28:7": {
+  "he": "הייתם אתמול במסעדה נכון? היו בה הרבה אנשים?",
+  "fr": "Vous étiez au restaurant hier, n'est-ce pas ? Y avait-il beaucoup de monde à l'intérieur ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.28:8": {
+  "he": "מתי יש לכם יום פנוי?",
+  "fr": "Quand avez-vous un jour de libre ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.28:9": {
+  "he": "תמי את גרה מול הבניין הגבוה נכון?",
+  "fr": "Tami, tu habites en face du grand bâtiment, n'est-ce pas ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.28:16": {
+  "he": "אתה מעדיף לשבת מולה או על ידה?",
+  "fr": "Tu préfères t'asseoir en face d'elle ou à côté d'elle ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.29:4": {
+  "he": "חנה, אני יכולה לבוא אלייך בערב?",
+  "fr": "Hannah, puis-je venir chez toi ce soir ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.29:7": {
+  "he": "רון, אתה לא מדבר יותר עם אמיר? מה קורה ביניכם?",
+  "fr": "Ron, tu ne parles plus avec Amir ? Que se passe-t-il entre vous ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.30:7": {
+  "he": "אתה גר על ידה, אתה יכול לעזור לה, נכון?",
+  "fr": "Tu habites à côté de chez elle, tu peux l'aider n'est-ce pas ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.30:13": {
+  "he": "לאן כוכבה צריכה ללכת?",
+  "fr": "Où Kochava doit-elle aller ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.30:14": {
+  "he": "מי אמור להגיע לבית של כוכבה?",
+  "fr": "Qui est censé arriver chez Kochava ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.30:15": {
+  "he": "מה היא ביקשה מראובן בטלפון?",
+  "fr": "Qu'a-t-elle demandé à Reouven au téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.30:16": {
+  "he": "ראובן מסכים לעזור לכוכבה?",
+  "fr": "Reouven accepte-t-il d'aider Kochava ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.30:17": {
+  "he": "איפה ראובן גר?",
+  "fr": "Où habite Reouven ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.30:21": {
+  "he": "כוכבה: היי, ראובן מה שלומך?",
+  "fr": "Kokhava : Salut Reouven, comment vas-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.30:22": {
+  "he": "ראובן: אני בסדר, מה איתך?",
+  "fr": "Reouven : Je vais bien, et toi ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.31:9": {
+  "he": "מי שילם על התיקון של הטלפון שלך?",
+  "fr": "Qui a payé la réparation de ton téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.31:16": {
+  "he": "מה היה ברשימת הקניות של כוכבה?",
+  "fr": "Qu'y avait-il dans la liste de courses de Cocheva ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.31:17": {
+  "he": "למה כולם דחפו בסופר?",
+  "fr": "Pourquoi tout le monde poussait au supermarché ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.31:18": {
+  "he": "מה נפל מהיד של כוכבה?",
+  "fr": "Qu'est-ce qui est tombé de la main de Cocheva ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.31:19": {
+  "he": "למה האיש בסופר מצטער?",
+  "fr": "Pourquoi l'homme au supermarché est-il désolé ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.31:20": {
+  "he": "למה ראובן וכוכבה היו צריכים לחכות הרבה זמן בקופה?",
+  "fr": "Pourquoi Reouven et Cocheva devaient-ils attendre beaucoup de temps à la caisse ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.33:2": {
+  "he": "את ממליצה לי לקרוא את המאמר הזה?",
+  "fr": "Tu me recommandes de lire cet article ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.33:13": {
+  "he": "לפני כמה חודשים מיכל עלתה לישראל?",
+  "fr": "Il y a combien de mois Michal a-t-elle immigré en Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "לפני כמה",
+    "element": "לפני כמה",
+    "nouveau": true,
+    "traduction": "il y a combien (de temps) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.33:14": {
+  "he": "מה מיכל רוצה לעשות בבנק?",
+  "fr": "Que veut faire Michal à la banque ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.33:15": {
+  "he": "מה מבקשת מיכל מהחברים שלה?",
+  "fr": "Que demande Michal à ses amis ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.33:16": {
+  "he": "מי ניגש אליה בבנק כדי לעזור לה?",
+  "fr": "Qui s'approche d'elle à la banque pour l'aider ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.33:17": {
+  "he": "למה מיכל מתרגשת בבנק?",
+  "fr": "Pourquoi Michal est-elle émue à la banque ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:12": {
+  "he": "כמה מזומן אתה רוצה למשוך בכספומט?",
+  "fr": "Combien d'espèces tu veux retirer au distributeur ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:16": {
+  "he": "אני מזמין לך קולה באיזה גודל?",
+  "fr": "Je te commande un coca de quelle taille ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:19": {
+  "he": "כמה כסף מיכל מעוניינת להפקיד בבנק?",
+  "fr": "Combien d'argent Michal souhaite-t-elle déposer à la banque ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:20": {
+  "he": "איפה מיכל יכולה למשוך כסף?",
+  "fr": "Où Michal peut-elle retirer de l'argent ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:21": {
+  "he": "איך מיכל יכולה לראות את התנועות האחרונות בחשבון שלה?",
+  "fr": "Comment Michal peut-elle voir les derniers mouvements sur son compte ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:22": {
+  "he": "מה הבנק שולח למיכל?",
+  "fr": "Qu'est-ce que la banque envoie à Michal ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:23": {
+  "he": "מה מיכל רוצה לפתוח לה ולילדים שלה?",
+  "fr": "Que veut ouvrir Michal pour elle et ses enfants ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:27": {
+  "he": "מיכל: אני רוצה בבקשה כרטיס אשראי ופנקס צ'קים, כמה עמלה אני אמורה לשלם?",
+  "fr": "Michal : Je voudrais s'il vous plaît une carte de crédit et un chéquier, combien de commission suis-je censée payer ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:29": {
+  "he": "מיכל: איפה אני יכולה למשוך כסף מזומן?",
+  "fr": "Michal : Où puis-je retirer de l'argent liquide ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:31": {
+  "he": "מיכל: איך אני יכולה לראות את התנועות האחרונות בחשבון שלי?",
+  "fr": "Michal : Comment puis-je voir les derniers mouvements sur mon compte ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:34": {
+  "he": "מיכל: אני רוצה גם הלוואה, ואני רוצה לדעת מה הריבית?",
+  "fr": "Michal : Je veux aussi un prêt, et je voudrais savoir quel est le taux d'intérêt ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.34:43": {
+  "he": "כמה עולה חדר ללילה?",
+  "fr": "Combien coûte la chambre pour une nuit ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.36:1": {
+  "he": "אנחנו הולכים לדנה הערב. אתה מצטרף אלינו?",
+  "fr": "Nous allons chez Dana ce soir. Tu te joins à nous ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.36:19": {
+  "he": "כמה זמן רם ומיכאל מכירים?",
+  "fr": "Depuis combien de temps Ram et Michael se connaissent-ils ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.36:20": {
+  "he": "מי יותר גדול? מיכאל או רם?",
+  "fr": "Qui est le plus âgé ? Michael ou Ram ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.36:21": {
+  "he": "למי הם מציעים להצטרף?",
+  "fr": "À qui proposent-ils de se joindre ?",
+  "interrogatifs": [
+   {
+    "expression": "למי",
+    "element": "למי",
+    "nouveau": false,
+    "traduction": "à qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.36:22": {
+  "he": "מי ניגש אליהם כשהם מגיעים לחנות הבגדים?",
+  "fr": "Qui s'approche d'eux lorsqu'ils arrivent au magasin de vêtements ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.36:23": {
+  "he": "מתי יש מכירת סוף עונה?",
+  "fr": "Quand y a-t-il des soldes de fin de saison ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.36:32": {
+  "he": "מוכרת: שלום, אני יכולה לעזור?",
+  "fr": "Vendeuse : Bonjour, puis-je vous aider ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.37:1": {
+  "he": "איפה נמצאת הדירה שלכם?",
+  "fr": "Où se trouve votre appartement ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:9": {
+  "he": "מה טלי מחפשת?",
+  "fr": "Que cherche Tali ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:10": {
+  "he": "באיזה צבע רם רוצה נעליים?",
+  "fr": "De quelle couleur Ram veut-il des chaussures ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:11": {
+  "he": "איזו שמלה הכי מתאימה לטלי?",
+  "fr": "Quelle robe convient le mieux à Tali ?",
+  "interrogatifs": [
+   {
+    "expression": "איזו",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:12": {
+  "he": "איך רם משלם?",
+  "fr": "Comment Ram paie-t-il ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:13": {
+  "he": "כמה זמן יש להם כדי להחליף את הבגדים?",
+  "fr": "Combien de temps ont-ils pour échanger les vêtements ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:14": {
+  "he": "מוכרת: טלי, את מחפשת שמלה ארוכה או קצרה?",
+  "fr": "Vendeuse : Tali, tu cherches une robe longue ou courte ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.37:16": {
+  "he": "מוכרת: מה המידה שלך?",
+  "fr": "Vendeuse : Quelle est ta taille ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:18": {
+  "he": "מוכרת: רם, מה המידה של הנעליים שלך?",
+  "fr": "Vendeuse : Ram, quelle est ta pointure de chaussures ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:20": {
+  "he": "מוכרת: ושלך מיכאל, מה המידה שלך?",
+  "fr": "Vendeuse : Et toi Michael, quelle est ta pointure ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:23": {
+  "he": "מוכרת: רם אתה רוצה נעליים בצבע שחור?",
+  "fr": "Vendeuse : Ram, tu veux des chaussures de couleur noire ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.37:25": {
+  "he": "מוכרת: ומה איתך מיכאל?",
+  "fr": "Vendeuse : Et qu'en est-il de toi Michael ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:27": {
+  "he": "מוכרת: מה המידה של החולצה שלכם?",
+  "fr": "Vendeuse : Quelle est la taille de votre chemise ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:30": {
+  "he": "טלי: סליחה, איפה אפשר למדוד?",
+  "fr": "Tali : Excusez-moi, où peut-on essayer ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.37:33": {
+  "he": "היא מסתכלת במראה ושואלת, \"נו איך זה נראה\"?",
+  "fr": "Elle se regarde dans le miroir et demande : \"Alors, comment ça rend ?\"",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.39:12": {
+  "he": "אתה נראה עייף. לא ישנת מספיק?",
+  "fr": "Tu as l'air fatigué. Tu n'as pas assez dormi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.39:13": {
+  "he": "מה החלטת? אתה הולך למסיבה שלהם או לא?",
+  "fr": "Qu'as-tu décidé ? Tu vas à leur fête ou pas ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.39:15": {
+  "he": "מאיפה סטפן ומאיפה רונית?",
+  "fr": "D'où vient Stéphane et d'où vient Ronit ?",
+  "interrogatifs": [
+   {
+    "expression": "מאיפה",
+    "element": "מאיפה",
+    "nouveau": false,
+    "traduction": "d'où ?"
+   },
+   {
+    "expression": "מאיפה",
+    "element": "מאיפה",
+    "nouveau": false,
+    "traduction": "d'où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.39:16": {
+  "he": "איפה הם נפגשו?",
+  "fr": "Où se sont-ils rencontrés ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.39:17": {
+  "he": "כבר כמה זמן הם ביחד?",
+  "fr": "Depuis combien de temps sont-ils ensemble ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.39:18": {
+  "he": "למה סטפן השמין?",
+  "fr": "Pourquoi Stéphane a-t-il grossi ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.39:19": {
+  "he": "מה רונית המליצה לו לעשות?",
+  "fr": "Qu'est-ce que Ronit lui a recommandé de faire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.40:5": {
+  "he": "את שמאלית או ימנית?",
+  "fr": "Tu es gauchère ou droitière ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.40:6": {
+  "he": "איזו עיר נמצאת במזרח ישראל?",
+  "fr": "Quelle ville se trouve à l'est d'Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "איזו",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.41:6": {
+  "he": "אתה הפעלת את הוויז?",
+  "fr": "As-tu activé le Waze ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.41:14": {
+  "he": "לאן נסעו שירה ואביב ואת מי הם ביקרו?",
+  "fr": "Où Shira et Aviv sont-ils allés et à qui ont-ils rendu visite ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   },
+   {
+    "expression": "את מי",
+    "element": "את מי",
+    "nouveau": false,
+    "traduction": "qui ? (complément direct)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.41:15": {
+  "he": "איך הם נוסעים לחיפה?",
+  "fr": "Comment voyagent-ils vers Haïfa ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.41:16": {
+  "he": "מה אביב ושירה היו צריכים לרשום בוויז?",
+  "fr": "Que devaient inscrire Aviv et Shira dans Waze ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.41:17": {
+  "he": "על מה הם מסתכלים שמכוון אותם?",
+  "fr": "Que regardent-ils qui les dirige ?",
+  "interrogatifs": [
+   {
+    "expression": "על מה",
+    "element": "על מה",
+    "nouveau": false,
+    "traduction": "de quoi ? à quoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.41:18": {
+  "he": "למה הם יכולים לכבות את הוויז?",
+  "fr": "Pourquoi peuvent-ils éteindre Waze ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.41:24": {
+  "he": "הם חושבים מה יותר כדאי : לנסוע ברכב שלהם, באוטובוס או ברכבת?",
+  "fr": "Ils réfléchissent à ce qui vaut le mieux : voyager avec leur voiture, en bus ou en train ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.42:1": {
+  "he": "איזה קו מגיע לירושלים?",
+  "fr": "Quelle ligne arrive à Jérusalem ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.42:2": {
+  "he": "הרכבת לתל אביב עוצרת בתחנה הזאת?",
+  "fr": "Le train pour Tel Aviv s'arrête-t-il à cette station ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.42:3": {
+  "he": "נהג, אתה מגיע לרחוב בן יהודה?",
+  "fr": "Chauffeur, arrivez-vous à la rue Ben Yehuda ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "1.43:10": {
+  "he": "מי זאת עלמה ובת כמה היא?",
+  "fr": "Qui est Alma et quel âge a-t-elle ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   },
+   {
+    "expression": "בת כמה",
+    "element": "בן כמה",
+    "nouveau": false,
+    "traduction": "quel âge ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.43:11": {
+  "he": "מה אפרת החליטה?",
+  "fr": "Qu'a décidé Efrat ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.43:12": {
+  "he": "במה עלמה לא צריכה להשתמש כשהיא מגיעה לכביש הקטן?",
+  "fr": "Qu'est-ce qu'Alma ne doit pas utiliser quand elle arrive à la petite route ?",
+  "interrogatifs": [
+   {
+    "expression": "במה",
+    "element": "במה",
+    "nouveau": false,
+    "traduction": "en quoi ? avec quoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.43:13": {
+  "he": "למה עלמה צריכה לחכות כשהיא מגיעה לכביש הראשי?",
+  "fr": "Qu'est-ce qu'Alma doit attendre quand elle arrive à la route principale ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.43:14": {
+  "he": "מה אפרת אומרת לעלמה לפני שהיא נכנסת לבית הספר?",
+  "fr": "Que dit Efrat à Alma avant qu'elle n'entre à l'école ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.45:2": {
+  "he": "מתי את התחלת ללמוד עברית?",
+  "fr": "Quand as-tu commencé à apprendre l'hébreu ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.45:10": {
+  "he": "איפה רן והילה הכירו?",
+  "fr": "Où Ran et Hila se sont-ils rencontrés ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.45:11": {
+  "he": "למי רן רוצה להציג את הילה?",
+  "fr": "À qui Ran veut-il présenter Hila ?",
+  "interrogatifs": [
+   {
+    "expression": "למי",
+    "element": "למי",
+    "nouveau": false,
+    "traduction": "à qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.45:12": {
+  "he": "מי פתח להם כשהם צלצלו בדלת?",
+  "fr": "Qui leur a ouvert quand ils ont sonné à la porte ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.45:13": {
+  "he": "איך קוראים לגיסות של רן?",
+  "fr": "Comment s'appellent les belles-sœurs de Ran ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "1.45:14": {
+  "he": "מי התחתן לפני שנה?",
+  "fr": "Qui s'est marié il y a un an ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.01:3": {
+  "he": "נרדמתם מוקדם מדי. אתם תמיד ישנים בשעה הזאת?",
+  "fr": "Vous vous êtes endormis trop tôt. Vous dormez toujours à cette heure-ci ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.02:4": {
+  "he": "מתי תפגשו אותה ?",
+  "fr": "Quand la rencontrerez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.03:3": {
+  "he": "מחר תנהג ברכב או תרכב על אופניים?",
+  "fr": "Demain tu prendras (conduiras) ta voiture ou tu viendras à vélo ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.04:0": {
+  "he": "איפה תגור בשנה הבאה?",
+  "fr": "Où habiteras-tu l'année prochaine ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.04:3": {
+  "he": "מה הוא ישיר מחר?",
+  "fr": "Que chantera-t-il demain ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.04:8": {
+  "he": "באיזו שעה תקומו מחר?",
+  "fr": "À quelle heure vous lèverez-vous demain ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.05:10": {
+  "he": "יעל: שלום דן מה שלומך?",
+  "fr": "Yaël : Bonjour Dan, comment vas-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.05:11": {
+  "he": "דן: טוב, מה שלומך?",
+  "fr": "Dan : Bien, comment vas-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.05:14": {
+  "he": "דן, אתה זוכר שמחר אנחנו הולכים לקולנוע?",
+  "fr": "Dan, tu te souviens que demain nous allons au cinéma ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.05:23": {
+  "he": "דן: אולי אחרי הסרט תטעמי איתי גלידה בגלידריה החדשה?",
+  "fr": "Dan : Peut-être qu'après le film tu goûteras une glace avec moi dans le nouveau glacier ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.05:25": {
+  "he": "דן: מחר אני אנהג ברכב החדש שלי, לבוא לקחת אותך ?",
+  "fr": "Dan : Demain je conduirai ma nouvelle voiture, je viens te chercher ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.06:3": {
+  "he": "תרצו לראות אותם יותר מוקדם?",
+  "fr": "Voudrez-vous les voir plus tôt ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.07:6": {
+  "he": "למה לא תרצה לקנות את הספר החדש ?",
+  "fr": "Pourquoi ne voudras-tu pas acheter le nouveau livre ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.08:0": {
+  "he": "שאלתי את הבת שלי: \"מה תרצי לעשות כשתהיי גדולה?\"",
+  "fr": "J'ai demandé à ma fille : « Que veux-tu faire quand tu seras grande ? »",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.08:1": {
+  "he": "אני חושב שלא כיביתי את האור, תבדוק?",
+  "fr": "Je crois que je n'ai pas éteint la lumière, tu vérifieras ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.08:2": {
+  "he": "מחר אהיה אצל אבא, אהיה עסוק. תעשה קניות?",
+  "fr": "Demain je serai chez papa, je serai occupé. Tu feras les courses ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.08:11": {
+  "he": "\"מה תרצה לעשות כשתהיה גדול?\"",
+  "fr": "\"Que voudras-tu faire quand tu seras grand ?\"",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.08:16": {
+  "he": "\"אבא\", הוא שאל אותי, \"כשיהיה לי יום הולדת מה תקנה לי?\"",
+  "fr": "\"Papa\", m'a-t-il demandé, \"quand ce sera mon anniversaire, que m'achèteras-tu ?\"",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.08:18": {
+  "he": "\"אבא\", הוא שאל שוב, \"יהיה לך מחר זמן לשחק איתי?\"",
+  "fr": "\"Papa\", a-t-il demandé à nouveau, \"auras-tu du temps demain pour jouer avec moi ?\"",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.09:2": {
+  "he": "תשאלי אותה מה עובר עליה?",
+  "fr": "Tu lui demanderas ce qui lui arrive ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.09:15": {
+  "he": "בעוד כמה זמן יהיה למיטל יום הולדת ?",
+  "fr": "Dans combien de temps sera l'anniversaire de Meital ?",
+  "interrogatifs": [
+   {
+    "expression": "בעוד כמה",
+    "element": "בעוד כמה",
+    "nouveau": true,
+    "traduction": "dans combien de temps ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.09:16": {
+  "he": "מה הוא יכתוב ביומן ?",
+  "fr": "Qu'est-ce qu'il écrira dans l'agenda ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.09:17": {
+  "he": "למה הוא יכתוב ביומן שיש למיטל יום הולדת ?",
+  "fr": "Pourquoi écrira-t-il dans l'agenda que c'est l'anniversaire de Meital ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.09:18": {
+  "he": "מה הוא יעשה למיטל ליום ההולדת שלה ?",
+  "fr": "Que fera-t-il pour Meital pour son anniversaire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.09:19": {
+  "he": "מה הוא ישלח לה ליום ההולדת ?",
+  "fr": "Que lui enverra-t-il pour son anniversaire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.09:20": {
+  "he": "מה הם יעשו במסיבה ?",
+  "fr": "Que feront-ils à la fête ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.11:3": {
+  "he": "אתה חושב שהם יאהבו את כלי הנגינה שקניתי להם?",
+  "fr": "Tu penses qu'ils vont aimer les instruments de musique que je leur ai achetés ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.11:6": {
+  "he": "הדר: היי דליה מה שלומך ?",
+  "fr": "Hadar : Salut Dalia, comment vas-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.11:7": {
+  "he": "דליה: טוב, מה איתך ? מה חדש ?",
+  "fr": "Dalia : Bien, et toi ? Quoi de neuf ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   },
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.12:5": {
+  "he": "מה שלומם? יש לכם חדשות?",
+  "fr": "Comment vont-ils ? Vous avez des nouvelles ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.12:8": {
+  "he": "לדעתכם, השנה הבאה תהיה טובה יותר מזו?",
+  "fr": "Selon vous, l'année prochaine sera meilleure que celle-ci ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.13:4": {
+  "he": "למה הוא התכוון כשהוא אמר «אני לא מוכן לזה»?",
+  "fr": "Qu'est-ce qu'il a voulu dire quand il a dit «je ne suis pas prêt à ça »?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.13:6": {
+  "he": "אתה רוצה שאעזור לך לארגן את המסיבה ליום ההולדת שלך?",
+  "fr": "Tu veux que je t'aide à organiser la fête pour ton anniversaire ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.13:13": {
+  "he": "יש לי רעיון, אולי תדחי אותה?",
+  "fr": "J'ai une idée, peut-être pourrais-tu la repousser ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.13:14": {
+  "he": "דנה: מה זאת אומרת לדחות אותה?",
+  "fr": "Dana : Comment ça la repousser ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.13:15": {
+  "he": "למה אתה מתכוון?",
+  "fr": "Que veux-tu dire ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.13:19": {
+  "he": "דנה: מה זאת אומרת?",
+  "fr": "Dana : Comment ça ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.13:26": {
+  "he": "כולם יבואו ואתה לא?",
+  "fr": "Tout le monde viendra et pas toi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.15:18": {
+  "he": "טלי, את יודעת אולי איפה הארנק שלי ?",
+  "fr": "Tali, sais-tu peut-être où est mon portefeuille ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.15:21": {
+  "he": "טלי: באיזו שעה תהיה מחר בשדה התעופה בפריז ?",
+  "fr": "Tali : À quelle heure seras-tu demain à l'aéroport à Paris ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.15:23": {
+  "he": "טלי: מחר אתה תקום מוקדם ?",
+  "fr": "Tali : Demain tu te lèveras tôt ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.15:27": {
+  "he": "באיזו שעה תהיה בנתב\"ג בת\"א ?",
+  "fr": "À quelle heure seras-tu à l'aéroport Ben Gourion à Tel Aviv ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.16:4": {
+  "he": "אתם תפנו את השולחן ?",
+  "fr": "Débarrasserez-vous la table ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.16:6": {
+  "he": "תשלם יותר כדי לקבל מושב על יד החלון ?",
+  "fr": "Paieras-tu plus pour obtenir un siège près de la fenêtre ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.17:18": {
+  "he": "אסתי: חה חה שהוא לא ינקה, לא יבשל ולא יפנה??",
+  "fr": "Esti : Ha ha qu'il ne nettoie pas, ne cuisine pas et ne débarrasse pas ??",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.19:32": {
+  "he": "אתה רוצה עוד אורז או שמספיק לך ?",
+  "fr": "Tu veux encore du riz ou ça te suffit ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.19:36": {
+  "he": "הספקת לעשות את מה שביקשתי ממך ?",
+  "fr": "As-tu eu le temps de faire ce que je t’ai demandé ?",
+  "interrogatifs": [],
+  "controle": "ok (vérifié : sans valeur de question)"
+ },
+ "2.20:6": {
+  "he": "הוא יאכזב אותי מאוד ?",
+  "fr": "Il me décevra beaucoup ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.21:10": {
+  "he": "איתן: את שומעת טלי ?",
+  "fr": "Eitan : Tu m'écoutes Tali ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.21:12": {
+  "he": "מה את חושבת ?",
+  "fr": "Qu'en penses-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.21:24": {
+  "he": "טלי: אתה תפרסם מודעה בפייסבוק ?",
+  "fr": "Tali : Tu vas publier une annonce sur Facebook ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.21:37": {
+  "he": "אף אחד לא רוצה לטעום את העוגה שלי ?",
+  "fr": "Personne ne veut goûter mon gâteau ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.22:2": {
+  "he": "הספר שאת קוראת מוצא חן בעיניך?",
+  "fr": "Le livre que tu lis te plaît ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.22:3": {
+  "he": "דוד, המכנסיים שאני לובש מוצאים חן בעיניך?",
+  "fr": "David, le pantalon que je porte te plaît ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.22:8": {
+  "he": "לדעתך, מצאנו חן בעיניהם?",
+  "fr": "À ton avis, nous leur avons plu ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.23:12": {
+  "he": "אתם יודעים באיזו שעה להגיע ?",
+  "fr": "Savez-vous à quelle heure arriver ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.25:15": {
+  "he": "הרופא: שלום, אתה דורון ?",
+  "fr": "Le médecin : Bonjour, vous êtes Doron ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.25:19": {
+  "he": "הרופא: מה יש לך, דורון ?",
+  "fr": "Le médecin : Qu'avez-vous, Doron ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.26:6": {
+  "he": "הסרט שעליו אתם מדברים הוא בעברית?",
+  "fr": "Le film dont vous parlez est en hébreu ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.28:4": {
+  "he": "אתה תשתמש באופניים שלי?",
+  "fr": "Utiliseras-tu mon vélo ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.30:6": {
+  "he": "תחליטי לשלוח לה הודעה בסוף ?",
+  "fr": "Décideras-tu de lui envoyer un message finalement ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.30:7": {
+  "he": "תפקידי את הצ'ק בבנק ?",
+  "fr": "Déposeras-tu le chèque à la banque ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.31:8": {
+  "he": "רציתי בהזדמנות הזאת, לשאול אותך אם בסוף תמשיך לעבוד איתנו בחברה, בשנה הבאה ?",
+  "fr": "Je voulais profiter de cette occasion pour te demander si finalement tu continueras à travailler avec nous dans l'entreprise, l'année prochaine ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.31:18": {
+  "he": "שרון: אם תחליט לקבל את העבודה החדשה, מתי תתחיל לעבוד שם ?",
+  "fr": "Sharon : Si tu décides d'accepter le nouveau travail, quand commenceras-tu à y travailler ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.32:5": {
+  "he": "אני שואל את עצמי: למה היא לא באה?",
+  "fr": "Je me pose la question : pourquoi elle n'est pas venue ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.32:10": {
+  "he": "אני מכין לך קפה ?",
+  "fr": "Je te prépare un café ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.32:16": {
+  "he": "עשית את זה בעצמך ?",
+  "fr": "Tu l'as fait toi-même ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.36:2": {
+  "he": "איפה ייערך משחק הכדורגל הבא?",
+  "fr": "Où aura lieu le prochain match de foot ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.36:4": {
+  "he": "באיזה תחום אתה עובד?",
+  "fr": "Dans quel domaine travailles-tu ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.36:11": {
+  "he": "אתה מעודכן שהישיבה היום לא בוטלה ?",
+  "fr": "Es-tu au courant que la réunion d'aujourd'hui n'a pas été annulée ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.36:26": {
+  "he": "אה ! נזכרתי ממש עכשיו, בא לך לקפוץ אליי ?",
+  "fr": "Ah ! Je viens juste de m'en souvenir, ça te dit de passer chez moi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.37:6": {
+  "he": "אתה יודע מתי ההרשמה לאוניברסיטה?",
+  "fr": "Sais-tu quand est l'inscription à l'université ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.38:4": {
+  "he": "שמעתי שהייתה לך מורה פרטית?",
+  "fr": "J’ai entendu que tu avais une prof particulière ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.38:10": {
+  "he": "אורי : היי שי! קיבלת גם אתה את ההזמנה למסיבת הסיום בעוד שבועיים?",
+  "fr": "Uri : Salut Shai ! As-tu aussi reçu l'invitation pour la fête de fin d'année dans deux semaines ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.38:18": {
+  "he": "שי : דרך אגב, איך הייתה הפגישה שלך אתמול עם המורה?",
+  "fr": "Shai : Au fait, comment s'est passée ta rencontre d'hier avec la professeure ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.38:19": {
+  "he": "נו, שוכנעת שאתה צריך לעשות יותר חזרה על החומר שנלמד?",
+  "fr": "Alors, as-tu été convaincu que tu dois réviser davantage la matière apprise ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.38:23": {
+  "he": "שי : בא לך לאכול איתי מחר בהפסקה?",
+  "fr": "Shai : Ça te dit de manger avec moi demain à la récréation ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.38:26": {
+  "he": "איך אתה מתקדם בקריאה וכתיבה באנגלית?",
+  "fr": "Comment progresses-tu en lecture et en écriture en anglais ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.38:27": {
+  "he": "עדיין קשה?",
+  "fr": "C'est toujours difficile ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.40:2": {
+  "he": "אתה תירשם לשירות התעסוקה?",
+  "fr": "Tu vas t’inscrire au service d’aides à l’embauche ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.40:12": {
+  "he": "אתה יודע שאני מובטל כבר כמעט שנה?",
+  "fr": "Tu sais que je suis au chômage depuis presque un an ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.40:28": {
+  "he": "ממש מצאתי חן בעיניהם, אתה קולט?",
+  "fr": "Je leur ai vraiment plu, tu te rends compte ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.41:2": {
+  "he": "אתה מתכוון ללמוד ולעבוד באותו זמן?",
+  "fr": "Tu as l'intention d'étudier et de travailler en même temps ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.42:4": {
+  "he": "לאן הארנק שלי נעלם?",
+  "fr": "Où est-ce que mon portefeuille a disparu ?",
+  "interrogatifs": [
+   {
+    "expression": "לאן",
+    "element": "לאן",
+    "nouveau": false,
+    "traduction": "où ? (destination)"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.42:10": {
+  "he": "נועה: אהלן הדר, מה נשמע?",
+  "fr": "Noa : Salut Hadar, comment ça va ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.42:14": {
+  "he": "תגידי, מה קרה שנהיית כזאת נחמדה?",
+  "fr": "Dis-moi, que s'est-il passé pour que tu deviennes si gentille ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.42:16": {
+  "he": "את צריכה משהו?",
+  "fr": "Tu as besoin de quelque chose ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.42:18": {
+  "he": "נועה: מה פתאום! מה?! אסור להחמיא?",
+  "fr": "Noa : Pas du tout ! Quoi ?! C'est interdit de faire des compliments ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.42:27": {
+  "he": "הדר: בא לך לעשות מחר משהו ביחד?",
+  "fr": "Hadar : Ça te dit de faire quelque chose ensemble demain ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.42:28": {
+  "he": "נועה: בכיף, אולי תקחי אותי לספר שלך?",
+  "fr": "Noa : Avec plaisir, peut-être pourrais-tu m'emmener chez ton coiffeur ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.43:15": {
+  "he": "שאלתי אותה \"אמא למה כל פעם את מאשימה אותי\"?",
+  "fr": "Je lui ai demandé : \"Maman, pourquoi m'accuses-tu à chaque fois ?\".",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.47:3": {
+  "he": "למה אתה רומז?",
+  "fr": "Qu'est-ce que tu insinues ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.47:8": {
+  "he": "נכון שכולם אוהבים הפתעות?",
+  "fr": "C'est vrai que tout le monde aime les surprises ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.48:13": {
+  "he": "חן היסס לרגע, ליהיא הייתה במתח והוא ענה בסוף \"אוקיי, למה לא\"?",
+  "fr": "Chen a hésité un instant, Lihia était tendue et il a finalement répondu \"Ok, pourquoi pas ?\".",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.48:26": {
+  "he": "הוא כעס ואמר \"אתם יודעים שאני שונא הפתעות, למה עשיתם לי את זה\"?",
+  "fr": "Il s'est mis en colère et a dit \"Vous savez que je déteste les surprises, pourquoi m'avez-vous fait ça ?\".",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.49:12": {
+  "he": "למה אתה מתכוון?",
+  "fr": "Qu'est-ce que tu veux dire par là ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.49:13": {
+  "he": "תספרי הכול לבעלך?",
+  "fr": "Raconteras-tu tout à ton mari ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.49:23": {
+  "he": "איפה אתם תיפגשו?",
+  "fr": "Où vous rencontrerez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.50:69": {
+  "he": "עשית את זה בעצמך ?",
+  "fr": "Tu l’as fait toi-même ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.50:86": {
+  "he": "נוח לך אם ניפגש ביום ראשון?",
+  "fr": "Ça te va/ça te convient si on se voit dimanche ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.50:91": {
+  "he": "אתה מעודכן שהישיבה היום בוטלה?",
+  "fr": "Tu es au courant que la réunion d’aujourd’hui a été annulée ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.50:92": {
+  "he": "באיזה תחום אתה עובד?",
+  "fr": "Dans quel domaine tu travailles ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "2.50:101": {
+  "he": "כבר שבועיים שהוא לא התקשר. את קולטת?",
+  "fr": "Ça fait deux semaines qu’il n’a pas appelé, tu te rends comptes ? (Tu captes)",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "2.50:132": {
+  "he": "פצעת את האצבע שלך?",
+  "fr": "Tu t’es blessé le doigt ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "3.02:21": {
+  "he": "ואתם, מה אתם חושבים?",
+  "fr": "Et vous, qu'en pensez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "3.03:25": {
+  "he": "ואתם, מה אתם חושבים ?",
+  "fr": "Et vous, qu'en pensez-vous ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "3.07:0": {
+  "he": "מה אתה עושה בחיים כדי להתפרנס?",
+  "fr": "Que fais-tu dans la vie pour gagner ta vie ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:11": {
+  "he": "מי מנסה לעזור למי בפרסומת הזאת?",
+  "fr": "Qui essaie d'aider qui dans cette publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   },
+   {
+    "expression": "למי",
+    "element": "למי",
+    "nouveau": false,
+    "traduction": "à qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:12": {
+  "he": "למה האבא עולה על המזגן של השכנים?",
+  "fr": "Pourquoi le père monte-t-il sur le climatiseur des voisins ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:13": {
+  "he": "מה האבא מחזיק?",
+  "fr": "Que tient le père ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:14": {
+  "he": "למה יש אי-הבנה בין האב לבן?",
+  "fr": "Pourquoi y a-t-il un malentendu entre le père et le fils ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:15": {
+  "he": "למה המצב הזה מצחיק?",
+  "fr": "Pourquoi cette situation est-elle drôle ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:22": {
+  "he": "הבן: מה מה?",
+  "fr": "Le fils : Quoi quoi ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   },
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:24": {
+  "he": "הבן: אבא אולי אתה על קאפס לוק?",
+  "fr": "Le fils : Papa, peut-être que tu es sur majuscule (caps lock) ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.01:26": {
+  "he": "הבן: מה עכשיו?",
+  "fr": "Le fils : Quoi maintenant ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.01:28": {
+  "he": "הבן: אה אולי הווי פיי?",
+  "fr": "Le fils : Ah, peut-être le Wi-Fi ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.01:30": {
+  "he": "הבן: של הבית? אבא אתה לא מחזיק שם איזה עמוד בטון?",
+  "fr": "Le fils : De la maison ? Papa, tu ne tiens pas un pilier en béton là-bas ?",
+  "interrogatifs": [],
+  "controle": "ok (vérifié : sans valeur de question)"
+ },
+ "4.02:11": {
+  "he": "איפה נמצא אביב גפן בפרסומת הזאת?",
+  "fr": "Où se trouve Aviv Geffen dans cette publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.02:12": {
+  "he": "מה מחזיקה האישה שפונה לאביב גפן?",
+  "fr": "Que tient la femme qui s'adresse à Aviv Geffen ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.02:13": {
+  "he": "מי הבחור עם הכיפה?",
+  "fr": "Qui est le jeune homme avec la kippa ?",
+  "interrogatifs": [
+   {
+    "expression": "מי",
+    "element": "מי",
+    "nouveau": false,
+    "traduction": "qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.02:14": {
+  "he": "האישה ואביב גפן עושים אותו סימן עם האצבעות. למה כל אחד מהם מתכוון?",
+  "fr": "La femme et Aviv Geffen font le même signe avec les doigts. Que veut dire chacun d'entre eux ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.02:15": {
+  "he": "אילו פרטים נותנת הקריינית בסוף הפרסומת?",
+  "fr": "Quels détails donne la voix off à la fin de la publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "אילו",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.02:32": {
+  "he": "אביב גפן: כן בני ברק, מה קרה?",
+  "fr": "Aviv Geffen : Oui Bnei Brak, qu'est-ce qu'il y a ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.03:11": {
+  "he": "איזה סוג של הלוואה מוצג בפרסומת?",
+  "fr": "Quel type de prêt est présenté dans la publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.03:12": {
+  "he": "מתי לקוחות מתחילים להחזיר את ההלוואה לפי הפרסומת?",
+  "fr": "Quand les clients commencent-ils à rembourser le prêt selon la publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.03:13": {
+  "he": "איזה משפט מצביע על כך שהבנק מציע הלוואה עם גמישות ללקוחות במהלך החגים?",
+  "fr": "Quelle phrase indique que la banque propose un prêt avec flexibilité aux clients pendant les fêtes ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.03:14": {
+  "he": "מה המשמעות של \"בקטע טוב\" בשיחה בין הבחור לאישה?",
+  "fr": "Quelle est la signification de \"dans le bon sens\" dans la conversation entre le jeune homme et la femme ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.03:15": {
+  "he": "למה האישה משתמשת במילה \"יאללה\" בתגובה שלה לבחור?",
+  "fr": "Pourquoi la femme utilise-t-elle le mot \"yalla\" dans sa réponse au jeune homme ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.03:17": {
+  "he": "האישה: מה זה אומר?",
+  "fr": "La femme : Qu'est-ce que ça veut dire ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:11": {
+  "he": "למה ישראל צועק \"אימא'לה\"!?",
+  "fr": "Pourquoi Israël crie-t-il \"Oh mon dieu !\" !?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:12": {
+  "he": "מה החתול בא להסביר לישראל?",
+  "fr": "Que vient expliquer le chat à Israël ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:13": {
+  "he": "איך הוא מנסה לשכנע אותו שמיחזור זה דבר חשוב?",
+  "fr": "Comment essaie-t-il de le convaincre que le recyclage est une chose importante ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:14": {
+  "he": "עם מי ישראל כאילו קבע בעוד שלוש מאות תשעים ותשע שנה?",
+  "fr": "Avec qui Israël a-t-il soi-disant pris rendez-vous dans trois cent quatre-vingt-dix-neuf ans ?",
+  "interrogatifs": [
+   {
+    "expression": "עם מי",
+    "element": "עם מי",
+    "nouveau": false,
+    "traduction": "avec qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:15": {
+  "he": "על מה החתול מצטער בסוף?",
+  "fr": "De quoi le chat est-il désolé à la fin ?",
+  "interrogatifs": [
+   {
+    "expression": "על מה",
+    "element": "על מה",
+    "nouveau": false,
+    "traduction": "de quoi ? à quoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:16": {
+  "he": "ישראל: אימא'לה. מה זה?",
+  "fr": "Israël : Maman ! Qu'est-ce que c'est ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:18": {
+  "he": "ישראל: תגיד, לא אומרים שחתול תמיד נופל על ארבע?",
+  "fr": "Israël : Dis, on ne dit pas qu'un chat retombe toujours sur ses quatre pattes ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.04:19": {
+  "he": "החתול: אז?",
+  "fr": "Le chat : Et alors ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.04:22": {
+  "he": "ישראל: בסדר, בסדר. אז תזכיר לי עוד שלוש מאות תשעים ותשע שנה, בסדר?",
+  "fr": "Israël : D'accord, d'accord. Alors rappelle-le-moi dans trois cent quatre-vingt-dix-neuf ans, d'accord ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.04:25": {
+  "he": "ישראל: בסדר, מה זה עכשיו עבודת שורשים?",
+  "fr": "Israël : D'accord, c'est quoi maintenant, un travail de généalogie ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.04:29": {
+  "he": "ישראל: מה שזלונג?",
+  "fr": "Israël : Quelle chaise longue ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:2": {
+  "he": "קו 17 כבר עבר?",
+  "fr": "La ligne 17 est déjà passée ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.05:11": {
+  "he": "איזה משרד מטפל בתהליך חשמול הרכבות?",
+  "fr": "Quel ministère s'occupe du processus d'électrification des trains ?",
+  "interrogatifs": [
+   {
+    "expression": "איזה",
+    "element": "איזה",
+    "nouveau": false,
+    "traduction": "quel, quelle, quels ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:12": {
+  "he": "למה החשמול גורם אי נוחות לנוסעים?",
+  "fr": "Pourquoi l'électrification cause-t-elle de l'inconfort aux passagers ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:13": {
+  "he": "כמה אחוזים של מסילות חושמלו עד היום?",
+  "fr": "Quel pourcentage de voies a été électrifié à ce jour ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:14": {
+  "he": "איך יהיו הרכבות בזכות החשמול?",
+  "fr": "Comment seront les trains grâce à l'électrification ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:15": {
+  "he": "באיזו שנה ייגמר התהליך?",
+  "fr": "En quelle année le processus se terminera-t-il ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזו",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:24": {
+  "he": "בעצם, למה לדמיין?",
+  "fr": "Au fait, pourquoi imaginer ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.05:29": {
+  "he": "שומעים את זה?",
+  "fr": "Vous entendez ça ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.06:3": {
+  "he": "אפשר חתיכה קטנה של העוגה?",
+  "fr": "Est-il possible d'avoir un petit morceau de gâteau ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.06:16": {
+  "he": "מה האיש מנסה ללמד את המלצרית?",
+  "fr": "Qu'est-ce que l'homme essaie d'apprendre à la serveuse ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.06:17": {
+  "he": "מה עושים ביום התלמדות?",
+  "fr": "Que fait-on lors d'une journée d'essai ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.06:18": {
+  "he": "מהם ארבעת השלבים שעליהם צריך להקפיד לפני ששותים את המיץ?",
+  "fr": "Quelles sont les quatre étapes à respecter avant de boire le jus ?",
+  "interrogatifs": [
+   {
+    "expression": "מהם",
+    "element": "מהו",
+    "nouveau": true,
+    "traduction": "quel est ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.06:19": {
+  "he": "באיזה אירוע הגברים שוברים כוס?",
+  "fr": "Lors de quel événement les hommes cassent-ils un verre ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.06:20": {
+  "he": "למה המצב הזה מצחיק?",
+  "fr": "Pourquoi cette situation est-elle drôle ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.06:21": {
+  "he": "הבוס: לימונית, מה את רואה כאן?",
+  "fr": "Le patron : Limonit, que vois-tu ici ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.06:23": {
+  "he": "הבוס: שששש! אתה לא רואה שאנחנו בהתלמדות?",
+  "fr": "Le patron : Chut ! Tu ne vois pas que nous sommes en formation ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.06:29": {
+  "he": "לוודא שטעים. את רואה שטעים?",
+  "fr": "S'assurer que c'est bon. Tu vois que c'est bon ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.06:38": {
+  "he": "הבוס: כמה שמים לפרי מהעבודה?",
+  "fr": "Le patron : Combien on met pour le fruit du travail ?",
+  "interrogatifs": [
+   {
+    "expression": "כמה",
+    "element": "כמה",
+    "nouveau": false,
+    "traduction": "combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:1": {
+  "he": "בתוך כמה זמן אני אקבל תשובה?",
+  "fr": "Dans combien de temps recevrai-je une réponse ?",
+  "interrogatifs": [
+   {
+    "expression": "בתוך כמה",
+    "element": "בתוך כמה",
+    "nouveau": true,
+    "traduction": "dans combien ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:5": {
+  "he": "בואי נעשה קפה מתישהו מה את אומרת?",
+  "fr": "Allons prendre un café un de ces jours, qu'est-ce que tu en dis ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:17": {
+  "he": "בסיטואציה הראשונה, למי ליאור רז מתחפש ועם מי הוא מדבר בטלפון?",
+  "fr": "Dans la première situation, en qui Lior Raz se déguise-t-il et avec qui parle-t-il au téléphone ?",
+  "interrogatifs": [
+   {
+    "expression": "למי",
+    "element": "למי",
+    "nouveau": false,
+    "traduction": "à qui ?"
+   },
+   {
+    "expression": "עם מי",
+    "element": "עם מי",
+    "nouveau": false,
+    "traduction": "avec qui ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:19": {
+  "he": "בסיטואציה השנייה, באיזה מצב נמצא ליאור רז?",
+  "fr": "Dans la deuxième situation, dans quelle situation se trouve Lior Raz ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:20": {
+  "he": "מה בעצם הפרסומת הזאת רומזת?",
+  "fr": "Que sous-entend réellement cette publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:22": {
+  "he": "ליאור רז: מר ביטוח, התחייבות לתיקון בתוך שלושה ימים?",
+  "fr": "Lior Raz : Monsieur l'assurance, un engagement de réparation sous trois jours ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.08:23": {
+  "he": "אתה חושב שכל מה שתגיד אני אבלע?",
+  "fr": "Tu penses que je vais avaler tout ce que tu dis ?",
+  "interrogatifs": [],
+  "controle": "ok (vérifié : sans valeur de question)"
+ },
+ "4.08:25": {
+  "he": "בקיצור, נציגוס, אותי אתה מנסה לטשטש עם שירות מהיר?",
+  "fr": "Bref, monsieur le représentant, tu essaies de m'embrouiller avec un service rapide ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.08:26": {
+  "he": "שירות חדרים! השתגעת?",
+  "fr": "Service d'étage ! Tu es devenu fou ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.08:28": {
+  "he": "ליאור רז: השתגעת? שבועיים תיקון במוסך?",
+  "fr": "Lior Raz : Tu es devenu fou ? Deux semaines de réparation au garage ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.08:29": {
+  "he": "איך אני אמור להגיע לגולף? על גמל?",
+  "fr": "Comment suis-je censé arriver au golf ? Sur un chameau ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.08:33": {
+  "he": "ליאור רז: נושכת?",
+  "fr": "Lior Raz : Elle mord ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.09:15": {
+  "he": "תגיד, מתי תגלה לי את הסוד שלך?",
+  "fr": "Dis-moi, quand me révéleras-tu ton secret ?",
+  "interrogatifs": [
+   {
+    "expression": "מתי",
+    "element": "מתי",
+    "nouveau": false,
+    "traduction": "quand ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:16": {
+  "he": "למה ליאור רז קופץ על האיש?",
+  "fr": "Pourquoi Lior Raz saute-t-il sur l'homme ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:17": {
+  "he": "איפה האיש עלול להיתקע אם הוא לא יצטרף לביטוח ישיר?",
+  "fr": "Où l'homme risque-t-il de rester coincé s'il ne souscrit pas à l'assurance directe ?",
+  "interrogatifs": [
+   {
+    "expression": "איפה",
+    "element": "איפה",
+    "nouveau": false,
+    "traduction": "où ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:18": {
+  "he": "באיזה ביטוי משתמשים באופן ליטרלי ומטפורי בפרסומת הזאת?",
+  "fr": "Quelle expression est utilisée de manière littérale et métaphorique dans cette publicité ?",
+  "interrogatifs": [
+   {
+    "expression": "באיזה",
+    "element": "באיזה",
+    "nouveau": false,
+    "traduction": "dans quel(le) ? à quel(le) ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:19": {
+  "he": "למה הם מגיעים לחניון תת קרקעי?",
+  "fr": "Pourquoi arrivent-ils dans un parking souterrain ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:20": {
+  "he": "למה ליאור רז מחכה בסוף?",
+  "fr": "Pourquoi Lior Raz attend-il à la fin ?",
+  "interrogatifs": [
+   {
+    "expression": "למה",
+    "element": "למה",
+    "nouveau": false,
+    "traduction": "pourquoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:24": {
+  "he": "תגיד, אני צריך לעצור הכול כדי להציל אותך?",
+  "fr": "Dis-moi, dois-je tout arrêter pour te sauver ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.09:25": {
+  "he": "האיש: ממה?",
+  "fr": "L'homme : De quoi ?",
+  "interrogatifs": [
+   {
+    "expression": "ממה",
+    "element": "ממה",
+    "nouveau": false,
+    "traduction": "de quoi ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:26": {
+  "he": "ליאור רז: אתה יודע מה יקרה אם תשאר אצל הסוכן ולא תסגור בביטוח ישיר?",
+  "fr": "Lior Raz : Sais-tu ce qui arrivera si tu restes chez l'agent et que tu ne conclus pas avec l'assurance directe ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:27": {
+  "he": "האיש: מה יקרה?",
+  "fr": "L'homme : Que va-t-il se passer ?",
+  "interrogatifs": [
+   {
+    "expression": "מה",
+    "element": "מה",
+    "nouveau": false,
+    "traduction": "quoi ? que ?"
+   }
+  ],
+  "controle": "ok"
+ },
+ "4.09:40": {
+  "he": "בא לך להסתובב בעיר קצת?",
+  "fr": "Tu as envie de faire un tour en ville ?",
+  "interrogatifs": [],
+  "controle": "ok"
+ },
+ "4.09:42": {
+  "he": "איך לשלוט בתת-מודע כדי להשיג כל מה שאתם רוצים?",
+  "fr": "Comment contrôler votre subconscient pour obtenir tout ce que vous désirez ?",
+  "interrogatifs": [
+   {
+    "expression": "איך",
+    "element": "איך",
+    "nouveau": false,
+    "traduction": "comment ?"
+   }
+  ],
+  "controle": "ok"
+ }
+}

@@ -1,0 +1,8477 @@
+{
+ "mots": {
+  "תלמיד": {
+   "nature": "nom",
+   "fr": "Élève",
+   "level": "0.01",
+   "sources": [
+    "תַּלְמִיד"
+   ]
+  },
+  "כיתה": {
+   "nature": "nom",
+   "fr": "Classe",
+   "level": "0.02",
+   "sources": [
+    "כִּיתָה"
+   ]
+  },
+  "מכתב": {
+   "nature": "nom",
+   "fr": "Lettre",
+   "level": "0.02",
+   "sources": [
+    "מִכְתָּב"
+   ]
+  },
+  "עיתון": {
+   "nature": "nom",
+   "fr": "Journal",
+   "level": "0.02",
+   "sources": [
+    "עִיתוֹן"
+   ]
+  },
+  "יפה": {
+   "nature": "adjectif",
+   "fr": "Beau",
+   "level": "0.04",
+   "sources": [
+    "יָפֶה"
+   ]
+  },
+  "עיר": {
+   "nature": "nom",
+   "fr": "Ville",
+   "level": "0.04",
+   "sources": [
+    "עִיר"
+   ]
+  },
+  "גדול": {
+   "nature": "adjectif",
+   "fr": "Grand",
+   "level": "0.04",
+   "sources": [
+    "גָּדוֹל"
+   ]
+  },
+  "מטוס": {
+   "nature": "nom",
+   "fr": "Avion",
+   "level": "0.04",
+   "sources": [
+    "מָטוֹס"
+   ]
+  },
+  "רכבת": {
+   "nature": "nom",
+   "fr": "Train",
+   "level": "0.04",
+   "sources": [
+    "רַכֶּבֶת"
+   ]
+  },
+  "ספר": {
+   "nature": "nom",
+   "fr": "Livre",
+   "level": "0.05",
+   "sources": [
+    "סֵפֶר"
+   ]
+  },
+  "אוטובוס": {
+   "nature": "nom",
+   "fr": "Bus",
+   "level": "0.05",
+   "sources": [
+    "אוֹטוֹבוּס"
+   ]
+  },
+  "גינה": {
+   "nature": "nom",
+   "fr": "Jardin",
+   "level": "0.05",
+   "sources": [
+    "גִּינָּה"
+   ]
+  },
+  "מכונית": {
+   "nature": "nom",
+   "fr": "Voiture",
+   "level": "0.05",
+   "sources": [
+    "מְכוֹנִית"
+   ]
+  },
+  "אולפן": {
+   "nature": "nom",
+   "fr": "Studio, atelier, école d’hébreu",
+   "level": "0.05",
+   "sources": [
+    "אוּלְפָּן"
+   ]
+  },
+  "טלוויזיה": {
+   "nature": "nom",
+   "fr": "Télévision",
+   "level": "0.05",
+   "sources": [
+    "טֶלֶוִויזְיָה"
+   ]
+  },
+  "דירה": {
+   "nature": "nom",
+   "fr": "Appartement",
+   "level": "0.05",
+   "sources": [
+    "דִּירָה"
+   ]
+  },
+  "מוזיקה": {
+   "nature": "nom",
+   "fr": "Musique",
+   "level": "0.05",
+   "sources": [
+    "מוּסִיקָה"
+   ]
+  },
+  "קטן": {
+   "nature": "adjectif",
+   "fr": "Petit",
+   "level": "0.05",
+   "sources": [
+    "קָטָן"
+   ]
+  },
+  "חלון": {
+   "nature": "nom",
+   "fr": "Fenêtre",
+   "level": "0.05",
+   "sources": [
+    "חַלּוֹן"
+   ]
+  },
+  "שולחן": {
+   "nature": "nom",
+   "fr": "Table",
+   "level": "0.05",
+   "sources": [
+    "שׁוּלְחָן"
+   ]
+  },
+  "כיסא": {
+   "nature": "nom",
+   "fr": "Chaise",
+   "level": "0.05",
+   "sources": [
+    "כִּיסֵּא"
+   ]
+  },
+  "מיטה": {
+   "nature": "nom",
+   "fr": "Lit",
+   "level": "0.05",
+   "sources": [
+    "מִיטָּה"
+   ]
+  },
+  "בוקר": {
+   "nature": "nom",
+   "fr": "Matin",
+   "level": "0.07",
+   "sources": [
+    "בּוֹקֶר"
+   ]
+  },
+  "ארוחת בוקר": {
+   "nature": "smikhout",
+   "fr": "Petit-déjeuner",
+   "level": "0.07",
+   "sources": [
+    "אֲרוּחַת בּוֹקֶר"
+   ]
+  },
+  "עוגה": {
+   "nature": "nom",
+   "fr": "Gâteau",
+   "level": "0.07",
+   "sources": [
+    "עוּגָה"
+   ]
+  },
+  "פרי": {
+   "nature": "nom",
+   "fr": "Fruit",
+   "level": "0.07",
+   "sources": [
+    "פְּרִי"
+   ]
+  },
+  "קפה": {
+   "nature": "nom",
+   "fr": "Café",
+   "level": "0.07",
+   "sources": [
+    "קָפֶה"
+   ]
+  },
+  "צוהריים": {
+   "nature": "nom",
+   "fr": "Midi",
+   "level": "0.07",
+   "sources": [
+    "צָהֳרַיִם"
+   ]
+  },
+  "מסעדה": {
+   "nature": "nom",
+   "fr": "Restaurant",
+   "level": "0.07",
+   "sources": [
+    "מִסְעָדָה"
+   ]
+  },
+  "ארוחת צוהריים": {
+   "nature": "smikhout",
+   "fr": "Déjeuner",
+   "level": "0.07",
+   "sources": [
+    "אֲרוּחַת צָהֳרַיִם"
+   ]
+  },
+  "חבר": {
+   "nature": "nom",
+   "fr": "Ami",
+   "level": "0.07",
+   "sources": [
+    "חָבֵר"
+   ]
+  },
+  "ערב": {
+   "nature": "nom",
+   "fr": "Soir",
+   "level": "0.07",
+   "sources": [
+    "עֶרֶב"
+   ]
+  },
+  "קולנוע": {
+   "nature": "nom",
+   "fr": "Cinéma",
+   "level": "0.07",
+   "sources": [
+    "קוֹלְנוֹעַ"
+   ]
+  },
+  "סרט": {
+   "nature": "nom",
+   "fr": "Film",
+   "level": "0.07",
+   "sources": [
+    "סֶרֶט"
+   ]
+  },
+  "דבר": {
+   "nature": "nom",
+   "fr": "Chose",
+   "level": "0.09",
+   "sources": [
+    "דָּבָר"
+   ]
+  },
+  "שיעור": {
+   "nature": "nom",
+   "fr": "Cours",
+   "level": "0.09",
+   "sources": [
+    "שִׁיעוּר"
+   ]
+  },
+  "מרכז": {
+   "nature": "nom",
+   "fr": "Centre",
+   "level": "0.09",
+   "sources": [
+    "מֶרְכָּז"
+   ]
+  },
+  "מרכז עיר": {
+   "nature": "smikhout",
+   "fr": "Centre-ville",
+   "level": "0.09",
+   "sources": [
+    "מֶרְכַּז הָעִיר"
+   ]
+  },
+  "חנות": {
+   "nature": "nom",
+   "fr": "Magasin",
+   "level": "0.09",
+   "sources": [
+    "חֲנוּת"
+   ]
+  },
+  "מורה": {
+   "nature": "nom",
+   "fr": "Enseignant",
+   "level": "0.09",
+   "sources": [
+    "מוֹרֶה"
+   ]
+  },
+  "שבת": {
+   "nature": "nom",
+   "fr": "Samedi",
+   "level": "0.09",
+   "sources": [
+    "שַׁבָּת"
+   ]
+  },
+  "סבלנות": {
+   "nature": "nom",
+   "fr": "Patience",
+   "level": "0.09",
+   "sources": [
+    "סַבְלָנוּת"
+   ]
+  },
+  "זמן": {
+   "nature": "nom",
+   "fr": "Temps",
+   "level": "0.09",
+   "sources": [
+    "זְמַן"
+   ]
+  },
+  "רעש": {
+   "nature": "nom",
+   "fr": "Bruit",
+   "level": "0.09",
+   "sources": [
+    "רַעַשׁ"
+   ]
+  },
+  "טוב": {
+   "nature": "adjectif",
+   "fr": "Bon",
+   "level": "0.09",
+   "sources": [
+    "טוֹב"
+   ]
+  },
+  "עייף": {
+   "nature": "adjectif",
+   "fr": "Fatigué",
+   "level": "0.11",
+   "sources": [
+    "עָיֵיף"
+   ]
+  },
+  "צמא": {
+   "nature": "adjectif",
+   "fr": "Assoiffé",
+   "level": "0.11",
+   "sources": [
+    "צָמֵא"
+   ]
+  },
+  "רעב": {
+   "nature": "adjectif",
+   "fr": "Affamé",
+   "level": "0.11",
+   "sources": [
+    "רָעֵב"
+   ]
+  },
+  "בית": {
+   "nature": "nom",
+   "fr": "Maison",
+   "level": "0.11",
+   "sources": [
+    "בַּיִת"
+   ]
+  },
+  "יום": {
+   "nature": "nom",
+   "fr": "Jour",
+   "level": "0.11",
+   "sources": [
+    "יוֹם"
+   ]
+  },
+  "בית קפה": {
+   "nature": "smikhout",
+   "fr": "Café (lieu)",
+   "level": "0.11",
+   "sources": [
+    "בֵּית קָפֶה"
+   ]
+  },
+  "טעים": {
+   "nature": "adjectif",
+   "fr": "Délicieux, savoureux",
+   "level": "0.11",
+   "sources": [
+    "טָעִים"
+   ]
+  },
+  "חודש": {
+   "nature": "nom",
+   "fr": "Mois",
+   "level": "0.11",
+   "sources": [
+    "חוֹדֶשׁ"
+   ]
+  },
+  "מעניין": {
+   "nature": "adjectif",
+   "fr": "Intéressant",
+   "level": "0.16",
+   "sources": [
+    "מְעַנְיֵין"
+   ]
+  },
+  "רכב": {
+   "nature": "nom",
+   "fr": "Véhicule",
+   "level": "0.16",
+   "sources": [
+    "רֶכֶב"
+   ]
+  },
+  "ילד": {
+   "nature": "nom",
+   "fr": "Enfant",
+   "level": "0.16",
+   "sources": [
+    "יֶלֶד"
+   ]
+  },
+  "חמוד": {
+   "nature": "adjectif",
+   "fr": "Mignon",
+   "level": "0.16",
+   "sources": [
+    "חָמוּד"
+   ]
+  },
+  "רווק": {
+   "nature": "adjectif",
+   "fr": "Célibataire",
+   "level": "0.16",
+   "sources": [
+    "רַוָּוק"
+   ]
+  },
+  "משפחה": {
+   "nature": "nom",
+   "fr": "Famille",
+   "level": "0.16",
+   "sources": [
+    "מִשְׁפָּחָה"
+   ]
+  },
+  "חופשה": {
+   "nature": "nom",
+   "fr": "Vacances, congé",
+   "level": "0.16",
+   "sources": [
+    "חוּפְשָׁה"
+   ]
+  },
+  "מיוחד": {
+   "nature": "adjectif",
+   "fr": "Spécial",
+   "level": "0.16",
+   "sources": [
+    "מְיוּחָד"
+   ]
+  },
+  "רופא": {
+   "nature": "nom",
+   "fr": "Médecin",
+   "level": "0.16",
+   "sources": [
+    "רוֹפֵא"
+   ]
+  },
+  "רחוק": {
+   "nature": "adjectif",
+   "fr": "Lointain, éloigné",
+   "level": "0.16",
+   "sources": [
+    "רָחוֹק"
+   ]
+  },
+  "אוגוסט": {
+   "nature": "nom",
+   "fr": "Août",
+   "level": "0.16",
+   "sources": [
+    "אוֹגוּסְט"
+   ]
+  },
+  "נשוי": {
+   "nature": "adjectif",
+   "fr": "Marié",
+   "level": "0.16",
+   "sources": [
+    "נָשׂוּי"
+   ]
+  },
+  "חם": {
+   "nature": "adjectif",
+   "fr": "Chaud",
+   "level": "0.18",
+   "sources": [
+    "חַם"
+   ]
+  },
+  "קר": {
+   "nature": "adjectif",
+   "fr": "Froid",
+   "level": "0.18",
+   "sources": [
+    "קַר"
+   ]
+  },
+  "משקה": {
+   "nature": "nom",
+   "fr": "Boisson",
+   "level": "0.18",
+   "sources": [
+    "מַשְׁקֶה"
+   ]
+  },
+  "ארוחה": {
+   "nature": "nom",
+   "fr": "Repas",
+   "level": "0.18",
+   "sources": [
+    "אֲרוּחָה"
+   ]
+  },
+  "בשר": {
+   "nature": "nom",
+   "fr": "Viande",
+   "level": "0.18",
+   "sources": [
+    "בָּשָׂר"
+   ]
+  },
+  "דג": {
+   "nature": "nom",
+   "fr": "Poisson",
+   "level": "0.18",
+   "sources": [
+    "דָּג"
+   ]
+  },
+  "ירק": {
+   "nature": "nom",
+   "fr": "Légume",
+   "level": "0.18",
+   "sources": [
+    "יֶרֶק"
+   ]
+  },
+  "חולה": {
+   "nature": "adjectif",
+   "fr": "Malade",
+   "level": "0.20",
+   "sources": [
+    "חוֹלֶה"
+   ]
+  },
+  "בן": {
+   "nature": "nom",
+   "fr": "Garçon, fils",
+   "level": "0.20",
+   "sources": [
+    "בֵּן",
+    "בָּנִים"
+   ]
+  },
+  "בת": {
+   "nature": "nom",
+   "fr": "Fille",
+   "level": "0.20",
+   "sources": [
+    "בַּת"
+   ]
+  },
+  "כולם": {
+   "nature": "pronom",
+   "fr": "Tous, tout le monde",
+   "level": "0.20",
+   "sources": [
+    "כּוּלָּם"
+   ]
+  },
+  "מוכר": {
+   "nature": "nom",
+   "fr": "Vendeur",
+   "level": "0.24",
+   "sources": [
+    "מוֹכֵר"
+   ]
+  },
+  "סבא": {
+   "nature": "nom",
+   "fr": "Papi, grand-père",
+   "level": "0.24",
+   "sources": [
+    "סָבָּא"
+   ]
+  },
+  "קנייה": {
+   "nature": "nom",
+   "fr": "Achat",
+   "level": "0.24",
+   "sources": [
+    "קְנִיּוֹת"
+   ]
+  },
+  "סבתא": {
+   "nature": "nom",
+   "fr": "Mamie, grand-mère",
+   "level": "0.24",
+   "sources": [
+    "סָבְתָא"
+   ]
+  },
+  "עגבנייה": {
+   "nature": "nom",
+   "fr": "Tomate",
+   "level": "0.24",
+   "sources": [
+    "עַגְבָנִיָּה"
+   ]
+  },
+  "שוק": {
+   "nature": "nom",
+   "fr": "Marché",
+   "level": "0.24",
+   "sources": [
+    "שׁוּק"
+   ]
+  },
+  "ש\"ח": {
+   "nature": "nom",
+   "fr": "Nouveau shekel",
+   "level": "0.24",
+   "sources": [
+    "ש״ח = שְׁקָלִים חֲדָשִׁים"
+   ]
+  },
+  "ישראלי": {
+   "nature": "adjectif",
+   "fr": "Israélien",
+   "level": "0.27",
+   "sources": [
+    "יִשְׂרְאֵלִי",
+    "הוּא יִשְׂרְאֵלִי"
+   ]
+  },
+  "צרפתי": {
+   "nature": "adjectif",
+   "fr": "Français",
+   "level": "0.27",
+   "sources": [
+    "הוּא צָרְפָתִי"
+   ]
+  },
+  "מדינה": {
+   "nature": "nom",
+   "fr": "État, pays, nation",
+   "level": "0.27",
+   "sources": [
+    "מְדִינָה"
+   ]
+  },
+  "רגיל": {
+   "nature": "adjectif",
+   "fr": "Normal, habituel, habitué",
+   "level": "0.28",
+   "sources": [
+    "רָגִיל"
+   ]
+  },
+  "קיץ": {
+   "nature": "nom",
+   "fr": "Été",
+   "level": "0.28",
+   "sources": [
+    "קַיִץ"
+   ]
+  },
+  "דוד": {
+   "nature": "nom",
+   "fr": "Oncle",
+   "level": "0.28",
+   "sources": [
+    "דּוֹד"
+   ]
+  },
+  "פעם": {
+   "nature": "nom",
+   "fr": "Fois",
+   "level": "0.28",
+   "sources": [
+    "פַּעַם"
+   ]
+  },
+  "חוף": {
+   "nature": "nom",
+   "fr": "Plage, côte",
+   "level": "0.28",
+   "sources": [
+    "חוֹף"
+   ]
+  },
+  "קשה": {
+   "nature": "adjectif",
+   "fr": "Difficile",
+   "level": "0.28",
+   "sources": [
+    "קָשֶׁה ≠ קַל"
+   ]
+  },
+  "קל": {
+   "nature": "adjectif",
+   "fr": "Facile, léger",
+   "level": "0.28",
+   "sources": [
+    "קָשֶׁה ≠ קַל"
+   ]
+  },
+  "חום": {
+   "nature": "nom",
+   "fr": "Chaleur",
+   "level": "0.28",
+   "sources": [
+    "חוֹם ≠ קוֹר",
+    "חוֹם"
+   ]
+  },
+  "קור": {
+   "nature": "nom",
+   "fr": "Froid",
+   "level": "0.28",
+   "sources": [
+    "חוֹם ≠ קוֹר"
+   ]
+  },
+  "לחות": {
+   "nature": "nom",
+   "fr": "Humidité",
+   "level": "0.28",
+   "sources": [
+    "לַחוּת"
+   ]
+  },
+  "מקום": {
+   "nature": "nom",
+   "fr": "Endroit, lieu",
+   "level": "0.28",
+   "sources": [
+    "מָקוֹם"
+   ]
+  },
+  "ים": {
+   "nature": "nom",
+   "fr": "Mer",
+   "level": "0.28",
+   "sources": [
+    "יָם"
+   ]
+  },
+  "הורה": {
+   "nature": "nom",
+   "fr": "Parent",
+   "level": "0.28",
+   "sources": [
+    "הוֹרֶה",
+    "הוֹרִים"
+   ]
+  },
+  "חדש": {
+   "nature": "adjectif",
+   "fr": "Nouveau",
+   "level": "0.28",
+   "sources": [
+    "חָדָשׁ"
+   ]
+  },
+  "נהג": {
+   "nature": "nom",
+   "fr": "Chauffeur, conducteur",
+   "level": "0.30",
+   "sources": [
+    "נֶהָג"
+   ]
+  },
+  "חדר": {
+   "nature": "nom",
+   "fr": "Chambre, pièce",
+   "level": "0.30",
+   "sources": [
+    "חֶדֶר"
+   ]
+  },
+  "שיר": {
+   "nature": "nom",
+   "fr": "Chanson, poème",
+   "level": "0.30",
+   "sources": [
+    "שִׁיר"
+   ]
+  },
+  "מיץ": {
+   "nature": "nom",
+   "fr": "Jus",
+   "level": "0.30",
+   "sources": [
+    "מִיץ"
+   ]
+  },
+  "תפוז": {
+   "nature": "nom",
+   "fr": "Orange",
+   "level": "0.30",
+   "sources": [
+    "תַּפּוּז"
+   ]
+  },
+  "פרוסה": {
+   "nature": "nom",
+   "fr": "Tranche",
+   "level": "0.30",
+   "sources": [
+    "פְּרוּסָה"
+   ]
+  },
+  "ריבה": {
+   "nature": "nom",
+   "fr": "Confiture",
+   "level": "0.30",
+   "sources": [
+    "רִיבָּה"
+   ]
+  },
+  "לחם": {
+   "nature": "nom",
+   "fr": "Pain",
+   "level": "0.30",
+   "sources": [
+    "לֶחֶם"
+   ]
+  },
+  "שזיף": {
+   "nature": "nom",
+   "fr": "Prune",
+   "level": "0.30",
+   "sources": [
+    "שְׁזִיף"
+   ]
+  },
+  "חביתה": {
+   "nature": "nom",
+   "fr": "Omelette",
+   "level": "0.30",
+   "sources": [
+    "חֲבִיתָה"
+   ]
+  },
+  "מנהל": {
+   "nature": "nom",
+   "fr": "Directeur",
+   "level": "0.30",
+   "sources": [
+    "מְנַהֵל"
+   ]
+  },
+  "פגישה": {
+   "nature": "nom",
+   "fr": "Rendez-vous",
+   "level": "0.30",
+   "sources": [
+    "פְּגִישָׁה"
+   ]
+  },
+  "מלון": {
+   "nature": "nom",
+   "fr": "Hôtel",
+   "level": "0.32",
+   "sources": [
+    "מָלוֹן"
+   ]
+  },
+  "שבוע": {
+   "nature": "nom",
+   "fr": "Semaine",
+   "level": "0.32",
+   "sources": [
+    "שָׁבוּעַ"
+   ]
+  },
+  "קומה": {
+   "nature": "nom",
+   "fr": "Étage",
+   "level": "0.32",
+   "sources": [
+    "קוֹמָה"
+   ]
+  },
+  "בניין": {
+   "nature": "nom",
+   "fr": "Bâtiment",
+   "level": "0.32",
+   "sources": [
+    "בִּנְיָין"
+   ]
+  },
+  "ביקור": {
+   "nature": "nom",
+   "fr": "Visite",
+   "level": "0.32",
+   "sources": [
+    "בִּיקוּר"
+   ]
+  },
+  "אתר": {
+   "nature": "nom",
+   "fr": "Site",
+   "level": "0.32",
+   "sources": [
+    "אֲתָר"
+   ]
+  },
+  "גבוה": {
+   "nature": "adjectif",
+   "fr": "Haut, élevé",
+   "level": "0.32",
+   "sources": [
+    "גָּבוֹהַּ"
+   ]
+  },
+  "בית מלון": {
+   "nature": "smikhout",
+   "fr": "Hôtel",
+   "level": "0.32",
+   "sources": [
+    "בֵּית מָלוֹן"
+   ]
+  },
+  "שעה": {
+   "nature": "nom",
+   "fr": "Heure",
+   "level": "0.32",
+   "sources": [
+    "שָׁעָה"
+   ]
+  },
+  "בגד": {
+   "nature": "nom",
+   "fr": "Vêtement",
+   "level": "0.33",
+   "sources": [
+    "בֶּגֶד"
+   ]
+  },
+  "נעל": {
+   "nature": "nom",
+   "fr": "Chaussure",
+   "level": "0.33",
+   "sources": [
+    "נַעַל"
+   ]
+  },
+  "עוף": {
+   "nature": "nom",
+   "fr": "Poulet",
+   "level": "0.33",
+   "sources": [
+    "עוֹף"
+   ]
+  },
+  "שירות": {
+   "nature": "nom",
+   "fr": "Service",
+   "level": "0.33",
+   "sources": [
+    "שֵׁירוּת"
+   ]
+  },
+  "מידה": {
+   "nature": "nom",
+   "fr": "Taille de vêtement ou de chaussure",
+   "level": "0.33",
+   "sources": [
+    "מִדָּה"
+   ]
+  },
+  "שמלה": {
+   "nature": "nom",
+   "fr": "Robe",
+   "level": "0.33",
+   "sources": [
+    "שִׂמְלָה"
+   ]
+  },
+  "אינטרנט": {
+   "nature": "nom",
+   "fr": "Internet",
+   "level": "0.33",
+   "sources": [
+    "אִינְטֶרְנֵט"
+   ]
+  },
+  "יד": {
+   "nature": "nom",
+   "fr": "Main",
+   "level": "0.33",
+   "sources": [
+    "יָד"
+   ]
+  },
+  "שירותים": {
+   "nature": "nom",
+   "fr": "Toilettes",
+   "level": "0.33",
+   "sources": [
+    "שֵׁירוּתִים"
+   ]
+  },
+  "קניון": {
+   "nature": "nom",
+   "fr": "Centre commercial",
+   "level": "0.33",
+   "sources": [
+    "קַנְיוֹן"
+   ]
+  },
+  "חולצה": {
+   "nature": "nom",
+   "fr": "Chemise, top, haut",
+   "level": "0.33",
+   "sources": [
+    "חֻלְצָה"
+   ]
+  },
+  "מכנסיים": {
+   "nature": "nom",
+   "fr": "Pantalon",
+   "level": "0.33",
+   "sources": [
+    "מִכְנָסַיִים"
+   ]
+  },
+  "חצאית": {
+   "nature": "nom",
+   "fr": "Jupe",
+   "level": "0.33",
+   "sources": [
+    "חֲצָאִית"
+   ]
+  },
+  "אורז": {
+   "nature": "nom",
+   "fr": "Riz",
+   "level": "0.33",
+   "sources": [
+    "אוֹרֶז"
+   ]
+  },
+  "צבע": {
+   "nature": "nom",
+   "fr": "Couleur",
+   "level": "0.33",
+   "sources": [
+    "צֶבַע"
+   ]
+  },
+  "חיים": {
+   "nature": "nom",
+   "fr": "Vie",
+   "level": "0.33",
+   "sources": [
+    "חַיִּים"
+   ]
+  },
+  "ורוד": {
+   "nature": "adjectif",
+   "fr": "Rose",
+   "level": "0.35",
+   "sources": [
+    "וָרוֹד"
+   ]
+  },
+  "יום הולדת": {
+   "nature": "smikhout",
+   "fr": "Anniversaire",
+   "level": "0.35",
+   "sources": [
+    "יוֹם הֻלֶּדֶת",
+    "יוֹם הוּלֶדֶת"
+   ]
+  },
+  "צהוב": {
+   "nature": "adjectif",
+   "fr": "Jaune",
+   "level": "0.35",
+   "sources": [
+    "צָהוֹב"
+   ]
+  },
+  "ירוק": {
+   "nature": "adjectif",
+   "fr": "Vert",
+   "level": "0.35",
+   "sources": [
+    "יָרוֹק"
+   ]
+  },
+  "סגול": {
+   "nature": "adjectif",
+   "fr": "Violet",
+   "level": "0.35",
+   "sources": [
+    "סָגוֹל"
+   ]
+  },
+  "פנים": {
+   "nature": "nom",
+   "fr": "Visage",
+   "level": "0.35",
+   "sources": [
+    "פָּנִים"
+   ]
+  },
+  "מצוין": {
+   "nature": "adjectif",
+   "fr": "Excellent, super",
+   "level": "0.35",
+   "sources": [
+    "מְצֻיָּן"
+   ]
+  },
+  "כחול": {
+   "nature": "adjectif",
+   "fr": "Bleu",
+   "level": "0.35",
+   "sources": [
+    "כָּחוֹל"
+   ]
+  },
+  "קופה": {
+   "nature": "nom",
+   "fr": "Caisse",
+   "level": "0.35",
+   "sources": [
+    "קוּפָּה"
+   ]
+  },
+  "שחור": {
+   "nature": "adjectif",
+   "fr": "Noir",
+   "level": "0.35",
+   "sources": [
+    "שָׁחוֹר"
+   ]
+  },
+  "כתום": {
+   "nature": "adjectif",
+   "fr": "Orange",
+   "level": "0.35",
+   "sources": [
+    "כָּתוֹם"
+   ]
+  },
+  "הפסקה": {
+   "nature": "nom",
+   "fr": "Pause",
+   "level": "0.37",
+   "sources": [
+    "הַפְסָקָה"
+   ]
+  },
+  "מוזיאון": {
+   "nature": "nom",
+   "fr": "Musée",
+   "level": "0.39",
+   "sources": [
+    "מוֵּז ֹ יאון"
+   ]
+  },
+  "תושב": {
+   "nature": "nom",
+   "fr": "Habitant",
+   "level": "0.39",
+   "sources": [
+    "ּתֹוָׁשב"
+   ]
+  },
+  "איטלקי": {
+   "nature": "adjectif",
+   "fr": "Italien",
+   "level": "0.41",
+   "sources": [
+    "אִיטַלְקִי"
+   ]
+  },
+  "מנה": {
+   "nature": "nom",
+   "fr": "Plat, portion",
+   "level": "0.41",
+   "sources": [
+    "מָנָה"
+   ]
+  },
+  "מרק": {
+   "nature": "nom",
+   "fr": "Soupe",
+   "level": "0.41",
+   "sources": [
+    "מָרָק"
+   ]
+  },
+  "עיקרי": {
+   "nature": "adjectif",
+   "fr": "Principal",
+   "level": "0.41",
+   "sources": [
+    "עִיקָרִי"
+   ]
+  },
+  "קציצה": {
+   "nature": "nom",
+   "fr": "Boulette",
+   "level": "0.41",
+   "sources": [
+    "קְצִיצָה"
+   ]
+  },
+  "מלצר": {
+   "nature": "nom",
+   "fr": "Serveur",
+   "level": "0.41",
+   "sources": [
+    "מֶלְצַר"
+   ]
+  },
+  "בקבוק": {
+   "nature": "nom",
+   "fr": "Bouteille",
+   "level": "0.41",
+   "sources": [
+    "בַּקְבּוּק"
+   ]
+  },
+  "קישוא": {
+   "nature": "nom",
+   "fr": "Courgette",
+   "level": "0.41",
+   "sources": [
+    "קִישׁוּא"
+   ]
+  },
+  "יין": {
+   "nature": "nom",
+   "fr": "Vin",
+   "level": "0.41",
+   "sources": [
+    "יַיִן"
+   ]
+  },
+  "דקה": {
+   "nature": "nom",
+   "fr": "Minute",
+   "level": "0.41",
+   "sources": [
+    "דַּקָּה"
+   ]
+  },
+  "תפריט": {
+   "nature": "nom",
+   "fr": "Menu",
+   "level": "0.41",
+   "sources": [
+    "תַּפְרִיט"
+   ]
+  },
+  "אוכל": {
+   "nature": "nom",
+   "fr": "Nourriture",
+   "level": "0.41",
+   "sources": [
+    "אוֹכֶל"
+   ]
+  },
+  "מים": {
+   "nature": "nom",
+   "fr": "Eau",
+   "level": "0.41",
+   "sources": [
+    "מַיִם"
+   ]
+  },
+  "ארוך": {
+   "nature": "adjectif",
+   "fr": "Long",
+   "level": "0.42",
+   "sources": [
+    "אָרוֹךְ"
+   ]
+  },
+  "תיאטרון": {
+   "nature": "nom",
+   "fr": "Théâtre",
+   "level": "0.42",
+   "sources": [
+    "תֵּיאַטְרוֹן"
+   ]
+  },
+  "חתול": {
+   "nature": "nom",
+   "fr": "Chat",
+   "level": "0.42",
+   "sources": [
+    "חָתוּל"
+   ]
+  },
+  "כלב": {
+   "nature": "nom",
+   "fr": "Chien",
+   "level": "0.42",
+   "sources": [
+    "כֶּלֶב"
+   ]
+  },
+  "כוח": {
+   "nature": "nom",
+   "fr": "Force",
+   "level": "0.42",
+   "sources": [
+    "כּוֹחַ"
+   ]
+  },
+  "חיה": {
+   "nature": "nom",
+   "fr": "Animal",
+   "level": "0.42",
+   "sources": [
+    "חַיָּה"
+   ]
+  },
+  "טיסה": {
+   "nature": "nom",
+   "fr": "Vol",
+   "level": "0.42",
+   "sources": [
+    "טִיסָה"
+   ]
+  },
+  "קפוצינו": {
+   "nature": "nom",
+   "fr": "Cappuccino",
+   "level": "0.42",
+   "sources": [
+    "קַפּוּצִ'ינוֹ"
+   ]
+  },
+  "תה": {
+   "nature": "nom",
+   "fr": "Thé",
+   "level": "0.42",
+   "sources": [
+    "תֵּה"
+   ]
+  },
+  "נקי": {
+   "nature": "adjectif",
+   "fr": "Propre",
+   "level": "0.42",
+   "sources": [
+    "נָקִי"
+   ]
+  },
+  "מלוכלך": {
+   "nature": "adjectif",
+   "fr": "Sale",
+   "level": "0.42",
+   "sources": [
+    "מְלוּכְלָךְ"
+   ]
+  },
+  "קפה הפוך": {
+   "nature": "groupe",
+   "fr": "Café au lait",
+   "level": "0.42",
+   "sources": [
+    "קָפֶה הָפוּךְ"
+   ]
+  },
+  "נוח": {
+   "nature": "adjectif",
+   "fr": "Confortable",
+   "level": "0.44",
+   "sources": [
+    "נוֹחַ"
+   ]
+  },
+  "מבחן": {
+   "nature": "nom",
+   "fr": "Examen, test",
+   "level": "0.44",
+   "sources": [
+    "מִבְחָן"
+   ]
+  },
+  "פיצה": {
+   "nature": "nom",
+   "fr": "Pizza",
+   "level": "0.46",
+   "sources": [
+    "פִּיצָה"
+   ]
+  },
+  "ספגטי": {
+   "nature": "nom",
+   "fr": "Spaghetti",
+   "level": "0.46",
+   "sources": [
+    "סְפָּגֶטִי"
+   ]
+  },
+  "רוטב": {
+   "nature": "nom",
+   "fr": "Sauce",
+   "level": "0.46",
+   "sources": [
+    "רוֹטֶב"
+   ]
+  },
+  "מחברת": {
+   "nature": "nom",
+   "fr": "Cahier",
+   "level": "0.46",
+   "sources": [
+    "מַחְבֶּרֶת"
+   ]
+  },
+  "עסוק": {
+   "nature": "adjectif",
+   "fr": "Occupé",
+   "level": "0.48",
+   "sources": [
+    "עָסוּק"
+   ]
+  },
+  "מונית": {
+   "nature": "nom",
+   "fr": "Taxi",
+   "level": "0.48",
+   "sources": [
+    "מוֹנִית"
+   ]
+  },
+  "נסיעה": {
+   "nature": "nom",
+   "fr": "Voyage",
+   "level": "0.48",
+   "sources": [
+    "נְסִיעָה"
+   ]
+  },
+  "פקיד": {
+   "nature": "nom",
+   "fr": "Employé",
+   "level": "1.01",
+   "sources": [
+    "פָּקִיד"
+   ]
+  },
+  "קבלה": {
+   "nature": "nom",
+   "fr": "Réception",
+   "level": "1.01",
+   "sources": [
+    "קַבָּלָה"
+   ]
+  },
+  "מלא": {
+   "nature": "adjectif",
+   "fr": "Plein",
+   "level": "1.01",
+   "sources": [
+    "מָלֵא"
+   ]
+  },
+  "תפוס": {
+   "nature": "adjectif",
+   "fr": "Pris, occupé",
+   "level": "1.01",
+   "sources": [
+    "תָּפוּס"
+   ]
+  },
+  "שם": {
+   "nature": "nom",
+   "fr": "Nom",
+   "level": "1.01",
+   "sources": [
+    "שֵׁם"
+   ]
+  },
+  "פנוי": {
+   "nature": "adjectif",
+   "fr": "Libre",
+   "level": "1.01",
+   "sources": [
+    "פָּנוּי"
+   ]
+  },
+  "מפתח": {
+   "nature": "nom",
+   "fr": "Clé",
+   "level": "1.01",
+   "sources": [
+    "מַפְתֵּחַ"
+   ]
+  },
+  "אורח": {
+   "nature": "nom",
+   "fr": "Invité, client d'hôtel",
+   "level": "1.01",
+   "sources": [
+    "אוֹרֵחַ"
+   ]
+  },
+  "הזמנה": {
+   "nature": "nom",
+   "fr": "Réservation",
+   "level": "1.01",
+   "sources": [
+    "הַזְמָנָה"
+   ]
+  },
+  "אחר": {
+   "nature": "adjectif",
+   "fr": "Autre",
+   "level": "1.01",
+   "sources": [
+    "אַחֵר"
+   ]
+  },
+  "כתוב": {
+   "nature": "adjectif",
+   "fr": "Écrit",
+   "level": "1.02",
+   "sources": [
+    "כָּתוּב"
+   ]
+  },
+  "שכור": {
+   "nature": "adjectif",
+   "fr": "Loué",
+   "level": "1.02",
+   "sources": [
+    "שָׂכוּר"
+   ]
+  },
+  "ארץ": {
+   "nature": "nom",
+   "fr": "Pays, terre",
+   "level": "1.02",
+   "sources": [
+    "אֶרֶץ"
+   ]
+  },
+  "פתוח": {
+   "nature": "adjectif",
+   "fr": "Ouvert",
+   "level": "1.02",
+   "sources": [
+    "פָּתוּחַ"
+   ]
+  },
+  "חשוב": {
+   "nature": "adjectif",
+   "fr": "Important",
+   "level": "1.02",
+   "sources": [
+    "חָשׁוּב"
+   ]
+  },
+  "הזדמנות": {
+   "nature": "nom",
+   "fr": "Occasion",
+   "level": "1.02",
+   "sources": [
+    "הִזְדַּמְנוּת"
+   ]
+  },
+  "סגור": {
+   "nature": "adjectif",
+   "fr": "Fermé",
+   "level": "1.02",
+   "sources": [
+    "סָגוּר"
+   ]
+  },
+  "נחמד": {
+   "nature": "adjectif",
+   "fr": "Gentil, sympa",
+   "level": "1.04",
+   "sources": [
+    "נֶחְמָד"
+   ]
+  },
+  "דלת": {
+   "nature": "nom",
+   "fr": "Porte",
+   "level": "1.04",
+   "sources": [
+    "דֶּלֶת"
+   ]
+  },
+  "תינוק": {
+   "nature": "nom",
+   "fr": "Bébé",
+   "level": "1.04",
+   "sources": [
+    "תִּינוֹק"
+   ]
+  },
+  "בייביסיטר": {
+   "nature": "nom",
+   "fr": "Babysitter",
+   "level": "1.04",
+   "sources": [
+    "בֵּיבִּיסִיטֶר"
+   ]
+  },
+  "כותל": {
+   "nature": "nom",
+   "fr": "Mur",
+   "level": "1.07",
+   "sources": [
+    "כּוֹתֶל"
+   ]
+  },
+  "מזכרת": {
+   "nature": "nom",
+   "fr": "Souvenir (objet)",
+   "level": "1.07",
+   "sources": [
+    "מַזְכֶּרֶת"
+   ]
+  },
+  "אח": {
+   "nature": "nom",
+   "fr": "Frère",
+   "level": "1.07",
+   "sources": [
+    "אָח"
+   ]
+  },
+  "זיכרון": {
+   "nature": "nom",
+   "fr": "Souvenir",
+   "level": "1.07",
+   "sources": [
+    "זִיכָּרוֹן"
+   ]
+  },
+  "נעים": {
+   "nature": "adjectif",
+   "fr": "Agréable",
+   "level": "1.07",
+   "sources": [
+    "נָעִים"
+   ]
+  },
+  "ריח": {
+   "nature": "nom",
+   "fr": "Odeur",
+   "level": "1.07",
+   "sources": [
+    "רֵיחַ"
+   ]
+  },
+  "איש": {
+   "nature": "nom",
+   "fr": "Homme, personne",
+   "level": "1.07",
+   "sources": [
+    "אֲנָשִׁים"
+   ]
+  },
+  "מטבח": {
+   "nature": "nom",
+   "fr": "Cuisine",
+   "level": "1.09",
+   "sources": [
+    "מִטְבָּח"
+   ]
+  },
+  "ארון": {
+   "nature": "nom",
+   "fr": "Armoire",
+   "level": "1.09",
+   "sources": [
+    "אָרוֹן"
+   ]
+  },
+  "צלחת": {
+   "nature": "nom",
+   "fr": "Assiette",
+   "level": "1.09",
+   "sources": [
+    "צַלַּחַת"
+   ]
+  },
+  "סיר": {
+   "nature": "nom",
+   "fr": "Casserole",
+   "level": "1.09",
+   "sources": [
+    "סִיר"
+   ]
+  },
+  "כוס": {
+   "nature": "nom",
+   "fr": "Verre",
+   "level": "1.09",
+   "sources": [
+    "כּוֹס"
+   ]
+  },
+  "מחבת": {
+   "nature": "nom",
+   "fr": "Poêle",
+   "level": "1.09",
+   "sources": [
+    "מַחֲבַת"
+   ]
+  },
+  "מזלג": {
+   "nature": "nom",
+   "fr": "Fourchette",
+   "level": "1.09",
+   "sources": [
+    "מַזְלֵג"
+   ]
+  },
+  "חנוכת בית": {
+   "nature": "smikhout",
+   "fr": "Crémaillère",
+   "level": "1.09",
+   "sources": [
+    "חֲנוּכַּת בַּיִת"
+   ]
+  },
+  "כף": {
+   "nature": "nom",
+   "fr": "Cuillère",
+   "level": "1.09",
+   "sources": [
+    "כַּף"
+   ]
+  },
+  "כפית": {
+   "nature": "nom",
+   "fr": "Petite cuillère",
+   "level": "1.09",
+   "sources": [
+    "כַּפִּית"
+   ]
+  },
+  "כיף": {
+   "nature": "nom",
+   "fr": "Plaisir, kif",
+   "level": "1.09",
+   "sources": [
+    "כֵּיף"
+   ]
+  },
+  "ספה": {
+   "nature": "nom",
+   "fr": "Canapé",
+   "level": "1.09",
+   "sources": [
+    "סַפָּה"
+   ]
+  },
+  "חלום": {
+   "nature": "nom",
+   "fr": "Rêve",
+   "level": "1.09",
+   "sources": [
+    "חֲלוֹם"
+   ]
+  },
+  "כלי": {
+   "nature": "nom",
+   "fr": "Outil, ustensile",
+   "level": "1.09",
+   "sources": [
+    "כְּלִי"
+   ]
+  },
+  "וילון": {
+   "nature": "nom",
+   "fr": "Rideau",
+   "level": "1.09",
+   "sources": [
+    "וִילוֹן"
+   ]
+  },
+  "רהיט": {
+   "nature": "nom",
+   "fr": "Meuble",
+   "level": "1.09",
+   "sources": [
+    "רָהִיט"
+   ]
+  },
+  "ישן": {
+   "nature": "adjectif",
+   "fr": "Vieux, ancien (objet)",
+   "level": "1.09",
+   "sources": [
+    "יָשָׁן"
+   ]
+  },
+  "סלון": {
+   "nature": "nom",
+   "fr": "Salon",
+   "level": "1.09",
+   "sources": [
+    "סָלוֹן"
+   ]
+  },
+  "שטיח": {
+   "nature": "nom",
+   "fr": "Tapis",
+   "level": "1.09",
+   "sources": [
+    "שָׁטִיחַ"
+   ]
+  },
+  "חדר אוכל": {
+   "nature": "smikhout",
+   "fr": "Salle à manger",
+   "level": "1.11",
+   "sources": [
+    "חֲדַר אוֹכֶל"
+   ]
+  },
+  "נמוך": {
+   "nature": "adjectif",
+   "fr": "Bas",
+   "level": "1.11",
+   "sources": [
+    "נָמוּךְ"
+   ]
+  },
+  "קצר": {
+   "nature": "adjectif",
+   "fr": "Court",
+   "level": "1.13",
+   "sources": [
+    "קָצָר"
+   ]
+  },
+  "ענן": {
+   "nature": "nom",
+   "fr": "Nuage",
+   "level": "1.13",
+   "sources": [
+    "עָנָן"
+   ]
+  },
+  "מועדון": {
+   "nature": "nom",
+   "fr": "Club",
+   "level": "1.13",
+   "sources": [
+    "מוֹעֲדוֹן"
+   ]
+  },
+  "גשם": {
+   "nature": "nom",
+   "fr": "Pluie",
+   "level": "1.13",
+   "sources": [
+    "גֶּשֶׁם"
+   ]
+  },
+  "כסף": {
+   "nature": "nom",
+   "fr": "Argent",
+   "level": "1.13",
+   "sources": [
+    "כֶּסֶף"
+   ]
+  },
+  "מעוניין": {
+   "nature": "adjectif",
+   "fr": "Intéressé",
+   "level": "1.15",
+   "sources": [
+    "מְעוּנְיָין"
+   ]
+  },
+  "יקר": {
+   "nature": "adjectif",
+   "fr": "Cher",
+   "level": "1.15",
+   "sources": [
+    "יָקָר ≠ זוֹל",
+    "יָקָר"
+   ]
+  },
+  "זול": {
+   "nature": "adjectif",
+   "fr": "Bon marché",
+   "level": "1.15",
+   "sources": [
+    "יָקָר ≠ זוֹל"
+   ]
+  },
+  "מודעה": {
+   "nature": "nom",
+   "fr": "Annonce",
+   "level": "1.15",
+   "sources": [
+    "מוֹדָעָה"
+   ]
+  },
+  "מחיר": {
+   "nature": "nom",
+   "fr": "Prix",
+   "level": "1.15",
+   "sources": [
+    "מְחִיר"
+   ]
+  },
+  "אישה": {
+   "nature": "nom",
+   "fr": "Femme",
+   "level": "1.15",
+   "sources": [
+    "אִשָּׁה"
+   ]
+  },
+  "עם": {
+   "nature": "nom",
+   "fr": "Peuple",
+   "level": "1.17",
+   "sources": [
+    "עַם"
+   ]
+  },
+  "היסטוריה": {
+   "nature": "nom",
+   "fr": "Histoire",
+   "level": "1.17",
+   "sources": [
+    "הִיסְטוֹרְיָה"
+   ]
+  },
+  "עלייה": {
+   "nature": "nom",
+   "fr": "Alyah, montée",
+   "level": "1.17",
+   "sources": [
+    "עֲלִיָּה"
+   ]
+  },
+  "צבר": {
+   "nature": "nom",
+   "fr": "Sabra",
+   "level": "1.17",
+   "sources": [
+    "צַבָּר"
+   ]
+  },
+  "מלחמה": {
+   "nature": "nom",
+   "fr": "Guerre",
+   "level": "1.17",
+   "sources": [
+    "מִלְחָמָה"
+   ]
+  },
+  "יהודי": {
+   "nature": "adjectif",
+   "fr": "Juif",
+   "level": "1.17",
+   "sources": [
+    "יְהוּדִי"
+   ]
+  },
+  "מספר": {
+   "nature": "nom",
+   "fr": "Nombre, numéro",
+   "level": "1.17",
+   "sources": [
+    "מִסְפָּר"
+   ]
+  },
+  "לקוח": {
+   "nature": "nom",
+   "fr": "Client",
+   "level": "1.19",
+   "sources": [
+    "לָקוֹחַ"
+   ]
+  },
+  "טיול": {
+   "nature": "nom",
+   "fr": "Excursion, promenade",
+   "level": "1.19",
+   "sources": [
+    "טִיּוּל"
+   ]
+  },
+  "מבושל": {
+   "nature": "adjectif",
+   "fr": "Cuisiné, cuit",
+   "level": "1.19",
+   "sources": [
+    "מְבוּשָּׁל"
+   ]
+  },
+  "חשבון": {
+   "nature": "nom",
+   "fr": "Addition, note, compte",
+   "level": "1.19",
+   "sources": [
+    "חֶשְׁבּוֹן"
+   ]
+  },
+  "חצי": {
+   "nature": "nom",
+   "fr": "Moitié, demi",
+   "level": "1.19",
+   "sources": [
+    "חֲצִי"
+   ]
+  },
+  "פסטה": {
+   "nature": "nom",
+   "fr": "Pâtes",
+   "level": "1.19",
+   "sources": [
+    "פַּסְטָה"
+   ]
+  },
+  "שעון": {
+   "nature": "nom",
+   "fr": "Montre, horloge",
+   "level": "1.19",
+   "sources": [
+    "שָׁעוֹן"
+   ]
+  },
+  "סלט": {
+   "nature": "nom",
+   "fr": "Salade composée",
+   "level": "1.19",
+   "sources": [
+    "סָלָט"
+   ]
+  },
+  "שעון מעורר": {
+   "nature": "groupe",
+   "fr": "Réveil",
+   "level": "1.19",
+   "sources": [
+    "שָׁעוֹן מְעוֹרֵר"
+   ]
+  },
+  "בריאות": {
+   "nature": "nom",
+   "fr": "Santé",
+   "level": "1.21",
+   "sources": [
+    "בְּרִיאוּת"
+   ]
+  },
+  "גוף": {
+   "nature": "nom",
+   "fr": "Corps",
+   "level": "1.21",
+   "sources": [
+    "גּוּף"
+   ]
+  },
+  "שפעת": {
+   "nature": "nom",
+   "fr": "Grippe",
+   "level": "1.21",
+   "sources": [
+    "שַׁפַּעַת"
+   ]
+  },
+  "תור": {
+   "nature": "nom",
+   "fr": "Rendez-vous",
+   "level": "1.21",
+   "sources": [
+    "תּוֹר"
+   ]
+  },
+  "מרשם": {
+   "nature": "nom",
+   "fr": "Ordonnance",
+   "level": "1.21",
+   "sources": [
+    "מִרְשָׁם"
+   ]
+  },
+  "תרופה": {
+   "nature": "nom",
+   "fr": "Médicament",
+   "level": "1.21",
+   "sources": [
+    "תְּרוּפָה"
+   ]
+  },
+  "רעיון": {
+   "nature": "nom",
+   "fr": "Idée",
+   "level": "1.23",
+   "sources": [
+    "רַעְיוֹן"
+   ]
+  },
+  "זהיר": {
+   "nature": "adjectif",
+   "fr": "Prudent",
+   "level": "1.24",
+   "sources": [
+    "זָהִיר"
+   ]
+  },
+  "עצמאי": {
+   "nature": "adjectif",
+   "fr": "Indépendant",
+   "level": "1.24",
+   "sources": [
+    "עַצְמָאִי"
+   ]
+  },
+  "חניון": {
+   "nature": "nom",
+   "fr": "Parking",
+   "level": "1.24",
+   "sources": [
+    "חַנְיוֹן"
+   ]
+  },
+  "מרוצה": {
+   "nature": "adjectif",
+   "fr": "Satisfait",
+   "level": "1.24",
+   "sources": [
+    "מְרוּצֶּה"
+   ]
+  },
+  "רישיון": {
+   "nature": "nom",
+   "fr": "Permis",
+   "level": "1.24",
+   "sources": [
+    "רִישָׁיוֹן"
+   ]
+  },
+  "כביש": {
+   "nature": "nom",
+   "fr": "Route",
+   "level": "1.24",
+   "sources": [
+    "כְּבִישׁ"
+   ]
+  },
+  "נהיגה": {
+   "nature": "nom",
+   "fr": "Conduite",
+   "level": "1.24",
+   "sources": [
+    "נְהִיגָה"
+   ]
+  },
+  "פשוט": {
+   "nature": "adjectif",
+   "fr": "Simple",
+   "level": "1.24",
+   "sources": [
+    "פָּשׁוּט"
+   ]
+  },
+  "חנייה": {
+   "nature": "nom",
+   "fr": "Place de stationnement",
+   "level": "1.24",
+   "sources": [
+    "חֲנָיָיה"
+   ]
+  },
+  "נורא": {
+   "nature": "adjectif",
+   "fr": "Grave",
+   "level": "1.25",
+   "sources": [
+    "נוֹרָא"
+   ]
+  },
+  "עיקר": {
+   "nature": "nom",
+   "fr": "Essentiel",
+   "level": "1.25",
+   "sources": [
+    "הָעִיקָר"
+   ]
+  },
+  "תשובה": {
+   "nature": "nom",
+   "fr": "Réponse",
+   "level": "1.25",
+   "sources": [
+    "תְּשׁוּבָה"
+   ]
+  },
+  "עירייה": {
+   "nature": "nom",
+   "fr": "Mairie",
+   "level": "1.25",
+   "sources": [
+    "עִירִיָּה"
+   ]
+  },
+  "קליטה": {
+   "nature": "nom",
+   "fr": "Réception réseau",
+   "level": "1.25",
+   "sources": [
+    "קְלִיטָה"
+   ]
+  },
+  "בעיה": {
+   "nature": "nom",
+   "fr": "Problème",
+   "level": "1.27",
+   "sources": [
+    "בְּעָיָה"
+   ]
+  },
+  "לחוץ": {
+   "nature": "adjectif",
+   "fr": "Stressé",
+   "level": "1.27",
+   "sources": [
+    "לָחוּץ"
+   ]
+  },
+  "מוכן": {
+   "nature": "adjectif",
+   "fr": "Prêt",
+   "level": "1.27",
+   "sources": [
+    "מוּכָן"
+   ]
+  },
+  "בדיקה": {
+   "nature": "nom",
+   "fr": "Examen de santé",
+   "level": "1.27",
+   "sources": [
+    "בְּדִיקָה"
+   ]
+  },
+  "תיק": {
+   "nature": "nom",
+   "fr": "Sac",
+   "level": "1.27",
+   "sources": [
+    "תִּיק"
+   ]
+  },
+  "נוסף": {
+   "nature": "adjectif",
+   "fr": "Supplémentaire",
+   "level": "1.27",
+   "sources": [
+    "נוֹסָף"
+   ]
+  },
+  "שכן": {
+   "nature": "nom",
+   "fr": "Voisin",
+   "level": "1.27",
+   "sources": [
+    "שָׁכֵן"
+   ]
+  },
+  "מזל": {
+   "nature": "nom",
+   "fr": "Chance",
+   "level": "1.27",
+   "sources": [
+    "מַזָּל"
+   ]
+  },
+  "מנעולן": {
+   "nature": "nom",
+   "fr": "Serrurier",
+   "level": "1.27",
+   "sources": [
+    "מַנְעוּלָן"
+   ]
+  },
+  "חייב": {
+   "nature": "adjectif",
+   "fr": "Obligé",
+   "level": "1.27",
+   "sources": [
+    "חַיָּיב"
+   ]
+  },
+  "רגוע": {
+   "nature": "adjectif",
+   "fr": "Calme",
+   "level": "1.27",
+   "sources": [
+    "רָגוּעַ"
+   ]
+  },
+  "שטות": {
+   "nature": "nom",
+   "fr": "Bêtise",
+   "level": "1.30",
+   "sources": [
+    "שְׁטוּת"
+   ]
+  },
+  "מקרר": {
+   "nature": "nom",
+   "fr": "Réfrigérateur",
+   "level": "1.30",
+   "sources": [
+    "מְקָרֵר"
+   ]
+  },
+  "עזרה": {
+   "nature": "nom",
+   "fr": "Aide",
+   "level": "1.30",
+   "sources": [
+    "עֶזְרָה"
+   ]
+  },
+  "ריק": {
+   "nature": "adjectif",
+   "fr": "Vide",
+   "level": "1.30",
+   "sources": [
+    "רֵיק"
+   ]
+  },
+  "תיקון": {
+   "nature": "nom",
+   "fr": "Réparation",
+   "level": "1.31",
+   "sources": [
+    "תִּיקוּן"
+   ]
+  },
+  "רשימה": {
+   "nature": "nom",
+   "fr": "Liste",
+   "level": "1.31",
+   "sources": [
+    "רְשִׁימָה"
+   ]
+  },
+  "שיער": {
+   "nature": "nom",
+   "fr": "Cheveux",
+   "level": "1.31",
+   "sources": [
+    "שֵׂיעָר"
+   ]
+  },
+  "צפוף": {
+   "nature": "adjectif",
+   "fr": "Bondé",
+   "level": "1.31",
+   "sources": [
+    "צָפוּף"
+   ]
+  },
+  "מצרך": {
+   "nature": "nom",
+   "fr": "Produit de première nécessité",
+   "level": "1.31",
+   "sources": [
+    "מִצְרָךְ"
+   ]
+  },
+  "רצפה": {
+   "nature": "nom",
+   "fr": "Sol",
+   "level": "1.31",
+   "sources": [
+    "רִצְפָּה"
+   ]
+  },
+  "חשבון בנק": {
+   "nature": "smikhout",
+   "fr": "Compte en banque",
+   "level": "1.33",
+   "sources": [
+    "חֶשְׁבּוֹן בַּנְק"
+   ]
+  },
+  "מבולבל": {
+   "nature": "adjectif",
+   "fr": "Confus",
+   "level": "1.33",
+   "sources": [
+    "לִהְיוֹת מְבוּלְבָּל",
+    "מְבוּלְבָּל"
+   ]
+  },
+  "בנקאי": {
+   "nature": "nom",
+   "fr": "Banquier",
+   "level": "1.33",
+   "sources": [
+    "בַּנְקַאי"
+   ]
+  },
+  "דלפק": {
+   "nature": "nom",
+   "fr": "Comptoir",
+   "level": "1.33",
+   "sources": [
+    "דֶּלְפֵּק"
+   ]
+  },
+  "חשבון עובר ושב": {
+   "nature": "groupe",
+   "fr": "Compte courant",
+   "level": "1.33",
+   "sources": [
+    "חֶשְׁבּוֹן עוֹבֵר וָשָׁב - עו״ש"
+   ]
+  },
+  "עו\"ש": {
+   "nature": "nom",
+   "fr": "Compte courant (abréviation)",
+   "level": "1.33",
+   "sources": [
+    "חֶשְׁבּוֹן עוֹבֵר וָשָׁב - עו״ש"
+   ]
+  },
+  "פנקס שיקים": {
+   "nature": "smikhout",
+   "fr": "Chéquier",
+   "level": "1.34",
+   "sources": [
+    "פִּנְקַס צֶ'קִים"
+   ]
+  },
+  "גודל": {
+   "nature": "nom",
+   "fr": "Taille",
+   "level": "1.34",
+   "sources": [
+    "גּוֹדֶל"
+   ]
+  },
+  "עמלה": {
+   "nature": "nom",
+   "fr": "Commission",
+   "level": "1.34",
+   "sources": [
+    "עַמְלָה"
+   ]
+  },
+  "הלוואה": {
+   "nature": "nom",
+   "fr": "Prêt",
+   "level": "1.34",
+   "sources": [
+    "הַלְוָאָה"
+   ]
+  },
+  "מזומן": {
+   "nature": "nom",
+   "fr": "Argent liquide",
+   "level": "1.34",
+   "sources": [
+    "מְזוּמָּן"
+   ]
+  },
+  "ריבית": {
+   "nature": "nom",
+   "fr": "Intérêt bancaire",
+   "level": "1.34",
+   "sources": [
+    "רִבִּית"
+   ]
+  },
+  "תנועה": {
+   "nature": "nom",
+   "fr": "Mouvement",
+   "level": "1.34",
+   "sources": [
+    "תְּנוּעָה"
+   ]
+  },
+  "תוכנית חיסכון": {
+   "nature": "smikhout",
+   "fr": "Plan d'épargne",
+   "level": "1.34",
+   "sources": [
+    "תּוֹכְנִית חִסָּכוֹן"
+   ]
+  },
+  "תעודת זהות": {
+   "nature": "smikhout",
+   "fr": "Carte d'identité",
+   "level": "1.34",
+   "sources": [
+    "תְּעוּדַת זֶהוּת"
+   ]
+  },
+  "יתרה": {
+   "nature": "nom",
+   "fr": "Solde",
+   "level": "1.34",
+   "sources": [
+    "יִתְרָה"
+   ]
+  },
+  "כספומט": {
+   "nature": "nom",
+   "fr": "Distributeur de billets",
+   "level": "1.34",
+   "sources": [
+    "כַּסְפּוֹמָט"
+   ]
+  },
+  "דף חשבון": {
+   "nature": "smikhout",
+   "fr": "Relevé de compte",
+   "level": "1.34",
+   "sources": [
+    "דַּף חֶשְׁבּוֹן"
+   ]
+  },
+  "כרטיס אשראי": {
+   "nature": "smikhout",
+   "fr": "Carte de crédit",
+   "level": "1.34",
+   "sources": [
+    "כַּרְטִיס אַשְׁרַאי"
+   ]
+  },
+  "תלוי": {
+   "nature": "adjectif",
+   "fr": "Dépendant",
+   "level": "1.34",
+   "sources": [
+    "תָּלוּי בּ-"
+   ]
+  },
+  "קונה": {
+   "nature": "nom",
+   "fr": "Acheteur",
+   "level": "1.36",
+   "sources": [
+    "קוֹנֶה"
+   ]
+  },
+  "חנות בגדים": {
+   "nature": "smikhout",
+   "fr": "Magasin de vêtements",
+   "level": "1.36",
+   "sources": [
+    "חֲנוּת בְּגָדִים"
+   ]
+  },
+  "נעל עקב": {
+   "nature": "smikhout",
+   "fr": "Chaussure à talon",
+   "level": "1.36",
+   "sources": [
+    "נַעֲלֵי עָקֵב"
+   ]
+  },
+  "זוג": {
+   "nature": "nom",
+   "fr": "Paire, couple",
+   "level": "1.36",
+   "sources": [
+    "זוּג"
+   ]
+  },
+  "מכירת סוף עונה": {
+   "nature": "smikhout",
+   "fr": "Vente de fin de saison",
+   "level": "1.36",
+   "sources": [
+    "מְכִירַת סוֹף עוֹנָה"
+   ]
+  },
+  "עניבה": {
+   "nature": "nom",
+   "fr": "Cravate",
+   "level": "1.36",
+   "sources": [
+    "עֲנִיבָה"
+   ]
+  },
+  "מבצע": {
+   "nature": "nom",
+   "fr": "Promotion, opération",
+   "level": "1.36",
+   "sources": [
+    "מִבְצָע"
+   ]
+  },
+  "מעיל": {
+   "nature": "nom",
+   "fr": "Manteau",
+   "level": "1.36",
+   "sources": [
+    "מְעִיל"
+   ]
+  },
+  "הנחה": {
+   "nature": "nom",
+   "fr": "Réduction",
+   "level": "1.36",
+   "sources": [
+    "הֲנָחָה"
+   ]
+  },
+  "תא מדידה": {
+   "nature": "smikhout",
+   "fr": "Cabine d'essayage",
+   "level": "1.37",
+   "sources": [
+    "תָּא מְדִידָה"
+   ]
+  },
+  "מראה": {
+   "nature": "nom",
+   "fr": "Miroir",
+   "level": "1.37",
+   "sources": [
+    "מַרְאָה"
+   ]
+  },
+  "מסיבה": {
+   "nature": "nom",
+   "fr": "Fête",
+   "level": "1.39",
+   "sources": [
+    "מְסִיבָּה"
+   ]
+  },
+  "משקל": {
+   "nature": "nom",
+   "fr": "Poids",
+   "level": "1.39",
+   "sources": [
+    "מִשְׁקָל"
+   ]
+  },
+  "עניין": {
+   "nature": "nom",
+   "fr": "Sujet, affaire",
+   "level": "1.39",
+   "sources": [
+    "עִנְיָן"
+   ]
+  },
+  "תזונאי": {
+   "nature": "nom",
+   "fr": "Nutritionniste",
+   "level": "1.39",
+   "sources": [
+    "תְּזוּנַאי"
+   ]
+  },
+  "בחור": {
+   "nature": "nom",
+   "fr": "Garçon, jeune homme",
+   "level": "1.39",
+   "sources": [
+    "בָּחוּר"
+   ]
+  },
+  "בלונדיני": {
+   "nature": "adjectif",
+   "fr": "Blond",
+   "level": "1.39",
+   "sources": [
+    "בְּלוֹנְדִּינִי"
+   ]
+  },
+  "חלק": {
+   "nature": "adjectif",
+   "fr": "Raide, lisse",
+   "level": "1.39",
+   "sources": [
+    "חָלָק"
+   ]
+  },
+  "רזה": {
+   "nature": "adjectif",
+   "fr": "Mince",
+   "level": "1.39",
+   "sources": [
+    "רָזֶה"
+   ]
+  },
+  "מתולתל": {
+   "nature": "adjectif",
+   "fr": "Bouclé",
+   "level": "1.39",
+   "sources": [
+    "מְתוּלְתָּל"
+   ]
+  },
+  "בא": {
+   "nature": "adjectif",
+   "fr": "Prochain, à venir",
+   "level": "1.41",
+   "sources": [
+    "ַהָּבא"
+   ]
+  },
+  "כתובת": {
+   "nature": "nom",
+   "fr": "Adresse",
+   "level": "1.41",
+   "sources": [
+    "ְּכ ֹתוֶבת"
+   ]
+  },
+  "יציאה": {
+   "nature": "nom",
+   "fr": "Sortie",
+   "level": "1.41",
+   "sources": [
+    "ְי ִצ ָיאה"
+   ]
+  },
+  "רמזור": {
+   "nature": "nom",
+   "fr": "Feu tricolore",
+   "level": "1.41",
+   "sources": [
+    "ַר ְמ ֹזור"
+   ]
+  },
+  "שקט": {
+   "nature": "adjectif",
+   "fr": "Silencieux, calme",
+   "level": "1.41",
+   "sources": [
+    "ָׁשֵקט"
+   ]
+  },
+  "אור": {
+   "nature": "nom",
+   "fr": "Lumière",
+   "level": "1.41",
+   "sources": [
+    "ֹאור"
+   ]
+  },
+  "כניסה": {
+   "nature": "nom",
+   "fr": "Entrée",
+   "level": "1.41",
+   "sources": [
+    "ְּכִנ ָיסה"
+   ]
+  },
+  "שלט": {
+   "nature": "nom",
+   "fr": "Panneau, pancarte",
+   "level": "1.41",
+   "sources": [
+    "ׁש ֶ ֶלט"
+   ]
+  },
+  "מדויק": {
+   "nature": "adjectif",
+   "fr": "Précis",
+   "level": "1.41",
+   "sources": [
+    "מְ דוּיָּ יק"
+   ]
+  },
+  "תמרור": {
+   "nature": "nom",
+   "fr": "Panneau de signalisation",
+   "level": "1.41",
+   "sources": [
+    "ּת ְמרוּר"
+   ]
+  },
+  "מפה": {
+   "nature": "nom",
+   "fr": "Carte, nappe",
+   "level": "1.41",
+   "sources": [
+    "ַמָפּה"
+   ]
+  },
+  "פנייה": {
+   "nature": "nom",
+   "fr": "Tournant, virage",
+   "level": "1.41",
+   "sources": [
+    "פְּ נִ יָּ יה"
+   ]
+  },
+  "כביש מהיר": {
+   "nature": "groupe",
+   "fr": "Autoroute",
+   "level": "1.41",
+   "sources": [
+    "ְּכ ִב ׁיש ָמ ִהיר"
+   ]
+  },
+  "כיוון": {
+   "nature": "nom",
+   "fr": "Sens, direction",
+   "level": "1.43",
+   "sources": [
+    "כִּיוּוּן"
+   ]
+  },
+  "כביש ראשי": {
+   "nature": "groupe",
+   "fr": "Route principale",
+   "level": "1.43",
+   "sources": [
+    "כְּבִישׁ רָאשִׁי"
+   ]
+  },
+  "אחיין": {
+   "nature": "nom",
+   "fr": "Neveu",
+   "level": "1.45",
+   "sources": [
+    "אַחְיָין"
+   ]
+  },
+  "אחיינית": {
+   "nature": "nom",
+   "fr": "Nièce",
+   "level": "1.45",
+   "sources": [
+    "אַחְיְינִית"
+   ]
+  },
+  "חתן": {
+   "nature": "nom",
+   "fr": "Gendre",
+   "level": "1.45",
+   "sources": [
+    "חָתָן"
+   ]
+  },
+  "כלה": {
+   "nature": "nom",
+   "fr": "Belle-fille",
+   "level": "1.45",
+   "sources": [
+    "כַּלָּה"
+   ]
+  },
+  "חמות": {
+   "nature": "nom",
+   "fr": "Belle-mère",
+   "level": "1.45",
+   "sources": [
+    "חָמוֹת"
+   ]
+  },
+  "נפלא": {
+   "nature": "adjectif",
+   "fr": "Merveilleux",
+   "level": "1.45",
+   "sources": [
+    "נִפְלָא"
+   ]
+  },
+  "בן משפחה": {
+   "nature": "smikhout",
+   "fr": "Membre de la famille",
+   "level": "1.45",
+   "sources": [
+    "בְּנֵי הַמִּשְׁפָּחָה",
+    "בְּנֵי מִשְׁפָּחָה"
+   ]
+  },
+  "גיס": {
+   "nature": "nom",
+   "fr": "Beau-frère",
+   "level": "1.45",
+   "sources": [
+    "גִּיס"
+   ]
+  },
+  "גיסה": {
+   "nature": "nom",
+   "fr": "Belle-sœur",
+   "level": "1.45",
+   "sources": [
+    "גִּיסָה"
+   ]
+  },
+  "איכות": {
+   "nature": "nom",
+   "fr": "Qualité",
+   "level": "2.01",
+   "sources": [
+    "אֵיכוּת"
+   ]
+  },
+  "הנאה": {
+   "nature": "nom",
+   "fr": "Plaisir",
+   "level": "2.01",
+   "sources": [
+    "הֲנָאָה"
+   ]
+  },
+  "חלום פז": {
+   "nature": "smikhout",
+   "fr": "Rêve d’or, beau rêve",
+   "level": "2.01",
+   "sources": [
+    "חֲלוֹמוֹת פָּז"
+   ]
+  },
+  "סחוט": {
+   "nature": "adjectif",
+   "fr": "Épuisé, pressé",
+   "level": "2.01",
+   "sources": [
+    "סָחוּט"
+   ]
+  },
+  "מעייף": {
+   "nature": "adjectif",
+   "fr": "Fatigant",
+   "level": "2.01",
+   "sources": [
+    "מְעַיֵּיף"
+   ]
+  },
+  "מקלחת": {
+   "nature": "nom",
+   "fr": "Douche",
+   "level": "2.01",
+   "sources": [
+    "מִקְלַחַת"
+   ]
+  },
+  "פקק": {
+   "nature": "nom",
+   "fr": "Bouchon, embouteillage",
+   "level": "2.03",
+   "sources": [
+    "פְּקָק"
+   ]
+  },
+  "מזכירה": {
+   "nature": "nom",
+   "fr": "Répondeur téléphonique",
+   "level": "2.03",
+   "sources": [
+    "מַזְכִּירָה"
+   ]
+  },
+  "הודעה": {
+   "nature": "nom",
+   "fr": "Message",
+   "level": "2.03",
+   "sources": [
+    "הוֹדָעָה"
+   ]
+  },
+  "אופניים": {
+   "nature": "nom",
+   "fr": "Vélo",
+   "level": "2.03",
+   "sources": [
+    "אוֹפַנַּיִם"
+   ]
+  },
+  "חסר": {
+   "nature": "adjectif",
+   "fr": "Manquant",
+   "level": "2.05",
+   "sources": [
+    "חָסֵר"
+   ]
+  },
+  "משרד": {
+   "nature": "nom",
+   "fr": "Bureau (lieu)",
+   "level": "2.05",
+   "sources": [
+    "מִשְׂרָד"
+   ]
+  },
+  "בלגן": {
+   "nature": "nom",
+   "fr": "Bazar, désordre",
+   "level": "2.05",
+   "sources": [
+    "בָּלָגָן"
+   ]
+  },
+  "מזכיר": {
+   "nature": "nom",
+   "fr": "Secrétaire",
+   "level": "2.05",
+   "sources": [
+    "מַזְכִּיר"
+   ]
+  },
+  "מושג": {
+   "nature": "nom",
+   "fr": "Notion",
+   "level": "2.05",
+   "sources": [
+    "מוּשָׂג"
+   ]
+  },
+  "קולגה": {
+   "nature": "nom",
+   "fr": "Collègue",
+   "level": "2.05",
+   "sources": [
+    "קוֹלֵגָה"
+   ]
+  },
+  "דרך": {
+   "nature": "nom",
+   "fr": "Chemin, moyen",
+   "level": "2.05",
+   "sources": [
+    "דֶּרֶךְ"
+   ]
+  },
+  "כבאית": {
+   "nature": "nom",
+   "fr": "Camion de pompiers",
+   "level": "2.08",
+   "sources": [
+    "כַּבָּאִית"
+   ]
+  },
+  "רכבת קלה": {
+   "nature": "groupe",
+   "fr": "Tramway",
+   "level": "2.08",
+   "sources": [
+    "רַכֶּבֶת קַלָּה"
+   ]
+  },
+  "מעולה": {
+   "nature": "adjectif",
+   "fr": "Excellent, super",
+   "level": "2.11",
+   "sources": [
+    "מְעוּלֶּה"
+   ]
+  },
+  "הרשמה": {
+   "nature": "nom",
+   "fr": "Inscription",
+   "level": "2.11",
+   "sources": [
+    "הַרְשָׁמָה"
+   ]
+  },
+  "נהדר": {
+   "nature": "adjectif",
+   "fr": "Génial, magnifique",
+   "level": "2.11",
+   "sources": [
+    "נֶהֱדָר"
+   ]
+  },
+  "עצב": {
+   "nature": "nom",
+   "fr": "Nerf",
+   "level": "2.11",
+   "sources": [
+    "עֶצֶב"
+   ]
+  },
+  "כלי נגינה": {
+   "nature": "smikhout",
+   "fr": "Instrument de musique",
+   "level": "2.11",
+   "sources": [
+    "כְּלִי נְגִינָה",
+    "כְּלִי נְגִינָה"
+   ]
+  },
+  "עצה": {
+   "nature": "nom",
+   "fr": "Conseil",
+   "level": "2.11",
+   "sources": [
+    "עֵצָה"
+   ]
+  },
+  "פסנתר": {
+   "nature": "nom",
+   "fr": "Piano",
+   "level": "2.11",
+   "sources": [
+    "פְּסַנְתֵּר"
+   ]
+  },
+  "תוף": {
+   "nature": "nom",
+   "fr": "Tambour",
+   "level": "2.11",
+   "sources": [
+    "תּוֹף"
+   ]
+  },
+  "עמוס": {
+   "nature": "adjectif",
+   "fr": "Chargé",
+   "level": "2.11",
+   "sources": [
+    "עָמוּס"
+   ]
+  },
+  "מטורף": {
+   "nature": "adjectif",
+   "fr": "Fou",
+   "level": "2.11",
+   "sources": [
+    "מְטוֹרָף"
+   ]
+  },
+  "חוג": {
+   "nature": "nom",
+   "fr": "Cours de loisir, atelier",
+   "level": "2.11",
+   "sources": [
+    "חוּג"
+   ]
+  },
+  "פתרון": {
+   "nature": "nom",
+   "fr": "Solution",
+   "level": "2.13",
+   "sources": [
+    "פִּתְרוֹן"
+   ]
+  },
+  "בלתי אפשרי": {
+   "nature": "adjectif",
+   "fr": "Impossible",
+   "level": "2.13",
+   "sources": [
+    "בִּלְתִּי אֶפְשָׁרִי",
+    "בִּלְתִּי אֶפְשָׁרִי"
+   ]
+  },
+  "קיצי": {
+   "nature": "adjectif",
+   "fr": "Estival",
+   "level": "2.13",
+   "sources": [
+    "קֵיצִי"
+   ]
+  },
+  "משוגע": {
+   "nature": "adjectif",
+   "fr": "Fou",
+   "level": "2.13",
+   "sources": [
+    "מְשֻׁגָּע"
+   ]
+  },
+  "דרכון": {
+   "nature": "nom",
+   "fr": "Passeport",
+   "level": "2.15",
+   "sources": [
+    "דַּרְכּוֹן"
+   ]
+  },
+  "ארנק": {
+   "nature": "nom",
+   "fr": "Portefeuille",
+   "level": "2.15",
+   "sources": [
+    "אַרְנָק"
+   ]
+  },
+  "יעד": {
+   "nature": "nom",
+   "fr": "Destination",
+   "level": "2.15",
+   "sources": [
+    "יַעַד"
+   ]
+  },
+  "שדה תעופה": {
+   "nature": "smikhout",
+   "fr": "Aéroport",
+   "level": "2.15",
+   "sources": [
+    "שְׂדֵה תְּעוּפָה"
+   ]
+  },
+  "שער": {
+   "nature": "nom",
+   "fr": "Porte, portail",
+   "level": "2.15",
+   "sources": [
+    "שַׁעַר"
+   ]
+  },
+  "עיכוב": {
+   "nature": "nom",
+   "fr": "Retard",
+   "level": "2.15",
+   "sources": [
+    "עִיכּוּב"
+   ]
+  },
+  "כרטיס עלייה למטוס": {
+   "nature": "smikhout",
+   "fr": "Carte d'embarquement",
+   "level": "2.15",
+   "sources": [
+    "כַּרְטִיס עֲלִיָּיה לַמָּטוֹס"
+   ]
+  },
+  "ביטחוני": {
+   "nature": "adjectif",
+   "fr": "Sécuritaire",
+   "level": "2.15",
+   "sources": [
+    "בִּיטְחוֹנִי"
+   ]
+  },
+  "מושב": {
+   "nature": "nom",
+   "fr": "Siège",
+   "level": "2.15",
+   "sources": [
+    "מוֹשָׁב"
+   ]
+  },
+  "עקשן": {
+   "nature": "adjectif",
+   "fr": "Têtu",
+   "level": "2.17",
+   "sources": [
+    "עַקְשָׁן"
+   ]
+  },
+  "צפון ארץ": {
+   "nature": "smikhout",
+   "fr": "Nord du pays",
+   "level": "2.19",
+   "sources": [
+    "צְפוֹן הָאָרֶץ"
+   ]
+  },
+  "מזג אוויר": {
+   "nature": "smikhout",
+   "fr": "Météo",
+   "level": "2.19",
+   "sources": [
+    "מֶזֶג הָאֲוִויר"
+   ]
+  },
+  "חדר המתנה": {
+   "nature": "smikhout",
+   "fr": "Salle d'attente",
+   "level": "2.25",
+   "sources": [
+    "חֲדַר הַמְתָּנָה"
+   ]
+  },
+  "מרפאה": {
+   "nature": "nom",
+   "fr": "Cabinet médical",
+   "level": "2.25",
+   "sources": [
+    "מִרְפָּאָה"
+   ]
+  },
+  "כאב": {
+   "nature": "nom",
+   "fr": "Douleur",
+   "level": "2.25",
+   "sources": [
+    "כְּאֵב",
+    "כְּאֵבִים"
+   ]
+  },
+  "בית מרקחת": {
+   "nature": "smikhout",
+   "fr": "Pharmacie",
+   "level": "2.25",
+   "sources": [
+    "בֵּית מִרְקַחַת"
+   ]
+  },
+  "אסור": {
+   "nature": "adjectif",
+   "fr": "Interdit",
+   "level": "2.25",
+   "sources": [
+    "אָסוּר≠מוּתָר"
+   ]
+  },
+  "מותר": {
+   "nature": "adjectif",
+   "fr": "Permis",
+   "level": "2.25",
+   "sources": [
+    "אָסוּר≠מוּתָר"
+   ]
+  },
+  "מחלה מידבקת": {
+   "nature": "groupe",
+   "fr": "Maladie contagieuse",
+   "level": "2.25",
+   "sources": [
+    "מַחֲלָה מִידַּבֶּקֶת",
+    "מַחֲלָה מִדַּבֶּקֶת"
+   ]
+  },
+  "לחץ": {
+   "nature": "nom",
+   "fr": "Pression",
+   "level": "2.27",
+   "sources": [
+    "לַחַץ"
+   ]
+  },
+  "חברה": {
+   "nature": "nom",
+   "fr": "Société",
+   "level": "2.27",
+   "sources": [
+    "חֶבְרָה"
+   ]
+  },
+  "חתונה": {
+   "nature": "nom",
+   "fr": "Mariage",
+   "level": "2.29",
+   "sources": [
+    "חֲתוּנָה"
+   ]
+  },
+  "פרט": {
+   "nature": "nom",
+   "fr": "Détail, information",
+   "level": "2.29",
+   "sources": [
+    "פְּרָט"
+   ]
+  },
+  "משכורת": {
+   "nature": "nom",
+   "fr": "Salaire",
+   "level": "2.29",
+   "sources": [
+    "מַשְׂכּוֹרֶת"
+   ]
+  },
+  "בשורה": {
+   "nature": "nom",
+   "fr": "Annonce, nouvelle",
+   "level": "2.29",
+   "sources": [
+    "בְּשׂוֹרָה"
+   ]
+  },
+  "סגנון": {
+   "nature": "nom",
+   "fr": "Style",
+   "level": "2.29",
+   "sources": [
+    "סִגְנוֹן"
+   ]
+  },
+  "ריאיון": {
+   "nature": "nom",
+   "fr": "Entretien, interview",
+   "level": "2.29",
+   "sources": [
+    "רֵיאָיוֹן"
+   ]
+  },
+  "ייצוגי": {
+   "nature": "adjectif",
+   "fr": "Présentable",
+   "level": "2.29",
+   "sources": [
+    "יִיצּוּגִי"
+   ]
+  },
+  "החלטה": {
+   "nature": "nom",
+   "fr": "Décision",
+   "level": "2.31",
+   "sources": [
+    "הַחְלָטָה"
+   ]
+  },
+  "נשימה": {
+   "nature": "nom",
+   "fr": "Respiration",
+   "level": "2.31",
+   "sources": [
+    "נְשִׁימָה"
+   ]
+  },
+  "זקוק": {
+   "nature": "adjectif",
+   "fr": "Qui a besoin de",
+   "level": "2.31",
+   "sources": [
+    "זָקוּק לְ-"
+   ]
+  },
+  "מוצלח": {
+   "nature": "adjectif",
+   "fr": "Réussi",
+   "level": "2.33",
+   "sources": [
+    "מֻצְלָח",
+    "מוּצְלָח"
+   ]
+  },
+  "בשלן": {
+   "nature": "nom",
+   "fr": "Cuisinier",
+   "level": "2.33",
+   "sources": [
+    "בַּשְׁלָן"
+   ]
+  },
+  "אופה": {
+   "nature": "nom",
+   "fr": "Pâtissier, boulanger",
+   "level": "2.33",
+   "sources": [
+    "אוֹפֶה"
+   ]
+  },
+  "מסובך": {
+   "nature": "adjectif",
+   "fr": "Compliqué",
+   "level": "2.33",
+   "sources": [
+    "מְסֻבָּךְ",
+    "מְסוּבָּךְ"
+   ]
+  },
+  "מצטיין": {
+   "nature": "adjectif",
+   "fr": "Excellent",
+   "level": "2.33",
+   "sources": [
+    "מִצְטַיֵּן",
+    "מִצְטַיֵּין"
+   ]
+  },
+  "קינוח": {
+   "nature": "nom",
+   "fr": "Dessert",
+   "level": "2.33",
+   "sources": [
+    "קִינּוּחַ"
+   ]
+  },
+  "רוב": {
+   "nature": "nom",
+   "fr": "Majorité",
+   "level": "2.33",
+   "sources": [
+    "רוֹב"
+   ]
+  },
+  "מאכל": {
+   "nature": "nom",
+   "fr": "Plat, aliment",
+   "level": "2.33",
+   "sources": [
+    "מַאֲכָל"
+   ]
+  },
+  "מתכון": {
+   "nature": "nom",
+   "fr": "Recette",
+   "level": "2.33",
+   "sources": [
+    "מַתְכּוֹן"
+   ]
+  },
+  "מאפה": {
+   "nature": "nom",
+   "fr": "Pâtisserie",
+   "level": "2.33",
+   "sources": [
+    "מַאֲפֶה"
+   ]
+  },
+  "טעות": {
+   "nature": "nom",
+   "fr": "Erreur",
+   "level": "2.33",
+   "sources": [
+    "טָעוּת"
+   ]
+  },
+  "מובטל": {
+   "nature": "adjectif",
+   "fr": "Au chômage",
+   "level": "2.34",
+   "sources": [
+    "מֻבְטָל",
+    "מוּבְטָל"
+   ]
+  },
+  "חולשה": {
+   "nature": "nom",
+   "fr": "Faiblesse",
+   "level": "2.34",
+   "sources": [
+    "חוּלְשָׁה"
+   ]
+  },
+  "מכור": {
+   "nature": "adjectif",
+   "fr": "Vendu",
+   "level": "2.34",
+   "sources": [
+    "מָכוּר"
+   ]
+  },
+  "ספק": {
+   "nature": "nom",
+   "fr": "Doute",
+   "level": "2.34",
+   "sources": [
+    "סָפֵק"
+   ]
+  },
+  "מדהים": {
+   "nature": "adjectif",
+   "fr": "Incroyable, étonnant",
+   "level": "2.34",
+   "sources": [
+    "מַדְהִים"
+   ]
+  },
+  "תחום": {
+   "nature": "nom",
+   "fr": "Domaine",
+   "level": "2.36",
+   "sources": [
+    "תְּחוּם"
+   ]
+  },
+  "ניסיון": {
+   "nature": "nom",
+   "fr": "Expérience",
+   "level": "2.36",
+   "sources": [
+    "נִיסָּיוֹן"
+   ]
+  },
+  "שאר": {
+   "nature": "nom",
+   "fr": "Reste",
+   "level": "2.36",
+   "sources": [
+    "שְׁאָר"
+   ]
+  },
+  "הנהלה": {
+   "nature": "nom",
+   "fr": "Direction",
+   "level": "2.36",
+   "sources": [
+    "הַנְהָלָה"
+   ]
+  },
+  "חוזה": {
+   "nature": "nom",
+   "fr": "Contrat",
+   "level": "2.36",
+   "sources": [
+    "חוֹזֶה"
+   ]
+  },
+  "משחק": {
+   "nature": "nom",
+   "fr": "Jeu, match",
+   "level": "2.36",
+   "sources": [
+    "מִשְׂחָק"
+   ]
+  },
+  "קבוצה": {
+   "nature": "nom",
+   "fr": "Groupe",
+   "level": "2.36",
+   "sources": [
+    "קְבוּצָה"
+   ]
+  },
+  "קיצוץ": {
+   "nature": "nom",
+   "fr": "Coupe, diminution",
+   "level": "2.36",
+   "sources": [
+    "קִיצּוּץ"
+   ]
+  },
+  "כדורגל": {
+   "nature": "nom",
+   "fr": "Football",
+   "level": "2.36",
+   "sources": [
+    "כַּדּוּרֶגֶל"
+   ]
+  },
+  "אוהד": {
+   "nature": "nom",
+   "fr": "Supporter",
+   "level": "2.36",
+   "sources": [
+    "אוֹהֵד"
+   ]
+  },
+  "ישיבה": {
+   "nature": "nom",
+   "fr": "Réunion",
+   "level": "2.36",
+   "sources": [
+    "יְשִׁיבָה"
+   ]
+  },
+  "פיצוי": {
+   "nature": "nom",
+   "fr": "Indemnité",
+   "level": "2.36",
+   "sources": [
+    "פִּיצּוּי"
+   ]
+  },
+  "מוזמן": {
+   "nature": "adjectif",
+   "fr": "Invité",
+   "level": "2.36",
+   "sources": [
+    "מוּזְמָן"
+   ]
+  },
+  "משמעותי": {
+   "nature": "adjectif",
+   "fr": "Significatif",
+   "level": "2.38",
+   "sources": [
+    "מַשְׁמָעוּתִי"
+   ]
+  },
+  "המלצה": {
+   "nature": "nom",
+   "fr": "Recommandation",
+   "level": "2.38",
+   "sources": [
+    "הַמְלָצָה"
+   ]
+  },
+  "הבטחה": {
+   "nature": "nom",
+   "fr": "Promesse",
+   "level": "2.38",
+   "sources": [
+    "הַבְטָחָה"
+   ]
+  },
+  "הליכה": {
+   "nature": "nom",
+   "fr": "Marche",
+   "level": "2.38",
+   "sources": [
+    "הֲלִיכָה"
+   ]
+  },
+  "פרטי": {
+   "nature": "adjectif",
+   "fr": "Privé",
+   "level": "2.38",
+   "sources": [
+    "פְּרָטִי"
+   ]
+  },
+  "חימום": {
+   "nature": "nom",
+   "fr": "Échauffement, chauffage",
+   "level": "2.38",
+   "sources": [
+    "חִימוּם"
+   ]
+  },
+  "הר": {
+   "nature": "nom",
+   "fr": "Montagne",
+   "level": "2.38",
+   "sources": [
+    "הַר"
+   ]
+  },
+  "השתפרות": {
+   "nature": "nom",
+   "fr": "Amélioration",
+   "level": "2.38",
+   "sources": [
+    "הִשְׁתַּפְּרוּת"
+   ]
+  },
+  "חומר": {
+   "nature": "nom",
+   "fr": "Matière",
+   "level": "2.38",
+   "sources": [
+    "חוֹמֶר"
+   ]
+  },
+  "סיום": {
+   "nature": "nom",
+   "fr": "Fin, terme",
+   "level": "2.38",
+   "sources": [
+    "סִיּוּם"
+   ]
+  },
+  "בזבוז": {
+   "nature": "nom",
+   "fr": "Gâchis",
+   "level": "2.38",
+   "sources": [
+    "בִּיזְבּוּז"
+   ]
+  },
+  "התרגשות": {
+   "nature": "nom",
+   "fr": "Émotion",
+   "level": "2.38",
+   "sources": [
+    "הִתְרַגְּשׁוּת"
+   ]
+  },
+  "התלהבות": {
+   "nature": "nom",
+   "fr": "Enthousiasme",
+   "level": "2.38",
+   "sources": [
+    "הִתְלַהֲבוּת"
+   ]
+  },
+  "שיפור": {
+   "nature": "nom",
+   "fr": "Amélioration",
+   "level": "2.38",
+   "sources": [
+    "שִׁיפּוּר"
+   ]
+  },
+  "קודם": {
+   "nature": "adjectif",
+   "fr": "Précédent",
+   "level": "2.38",
+   "sources": [
+    "קוֹדֵם"
+   ]
+  },
+  "טיפוס הרים": {
+   "nature": "smikhout",
+   "fr": "Escalade, alpinisme",
+   "level": "2.38",
+   "sources": [
+    "טִיפּוּס הָרִים"
+   ]
+  },
+  "התחלה": {
+   "nature": "nom",
+   "fr": "Début",
+   "level": "2.38",
+   "sources": [
+    "הַתְחָלָה"
+   ]
+  },
+  "נבון": {
+   "nature": "adjectif",
+   "fr": "Sensé, raisonnable",
+   "level": "2.38",
+   "sources": [
+    "נָבוֹן"
+   ]
+  },
+  "תנאי": {
+   "nature": "nom",
+   "fr": "Condition",
+   "level": "2.40",
+   "sources": [
+    "תְּנַאי"
+   ]
+  },
+  "סיכוי": {
+   "nature": "nom",
+   "fr": "Chance",
+   "level": "2.40",
+   "sources": [
+    "סִיכּוּי"
+   ]
+  },
+  "שירות תעסוקה": {
+   "nature": "smikhout",
+   "fr": "Service de l'emploi",
+   "level": "2.40",
+   "sources": [
+    "שֵׁירוּת הַתַּעֲסוּקָה"
+   ]
+  },
+  "היכרות": {
+   "nature": "nom",
+   "fr": "Connaissance (rencontre)",
+   "level": "2.40",
+   "sources": [
+    "הֵיכָּרוּת"
+   ]
+  },
+  "מובן": {
+   "nature": "adjectif",
+   "fr": "Clair, compréhensible",
+   "level": "2.40",
+   "sources": [
+    "מוּבָן"
+   ]
+  },
+  "משעמם": {
+   "nature": "adjectif",
+   "fr": "Ennuyeux",
+   "level": "2.42",
+   "sources": [
+    "מְשַׁעֲמֵם"
+   ]
+  },
+  "אחרון": {
+   "nature": "adjectif",
+   "fr": "Dernier",
+   "level": "2.42",
+   "sources": [
+    "אַחֲרוֹן"
+   ]
+  },
+  "מספרה": {
+   "nature": "nom",
+   "fr": "Salon de coiffure",
+   "level": "2.42",
+   "sources": [
+    "מִסְפָּרָה"
+   ]
+  },
+  "מעצבן": {
+   "nature": "adjectif",
+   "fr": "Énervant",
+   "level": "2.42",
+   "sources": [
+    "מְעַצְבֵּן"
+   ]
+  },
+  "סיבה": {
+   "nature": "nom",
+   "fr": "Raison",
+   "level": "2.43",
+   "sources": [
+    "סִיבָּה"
+   ]
+  },
+  "אשם": {
+   "nature": "adjectif",
+   "fr": "Coupable",
+   "level": "2.43",
+   "sources": [
+    "אָשֵׁם"
+   ]
+  },
+  "שובב": {
+   "nature": "adjectif",
+   "fr": "Coquin, espiègle",
+   "level": "2.43",
+   "sources": [
+    "שׁוֹבָב"
+   ]
+  },
+  "מוצדק": {
+   "nature": "adjectif",
+   "fr": "Justifié, valable",
+   "level": "2.43",
+   "sources": [
+    "מוּצְדָּק"
+   ]
+  },
+  "מקולקל": {
+   "nature": "adjectif",
+   "fr": "Abîmé, en panne",
+   "level": "2.43",
+   "sources": [
+    "מְקוּלְקָל"
+   ]
+  },
+  "אצבע": {
+   "nature": "nom",
+   "fr": "Doigt",
+   "level": "2.45",
+   "sources": [
+    "אֶצְבַּע"
+   ]
+  },
+  "דם": {
+   "nature": "nom",
+   "fr": "Sang",
+   "level": "2.45",
+   "sources": [
+    "דָּם"
+   ]
+  },
+  "פצע": {
+   "nature": "nom",
+   "fr": "Blessure, plaie",
+   "level": "2.45",
+   "sources": [
+    "פֶּצַע"
+   ]
+  },
+  "קטנטן": {
+   "nature": "adjectif",
+   "fr": "Tout petit",
+   "level": "2.45",
+   "sources": [
+    "קְטַנְטַן"
+   ]
+  },
+  "מלפפון": {
+   "nature": "nom",
+   "fr": "Concombre",
+   "level": "2.45",
+   "sources": [
+    "מְלָפְפוֹן"
+   ]
+  },
+  "חשק": {
+   "nature": "nom",
+   "fr": "Envie",
+   "level": "2.45",
+   "sources": [
+    "חֵשֶׁק"
+   ]
+  },
+  "יוזמה": {
+   "nature": "nom",
+   "fr": "Initiative",
+   "level": "2.47",
+   "sources": [
+    "יוֹזְמָה"
+   ]
+  },
+  "מסיבת הפתעה": {
+   "nature": "smikhout",
+   "fr": "Fête surprise",
+   "level": "2.47",
+   "sources": [
+    "מְסִיבַּת הַפְתָּעָה"
+   ]
+  },
+  "חבורה": {
+   "nature": "nom",
+   "fr": "Bande d'amis, groupe",
+   "level": "2.47",
+   "sources": [
+    "חֲבוּרָה"
+   ]
+  },
+  "סוד": {
+   "nature": "nom",
+   "fr": "Secret",
+   "level": "2.47",
+   "sources": [
+    "סוֹד"
+   ]
+  },
+  "רווחה": {
+   "nature": "nom",
+   "fr": "Bien-être",
+   "level": "2.47",
+   "sources": [
+    "רְוָוחָה"
+   ]
+  },
+  "מפגש": {
+   "nature": "nom",
+   "fr": "Rencontre, réunion",
+   "level": "2.47",
+   "sources": [
+    "מִפְגָּשׁ"
+   ]
+  },
+  "בית ספר יסודי": {
+   "nature": "groupe",
+   "fr": "École primaire",
+   "level": "2.47",
+   "sources": [
+    "בֵּית סֵפֶר יְסוֹדִי",
+    "בֵּית הַסֵּפֶר הַיְסוֹדִי"
+   ]
+  },
+  "נבוך": {
+   "nature": "adjectif",
+   "fr": "Embarrassé",
+   "level": "2.48",
+   "sources": [
+    "נָבוֹךְ"
+   ]
+  },
+  "מתח": {
+   "nature": "nom",
+   "fr": "Tension, suspense",
+   "level": "2.48",
+   "sources": [
+    "מֶתַח"
+   ]
+  },
+  "ציפייה": {
+   "nature": "nom",
+   "fr": "Attente",
+   "level": "2.48",
+   "sources": [
+    "צִיפִּיָּה"
+   ]
+  },
+  "כבאי": {
+   "nature": "nom",
+   "fr": "Pompier",
+   "level": "2.49",
+   "sources": [
+    "כַּבַּאי"
+   ]
+  },
+  "שריפה": {
+   "nature": "nom",
+   "fr": "Incendie",
+   "level": "2.49",
+   "sources": [
+    "שְׂרֵיפָה"
+   ]
+  },
+  "תרבות": {
+   "nature": "nom",
+   "fr": "Culture",
+   "level": "2.49",
+   "sources": [
+    "תַּרְבּוּת"
+   ]
+  },
+  "זמן איכות": {
+   "nature": "smikhout",
+   "fr": "Moment privilégié",
+   "level": "2.49",
+   "sources": [
+    "זְמַן אֵיכוּת"
+   ]
+  },
+  "מרתק": {
+   "nature": "adjectif",
+   "fr": "Passionnant",
+   "level": "2.50",
+   "sources": [
+    "מְרַתֵּק"
+   ]
+  },
+  "בלתי נסבל": {
+   "nature": "adjectif",
+   "fr": "Insupportable",
+   "level": "2.50",
+   "sources": [
+    "בִּלְתִּי נִסְבָּל"
+   ]
+  },
+  "מוכרח": {
+   "nature": "adjectif",
+   "fr": "Obligé, forcé",
+   "level": "2.50",
+   "sources": [
+    "מֻוכְרָח"
+   ]
+  },
+  "מצב": {
+   "nature": "nom",
+   "fr": "Situation, état",
+   "level": "3.01",
+   "sources": [
+    "מַצָּב"
+   ]
+  },
+  "נואש": {
+   "nature": "adjectif",
+   "fr": "Désespéré",
+   "level": "3.01",
+   "sources": [
+    "נוֹאָשׁ"
+   ]
+  },
+  "אפשרות": {
+   "nature": "nom",
+   "fr": "Possibilité",
+   "level": "3.01",
+   "sources": [
+    "אֶפְשָׁרוּת"
+   ]
+  },
+  "חו\"ל": {
+   "nature": "nom",
+   "fr": "Étranger (hors du pays)",
+   "level": "3.01",
+   "sources": [
+    "חוּ\"ל"
+   ]
+  },
+  "קושי": {
+   "nature": "nom",
+   "fr": "Difficulté",
+   "level": "3.01",
+   "sources": [
+    "קוֹשִׁי"
+   ]
+  },
+  "כלכלי": {
+   "nature": "adjectif",
+   "fr": "Économique",
+   "level": "3.01",
+   "sources": [
+    "כַּלְכָּלִי"
+   ]
+  },
+  "מנכ\"ל": {
+   "nature": "nom",
+   "fr": "Directeur général",
+   "level": "3.01",
+   "sources": [
+    "מַנְכָּ\"ל"
+   ]
+  },
+  "פיטורין": {
+   "nature": "nom",
+   "fr": "Licenciement",
+   "level": "3.01",
+   "sources": [
+    "פִּיטוּרִין"
+   ]
+  },
+  "דו פרצופי": {
+   "nature": "adjectif",
+   "fr": "Hypocrite",
+   "level": "3.02",
+   "sources": [
+    "דּוּ פַּרְצוּפִי"
+   ]
+  },
+  "צבוע": {
+   "nature": "adjectif",
+   "fr": "Hypocrite, coloré",
+   "level": "3.02",
+   "sources": [
+    "צָבוּעַ"
+   ]
+  },
+  "צביעות": {
+   "nature": "nom",
+   "fr": "Hypocrisie",
+   "level": "3.02",
+   "sources": [
+    "צְבִיעוּת"
+   ]
+  },
+  "כן": {
+   "nature": "adjectif",
+   "fr": "Sincère",
+   "level": "3.02",
+   "sources": [
+    "כֵּן, הָגוּן"
+   ]
+  },
+  "הגון": {
+   "nature": "adjectif",
+   "fr": "Honnête",
+   "level": "3.02",
+   "sources": [
+    "כֵּן, הָגוּן"
+   ]
+  },
+  "כנות": {
+   "nature": "nom",
+   "fr": "Sincérité",
+   "level": "3.02",
+   "sources": [
+    "כֵּנוּת, הֲגִינוּת"
+   ]
+  },
+  "הגינות": {
+   "nature": "nom",
+   "fr": "Honnêteté",
+   "level": "3.02",
+   "sources": [
+    "כֵּנוּת, הֲגִינוּת"
+   ]
+  },
+  "רשת": {
+   "nature": "nom",
+   "fr": "Réseau",
+   "level": "3.03",
+   "sources": [
+    "רֶשֶׁת"
+   ]
+  },
+  "קשר": {
+   "nature": "nom",
+   "fr": "Lien",
+   "level": "3.03",
+   "sources": [
+    "קֶשֶׁר"
+   ]
+  },
+  "חברתי": {
+   "nature": "adjectif",
+   "fr": "Social",
+   "level": "3.03",
+   "sources": [
+    "חֶבְרָתִי"
+   ]
+  },
+  "גבול": {
+   "nature": "nom",
+   "fr": "Limite, frontière",
+   "level": "3.03",
+   "sources": [
+    "גְּבוּל"
+   ]
+  },
+  "אינספור": {
+   "nature": "adjectif",
+   "fr": "Innombrable",
+   "level": "3.03",
+   "sources": [
+    "אֵינְסְפוֹר"
+   ]
+  },
+  "חמור": {
+   "nature": "adjectif",
+   "fr": "Grave",
+   "level": "3.03",
+   "sources": [
+    "חָמוּר"
+   ]
+  },
+  "יתרון": {
+   "nature": "nom",
+   "fr": "Avantage",
+   "level": "3.03",
+   "sources": [
+    "יִתְרוֹן"
+   ]
+  },
+  "מערכת יחסים": {
+   "nature": "smikhout",
+   "fr": "Relation",
+   "level": "3.03",
+   "sources": [
+    "מַעֲרֶכֶת יְחָסִים"
+   ]
+  },
+  "חיסרון": {
+   "nature": "nom",
+   "fr": "Inconvénient",
+   "level": "3.03",
+   "sources": [
+    "חִסָּרוֹן"
+   ]
+  },
+  "קנאה": {
+   "nature": "nom",
+   "fr": "Jalousie",
+   "level": "3.03",
+   "sources": [
+    "קִנְאָה"
+   ]
+  },
+  "התמכרות": {
+   "nature": "nom",
+   "fr": "Dépendance, addiction",
+   "level": "3.03",
+   "sources": [
+    "הִתְמַכְּרוּת"
+   ]
+  },
+  "ידע": {
+   "nature": "nom",
+   "fr": "Connaissance",
+   "level": "3.03",
+   "sources": [
+    "יֶדַע"
+   ]
+  },
+  "חרדה": {
+   "nature": "nom",
+   "fr": "Anxiété",
+   "level": "3.03",
+   "sources": [
+    "חֲרָדָה"
+   ]
+  },
+  "עסק": {
+   "nature": "nom",
+   "fr": "Affaire, entreprise",
+   "level": "3.04",
+   "sources": [
+    "עֵסֶק"
+   ]
+  },
+  "מסוגל": {
+   "nature": "adjectif",
+   "fr": "Capable",
+   "level": "3.04",
+   "sources": [
+    "מְסוּגָּל"
+   ]
+  },
+  "מאמץ": {
+   "nature": "nom",
+   "fr": "Effort",
+   "level": "3.04",
+   "sources": [
+    "מַאֲמָץ"
+   ]
+  },
+  "שיתוף פעולה": {
+   "nature": "smikhout",
+   "fr": "Collaboration, partenariat",
+   "level": "3.04",
+   "sources": [
+    "שִׁיתּוּף פְּעוּלָּה"
+   ]
+  },
+  "סיפוק": {
+   "nature": "nom",
+   "fr": "Satisfaction",
+   "level": "3.04",
+   "sources": [
+    "סִיפּוּק"
+   ]
+  },
+  "פעולה": {
+   "nature": "nom",
+   "fr": "Action",
+   "level": "3.04",
+   "sources": [
+    "פְּעוּלָּה"
+   ]
+  },
+  "עצום": {
+   "nature": "adjectif",
+   "fr": "Énorme",
+   "level": "3.04",
+   "sources": [
+    "עָצוּם"
+   ]
+  },
+  "מתוסכל": {
+   "nature": "adjectif",
+   "fr": "Frustré",
+   "level": "3.04",
+   "sources": [
+    "מְתוּסְכָּל"
+   ]
+  },
+  "רצון": {
+   "nature": "nom",
+   "fr": "Volonté",
+   "level": "3.04",
+   "sources": [
+    "רָצוֹן"
+   ]
+  },
+  "מוקף": {
+   "nature": "adjectif",
+   "fr": "Entouré",
+   "level": "3.05",
+   "sources": [
+    "מוּקָף ב-"
+   ]
+  },
+  "גבורה": {
+   "nature": "nom",
+   "fr": "Héroïsme",
+   "level": "3.05",
+   "sources": [
+    "גְּבוּרָה"
+   ]
+  },
+  "אויב": {
+   "nature": "nom",
+   "fr": "Ennemi",
+   "level": "3.05",
+   "sources": [
+    "אוֹיֵב"
+   ]
+  },
+  "נס": {
+   "nature": "nom",
+   "fr": "Miracle",
+   "level": "3.05",
+   "sources": [
+    "נֵס"
+   ]
+  },
+  "ירדני": {
+   "nature": "adjectif",
+   "fr": "Jordanien",
+   "level": "3.05",
+   "sources": [
+    "יַרְדֵּנִי"
+   ]
+  },
+  "הכרזה": {
+   "nature": "nom",
+   "fr": "Déclaration, proclamation",
+   "level": "3.05",
+   "sources": [
+    "הַכְרָזָה"
+   ]
+  },
+  "מאוחד": {
+   "nature": "adjectif",
+   "fr": "Uni, unifié",
+   "level": "3.05",
+   "sources": [
+    "מְאוּחָד"
+   ]
+  },
+  "צעיר": {
+   "nature": "adjectif",
+   "fr": "Jeune",
+   "level": "3.05",
+   "sources": [
+    "צָעִיר"
+   ]
+  },
+  "בירה": {
+   "nature": "nom",
+   "fr": "Capitale",
+   "level": "3.05",
+   "sources": [
+    "בִּירָה"
+   ]
+  },
+  "מדינת ערב": {
+   "nature": "smikhout",
+   "fr": "État arabe",
+   "level": "3.05",
+   "sources": [
+    "מְדִינוֹת עֲרָב"
+   ]
+  },
+  "נצחי": {
+   "nature": "adjectif",
+   "fr": "Éternel, intemporel",
+   "level": "3.05",
+   "sources": [
+    "נִצְחִי"
+   ]
+  },
+  "מלחמת עצמאות": {
+   "nature": "smikhout",
+   "fr": "Guerre d'indépendance",
+   "level": "3.05",
+   "sources": [
+    "מִלְחֶמֶת הָעַצְמָאוּת"
+   ]
+  },
+  "מגוון": {
+   "nature": "adjectif",
+   "fr": "Diversifié",
+   "level": "3.06",
+   "sources": [
+    "מְגֻוָּן"
+   ]
+  },
+  "רפואה": {
+   "nature": "nom",
+   "fr": "Médecine",
+   "level": "3.06",
+   "sources": [
+    "רְפוּאָה"
+   ]
+  },
+  "תעשייה": {
+   "nature": "nom",
+   "fr": "Industrie",
+   "level": "3.06",
+   "sources": [
+    "תַּעֲשִׂיָּה"
+   ]
+  },
+  "הגנה": {
+   "nature": "nom",
+   "fr": "Défense, protection",
+   "level": "3.06",
+   "sources": [
+    "הֲגָנָה"
+   ]
+  },
+  "מערכת בריאות": {
+   "nature": "smikhout",
+   "fr": "Système de santé",
+   "level": "3.06",
+   "sources": [
+    "מַעֲרֶכֶת בְּרִיאוּת"
+   ]
+  },
+  "צוות": {
+   "nature": "nom",
+   "fr": "Équipe, équipage",
+   "level": "3.06",
+   "sources": [
+    "צֶוֶות"
+   ]
+  },
+  "רמה": {
+   "nature": "nom",
+   "fr": "Niveau",
+   "level": "3.06",
+   "sources": [
+    "רָמָה"
+   ]
+  },
+  "רפואי": {
+   "nature": "adjectif",
+   "fr": "Médical",
+   "level": "3.06",
+   "sources": [
+    "רְפוּאִי"
+   ]
+  },
+  "אוכלוסייה": {
+   "nature": "nom",
+   "fr": "Population",
+   "level": "3.06",
+   "sources": [
+    "אוּכְלוּסִיָּה"
+   ]
+  },
+  "אזרח": {
+   "nature": "nom",
+   "fr": "Citoyen",
+   "level": "3.06",
+   "sources": [
+    "אֶזְרָח"
+   ]
+  },
+  "מיעוט": {
+   "nature": "nom",
+   "fr": "Minorité",
+   "level": "3.06",
+   "sources": [
+    "מִיעוּט"
+   ]
+  },
+  "צורך": {
+   "nature": "nom",
+   "fr": "Besoin",
+   "level": "3.07",
+   "sources": [
+    "צְרָכִים"
+   ]
+  },
+  "טופס": {
+   "nature": "nom",
+   "fr": "Formulaire",
+   "level": "3.07",
+   "sources": [
+    "טוֹפֶס"
+   ]
+  },
+  "פרס": {
+   "nature": "nom",
+   "fr": "Prix",
+   "level": "3.07",
+   "sources": [
+    "פְּרָס"
+   ]
+  },
+  "משמעות": {
+   "nature": "nom",
+   "fr": "Signification",
+   "level": "3.07",
+   "sources": [
+    "מַשְׁמָעוּת"
+   ]
+  },
+  "תקופה": {
+   "nature": "nom",
+   "fr": "Époque, période",
+   "level": "3.07",
+   "sources": [
+    "תְּקוּפָה"
+   ]
+  },
+  "פרנסה": {
+   "nature": "nom",
+   "fr": "Subsistance",
+   "level": "3.07",
+   "sources": [
+    "פַּרְנָסָה"
+   ]
+  },
+  "מגדל": {
+   "nature": "nom",
+   "fr": "Tour",
+   "level": "3.08",
+   "sources": [
+    "מִגְדָּל"
+   ]
+  },
+  "מעלית": {
+   "nature": "nom",
+   "fr": "Ascenseur",
+   "level": "3.08",
+   "sources": [
+    "מַעֲלִית"
+   ]
+  },
+  "מדרגה": {
+   "nature": "nom",
+   "fr": "Marche d'escalier",
+   "level": "3.08",
+   "sources": [
+    "מַדְרֵגָה"
+   ]
+  },
+  "צר": {
+   "nature": "adjectif",
+   "fr": "Étroit",
+   "level": "3.08",
+   "sources": [
+    "צַר ≠ רָחָב"
+   ]
+  },
+  "רחב": {
+   "nature": "adjectif",
+   "fr": "Large",
+   "level": "3.08",
+   "sources": [
+    "צַר ≠ רָחָב"
+   ]
+  },
+  "שיחה": {
+   "nature": "nom",
+   "fr": "Conversation",
+   "level": "3.08",
+   "sources": [
+    "שִׂיחָה"
+   ]
+  },
+  "קור רוח": {
+   "nature": "smikhout",
+   "fr": "Sang-froid",
+   "level": "3.08",
+   "sources": [
+    "קוֹר רוּחַ"
+   ]
+  },
+  "מנוחה": {
+   "nature": "nom",
+   "fr": "Repos",
+   "level": "3.09",
+   "sources": [
+    "מְנוּחָה"
+   ]
+  },
+  "מומחה": {
+   "nature": "nom",
+   "fr": "Spécialiste",
+   "level": "3.09",
+   "sources": [
+    "מוּמְחֶה"
+   ]
+  },
+  "תקוע": {
+   "nature": "adjectif",
+   "fr": "Coincé",
+   "level": "4.01",
+   "sources": [
+    "תָּקוּעַ"
+   ]
+  },
+  "בטון": {
+   "nature": "nom",
+   "fr": "Béton",
+   "level": "4.01",
+   "sources": [
+    "בֵּטוֹן"
+   ]
+  },
+  "גבס": {
+   "nature": "nom",
+   "fr": "Plâtre",
+   "level": "4.01",
+   "sources": [
+    "גֶּבֶס"
+   ]
+  },
+  "ביטוח": {
+   "nature": "nom",
+   "fr": "Assurance",
+   "level": "4.01",
+   "sources": [
+    "בִּיטוּחַ"
+   ]
+  },
+  "עמוד": {
+   "nature": "nom",
+   "fr": "Colonne, poteau, page",
+   "level": "4.01",
+   "sources": [
+    "עַמּוּד"
+   ]
+  },
+  "עמוד בית": {
+   "nature": "smikhout",
+   "fr": "Page d'accueil",
+   "level": "4.01",
+   "sources": [
+    "עַמּוּד הַבַּיִת"
+   ]
+  },
+  "רקמה": {
+   "nature": "nom",
+   "fr": "Broderie, tissu",
+   "level": "4.02",
+   "sources": [
+    "רִיקְמָה"
+   ]
+  },
+  "צד": {
+   "nature": "nom",
+   "fr": "Côté",
+   "level": "4.02",
+   "sources": [
+    "צַד"
+   ]
+  },
+  "חשוך": {
+   "nature": "adjectif",
+   "fr": "Sombre",
+   "level": "4.02",
+   "sources": [
+    "חָשׁוּךְ"
+   ]
+  },
+  "מנורת תלייה": {
+   "nature": "smikhout",
+   "fr": "Plafonnier",
+   "level": "4.02",
+   "sources": [
+    "מְנוֹרַת תְּלִיָּה"
+   ]
+  },
+  "תשלום": {
+   "nature": "nom",
+   "fr": "Paiement, versement",
+   "level": "4.02",
+   "sources": [
+    "תַּשְׁלוּם"
+   ]
+  },
+  "מציאות": {
+   "nature": "nom",
+   "fr": "Réalité",
+   "level": "4.02",
+   "sources": [
+    "מְצִיאוּת"
+   ]
+  },
+  "מורכב": {
+   "nature": "adjectif",
+   "fr": "Complexe",
+   "level": "4.02",
+   "sources": [
+    "מוּרְכָּב"
+   ]
+  },
+  "מחיצה": {
+   "nature": "nom",
+   "fr": "Cloison",
+   "level": "4.02",
+   "sources": [
+    "מְחִיצָה"
+   ]
+  },
+  "שטח": {
+   "nature": "nom",
+   "fr": "Terrain, territoire",
+   "level": "4.02",
+   "sources": [
+    "שֶׁטַח"
+   ]
+  },
+  "קווץ": {
+   "nature": "nom",
+   "fr": "Réduction",
+   "level": "4.02",
+   "sources": [
+    "קְווֹץ'"
+   ]
+  },
+  "מרכיב": {
+   "nature": "nom",
+   "fr": "Installateur, monteur de meubles",
+   "level": "4.02",
+   "sources": [
+    "מַרְכִּיב"
+   ]
+  },
+  "בריכה": {
+   "nature": "nom",
+   "fr": "Piscine",
+   "level": "4.03",
+   "sources": [
+    "בְּרֵיכָה"
+   ]
+  },
+  "קטע": {
+   "nature": "nom",
+   "fr": "Morceau, extrait",
+   "level": "4.03",
+   "sources": [
+    "קֶטַע"
+   ]
+  },
+  "אוויר": {
+   "nature": "nom",
+   "fr": "Air",
+   "level": "4.03",
+   "sources": [
+    "אֲוִויר"
+   ]
+  },
+  "כוכבית": {
+   "nature": "nom",
+   "fr": "Astérisque",
+   "level": "4.03",
+   "sources": [
+    "כּוֹכָבִית"
+   ]
+  },
+  "המחשה": {
+   "nature": "nom",
+   "fr": "Démonstration",
+   "level": "4.04",
+   "sources": [
+    "הַמְחָשָׁה"
+   ]
+  },
+  "אריזה": {
+   "nature": "nom",
+   "fr": "Emballage",
+   "level": "4.04",
+   "sources": [
+    "אֲרִיזָה"
+   ]
+  },
+  "מיחזור": {
+   "nature": "nom",
+   "fr": "Recyclage",
+   "level": "4.04",
+   "sources": [
+    "מִיחְזוּר"
+   ]
+  },
+  "פח": {
+   "nature": "nom",
+   "fr": "Poubelle",
+   "level": "4.04",
+   "sources": [
+    "פַּח"
+   ]
+  },
+  "נכד": {
+   "nature": "nom",
+   "fr": "Petit-fils",
+   "level": "4.04",
+   "sources": [
+    "נֶכֶד"
+   ]
+  },
+  "נין": {
+   "nature": "nom",
+   "fr": "Arrière-petit-fils",
+   "level": "4.04",
+   "sources": [
+    "נִין"
+   ]
+  },
+  "שיננית": {
+   "nature": "nom",
+   "fr": "Hygiéniste dentaire",
+   "level": "4.04",
+   "sources": [
+    "שִׁינָּנִית"
+   ]
+  },
+  "קפיץ": {
+   "nature": "nom",
+   "fr": "Ressort",
+   "level": "4.04",
+   "sources": [
+    "קְפִיץ"
+   ]
+  },
+  "קרע": {
+   "nature": "nom",
+   "fr": "Déchirure",
+   "level": "4.04",
+   "sources": [
+    "קֶרַע"
+   ]
+  },
+  "אחוז": {
+   "nature": "nom",
+   "fr": "Pour cent, pourcentage",
+   "level": "4.05",
+   "sources": [
+    "אָחוּז"
+   ]
+  },
+  "פליטה": {
+   "nature": "nom",
+   "fr": "Émission de polluants",
+   "level": "4.05",
+   "sources": [
+    "פְּלִיטָה"
+   ]
+  },
+  "מסילה": {
+   "nature": "nom",
+   "fr": "Voie ferrée",
+   "level": "4.05",
+   "sources": [
+    "מְסִילָּה"
+   ]
+  },
+  "מזהם": {
+   "nature": "nom",
+   "fr": "Polluant",
+   "level": "4.05",
+   "sources": [
+    "מְזַהֵם"
+   ]
+  },
+  "השבתה": {
+   "nature": "nom",
+   "fr": "Désactivation, arrêt",
+   "level": "4.05",
+   "sources": [
+    "הַשְׁבָּתָה"
+   ]
+  },
+  "אמין": {
+   "nature": "adjectif",
+   "fr": "Fiable, crédible",
+   "level": "4.05",
+   "sources": [
+    "אָמִין"
+   ]
+  },
+  "אי נוחות": {
+   "nature": "smikhout",
+   "fr": "Inconfort",
+   "level": "4.05",
+   "sources": [
+    "אִי נוֹחוּת"
+   ]
+  },
+  "שינוי": {
+   "nature": "nom",
+   "fr": "Changement",
+   "level": "4.05",
+   "sources": [
+    "שִׁינּוּי"
+   ]
+  },
+  "תחבורה": {
+   "nature": "nom",
+   "fr": "Transport",
+   "level": "4.05",
+   "sources": [
+    "תַּחְבּוּרָה"
+   ]
+  },
+  "תהליך": {
+   "nature": "nom",
+   "fr": "Processus",
+   "level": "4.05",
+   "sources": [
+    "תַּהֲלִיךְ"
+   ]
+  },
+  "מקטע": {
+   "nature": "nom",
+   "fr": "Segment, section",
+   "level": "4.05",
+   "sources": [
+    "מִקְטָע"
+   ]
+  },
+  "חשמול": {
+   "nature": "nom",
+   "fr": "Électrification",
+   "level": "4.05",
+   "sources": [
+    "חִשְׁמוּל"
+   ]
+  },
+  "קו": {
+   "nature": "nom",
+   "fr": "Ligne",
+   "level": "4.05",
+   "sources": [
+    "קַו"
+   ]
+  },
+  "שלב": {
+   "nature": "nom",
+   "fr": "Étape",
+   "level": "4.05",
+   "sources": [
+    "שָׁלָב"
+   ]
+  },
+  "תוואי": {
+   "nature": "nom",
+   "fr": "Tracé, trajet",
+   "level": "4.05",
+   "sources": [
+    "תְּוַואי"
+   ]
+  },
+  "טבע": {
+   "nature": "nom",
+   "fr": "Nature",
+   "level": "4.06",
+   "sources": [
+    "טֶבַע"
+   ]
+  },
+  "תורה": {
+   "nature": "nom",
+   "fr": "Enseignement, théorie",
+   "level": "4.06",
+   "sources": [
+    "תּוֹרָה"
+   ]
+  },
+  "טעם": {
+   "nature": "nom",
+   "fr": "Goût",
+   "level": "4.06",
+   "sources": [
+    "טַעַם"
+   ]
+  },
+  "שלם": {
+   "nature": "adjectif",
+   "fr": "Entier, complet",
+   "level": "4.06",
+   "sources": [
+    "שָׁלֵם"
+   ]
+  },
+  "חתיכה": {
+   "nature": "nom",
+   "fr": "Morceau",
+   "level": "4.06",
+   "sources": [
+    "חֲתִיכָה"
+   ]
+  },
+  "שלוק": {
+   "nature": "nom",
+   "fr": "Gorgée",
+   "level": "4.06",
+   "sources": [
+    "שְׁלוּק"
+   ]
+  },
+  "דירוג": {
+   "nature": "nom",
+   "fr": "Classement",
+   "level": "4.06",
+   "sources": [
+    "דֵּירוּג"
+   ]
+  },
+  "פינוק": {
+   "nature": "nom",
+   "fr": "Plaisir, gâterie",
+   "level": "4.06",
+   "sources": [
+    "פִּינוּק"
+   ]
+  },
+  "עסיסי": {
+   "nature": "adjectif",
+   "fr": "Juteux, savoureux",
+   "level": "4.06",
+   "sources": [
+    "עֲסִיסִי"
+   ]
+  },
+  "מרגש": {
+   "nature": "adjectif",
+   "fr": "Émouvant",
+   "level": "4.06",
+   "sources": [
+    "מְרַגֵּשׁ"
+   ]
+  },
+  "התלמדות": {
+   "nature": "nom",
+   "fr": "Apprentissage, période d’essai",
+   "level": "4.06",
+   "sources": [
+    "הִתְלַמְּדוּת"
+   ]
+  },
+  "נציג": {
+   "nature": "nom",
+   "fr": "Représentant, agent, opérateur, téléconseiller",
+   "level": "4.08",
+   "sources": [
+    "נָצִיג"
+   ]
+  },
+  "מר": {
+   "nature": "nom",
+   "fr": "Monsieur",
+   "level": "4.08",
+   "sources": [
+    "מַר"
+   ]
+  },
+  "מוסך": {
+   "nature": "nom",
+   "fr": "Garage",
+   "level": "4.08",
+   "sources": [
+    "מוּסָךְ"
+   ]
+  },
+  "התחייבות": {
+   "nature": "nom",
+   "fr": "Engagement",
+   "level": "4.08",
+   "sources": [
+    "הִתְחַיְּיבוּת"
+   ]
+  },
+  "גמל": {
+   "nature": "nom",
+   "fr": "Chameau",
+   "level": "4.08",
+   "sources": [
+    "גָּמָל"
+   ]
+  },
+  "ישיר": {
+   "nature": "adjectif",
+   "fr": "Direct",
+   "level": "4.08",
+   "sources": [
+    "יָשִׁיר"
+   ]
+  },
+  "מוקד": {
+   "nature": "nom",
+   "fr": "Centre téléphonique",
+   "level": "4.09",
+   "sources": [
+    "מוֹקֵד"
+   ]
+  },
+  "סוכן": {
+   "nature": "nom",
+   "fr": "Agent",
+   "level": "4.09",
+   "sources": [
+    "סוֹכֵן"
+   ]
+  },
+  "בולען": {
+   "nature": "nom",
+   "fr": "Doline",
+   "level": "4.09",
+   "sources": [
+    "בּוֹלְעָן"
+   ]
+  },
+  "תת קרקעי": {
+   "nature": "adjectif",
+   "fr": "Souterrain",
+   "level": "4.09",
+   "sources": [
+    "תַּת קַרְקָעִי"
+   ]
+  },
+  "בור": {
+   "nature": "nom",
+   "fr": "Trou, fossé, gouffre",
+   "level": "4.09",
+   "sources": [
+    "בּוֹר"
+   ]
+  },
+  "אדמה": {
+   "nature": "nom",
+   "fr": "Terre, sol",
+   "level": "4.09",
+   "sources": [
+    "אֲדָמָה"
+   ]
+  }
+ },
+ "supprimes": [
+  {
+   "source": "מָה ?",
+   "fr": "Quoi?",
+   "raison": "Pronom interrogatif"
+  },
+  {
+   "source": "בְּ-",
+   "fr": "Dans, en",
+   "raison": "Préposition"
+  },
+  {
+   "source": "זֶה",
+   "fr": "C'est",
+   "raison": "Pronom démonstratif"
+  },
+  {
+   "source": "מִי ?",
+   "fr": "Qui ?",
+   "raison": "Pronom interrogatif"
+  },
+  {
+   "source": "גַּם",
+   "fr": "Aussi",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "אֵיפֹה ?",
+   "fr": "Où ?",
+   "raison": "Adverbe interrogatif"
+  },
+  {
+   "source": "לֹא ≠ כֵּן",
+   "fr": "Pas, non ≠ oui",
+   "raison": "Mots de négation et d’affirmation"
+  },
+  {
+   "source": "עִבְרִית",
+   "fr": "Hébreu (langue)",
+   "raison": "Nom de langue"
+  },
+  {
+   "source": "תֵל אָבִיב",
+   "fr": "Tel aviv",
+   "raison": "Nom propre de ville"
+  },
+  {
+   "source": "זֹאת",
+   "fr": "C'est",
+   "raison": "Pronom démonstratif"
+  },
+  {
+   "source": "מֵאֵיפֹה ?",
+   "fr": "D'où ?",
+   "raison": "Adverbe interrogatif avec préposition"
+  },
+  {
+   "source": "לְ-",
+   "fr": "À",
+   "raison": "Préposition"
+  },
+  {
+   "source": "מִ-",
+   "fr": "De (provenance)",
+   "raison": "Préposition"
+  },
+  {
+   "source": "פָּרִיז",
+   "fr": "Paris",
+   "raison": "Nom propre de ville"
+  },
+  {
+   "source": "יְרוּשָׁלַיִם",
+   "fr": "Jérusalem",
+   "raison": "Nom propre de ville"
+  },
+  {
+   "source": "לְאָן",
+   "fr": "(Vers) où ?",
+   "raison": "Adverbe interrogatif"
+  },
+  {
+   "source": "אֲבָל",
+   "fr": "Mais",
+   "raison": "Conjonction"
+  },
+  {
+   "source": "עַל יַד",
+   "fr": "À côté",
+   "raison": "Locution prépositive"
+  },
+  {
+   "source": "מוּקְדָם",
+   "fr": "Tôt",
+   "raison": "Adverbe dans ce sens"
+  },
+  {
+   "source": "הַרְבֵּה",
+   "fr": "Beaucoup",
+   "raison": "Adverbe de quantité"
+  },
+  {
+   "source": "כַּמּוּבָן",
+   "fr": "Évidemment",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "בְּיַחַד",
+   "fr": "Ensemble",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "יוֹתֵר טוֹב",
+   "fr": "Mieux (plus bien)",
+   "raison": "Locution comparative"
+  },
+  {
+   "source": "שֶׁל",
+   "fr": "De (appartenance)",
+   "raison": "Préposition d'appartenance"
+  },
+  {
+   "source": "כִּמְעַט",
+   "fr": "Presque",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "כָּל",
+   "fr": "Tout",
+   "raison": "Déterminant de totalité"
+  },
+  {
+   "source": "אַחַר כָּךְ",
+   "fr": "Ensuite",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "עַכְשָׁיו",
+   "fr": "Maintenant",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "אַחֲרֵי",
+   "fr": "Après",
+   "raison": "Préposition"
+  },
+  {
+   "source": "הֲכִי",
+   "fr": "Le, la, les plus",
+   "raison": "Adverbe de superlatif"
+  },
+  {
+   "source": "נָעִים מְאוֹד",
+   "fr": "enchanté",
+   "raison": "Formule de salutation"
+  },
+  {
+   "source": "רַק",
+   "fr": "Seulement",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "בְּבַקָּשָׁה",
+   "fr": "S'il vous plait, de rien",
+   "raison": "Formule de politesse"
+  },
+  {
+   "source": "תּוֹדָה רַבָּה",
+   "fr": "Merci beaucoup",
+   "raison": "Formule de remerciement"
+  },
+  {
+   "source": "לִפְנֵי ≠ אַחֲרֵי",
+   "fr": "avant ≠ après",
+   "raison": "Prépositions"
+  },
+  {
+   "source": "צָרְפַת",
+   "fr": "France",
+   "raison": "Nom propre de pays"
+  },
+  {
+   "source": "אַנְגְּלִיָּה",
+   "fr": "Angleterre",
+   "raison": "Nom propre de pays"
+  },
+  {
+   "source": "אַרְצוֹת הַבְּרִית",
+   "fr": "États-unis",
+   "raison": "Nom propre de pays."
+  },
+  {
+   "source": "רוּסְיָה",
+   "fr": "Russie",
+   "raison": "Nom propre de pays."
+  },
+  {
+   "source": "הוּא מִצָּרְפַת",
+   "fr": "Il est de France",
+   "raison": "Phrase, non une entrée nominale ou adjectivale."
+  },
+  {
+   "source": "הוּא מְדַבֵּר צָרְפָתִית",
+   "fr": "Il parle français",
+   "raison": "Phrase contenant un nom de langue."
+  },
+  {
+   "source": "הִיא מִיִּשְׂרָאֵל",
+   "fr": "Elle est d'Israël",
+   "raison": "Phrase contenant un nom propre de pays."
+  },
+  {
+   "source": "הִיא מְדַבֶּרֶת עִבְרִית",
+   "fr": "Elle parle hébreu",
+   "raison": "Phrase contenant un nom de langue."
+  },
+  {
+   "source": "עַד",
+   "fr": "Jusqu'à",
+   "raison": "Préposition."
+  },
+  {
+   "source": "מְאוּחָר ≠ מוּקְדָּם",
+   "fr": "Tard ≠ tôt",
+   "raison": "Adverbes dans le sens donné : tard, tôt."
+  },
+  {
+   "source": "שָׁם ≠ פֹּה",
+   "fr": "Là-bas ≠ ici",
+   "raison": "Adverbes de lieu."
+  },
+  {
+   "source": "שׁוּב = עוֹד פַּעַם",
+   "fr": "Une fois de plus",
+   "raison": "Adverbe et locution adverbiale"
+  },
+  {
+   "source": "רוֹמָא",
+   "fr": "Rome",
+   "raison": "Nom propre de ville"
+  },
+  {
+   "source": "יוֹתֵר",
+   "fr": "Plus",
+   "raison": "Adverbe de comparaison"
+  },
+  {
+   "source": "מַמָּשׁ",
+   "fr": "Vraiment",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "כָּזֶה",
+   "fr": "Comme celui-ci, celle-ci, ceux-là",
+   "raison": "Expression démonstrative"
+  },
+  {
+   "source": "מִיָּד",
+   "fr": "Tout de suite, immédiatement",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "כָּל אֶחָד",
+   "fr": "Chacun, chacune",
+   "raison": "Locution pronominale."
+  },
+  {
+   "source": "בְּתֵיאָבוֹן",
+   "fr": "Bon appétit",
+   "raison": "Formule de souhait."
+  },
+  {
+   "source": "עַל",
+   "fr": "Sur",
+   "raison": "Préposition."
+  },
+  {
+   "source": "שָׁם ≠ פֹּה = כָּאן",
+   "fr": "Là-bas ≠ ici",
+   "raison": "Adverbes de lieu."
+  },
+  {
+   "source": "לְבַד",
+   "fr": "Seul(e.s)",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "בְּוַדַּאי",
+   "fr": "Évidemment",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "כָּל כָּךְ",
+   "fr": "Tellement",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "אִם",
+   "fr": "Si",
+   "raison": "Conjonction."
+  },
+  {
+   "source": "בְּסֶדֶר",
+   "fr": "D'accord",
+   "raison": "Locution d'approbation."
+  },
+  {
+   "source": "ְּכ ֹמו",
+   "fr": "Comme",
+   "raison": "Mot grammatical de comparaison"
+  },
+  {
+   "source": "ִג ְבָעַתִיים",
+   "fr": "Guivataïm",
+   "raison": "Nom propre de ville"
+  },
+  {
+   "source": "סְתָם",
+   "fr": "Comme ça, sans raison",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "סוֹף סוֹף",
+   "fr": "enfin",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "תָּמִיד",
+   "fr": "Toujours",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "מָה אִיתְךָ?",
+   "fr": "Comment tu vas ?",
+   "raison": "Expression interrogative"
+  },
+  {
+   "source": "בְּסֵדֶר גָּמוּר",
+   "fr": "Parfaitement bien",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "עֲדַיִין",
+   "fr": "Encore",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "בֶּאֱמֶת",
+   "fr": "Vraiment",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "כְּדַאי",
+   "fr": "Ça vaut la peine",
+   "raison": "Expression modale impersonnelle"
+  },
+  {
+   "source": "אָז",
+   "fr": "Alors",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "דַּוְקָא",
+   "fr": "Justement",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "לִפְעָמִים",
+   "fr": "Parfois",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "עוֹד",
+   "fr": "Encore",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "מָה קוֹרֶה?",
+   "fr": "Comment ça va ? Que se passe-t-il ?",
+   "raison": "Expression interrogative"
+  },
+  {
+   "source": "בְּלִי",
+   "fr": "Sans",
+   "raison": "Préposition"
+  },
+  {
+   "source": "לָכֵן",
+   "fr": "C'est pourquoi",
+   "raison": "Adverbe de liaison"
+  },
+  {
+   "source": "מוּל",
+   "fr": "En face de",
+   "raison": "Préposition"
+  },
+  {
+   "source": "קְצָת",
+   "fr": "Un peu",
+   "raison": "Adverbe de quantité"
+  },
+  {
+   "source": "אַף פַּעַם",
+   "fr": "Jamais",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "שׁוּם דָּבָר",
+   "fr": "Rien",
+   "raison": "Locution pronominale indéfinie"
+  },
+  {
+   "source": "כְּלוּם",
+   "fr": "Rien",
+   "raison": "Pronom indéfini"
+  },
+  {
+   "source": "הִנֵּה",
+   "fr": "Voici",
+   "raison": "Présentatif"
+  },
+  {
+   "source": "אֲפִילּוּ",
+   "fr": "Même",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "אוֹי!",
+   "fr": "Oh ! Mince !",
+   "raison": "Interjection"
+  },
+  {
+   "source": "כִּי",
+   "fr": "Parce que",
+   "raison": "Conjonction"
+  },
+  {
+   "source": "בְּוַדַּאי",
+   "fr": "Évidemment",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "מוּקְדָּם ≠ מְאוּחָר",
+   "fr": "Tôt ≠ tard",
+   "raison": "Adverbes au sens de « tôt » et « tard »"
+  },
+  {
+   "source": "לְאַט לְאַט",
+   "fr": "Petit à petit",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "סְלִיחָה",
+   "fr": "Pardon",
+   "raison": "Interjection"
+  },
+  {
+   "source": "תּוֹדָה עַל...",
+   "fr": "Merci pour...",
+   "raison": "Expression de remerciement"
+  },
+  {
+   "source": "בְּשִׂמְחָה",
+   "fr": "Avec plaisir",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "מָחָר",
+   "fr": "Demain",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "מַהֵר ≠ לְאַט",
+   "fr": "Vite ≠ lentement",
+   "raison": "Adverbes"
+  },
+  {
+   "source": "עוֹד מְעַט",
+   "fr": "Bientôt, tout à l'heure",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "כָּל פַּעַם",
+   "fr": "chaque fois",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "פִּתְאוֹם",
+   "fr": "Tout à coup, soudain",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "בַּהַתְחָלָה ≠ בַּסּוֹף",
+   "fr": "Au début ≠ à la fin",
+   "raison": "Locutions adverbiales."
+  },
+  {
+   "source": "סֶנְטְרַל פַּארְק",
+   "fr": "Central Parc",
+   "raison": "Nom propre de lieu."
+  },
+  {
+   "source": "אִשְׁתּוֹ",
+   "fr": "Sa femme",
+   "raison": "Forme déclinée avec suffixe possessif."
+  },
+  {
+   "source": "בְּקֶשֶׁר ל-",
+   "fr": "À propos de",
+   "raison": "Locution prépositive."
+  },
+  {
+   "source": "מַסְפִּיק",
+   "fr": "Assez",
+   "raison": "Adverbe dans le sens donné."
+  },
+  {
+   "source": "אֶלֶף",
+   "fr": "Mille",
+   "raison": "Numéral."
+  },
+  {
+   "source": "שְׁמוֹ",
+   "fr": "Son nom (mot décliné)",
+   "raison": "Forme déclinée avec suffixe possessif."
+  },
+  {
+   "source": "אִשְׁתִּי",
+   "fr": "Ma femme",
+   "raison": "Forme déclinée avec suffixe possessif."
+  },
+  {
+   "source": "לִפְנֵי",
+   "fr": "Il y a (+temps)",
+   "raison": "Préposition temporelle."
+  },
+  {
+   "source": "כְּבָר",
+   "fr": "Déjà",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "מֵאָז",
+   "fr": "Depuis",
+   "raison": "Préposition ou adverbe temporel."
+  },
+  {
+   "source": "מִלְחֶמֶת הָעוֹלָם הָרִאשׁוֹנָה",
+   "fr": "La première guerre mondiale",
+   "raison": "Nom propre d’un événement historique."
+  },
+  {
+   "source": "הָמוֹן",
+   "fr": "Énormément",
+   "raison": "Adverbe dans le sens donné."
+  },
+  {
+   "source": "בֵּינְתַיִים",
+   "fr": "Entre-temps, pour l'instant",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "שְׁתֵּיהֶן",
+   "fr": "Les deux, toutes deux",
+   "raison": "Pronom numéral."
+  },
+  {
+   "source": "אוֹי וַאֲבוֹי!",
+   "fr": "Olala !",
+   "raison": "Interjection."
+  },
+  {
+   "source": "תַּאִילַנְד",
+   "fr": "Thaïlande",
+   "raison": "Nom propre de pays."
+  },
+  {
+   "source": "לְצַעֲרִי",
+   "fr": "Malheureusement (pour moi)",
+   "raison": "Locution adverbiale avec suffixe personnel."
+  },
+  {
+   "source": "יוֹפִי",
+   "fr": "Très bien ! (beauté)",
+   "raison": "Interjection dans cet emploi."
+  },
+  {
+   "source": "יָד שְׁנִיָּה",
+   "fr": "D'occasion (2ème main)",
+   "raison": "Locution signifiant « d’occasion »."
+  },
+  {
+   "source": "בְּסוֹף ה...",
+   "fr": "À la fin de, du",
+   "raison": "Locution prépositive."
+  },
+  {
+   "source": "אַל דְּאָגָה! (לֹא לִדְאוֹג)",
+   "fr": "Pas d'inquiétude !",
+   "raison": "Expression de réassurance."
+  },
+  {
+   "source": "שׁוּם",
+   "fr": "Aucun",
+   "raison": "Déterminant négatif."
+  },
+  {
+   "source": "בְּקָרוֹב",
+   "fr": "Prochainement",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "בְּכַעַס",
+   "fr": "En colère",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "בְּכַוָּנָה",
+   "fr": "Exprès",
+   "raison": "Locution adverbiale : exprès."
+  },
+  {
+   "source": "לְפָחוֹת",
+   "fr": "Au moins",
+   "raison": "Locution adverbiale : au moins."
+  },
+  {
+   "source": "יָמִינָה",
+   "fr": "À droite",
+   "raison": "Adverbe de direction."
+  },
+  {
+   "source": "וֵ ויְ ז",
+   "fr": "Waze (appli)",
+   "raison": "Nom propre d’application."
+  },
+  {
+   "source": "הַחוּצָה",
+   "fr": "Dehors (direction)",
+   "raison": "Adverbe de direction."
+  },
+  {
+   "source": "תֵּיכֶף = מִיָּד",
+   "fr": "Immédiatement",
+   "raison": "Deux adverbes."
+  },
+  {
+   "source": "בִּכְלָל",
+   "fr": "du tout",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "לַמְרוֹת",
+   "fr": "malgré",
+   "raison": "Préposition."
+  },
+  {
+   "source": "אַל תִּשְׁכַּח",
+   "fr": "n'oublie pas",
+   "raison": "Forme verbale avec négation."
+  },
+  {
+   "source": "אֵין לִי מוּשָׂג",
+   "fr": "\"je n'en ai aucune idée\"",
+   "raison": "Expression : je n’en ai aucune idée."
+  },
+  {
+   "source": "מָחֳרָתַיִים",
+   "fr": "après-demain",
+   "raison": "Adverbe de temps."
+  },
+  {
+   "source": "לְעַצְמִי",
+   "fr": "À moi-même",
+   "raison": "Forme déclinée : à moi-même."
+  },
+  {
+   "source": "לִהְיוֹת צוֹדֵק",
+   "fr": "avoir raison",
+   "raison": "Locution verbale : avoir raison."
+  },
+  {
+   "source": "מִתַּחַת לַבַּיִת",
+   "fr": "en bas de la maison",
+   "raison": "Locution de lieu."
+  },
+  {
+   "source": "לְמָשָׁל",
+   "fr": "par exemple",
+   "raison": "Locution adverbiale : par exemple."
+  },
+  {
+   "source": "בִּמְקוֹם",
+   "fr": "à la place de, au lieu de",
+   "raison": "Locution prépositive : au lieu de."
+  },
+  {
+   "source": "כַּנִּרְאֶה",
+   "fr": "apparemment",
+   "raison": "Adverbe : apparemment."
+  },
+  {
+   "source": "בְּמֶשֶׁךְ",
+   "fr": "durant, pendant",
+   "raison": "Préposition : pendant."
+  },
+  {
+   "source": "בְּשׁוּם אוֹפֶן",
+   "fr": "en aucun cas",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "נַתְבָּ\"ג",
+   "fr": "aéroport Ben Gourion",
+   "raison": "Sigle désignant un nom propre"
+  },
+  {
+   "source": "לְמָחֳרָת",
+   "fr": "Le lendemain",
+   "raison": "Adverbe de temps"
+  },
+  {
+   "source": "בְּסוֹף",
+   "fr": "finalement",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "בְּכָל זֹאת",
+   "fr": "quand même",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "קָדִימָה",
+   "fr": "En avant, allez",
+   "raison": "Interjection"
+  },
+  {
+   "source": "אֵין בְּעַד מָה",
+   "fr": "Il n'y a pas de quoi",
+   "raison": "Expression de politesse"
+  },
+  {
+   "source": "בְּעֵרֶךְ",
+   "fr": "environ",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "לֹא ... לְרֶגַע",
+   "fr": "Pas un seul instant",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "בָּרֶגַע שֶׁ-",
+   "fr": "À l'instant où",
+   "raison": "Locution conjonctive."
+  },
+  {
+   "source": "אַחַת וּלְתָמִיד",
+   "fr": "Une fois pour toutes",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "הַהֵפֶךְ",
+   "fr": "Au contraire",
+   "raison": "Locution adverbiale : au contraire."
+  },
+  {
+   "source": "בְּחַיַּי !",
+   "fr": "Sur ma vie !",
+   "raison": "Expression de serment."
+  },
+  {
+   "source": "נִמְאַס לִי, לְךָ, לָנוּ, לָכֶם ...",
+   "fr": "J'en ai marre, ...",
+   "raison": "Expression verbale."
+  },
+  {
+   "source": "אֵין בְּרֵירָה",
+   "fr": "Pas le choix",
+   "raison": "Expression figée."
+  },
+  {
+   "source": "בְּסַך הַכֹּל",
+   "fr": "Au total, en fin de compte",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "בְּרַחֲבֵי הָאָרֶץ",
+   "fr": "À travers le pays",
+   "raison": "Locution de lieu."
+  },
+  {
+   "source": "דַּוְוקָא",
+   "fr": "Justement",
+   "raison": "Adverbe."
+  },
+  {
+   "source": "לֹא יֵיאָמֵן!",
+   "fr": "C'est pas croyable !",
+   "raison": "Expression exclamative."
+  },
+  {
+   "source": "לִכְבוֹדִי*",
+   "fr": "En mon honneur",
+   "raison": "Forme déclinée dans une locution."
+  },
+  {
+   "source": "אַרְגֶּנְטִינָה",
+   "fr": "L'Argentine",
+   "raison": "Nom propre de pays."
+  },
+  {
+   "source": "מַשֶׁהוּ ≠ מִישֶׁהוּ",
+   "fr": "Quelque chose ≠ quelqu'un",
+   "raison": "Pronoms indéfinis."
+  },
+  {
+   "source": "לְעִיתִּים קְרוֹבוֹת",
+   "fr": "Souvent",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "לְעִיתִּים רְחוֹקוֹת",
+   "fr": "rarement",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "קוֹדֶם כּוֹל",
+   "fr": "Tout d'abord",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "גַּם אָז",
+   "fr": "Même là",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "פַּעַם אַחַת",
+   "fr": "Une fois",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "אֵין לִי מֻשָּׂג",
+   "fr": "Je n'en ai aucune idée",
+   "raison": "Expression idiomatique"
+  },
+  {
+   "source": "אָמַרְתִּי לְעַצְמִי",
+   "fr": "Je me suis dit (à moi-même)",
+   "raison": "Phrase verbale"
+  },
+  {
+   "source": "מִתַּחַת לַבַּיִת",
+   "fr": "en bas de la maison",
+   "raison": "Locution de lieu"
+  },
+  {
+   "source": "בַּחוֹדֶשׁ הַבָּא",
+   "fr": "Le mois prochain",
+   "raison": "Locution temporelle"
+  },
+  {
+   "source": "בְּעוֹד שָׁבוּעַ",
+   "fr": "Dans une semaine",
+   "raison": "Locution temporelle"
+  },
+  {
+   "source": "בַּזְּמַן הָאַחֲרוֹן",
+   "fr": "Dernièrement",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "בְּלֵית בְּרֵירָה",
+   "fr": "N'ayant pas le choix",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "יָשָׁר בַּפָּנִים",
+   "fr": "En face",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "חָלִילָה",
+   "fr": "Dieu nous en préserve",
+   "raison": "Interjection"
+  },
+  {
+   "source": "כְּלוֹמַר",
+   "fr": "C'est-à-dire",
+   "raison": "Locution explicative."
+  },
+  {
+   "source": "עַל יְדֵי",
+   "fr": "Par (quelqu'un)",
+   "raison": "Locution prépositive."
+  },
+  {
+   "source": "לְאַחַר = אַחֲרֵי",
+   "fr": "Après",
+   "raison": "Prépositions."
+  },
+  {
+   "source": "מִזְרַח הַתִּיכוֹן",
+   "fr": "Moyen-Orient",
+   "raison": "Nom propre géographique."
+  },
+  {
+   "source": "בְּצֶדֶק",
+   "fr": "Très justement, avec raison",
+   "raison": "Locution adverbiale."
+  },
+  {
+   "source": "לְמַטָּה",
+   "fr": "En bas",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "מֵחָדָשׁ",
+   "fr": "À nouveau",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "בּוּל",
+   "fr": "Pile (précisément)",
+   "raison": "Adverbe au sens de « précisément »"
+  },
+  {
+   "source": "אִימָּא'לֶה!",
+   "fr": "Maman ! Oh mon dieu !",
+   "raison": "Interjection"
+  },
+  {
+   "source": "בְּעֶצֶם",
+   "fr": "En fait",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "אַךְ",
+   "fr": "Cependant, mais",
+   "raison": "Conjonction"
+  },
+  {
+   "source": "בְּעִיצּוּמוֹ שֶׁל",
+   "fr": "Au cœur de, en plein",
+   "raison": "Locution prépositive"
+  },
+  {
+   "source": "יַחֲסִית",
+   "fr": "Relativement",
+   "raison": "Adverbe"
+  },
+  {
+   "source": "לְמַעֲשֶׂה",
+   "fr": "En fait",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "לְסִיּוּם",
+   "fr": "Pour finir",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "בְּתוֹךְ",
+   "fr": "En, à l’intérieur de",
+   "raison": "Préposition"
+  },
+  {
+   "source": "מָתַישֶׁהוּ",
+   "fr": "Un jour ou l’autre",
+   "raison": "Adverbe de temps"
+  },
+  {
+   "source": "בְּקִיצוּר",
+   "fr": "Bref, en bref",
+   "raison": "Locution adverbiale"
+  },
+  {
+   "source": "לִבְלוֹעַ",
+   "fr": "Avaler",
+   "raison": "Verbe à l’infinitif"
+  },
+  {
+   "source": "לְטַשְׁטֵשׁ",
+   "fr": "Flouter, estomper",
+   "raison": "Verbe à l’infinitif"
+  },
+  {
+   "source": "לְהִשְׁתַּגֵּעַ",
+   "fr": "Devenir fou",
+   "raison": "Verbe à l’infinitif"
+  },
+  {
+   "source": "לְהִתְחַיֵּיב",
+   "fr": "S'engager",
+   "raison": "Verbe à l’infinitif"
+  },
+  {
+   "source": "לִנְשׁוֹךְ",
+   "fr": "Mordre",
+   "raison": "Verbe à l’infinitif"
+  },
+  {
+   "source": "כְּאִילוּ",
+   "fr": "Comme si",
+   "raison": "Conjonction"
+  },
+  {
+   "source": "אַיָּלוֹן",
+   "fr": "Ayalon (périf de Tel Aviv)",
+   "raison": "Nom propre"
+  }
+ ],
+ "verbes": {
+  "לקרר": {
+   "fr": "refroidir",
+   "binyan": "פיעל",
+   "level": "4.06"
+  },
+  "לנער": {
+   "fr": "secouer",
+   "binyan": "פיעל",
+   "level": "4.06"
+  },
+  "להגיש": {
+   "fr": "servir",
+   "binyan": "הפעיל",
+   "level": "0.41"
+  },
+  "להתפנק": {
+   "fr": "se faire dorloter",
+   "binyan": "התפעל",
+   "level": "2.33"
+  },
+  "לקנות": {
+   "fr": "acheter",
+   "binyan": "פעל",
+   "level": "0.18"
+  },
+  "לפגוש": {
+   "fr": "rencontrer",
+   "binyan": "פעל",
+   "level": "0.30"
+  },
+  "לסדר": {
+   "fr": "ranger",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "לחטוף": {
+   "fr": "attraper",
+   "binyan": "פעל",
+   "level": "2.36"
+  },
+  "לקפוץ": {
+   "fr": "sauter",
+   "binyan": "פעל",
+   "level": "2.36"
+  },
+  "להידחות": {
+   "fr": "être repoussé",
+   "binyan": "נפעל",
+   "level": "2.36"
+  },
+  "להיערך": {
+   "fr": "se préparer",
+   "binyan": "נפעל",
+   "level": "2.36"
+  },
+  "לקצר": {
+   "fr": "raccourcir",
+   "binyan": "פיעל",
+   "level": "2.36"
+  },
+  "לסכם": {
+   "fr": "résumer",
+   "binyan": "פיעל",
+   "level": "2.36"
+  },
+  "לחדש": {
+   "fr": "renouveler",
+   "binyan": "פיעל",
+   "level": "2.36"
+  },
+  "לשדר": {
+   "fr": "diffuser",
+   "binyan": "פיעל",
+   "level": "2.36"
+  },
+  "לנעול": {
+   "fr": "verrouiller",
+   "binyan": "פעל",
+   "level": "1.27"
+  },
+  "להציע": {
+   "fr": "proposer",
+   "binyan": "הפעיל",
+   "level": "1.36"
+  },
+  "להתאמץ": {
+   "fr": "s'efforcer",
+   "binyan": "התפעל",
+   "level": "2.29"
+  },
+  "להשתכנע": {
+   "fr": "être convaincu",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "להתקלח": {
+   "fr": "se doucher",
+   "binyan": "התפעל",
+   "level": "1.45"
+  },
+  "להתגלח": {
+   "fr": "se raser",
+   "binyan": "התפעל",
+   "level": "1.45"
+  },
+  "להתלבש": {
+   "fr": "s'habiller",
+   "binyan": "התפעל",
+   "level": "2.29"
+  },
+  "להתחבר": {
+   "fr": "se connecter",
+   "binyan": "התפעל",
+   "level": "1.34"
+  },
+  "להסתדר": {
+   "fr": "se débrouiller",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "לבקר": {
+   "fr": "visiter",
+   "binyan": "פיעל",
+   "level": "2.17"
+  },
+  "לגור": {
+   "fr": "habiter",
+   "binyan": "פעל",
+   "level": "0.01"
+  },
+  "לקרוא": {
+   "fr": "lire",
+   "binyan": "פעל",
+   "level": "0.12"
+  },
+  "לקום": {
+   "fr": "se lever",
+   "binyan": "פעל",
+   "level": "0.07"
+  },
+  "להתרחץ": {
+   "fr": "se laver",
+   "binyan": "התפעל",
+   "level": "0.07"
+  },
+  "לאכול": {
+   "fr": "manger",
+   "binyan": "פעל",
+   "level": "0.12"
+  },
+  "להתכונן": {
+   "fr": "se préparer",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "לישון": {
+   "fr": "dormir",
+   "binyan": "פעל",
+   "level": "1.13"
+  },
+  "לפתור": {
+   "fr": "résoudre",
+   "binyan": "פעל",
+   "level": "2.50"
+  },
+  "לעצום": {
+   "fr": "fermer",
+   "binyan": "פעל",
+   "level": "2.50"
+  },
+  "למנוע": {
+   "fr": "empêcher",
+   "binyan": "פעל",
+   "level": "2.50"
+  },
+  "לארח": {
+   "fr": "accueillir",
+   "binyan": "פיעל",
+   "level": "2.27"
+  },
+  "להתארח": {
+   "fr": "séjourner",
+   "binyan": "התפעל",
+   "level": "2.27"
+  },
+  "להירדם": {
+   "fr": "s'endormir",
+   "binyan": "נפעל",
+   "level": "2.01"
+  },
+  "להימנע": {
+   "fr": "éviter",
+   "binyan": "נפעל",
+   "level": "2.50"
+  },
+  "להיראות": {
+   "fr": "sembler",
+   "binyan": "נפעל",
+   "level": "1.37"
+  },
+  "להיתקל": {
+   "fr": "se cogner",
+   "binyan": "נפעל",
+   "level": "2.50"
+  },
+  "לשבור": {
+   "fr": "casser",
+   "binyan": "פעל",
+   "level": "2.34"
+  },
+  "לחפש": {
+   "fr": "chercher",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "לעדכן": {
+   "fr": "mettre à jour",
+   "binyan": "פיעל",
+   "level": "2.50"
+  },
+  "להשתמש": {
+   "fr": "utiliser",
+   "binyan": "התפעל",
+   "level": "1.41"
+  },
+  "להחזיק": {
+   "fr": "tenir",
+   "binyan": "הפעיל",
+   "level": "4.01"
+  },
+  "לקרוס": {
+   "fr": "s'effondrer",
+   "binyan": "פעל",
+   "level": "2.31"
+  },
+  "לחלות": {
+   "fr": "tomber malade",
+   "binyan": "פעל",
+   "level": "3.09"
+  },
+  "להפנות": {
+   "fr": "diriger",
+   "binyan": "הפעיל",
+   "level": "3.09"
+  },
+  "לנזוף": {
+   "fr": "réprimander",
+   "binyan": "פעל",
+   "level": "3.09"
+  },
+  "להזיק": {
+   "fr": "nuire",
+   "binyan": "הפעיל",
+   "level": "3.09"
+  },
+  "למתוח": {
+   "fr": "étirer",
+   "binyan": "פעל",
+   "level": "2.43"
+  },
+  "ללחוץ": {
+   "fr": "appuyer",
+   "binyan": "פעל",
+   "level": "2.29"
+  },
+  "להילחץ": {
+   "fr": "stresser",
+   "binyan": "נפעל",
+   "level": "2.49"
+  },
+  "להלחיץ": {
+   "fr": "mettre la pression",
+   "binyan": "הפעיל",
+   "level": "3.09"
+  },
+  "לנסות": {
+   "fr": "essayer",
+   "binyan": "פיעל",
+   "level": "1.01"
+  },
+  "לשכנע": {
+   "fr": "convaincre",
+   "binyan": "פיעל",
+   "level": "2.17"
+  },
+  "לבלות": {
+   "fr": "passer du temps",
+   "binyan": "פיעל",
+   "level": "0.28"
+  },
+  "לנקות": {
+   "fr": "nettoyer",
+   "binyan": "פיעל",
+   "level": "0.24"
+  },
+  "להתלונן": {
+   "fr": "se plaindre",
+   "binyan": "התפעל",
+   "level": "2.34"
+  },
+  "להתגעגע": {
+   "fr": "manquer",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "להתקשר": {
+   "fr": "appeler",
+   "binyan": "התפעל",
+   "level": "0.37"
+  },
+  "ליהנות": {
+   "fr": "profiter",
+   "binyan": "נפעל",
+   "level": "2.19"
+  },
+  "להעסיק": {
+   "fr": "employer",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "להתחיל": {
+   "fr": "commencer",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "לשמוע": {
+   "fr": "entendre",
+   "binyan": "פעל",
+   "level": "0.05"
+  },
+  "לגמור": {
+   "fr": "finir",
+   "binyan": "פעל",
+   "level": "2.03"
+  },
+  "לסגור": {
+   "fr": "fermer",
+   "binyan": "פעל",
+   "level": "2.03"
+  },
+  "לשכוח": {
+   "fr": "oublier",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "לשמור": {
+   "fr": "garder",
+   "binyan": "פעל",
+   "level": "2.03"
+  },
+  "ללמוד": {
+   "fr": "étudier",
+   "binyan": "פעל",
+   "level": "0.01"
+  },
+  "לרכוב": {
+   "fr": "chevaucher",
+   "binyan": "פעל",
+   "level": "2.03"
+  },
+  "לנהוג": {
+   "fr": "conduire",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "לדבר": {
+   "fr": "parler",
+   "binyan": "פיעל",
+   "level": "0.07"
+  },
+  "לוותר": {
+   "fr": "renoncer",
+   "binyan": "פיעל",
+   "level": "2.50"
+  },
+  "לקיים": {
+   "fr": "maintenir",
+   "binyan": "פיעל",
+   "level": "2.50"
+  },
+  "להתייחס": {
+   "fr": "traiter",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "להתייעץ": {
+   "fr": "consulter",
+   "binyan": "התפעל",
+   "level": "2.47"
+  },
+  "להתייאש": {
+   "fr": "désespérer",
+   "binyan": "התפעל",
+   "level": "2.47"
+  },
+  "להיפרד": {
+   "fr": "se séparer",
+   "binyan": "נפעל",
+   "level": "1.45"
+  },
+  "להתאפר": {
+   "fr": "se maquiller",
+   "binyan": "התפעל",
+   "level": "1.45"
+  },
+  "להתחתן": {
+   "fr": "se marier",
+   "binyan": "התפעל",
+   "level": "1.45"
+  },
+  "להתרגש": {
+   "fr": "s'émouvoir",
+   "binyan": "התפעל",
+   "level": "0.28"
+  },
+  "להודיע": {
+   "fr": "informer",
+   "binyan": "הפעיל",
+   "level": "1.41"
+  },
+  "להציג": {
+   "fr": "présenter",
+   "binyan": "הפעיל",
+   "level": "1.45"
+  },
+  "להמתין": {
+   "fr": "attendre",
+   "binyan": "הפעיל",
+   "level": "1.33"
+  },
+  "להבריא": {
+   "fr": "guérir",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "להדביק": {
+   "fr": "coller",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "להשמין": {
+   "fr": "grossir",
+   "binyan": "הפעיל",
+   "level": "1.39"
+  },
+  "להקים": {
+   "fr": "établir",
+   "binyan": "הפעיל",
+   "level": "3.04"
+  },
+  "לשגשג": {
+   "fr": "prospérer",
+   "binyan": "פיעל",
+   "level": "3.04"
+  },
+  "לפרוח": {
+   "fr": "fleurir",
+   "binyan": "פעל",
+   "level": "3.04"
+  },
+  "להשקיע": {
+   "fr": "investir",
+   "binyan": "הפעיל",
+   "level": "3.04"
+  },
+  "להקריב": {
+   "fr": "sacrifier",
+   "binyan": "הפעיל",
+   "level": "3.04"
+  },
+  "להשלים": {
+   "fr": "compléter",
+   "binyan": "הפעיל",
+   "level": "3.04"
+  },
+  "להקל": {
+   "fr": "faciliter",
+   "binyan": "הפעיל",
+   "level": "3.06"
+  },
+  "לשתף": {
+   "fr": "partager",
+   "binyan": "פיעל",
+   "level": "3.04"
+  },
+  "לפתוח": {
+   "fr": "ouvrir",
+   "binyan": "פעל",
+   "level": "0.46"
+  },
+  "לנוח": {
+   "fr": "se reposer",
+   "binyan": "פעל",
+   "level": "0.05"
+  },
+  "לעזוב": {
+   "fr": "quitter",
+   "binyan": "פעל",
+   "level": "0.48"
+  },
+  "לדפוק": {
+   "fr": "frapper",
+   "binyan": "פעל",
+   "level": "4.06"
+  },
+  "לחדול": {
+   "fr": "cesser",
+   "binyan": "פעל",
+   "level": "4.06"
+  },
+  "לוודא": {
+   "fr": "vérifier",
+   "binyan": "פיעל",
+   "level": "4.06"
+  },
+  "לגלות": {
+   "fr": "découvrir",
+   "binyan": "פיעל",
+   "level": "1.24"
+  },
+  "לקוות": {
+   "fr": "espérer",
+   "binyan": "פיעל",
+   "level": "1.13"
+  },
+  "להמצא": {
+   "fr": "se trouver",
+   "binyan": "נפעל",
+   "level": "0.28"
+  },
+  "להתרגל": {
+   "fr": "s'habituer",
+   "binyan": "התפעל",
+   "level": "0.28"
+  },
+  "להשתזף": {
+   "fr": "bronzer",
+   "binyan": "התפעל",
+   "level": "0.28"
+  },
+  "לכאוב": {
+   "fr": "avoir mal",
+   "binyan": "פעל",
+   "level": "1.21"
+  },
+  "לבדוק": {
+   "fr": "vérifier",
+   "binyan": "פעל",
+   "level": "2.11"
+  },
+  "לסבול": {
+   "fr": "souffrir",
+   "binyan": "פעל",
+   "level": "1.21"
+  },
+  "לקבוע": {
+   "fr": "fixer",
+   "binyan": "פעל",
+   "level": "1.21"
+  },
+  "להחליט": {
+   "fr": "décider",
+   "binyan": "הפעיל",
+   "level": "0.41"
+  },
+  "להבדק": {
+   "fr": "être examiné",
+   "binyan": "נפעל",
+   "level": "1.21"
+  },
+  "לצלוח": {
+   "fr": "réussir",
+   "binyan": "פעל",
+   "level": "4.03"
+  },
+  "להחזיר": {
+   "fr": "rendre",
+   "binyan": "הפעיל",
+   "level": "1.04"
+  },
+  "לפרסם": {
+   "fr": "publier",
+   "binyan": "פיעל",
+   "level": "1.15"
+  },
+  "לעניין": {
+   "fr": "intéresser",
+   "binyan": "פיעל",
+   "level": "1.15"
+  },
+  "להוריד": {
+   "fr": "descendre",
+   "binyan": "הפעיל",
+   "level": "4.02"
+  },
+  "להתעניין": {
+   "fr": "s'intéresser",
+   "binyan": "התפעל",
+   "level": "1.15"
+  },
+  "לשכור": {
+   "fr": "louer",
+   "binyan": "פעל",
+   "level": "1.02"
+  },
+  "לצאת": {
+   "fr": "sortir",
+   "binyan": "פעל",
+   "level": "0.37"
+  },
+  "לאסוף": {
+   "fr": "ramasser",
+   "binyan": "פעל",
+   "level": "0.41"
+  },
+  "לבטל": {
+   "fr": "annuler",
+   "binyan": "פיעל",
+   "level": "1.23"
+  },
+  "לצרף": {
+   "fr": "joindre",
+   "binyan": "פיעל",
+   "level": "1.23"
+  },
+  "להתאים": {
+   "fr": "adapter",
+   "binyan": "הפעיל",
+   "level": "1.23"
+  },
+  "להתראות": {
+   "fr": "se voir",
+   "binyan": "התפעל",
+   "level": "1.23"
+  },
+  "לשים": {
+   "fr": "mettre",
+   "binyan": "פעל",
+   "level": "2.01"
+  },
+  "להדאיג": {
+   "fr": "inquiéter",
+   "binyan": "הפעיל",
+   "level": "1.39"
+  },
+  "להכעיס": {
+   "fr": "fâcher",
+   "binyan": "הפעיל",
+   "level": "1.39"
+  },
+  "לפנות": {
+   "fr": "débarrasser",
+   "binyan": "פיעל",
+   "level": "1.25"
+  },
+  "לעשן": {
+   "fr": "fumer",
+   "binyan": "פיעל",
+   "level": "1.01"
+  },
+  "לסחוב": {
+   "fr": "traîner",
+   "binyan": "פעל",
+   "level": "1.30"
+  },
+  "לסמוך": {
+   "fr": "compter sur",
+   "binyan": "פעל",
+   "level": "2.49"
+  },
+  "לבלוע": {
+   "fr": "avaler",
+   "binyan": "פעל",
+   "level": "4.08"
+  },
+  "לטשטש": {
+   "fr": "brouiller",
+   "binyan": "פיעל",
+   "level": "4.08"
+  },
+  "להשתגע": {
+   "fr": "devenir fou",
+   "binyan": "התפעל",
+   "level": "2.42"
+  },
+  "להתחייב": {
+   "fr": "s'engager",
+   "binyan": "התפעל",
+   "level": "4.08"
+  },
+  "לנשוך": {
+   "fr": "mordre",
+   "binyan": "פעל",
+   "level": "4.08"
+  },
+  "להסתובב": {
+   "fr": "se promener",
+   "binyan": "התפעל",
+   "level": "1.24"
+  },
+  "לריב": {
+   "fr": "se disputer",
+   "binyan": "פעל",
+   "level": "4.02"
+  },
+  "לחבר": {
+   "fr": "connecter",
+   "binyan": "פיעל",
+   "level": "4.02"
+  },
+  "לשתות": {
+   "fr": "boire",
+   "binyan": "פעל",
+   "level": "2.08"
+  },
+  "לרצות": {
+   "fr": "vouloir",
+   "binyan": "פעל",
+   "level": "0.07"
+  },
+  "לבוא": {
+   "fr": "venir",
+   "binyan": "פעל",
+   "level": "4.02"
+  },
+  "להבין": {
+   "fr": "comprendre",
+   "binyan": "הפעיל",
+   "level": "0.42"
+  },
+  "להוציא": {
+   "fr": "sortir",
+   "binyan": "הפעיל",
+   "level": "0.42"
+  },
+  "להמשיך": {
+   "fr": "continuer",
+   "binyan": "הפעיל",
+   "level": "0.42"
+  },
+  "להשאר": {
+   "fr": "rester",
+   "binyan": "נפעל",
+   "level": "1.17"
+  },
+  "לחשוב": {
+   "fr": "penser",
+   "binyan": "פעל",
+   "level": "2.11"
+  },
+  "ללכלך": {
+   "fr": "salir",
+   "binyan": "פיעל",
+   "level": "0.42"
+  },
+  "להראות": {
+   "fr": "montrer",
+   "binyan": "הפעיל",
+   "level": "2.15"
+  },
+  "להסכים": {
+   "fr": "être d'accord",
+   "binyan": "הפעיל",
+   "level": "0.44"
+  },
+  "להתמקח": {
+   "fr": "marchander",
+   "binyan": "התפעל",
+   "level": "1.36"
+  },
+  "להצטרף": {
+   "fr": "rejoindre",
+   "binyan": "התפעל",
+   "level": "0.44"
+  },
+  "לאפשר": {
+   "fr": "permettre",
+   "binyan": "פיעל",
+   "level": "3.03"
+  },
+  "לשנוא": {
+   "fr": "détester",
+   "binyan": "פעל",
+   "level": "2.48"
+  },
+  "לפחד": {
+   "fr": "avoir peur",
+   "binyan": "פיעל",
+   "level": "2.25"
+  },
+  "לקבל": {
+   "fr": "recevoir",
+   "binyan": "פיעל",
+   "level": "0.41"
+  },
+  "להתלבט": {
+   "fr": "hésiter",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "להיאלץ": {
+   "fr": "être forcé",
+   "binyan": "נפעל",
+   "level": "2.25"
+  },
+  "להיבדק": {
+   "fr": "être examiné",
+   "binyan": "נפעל",
+   "level": "2.25"
+  },
+  "להישקל": {
+   "fr": "être pesé",
+   "binyan": "נפעל",
+   "level": "2.15"
+  },
+  "להישאר": {
+   "fr": "rester",
+   "binyan": "נפעל",
+   "level": "2.25"
+  },
+  "למצוא": {
+   "fr": "trouver",
+   "binyan": "פעל",
+   "level": "2.13"
+  },
+  "לרהט": {
+   "fr": "meubler",
+   "binyan": "פיעל",
+   "level": "1.09"
+  },
+  "לערוך": {
+   "fr": "organiser",
+   "binyan": "פעל",
+   "level": "1.09"
+  },
+  "לעשות": {
+   "fr": "faire",
+   "binyan": "פעל",
+   "level": "4.02"
+  },
+  "לחזור": {
+   "fr": "revenir",
+   "binyan": "פעל",
+   "level": "2.45"
+  },
+  "לארוז": {
+   "fr": "emballer",
+   "binyan": "פעל",
+   "level": "2.15"
+  },
+  "לנחות": {
+   "fr": "atterrir",
+   "binyan": "פעל",
+   "level": "2.15"
+  },
+  "למסור": {
+   "fr": "transmettre",
+   "binyan": "פעל",
+   "level": "2.15"
+  },
+  "לעכב": {
+   "fr": "retarder",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "לכבס": {
+   "fr": "laver",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "לגהץ": {
+   "fr": "repasser",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "לקפל": {
+   "fr": "plier",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "להתעכב": {
+   "fr": "s'attarder",
+   "binyan": "התפעל",
+   "level": "2.15"
+  },
+  "להתעקש": {
+   "fr": "insister",
+   "binyan": "התפעל",
+   "level": "2.15"
+  },
+  "להמריא": {
+   "fr": "décoller",
+   "binyan": "הפעיל",
+   "level": "2.15"
+  },
+  "לאכזב": {
+   "fr": "décevoir",
+   "binyan": "פיעל",
+   "level": "2.49"
+  },
+  "לבזבז": {
+   "fr": "gaspiller",
+   "binyan": "פיעל",
+   "level": "2.21"
+  },
+  "לכעוס": {
+   "fr": "se fâcher",
+   "binyan": "פעל",
+   "level": "1.15"
+  },
+  "לארגן": {
+   "fr": "organiser",
+   "binyan": "פיעל",
+   "level": "2.21"
+  },
+  "להתכוון": {
+   "fr": "avoir l'intention",
+   "binyan": "התפעל",
+   "level": "2.13"
+  },
+  "להכין": {
+   "fr": "préparer",
+   "binyan": "הפעיל",
+   "level": "2.13"
+  },
+  "להגיד": {
+   "fr": "dire",
+   "binyan": "הפעיל",
+   "level": "4.02"
+  },
+  "להחנות": {
+   "fr": "garer",
+   "binyan": "הפעיל",
+   "level": "1.24"
+  },
+  "להיכנס": {
+   "fr": "entrer",
+   "binyan": "נפעל",
+   "level": "2.49"
+  },
+  "להסתכל": {
+   "fr": "regarder",
+   "binyan": "התפעל",
+   "level": "1.07"
+  },
+  "להיזכר": {
+   "fr": "se souvenir",
+   "binyan": "נפעל",
+   "level": "1.07"
+  },
+  "להיכבש": {
+   "fr": "être conquis",
+   "binyan": "נפעל",
+   "level": "3.05"
+  },
+  "לרקוד": {
+   "fr": "danser",
+   "binyan": "פעל",
+   "level": "1.13"
+  },
+  "לגרום": {
+   "fr": "causer",
+   "binyan": "פעל",
+   "level": "3.03"
+  },
+  "להאשים": {
+   "fr": "accuser",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "להיאשם": {
+   "fr": "être accusé",
+   "binyan": "נפעל",
+   "level": "2.43"
+  },
+  "להיעלם": {
+   "fr": "disparaître",
+   "binyan": "נפעל",
+   "level": "2.50"
+  },
+  "לחמם": {
+   "fr": "chauffer",
+   "binyan": "פיעל",
+   "level": "0.41"
+  },
+  "לעצבן": {
+   "fr": "énerver",
+   "binyan": "פיעל",
+   "level": "2.42"
+  },
+  "לשעמם": {
+   "fr": "ennuyer",
+   "binyan": "פיעל",
+   "level": "2.42"
+  },
+  "לקלקל": {
+   "fr": "abîmer",
+   "binyan": "פיעל",
+   "level": "2.43"
+  },
+  "להתקלקל": {
+   "fr": "tomber en panne",
+   "binyan": "התפעל",
+   "level": "2.43"
+  },
+  "להתארגן": {
+   "fr": "s'organiser",
+   "binyan": "התפעל",
+   "level": "2.42"
+  },
+  "להירשם": {
+   "fr": "s'inscrire",
+   "binyan": "נפעל",
+   "level": "2.11"
+  },
+  "לכתוב": {
+   "fr": "écrire",
+   "binyan": "פעל",
+   "level": "0.02"
+  },
+  "לשבת": {
+   "fr": "s'asseoir",
+   "binyan": "פעל",
+   "level": "2.01"
+  },
+  "לבחור": {
+   "fr": "choisir",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "לחגוג": {
+   "fr": "célébrer",
+   "binyan": "פעל",
+   "level": "0.39"
+  },
+  "לפטפט": {
+   "fr": "bavarder",
+   "binyan": "פיעל",
+   "level": "2.21"
+  },
+  "לשנות": {
+   "fr": "changer",
+   "binyan": "פיעל",
+   "level": "1.25"
+  },
+  "ללחוש": {
+   "fr": "chuchoter",
+   "binyan": "פעל",
+   "level": "2.01"
+  },
+  "לנצל": {
+   "fr": "exploiter",
+   "binyan": "פיעל",
+   "level": "2.01"
+  },
+  "להרדים": {
+   "fr": "endormir",
+   "binyan": "הפעיל",
+   "level": "2.01"
+  },
+  "לטעום": {
+   "fr": "goûter",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "לאהוב": {
+   "fr": "aimer",
+   "binyan": "פעל",
+   "level": "0.09"
+  },
+  "ליפול": {
+   "fr": "tomber",
+   "binyan": "פעל",
+   "level": "1.31"
+  },
+  "להצטרך": {
+   "fr": "avoir besoin",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "להשתדל": {
+   "fr": "s'efforcer",
+   "binyan": "התפעל",
+   "level": "1.13"
+  },
+  "לאחל": {
+   "fr": "souhaiter",
+   "binyan": "פיעל",
+   "level": "2.29"
+  },
+  "להתפלא": {
+   "fr": "s'étonner",
+   "binyan": "התפעל",
+   "level": "2.29"
+  },
+  "להזמין": {
+   "fr": "inviter",
+   "binyan": "הפעיל",
+   "level": "0.18"
+  },
+  "להשתנות": {
+   "fr": "changer",
+   "binyan": "התפעל",
+   "level": "2.31"
+  },
+  "להעמיס": {
+   "fr": "charger",
+   "binyan": "הפעיל",
+   "level": "2.31"
+  },
+  "להתלהב": {
+   "fr": "s'enthousiasmer",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "לנסוע": {
+   "fr": "voyager",
+   "binyan": "פעל",
+   "level": "0.12"
+  },
+  "להספיק": {
+   "fr": "suffire",
+   "binyan": "הפעיל",
+   "level": "2.19"
+  },
+  "לקלוט": {
+   "fr": "capter",
+   "binyan": "פעל",
+   "level": "2.50"
+  },
+  "להיכשל": {
+   "fr": "échouer",
+   "binyan": "נפעל",
+   "level": "2.50"
+  },
+  "להתקבל": {
+   "fr": "être accepté",
+   "binyan": "התפעל",
+   "level": "2.40"
+  },
+  "להגשים": {
+   "fr": "réaliser",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "לחשוש": {
+   "fr": "craindre",
+   "binyan": "פעל",
+   "level": "3.08"
+  },
+  "לצלול": {
+   "fr": "plonger",
+   "binyan": "פעל",
+   "level": "3.08"
+  },
+  "להתרסק": {
+   "fr": "s'écraser",
+   "binyan": "התפעל",
+   "level": "3.08"
+  },
+  "למקם": {
+   "fr": "placer",
+   "binyan": "פיעל",
+   "level": "3.08"
+  },
+  "להיתקע": {
+   "fr": "être coincé",
+   "binyan": "נפעל",
+   "level": "3.08"
+  },
+  "לטפל": {
+   "fr": "s'occuper de",
+   "binyan": "פיעל",
+   "level": "1.19"
+  },
+  "לבשל": {
+   "fr": "cuisiner",
+   "binyan": "פיעל",
+   "level": "0.18"
+  },
+  "לצפות": {
+   "fr": "espérer",
+   "binyan": "פיעל",
+   "level": "2.17"
+  },
+  "להסס": {
+   "fr": "hésiter",
+   "binyan": "פיעל",
+   "level": "2.17"
+  },
+  "להכיר": {
+   "fr": "connaître",
+   "binyan": "הפעיל",
+   "level": "0.39"
+  },
+  "להאמין": {
+   "fr": "croire",
+   "binyan": "הפעיל",
+   "level": "2.17"
+  },
+  "לשיר": {
+   "fr": "chanter",
+   "binyan": "פעל",
+   "level": "0.30"
+  },
+  "להגיע": {
+   "fr": "arriver",
+   "binyan": "הפעיל",
+   "level": "2.31"
+  },
+  "להזדרז": {
+   "fr": "se dépêcher",
+   "binyan": "התפעל",
+   "level": "0.30"
+  },
+  "להתעורר": {
+   "fr": "se réveiller",
+   "binyan": "התפעל",
+   "level": "0.30"
+  },
+  "להיפגש": {
+   "fr": "se rencontrer",
+   "binyan": "נפעל",
+   "level": "0.30"
+  },
+  "להיחתך": {
+   "fr": "être coupé",
+   "binyan": "נפעל",
+   "level": "2.45"
+  },
+  "להיפצע": {
+   "fr": "être blessé",
+   "binyan": "נפעל",
+   "level": "2.50"
+  },
+  "להיבהל": {
+   "fr": "paniquer",
+   "binyan": "נפעל",
+   "level": "2.50"
+  },
+  "להיעזר": {
+   "fr": "être aidé",
+   "binyan": "נפעל",
+   "level": "1.41"
+  },
+  "להירגע": {
+   "fr": "se calmer",
+   "binyan": "נפעל",
+   "level": "1.25"
+  },
+  "להבהיל": {
+   "fr": "effrayer",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "להעניש": {
+   "fr": "punir",
+   "binyan": "הפעיל",
+   "level": "2.50"
+  },
+  "להפחיד": {
+   "fr": "faire peur",
+   "binyan": "הפעיל",
+   "level": "2.45"
+  },
+  "להעדיף": {
+   "fr": "préférer",
+   "binyan": "הפעיל",
+   "level": "0.35"
+  },
+  "לאלץ": {
+   "fr": "forcer",
+   "binyan": "פיעל",
+   "level": "2.45"
+  },
+  "להתרוצץ": {
+   "fr": "courir dans tous les sens",
+   "binyan": "התפעל",
+   "level": "3.09"
+  },
+  "להתמוטט": {
+   "fr": "s'effondrer",
+   "binyan": "התפעל",
+   "level": "3.09"
+  },
+  "להכבות": {
+   "fr": "s'éteindre",
+   "binyan": "נפעל",
+   "level": "3.08"
+  },
+  "לפקוח": {
+   "fr": "ouvrir",
+   "binyan": "פעל",
+   "level": "3.08"
+  },
+  "לתקוע": {
+   "fr": "enfoncer",
+   "binyan": "פעל",
+   "level": "3.08"
+  },
+  "לכבות": {
+   "fr": "éteindre",
+   "binyan": "פיעל",
+   "level": "1.41"
+  },
+  "לחלץ": {
+   "fr": "extraire",
+   "binyan": "פיעל",
+   "level": "3.08"
+  },
+  "להישבע": {
+   "fr": "jurer",
+   "binyan": "נפעל",
+   "level": "3.08"
+  },
+  "לשוחח": {
+   "fr": "discuter",
+   "binyan": "פיעל",
+   "level": "3.08"
+  },
+  "לענות": {
+   "fr": "répondre",
+   "binyan": "פעל",
+   "level": "0.24"
+  },
+  "לומר": {
+   "fr": "dire",
+   "binyan": "פעל",
+   "level": "0.33"
+  },
+  "לעלות": {
+   "fr": "monter",
+   "binyan": "פעל",
+   "level": "0.24"
+  },
+  "לרדת": {
+   "fr": "descendre",
+   "binyan": "פעל",
+   "level": "1.13"
+  },
+  "לחתוך": {
+   "fr": "couper",
+   "binyan": "פעל",
+   "level": "2.45"
+  },
+  "לפצוע": {
+   "fr": "blesser",
+   "binyan": "פעל",
+   "level": "2.45"
+  },
+  "לרמוז": {
+   "fr": "insinuer",
+   "binyan": "פעל",
+   "level": "2.47"
+  },
+  "להשיג": {
+   "fr": "obtenir",
+   "binyan": "הפעיל",
+   "level": "2.47"
+  },
+  "לאבד": {
+   "fr": "perdre",
+   "binyan": "פיעל",
+   "level": "3.03"
+  },
+  "להעריך": {
+   "fr": "estimer",
+   "binyan": "הפעיל",
+   "level": "2.48"
+  },
+  "להיות": {
+   "fr": "être",
+   "binyan": "פעל",
+   "level": "0.28"
+  },
+  "למשוך": {
+   "fr": "tirer",
+   "binyan": "פעל",
+   "level": "1.34"
+  },
+  "לשלוח": {
+   "fr": "envoyer",
+   "binyan": "פעל",
+   "level": "0.33"
+  },
+  "להפקיד": {
+   "fr": "déposer",
+   "binyan": "הפעיל",
+   "level": "1.34"
+  },
+  "לתקן": {
+   "fr": "réparer",
+   "binyan": "פיעל",
+   "level": "1.27"
+  },
+  "להיסגר": {
+   "fr": "se fermer",
+   "binyan": "נפעל",
+   "level": "1.27"
+  },
+  "להינעל": {
+   "fr": "être verrouillé",
+   "binyan": "נפעל",
+   "level": "4.01"
+  },
+  "להרגיע": {
+   "fr": "calmer",
+   "binyan": "הפעיל",
+   "level": "1.27"
+  },
+  "לשגע": {
+   "fr": "rendre fou",
+   "binyan": "פיעל",
+   "level": "2.11"
+  },
+  "לנגן": {
+   "fr": "jouer (d'un instrument)",
+   "binyan": "פיעל",
+   "level": "2.11"
+  },
+  "להמליץ": {
+   "fr": "recommander",
+   "binyan": "הפעיל",
+   "level": "1.33"
+  },
+  "לגוון": {
+   "fr": "diversifier",
+   "binyan": "פיעל",
+   "level": "3.06"
+  },
+  "להחשיב": {
+   "fr": "considérer",
+   "binyan": "הפעיל",
+   "level": "3.06"
+  },
+  "לחכות": {
+   "fr": "attendre",
+   "binyan": "פיעל",
+   "level": "0.35"
+  },
+  "לשמוח": {
+   "fr": "se réjouir",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "להצטער": {
+   "fr": "regretter",
+   "binyan": "התפעל",
+   "level": "0.37"
+  },
+  "לפרנס": {
+   "fr": "subvenir aux besoins",
+   "binyan": "פיעל",
+   "level": "3.07"
+  },
+  "להרוויח": {
+   "fr": "gagner",
+   "binyan": "הפעיל",
+   "level": "3.07"
+  },
+  "לזכות": {
+   "fr": "avoir le privilège de",
+   "binyan": "פעל",
+   "level": "3.07"
+  },
+  "להתיש": {
+   "fr": "épuiser",
+   "binyan": "הפעיל",
+   "level": "3.07"
+  },
+  "לפתח": {
+   "fr": "développer",
+   "binyan": "פיעל",
+   "level": "3.07"
+  },
+  "לספק": {
+   "fr": "fournir",
+   "binyan": "פיעל",
+   "level": "3.07"
+  },
+  "להתחמק": {
+   "fr": "esquiver",
+   "binyan": "התפעל",
+   "level": "2.50"
+  },
+  "להשתפר": {
+   "fr": "s'améliorer",
+   "binyan": "התפעל",
+   "level": "2.48"
+  },
+  "להיפעם": {
+   "fr": "être émerveillé",
+   "binyan": "נפעל",
+   "level": "2.33"
+  },
+  "להקשיב": {
+   "fr": "écouter",
+   "binyan": "הפעיל",
+   "level": "1.43"
+  },
+  "להגזים": {
+   "fr": "exagérer",
+   "binyan": "הפעיל",
+   "level": "1.39"
+  },
+  "להמציא": {
+   "fr": "inventer",
+   "binyan": "הפעיל",
+   "level": "2.33"
+  },
+  "להודות": {
+   "fr": "avouer",
+   "binyan": "הפעיל",
+   "level": "2.48"
+  },
+  "להיענש": {
+   "fr": "être puni",
+   "binyan": "נפעל",
+   "level": "2.45"
+  },
+  "להרשות": {
+   "fr": "autoriser",
+   "binyan": "הפעיל",
+   "level": "3.02"
+  },
+  "לפגוע": {
+   "fr": "blesser",
+   "binyan": "פעל",
+   "level": "4.04"
+  },
+  "להעליב": {
+   "fr": "insulter",
+   "binyan": "הפעיל",
+   "level": "3.02"
+  },
+  "להביך": {
+   "fr": "embarrasser",
+   "binyan": "הפעיל",
+   "level": "3.02"
+  },
+  "ליצור": {
+   "fr": "créer",
+   "binyan": "פעל",
+   "level": "3.02"
+  },
+  "להיווצר": {
+   "fr": "être créé",
+   "binyan": "נפעל",
+   "level": "3.02"
+  },
+  "להיוולד": {
+   "fr": "naître",
+   "binyan": "נפעל",
+   "level": "3.02"
+  },
+  "להיווסד": {
+   "fr": "être fondé",
+   "binyan": "נפעל",
+   "level": "3.02"
+  },
+  "להיקלע": {
+   "fr": "se retrouver",
+   "binyan": "נפעל",
+   "level": "3.01"
+  },
+  "לצמצם": {
+   "fr": "réduire",
+   "binyan": "פיעל",
+   "level": "3.01"
+  },
+  "לפטר": {
+   "fr": "licencier",
+   "binyan": "פיעל",
+   "level": "2.36"
+  },
+  "להטריד": {
+   "fr": "déranger",
+   "binyan": "הפעיל",
+   "level": "3.01"
+  },
+  "לברר": {
+   "fr": "clarifier",
+   "binyan": "פיעל",
+   "level": "3.01"
+  },
+  "לטייל": {
+   "fr": "se promener",
+   "binyan": "פיעל",
+   "level": "0.12"
+  },
+  "לאפות": {
+   "fr": "cuire",
+   "binyan": "פעל",
+   "level": "2.50"
+  },
+  "ללמד": {
+   "fr": "enseigner",
+   "binyan": "פיעל",
+   "level": "0.12"
+  },
+  "לפספס": {
+   "fr": "rater",
+   "binyan": "פיעל",
+   "level": "1.27"
+  },
+  "לשפר": {
+   "fr": "améliorer",
+   "binyan": "פיעל",
+   "level": "2.33"
+  },
+  "לצלצל": {
+   "fr": "sonner",
+   "binyan": "פיעל",
+   "level": "1.04"
+  },
+  "להעיר": {
+   "fr": "réveiller",
+   "binyan": "הפעיל",
+   "level": "0.30"
+  },
+  "להצליח": {
+   "fr": "réussir",
+   "binyan": "הפעיל",
+   "level": "1.04"
+  },
+  "לטלפן": {
+   "fr": "téléphoner",
+   "binyan": "פיעל",
+   "level": "1.04"
+  },
+  "לאחר": {
+   "fr": "être en retard",
+   "binyan": "פיעל",
+   "level": "2.15"
+  },
+  "להבטיח": {
+   "fr": "promettre",
+   "binyan": "הפעיל",
+   "level": "1.04"
+  },
+  "לתת": {
+   "fr": "donner",
+   "binyan": "פעל",
+   "level": "0.20"
+  },
+  "לדעת": {
+   "fr": "savoir",
+   "binyan": "פעל",
+   "level": "0.33"
+  },
+  "לקרות": {
+   "fr": "arriver",
+   "binyan": "פעל",
+   "level": "0.42"
+  },
+  "להחשב": {
+   "fr": "être considéré",
+   "binyan": "נפעל",
+   "level": "3.06"
+  },
+  "לציין": {
+   "fr": "indiquer",
+   "binyan": "פיעל",
+   "level": "3.06"
+  },
+  "להתקדם": {
+   "fr": "progresser",
+   "binyan": "התפעל",
+   "level": "2.19"
+  },
+  "להגן": {
+   "fr": "protéger",
+   "binyan": "הפעיל",
+   "level": "3.06"
+  },
+  "לדאוג": {
+   "fr": "s'inquiéter",
+   "binyan": "פעל",
+   "level": "4.02"
+  },
+  "להזכיר": {
+   "fr": "rappeler",
+   "binyan": "הפעיל",
+   "level": "1.07"
+  },
+  "להסמיק": {
+   "fr": "rougir",
+   "binyan": "הפעיל",
+   "level": "2.48"
+  },
+  "להזהיר": {
+   "fr": "avertir",
+   "binyan": "הפעיל",
+   "level": "2.48"
+  },
+  "לצחוק": {
+   "fr": "rire",
+   "binyan": "פעל",
+   "level": "2.03"
+  },
+  "לראות": {
+   "fr": "voir",
+   "binyan": "פעל",
+   "level": "0.05"
+  },
+  "לחייך": {
+   "fr": "sourire",
+   "binyan": "פיעל",
+   "level": "2.08"
+  },
+  "להציל": {
+   "fr": "sauver",
+   "binyan": "הפעיל",
+   "level": "2.08"
+  },
+  "ללכת": {
+   "fr": "aller",
+   "binyan": "פעל",
+   "level": "0.07"
+  },
+  "לשלם": {
+   "fr": "payer",
+   "binyan": "פיעל",
+   "level": "0.24"
+  },
+  "למהר": {
+   "fr": "se dépêcher",
+   "binyan": "פיעל",
+   "level": "0.18"
+  },
+  "למלא": {
+   "fr": "remplir",
+   "binyan": "פיעל",
+   "level": "2.01"
+  },
+  "להתפרנס": {
+   "fr": "gagner sa vie",
+   "binyan": "התפעל",
+   "level": "3.07"
+  },
+  "להתפתח": {
+   "fr": "se développer",
+   "binyan": "התפעל",
+   "level": "3.07"
+  },
+  "להסתפק": {
+   "fr": "se contenter",
+   "binyan": "התפעל",
+   "level": "3.07"
+  },
+  "להצטלם": {
+   "fr": "se faire photographier",
+   "binyan": "התפעל",
+   "level": "0.32"
+  },
+  "לטוס": {
+   "fr": "voler",
+   "binyan": "פעל",
+   "level": "0.04"
+  },
+  "לרוץ": {
+   "fr": "courir",
+   "binyan": "פעל",
+   "level": "1.13"
+  },
+  "למדוד": {
+   "fr": "mesurer",
+   "binyan": "פעל",
+   "level": "1.37"
+  },
+  "להימצא": {
+   "fr": "se trouver",
+   "binyan": "נפעל",
+   "level": "1.37"
+  },
+  "להחליף": {
+   "fr": "échanger",
+   "binyan": "הפעיל",
+   "level": "1.37"
+  },
+  "לשאול": {
+   "fr": "demander",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "למכור": {
+   "fr": "vendre",
+   "binyan": "פעל",
+   "level": "0.24"
+  },
+  "לדרוש": {
+   "fr": "exiger",
+   "binyan": "פעל",
+   "level": "4.05"
+  },
+  "לפעול": {
+   "fr": "agir",
+   "binyan": "פעל",
+   "level": "4.05"
+  },
+  "להקפיד": {
+   "fr": "être strict",
+   "binyan": "הפעיל",
+   "level": "4.05"
+  },
+  "לדמיין": {
+   "fr": "imaginer",
+   "binyan": "פיעל",
+   "level": "4.05"
+  },
+  "לעבוד": {
+   "fr": "travailler",
+   "binyan": "פעל",
+   "level": "0.05"
+  },
+  "לספר": {
+   "fr": "raconter",
+   "binyan": "פיעל",
+   "level": "0.09"
+  },
+  "לסיים": {
+   "fr": "terminer",
+   "binyan": "פיעל",
+   "level": "0.32"
+  },
+  "לגעת": {
+   "fr": "toucher",
+   "binyan": "פעל",
+   "level": "1.43"
+  },
+  "להזהר": {
+   "fr": "faire attention",
+   "binyan": "נפעל",
+   "level": "1.43"
+  },
+  "למות": {
+   "fr": "mourir",
+   "binyan": "פעל",
+   "level": "2.38"
+  },
+  "לטפס": {
+   "fr": "grimper",
+   "binyan": "פיעל",
+   "level": "2.50"
+  },
+  "לדחוף": {
+   "fr": "pousser",
+   "binyan": "פעל",
+   "level": "1.31"
+  },
+  "לעמוד": {
+   "fr": "se tenir debout",
+   "binyan": "פעל",
+   "level": "2.31"
+  },
+  "להישבר": {
+   "fr": "se casser",
+   "binyan": "נפעל",
+   "level": "1.31"
+  },
+  "לפנק": {
+   "fr": "gâter",
+   "binyan": "פיעל",
+   "level": "2.50"
+  },
+  "לנצח": {
+   "fr": "vaincre",
+   "binyan": "פיעל",
+   "level": "2.36"
+  },
+  "לנשום": {
+   "fr": "respirer",
+   "binyan": "פעל",
+   "level": "2.42"
+  },
+  "להחמיא": {
+   "fr": "complimenter",
+   "binyan": "הפעיל",
+   "level": "2.42"
+  },
+  "לזכור": {
+   "fr": "se souvenir",
+   "binyan": "פעל",
+   "level": "2.05"
+  },
+  "לרשום": {
+   "fr": "noter",
+   "binyan": "פעל",
+   "level": "1.41"
+  },
+  "לבקש": {
+   "fr": "demander",
+   "binyan": "פיעל",
+   "level": "0.24"
+  },
+  "לשחק": {
+   "fr": "jouer",
+   "binyan": "פיעל",
+   "level": "2.01"
+  },
+  "להשתולל": {
+   "fr": "se déchaîner",
+   "binyan": "התפעל",
+   "level": "2.03"
+  },
+  "לחיות": {
+   "fr": "vivre",
+   "binyan": "פעל",
+   "level": "1.17"
+  },
+  "להתחרט": {
+   "fr": "regretter",
+   "binyan": "התפעל",
+   "level": "1.17"
+  },
+  "להשמיד": {
+   "fr": "détruire",
+   "binyan": "הפעיל",
+   "level": "3.05"
+  },
+  "להלחם": {
+   "fr": "combattre",
+   "binyan": "נפעל",
+   "level": "3.05"
+  },
+  "להתגבר": {
+   "fr": "surmonter",
+   "binyan": "התפעל",
+   "level": "3.05"
+  },
+  "לכבוש": {
+   "fr": "conquérir",
+   "binyan": "פעל",
+   "level": "3.05"
+  },
+  "לתקשר": {
+   "fr": "communiquer",
+   "binyan": "פיעל",
+   "level": "3.03"
+  },
+  "לחלוק": {
+   "fr": "partager",
+   "binyan": "פעל",
+   "level": "3.03"
+  },
+  "לרכוש": {
+   "fr": "acquérir",
+   "binyan": "פעל",
+   "level": "3.03"
+  },
+  "לחשוף": {
+   "fr": "exposer",
+   "binyan": "פעל",
+   "level": "3.03"
+  },
+  "להיחשף": {
+   "fr": "être exposé",
+   "binyan": "נפעל",
+   "level": "3.03"
+  },
+  "לחסוך": {
+   "fr": "économiser",
+   "binyan": "פעל",
+   "level": "1.13"
+  },
+  "לצלם": {
+   "fr": "photographier",
+   "binyan": "פיעל",
+   "level": "0.32"
+  },
+  "להרגיש": {
+   "fr": "ressentir",
+   "binyan": "הפעיל",
+   "level": "1.13"
+  },
+  "לצייר": {
+   "fr": "dessiner",
+   "binyan": "פיעל",
+   "level": "1.32"
+  },
+  "לקלח": {
+   "fr": "laver",
+   "binyan": "פיעל",
+   "level": "2.01"
+  },
+  "להסביר": {
+   "fr": "expliquer",
+   "binyan": "הפעיל",
+   "level": "1.33"
+  },
+  "לגשת": {
+   "fr": "s'approcher",
+   "binyan": "פעל",
+   "level": "1.33"
+  },
+  "לעזור": {
+   "fr": "aider",
+   "binyan": "פעל",
+   "level": "0.33"
+  },
+  "ללבוש": {
+   "fr": "porter",
+   "binyan": "פעל",
+   "level": "0.33"
+  },
+  "לרחוץ": {
+   "fr": "laver",
+   "binyan": "פעל",
+   "level": "0.33"
+  },
+  "לחשמל": {
+   "fr": "électrifier",
+   "binyan": "פיעל",
+   "level": "4.05"
+  },
+  "לזרוק": {
+   "fr": "jeter",
+   "binyan": "פעל",
+   "level": "4.04"
+  },
+  "לקרוע": {
+   "fr": "déchirer",
+   "binyan": "פעל",
+   "level": "4.04"
+  },
+  "לצדוק": {
+   "fr": "avoir raison",
+   "binyan": "פעל",
+   "level": "4.04"
+  },
+  "למחזר": {
+   "fr": "recycler",
+   "binyan": "פיעל",
+   "level": "4.04"
+  },
+  "להשאיר": {
+   "fr": "laisser",
+   "binyan": "הפעיל",
+   "level": "4.04"
+  },
+  "להתכלות": {
+   "fr": "se décomposer",
+   "binyan": "התפעל",
+   "level": "4.04"
+  },
+  "לפלוט": {
+   "fr": "émettre",
+   "binyan": "פעל",
+   "level": "2.47"
+  },
+  "להישמר": {
+   "fr": "se garder",
+   "binyan": "נפעל",
+   "level": "2.47"
+  },
+  "להיזהר": {
+   "fr": "faire attention",
+   "binyan": "נפעל",
+   "level": "2.25"
+  },
+  "לייעץ": {
+   "fr": "conseiller",
+   "binyan": "פיעל",
+   "level": "2.47"
+  },
+  "להרכיב": {
+   "fr": "assembler",
+   "binyan": "הפעיל",
+   "level": "4.02"
+  },
+  "להתבגר": {
+   "fr": "grandir",
+   "binyan": "התפעל",
+   "level": "4.02"
+  },
+  "לעצור": {
+   "fr": "arrêter",
+   "binyan": "פעל",
+   "level": "1.41"
+  },
+  "לכוון": {
+   "fr": "diriger",
+   "binyan": "פיעל",
+   "level": "1.41"
+  },
+  "להפעיל": {
+   "fr": "activer",
+   "binyan": "הפעיל",
+   "level": "1.41"
+  },
+  "להפסיק": {
+   "fr": "cesser",
+   "binyan": "הפעיל",
+   "level": "1.41"
+  },
+  "לתאר": {
+   "fr": "décrire",
+   "binyan": "פיעל",
+   "level": "1.32"
+  },
+  "להופיע": {
+   "fr": "apparaître",
+   "binyan": "הפעיל",
+   "level": "2.36"
+  },
+  "להביא": {
+   "fr": "apporter",
+   "binyan": "הפעיל",
+   "level": "0.35"
+  },
+  "להפוך": {
+   "fr": "transformer",
+   "binyan": "פעל",
+   "level": "2.42"
+  },
+  "לרתק": {
+   "fr": "fasciner",
+   "binyan": "פיעל",
+   "level": "2.42"
+  },
+  "לקשקש": {
+   "fr": "bavarder",
+   "binyan": "פיעל",
+   "level": "2.42"
+  },
+  "להסתפר": {
+   "fr": "se faire couper les cheveux",
+   "binyan": "התפעל",
+   "level": "2.42"
+  },
+  "להשתעמם": {
+   "fr": "s'ennuyer",
+   "binyan": "התפעל",
+   "level": "2.42"
+  },
+  "להתעלם": {
+   "fr": "ignorer",
+   "binyan": "התפעל",
+   "level": "2.42"
+  },
+  "להתאכזב": {
+   "fr": "être déçu",
+   "binyan": "התפעל",
+   "level": "2.42"
+  },
+  "לקחת": {
+   "fr": "prendre",
+   "binyan": "פעל",
+   "level": "0.35"
+  },
+  "להתנצל": {
+   "fr": "s'excuser",
+   "binyan": "התפעל",
+   "level": "1.19"
+  },
+  "לדחות": {
+   "fr": "repousser",
+   "binyan": "פעל",
+   "level": "2.13"
+  }
+ },
+ "verbes_ecartes": [
+  {
+   "source": "לשים לב",
+   "raison": "expression (לשים לב ל־), pas un infinitif seul"
+  },
+  {
+   "source": "יכול",
+   "raison": "modal (concept 0.17), pas un infinitif"
+  }
+ ]
+}

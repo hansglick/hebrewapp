@@ -1,0 +1,5357 @@
+{
+ "declinaison:ל": {
+  "type": "declinaison",
+  "base": "ל",
+  "forme": "1",
+  "elements": [
+   "preposition:ל",
+   "pronom_objet:ל"
+  ],
+  "short": "ל décliné : à moi, à toi…",
+  "details": "La préposition ל signifie souvent « à » ou « pour ». En la déclinant, tu indiques la personne concernée sans répéter son nom : לי (« à moi »), לך (« à toi »), לו (« à lui »), לנו (« à nous »). Ces formes servent notamment à exprimer la possession, une sensation ou le complément d’un verbe construit avec ל.",
+  "course": {
+   "intro": "Avec ל décliné, repère qui possède, qui ressent ou à qui s’adresse l’action.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "sans verbe : יש / אין + ל décliné",
+     "meaning": "avoir, ne pas avoir",
+     "rule": "Pour exprimer la possession au présent, utilise יש pour « avoir » et אין pour « ne pas avoir ». La forme déclinée de ל indique qui possède.",
+     "examples": [
+      {
+       "he": "יש לי מטבח ענק.",
+       "fr": "J’ai une cuisine immense.",
+       "pointed": "יֵשׁ לִי מִטְבָּח עֲנָק.",
+       "phonetic": "yesh li mitbakh anak"
+      },
+      {
+       "he": "אין לי ספר.",
+       "fr": "Je n’ai pas de livre.",
+       "pointed": "אֵין לִי סֵפֶר.",
+       "phonetic": "en li sefer"
+      }
+     ],
+     "element": "preposition:ל"
+    },
+    {
+     "categorie": "preposition",
+     "term": "sans verbe : sensation + ל décliné",
+     "meaning": "avoir froid, avoir chaud, s’ennuyer…",
+     "rule": "Dans ces tournures impersonnelles, ל décliné indique la personne qui ressent un état physique ou une impression. Ce n’est pas le complément d’un verbe d’action.",
+     "examples": [
+      {
+       "he": "קר לך?",
+       "fr": "Tu as froid ?",
+       "pointed": "קַר לְךָ?",
+       "phonetic": "kar lekha"
+      },
+      {
+       "he": "כנראה שמשעמם להן.",
+       "fr": "Apparemment, elles s’ennuient.",
+       "pointed": "כַּנִּרְאֶה שֶׁמְּשַׁעֲמֵם לָהֶן.",
+       "phonetic": "ka-nire she-meshaamem lahen"
+      }
+     ],
+     "element": "preposition:ל"
+    },
+    {
+     "categorie": "preposition",
+     "term": "בא לי / נמאס לי",
+     "meaning": "j’ai envie / j’en ai assez",
+     "rule": "Apprends ces tournures comme des expressions impersonnelles : ל décliné désigne la personne qui éprouve l’envie ou la lassitude. Ici, cette personne n’est pas classée comme complément d’objet.",
+     "examples": [
+      {
+       "he": "בא לי במבה.",
+       "fr": "J’ai envie de Bamba.",
+       "pointed": "בָּא לִי בַּמְבָּה.",
+       "phonetic": "ba li bamba"
+      },
+      {
+       "he": "די, נמאס לי!",
+       "fr": "Ça suffit, j’en ai assez !",
+       "pointed": "דַּי, נִמְאַס לִי!",
+       "phonetic": "day nimas li"
+      }
+     ],
+     "element": "preposition:ל",
+     "ajout": "harmonisation",
+     "pointed": "בָּא לִי   נִמְאַס לִי",
+     "phonetic": "ba li nimas li"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "complément du verbe : verbe + ל décliné",
+     "meaning": "me, te, lui, nous, vous, leur…",
+     "rule": "Certains verbes hébreux se construisent avec ל, notamment לעזור (« aider ») et לחכות (« attendre »). Garde cette préposition quand tu remplaces la personne par un pronom, même si le français n’emploie pas « à ».",
+     "examples": [
+      {
+       "he": "אני יכולה לעזור לך.",
+       "fr": "Je peux t’aider.",
+       "pointed": "אֲנִי יְכוֹלָה לַעֲזוֹר לְךָ.",
+       "phonetic": "ani yekhola laazor lekha"
+      },
+      {
+       "he": "דן חיכה וחיכה לה.",
+       "fr": "Dan l’a attendue et attendue.",
+       "pointed": "דָּן חִכָּה וְחִכָּה לָהּ.",
+       "phonetic": "dan khika ve-khika la"
+      }
+     ],
+     "element": "pronom_objet:ל"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לומר ל / לתת ל",
+     "meaning": "dire à / donner à",
+     "rule": "Avec les verbes de parole ou de don, ל décliné peut indiquer à qui tu parles ou à qui tu donnes quelque chose. En français, cette personne est souvent exprimée par « me », « te » ou « lui ».",
+     "examples": [
+      {
+       "he": "תגיד לי.",
+       "fr": "Dis-moi.",
+       "pointed": "תַּגִּיד לִי.",
+       "phonetic": "tagid li"
+      },
+      {
+       "he": "תן לי את הספר.",
+       "fr": "Donne-moi le livre.",
+       "pointed": "תֵּן לִי אֶת הַסֵּפֶר.",
+       "phonetic": "ten li et ha-sefer"
+      }
+     ],
+     "element": "pronom_objet:ל",
+     "ajout": "harmonisation",
+     "pointed": "לוֹמַר לְ   לָתֵת לְ",
+     "phonetic": "lomar le latet le"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "לי, לך, לו, לה, לנו, לכם, לכן, להם, להן",
+     "meaning": "à moi, à toi, à lui, à elle, à nous, à vous, à eux, à elles",
+     "rule": "Retiens les formes par personne : לי (moi), לך (toi, masculin ou féminin), לו (lui), לה (elle), לנו (nous), לכם (vous masculin), לכן (vous féminin), להם (eux), להן (elles). Sans nikkoud, les deux formes de « toi » s’écrivent pareil, mais se prononcent « lekha » au masculin et « lakh » au féminin.",
+     "examples": [
+      {
+       "he": "יש לנו עשר אצבעות.",
+       "fr": "Nous avons dix doigts.",
+       "pointed": "יֵשׁ לָנוּ עֶשֶׂר אֶצְבָּעוֹת.",
+       "phonetic": "yesh lanu eser etsbaot"
+      },
+      {
+       "he": "קוראים לו אייל.",
+       "fr": "Il s’appelle Eyal.",
+       "pointed": "קוֹרְאִים לוֹ אֱיָל.",
+       "phonetic": "korim lo eyal"
+      }
+     ],
+     "ajout": "harmonisation",
+     "pointed": "לִי, לְךָ, לוֹ, לָהּ, לָנוּ, לָכֶם, לָכֶן, לָהֶם, לָהֶן",
+     "phonetic": "li lekha lo la lanu lakhem lakhen lahem lahen"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "לי",
+       "לִי",
+       "li"
+      ],
+      [
+       "toi (masc.)",
+       "לך",
+       "לְךָ",
+       "lekha"
+      ],
+      [
+       "toi (fém.)",
+       "לך",
+       "לָךְ",
+       "lakh"
+      ],
+      [
+       "lui",
+       "לו",
+       "לוֹ",
+       "lo"
+      ],
+      [
+       "elle",
+       "לה",
+       "לָהּ",
+       "la"
+      ],
+      [
+       "nous",
+       "לנו",
+       "לָנוּ",
+       "lanu"
+      ],
+      [
+       "vous (masc.)",
+       "לכם",
+       "לָכֶם",
+       "lakhem"
+      ],
+      [
+       "vous (fém.)",
+       "לכן",
+       "לָכֶן",
+       "lakhen"
+      ],
+      [
+       "eux",
+       "להם",
+       "לָהֶם",
+       "lahem"
+      ],
+      [
+       "elles",
+       "להן",
+       "לָהֶן",
+       "lahen"
+      ]
+     ]
+    }
+   ],
+   "note": "Devant un nom, ל s’attache directement à ce nom. Avec un pronom, utilise la forme déclinée ; ne choisis pas la construction hébraïque uniquement d’après la traduction française."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 0",
+   "avant": {
+    "type": "declinaison",
+    "base": "ל",
+    "short": "ל décliné : לי, לך, לו…",
+    "elements": [
+     "preposition:ל",
+     "pronom_objet:ל"
+    ],
+    "details": "ל décliné dit « à qui » : sans verbe, pour la possession et les sensations ; après un verbe construit avec ל, pour son complément. sans verbe : יש / אין + ל décliné : avoir, ne pas avoir. sans verbe : sensation + ל décliné : La personne qui ressent s'exprime par ל décliné. complément du verbe : verbe + ל décliné : me, te, lui… : Après un verbe construit avec ל (לחכות ל, לעזור ל, לענות ל…). La déclinaison : moi לי ; toi (masc.) לְךָ ; toi (fém.) לָךְ ; lui לו ; elle לה ; nous לנו ; vous (masc.) לכם ; vous (fém.) לכן ; eux להם ; elles להן. Devant un nom, ל s'accole au nom : יש לדוד ספר. Le français dit souvent « me, te, lui » sans préposition : l'hébreu garde ל. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+    "course": {
+     "intro": "ל décliné dit « à qui » : sans verbe, pour la possession et les sensations ; après un verbe construit avec ל, pour son complément.",
+     "points": [
+      {
+       "term": "sans verbe : יש / אין + ל décliné",
+       "meaning": "avoir, ne pas avoir",
+       "rule": "",
+       "examples": [
+        {
+         "he": "יש לי ספר",
+         "fr": "J'ai un livre"
+        },
+        {
+         "he": "אין לי ספר",
+         "fr": "Je n'ai pas de livre"
+        }
+       ],
+       "element": "preposition:ל"
+      },
+      {
+       "term": "sans verbe : sensation + ל décliné",
+       "meaning": "",
+       "rule": "La personne qui ressent s'exprime par ל décliné.",
+       "examples": [
+        {
+         "he": "קר לך?",
+         "fr": "Tu as froid ?"
+        },
+        {
+         "he": "כן, חם לנו.",
+         "fr": "Oui, nous avons chaud."
+        }
+       ],
+       "element": "preposition:ל"
+      },
+      {
+       "term": "complément du verbe : verbe + ל décliné",
+       "meaning": "me, te, lui…",
+       "rule": "Après un verbe construit avec ל (לחכות ל, לעזור ל, לענות ל…).",
+       "examples": [
+        {
+         "he": "אתה יכול לחכות לי?",
+         "fr": "Peux-tu m'attendre ?"
+        },
+        {
+         "he": "אני יכולה לעזור לך.",
+         "fr": "Je peux t'aider."
+        },
+        {
+         "he": "איך קוראים לך?",
+         "fr": "Comment t'appelles-tu ?"
+        }
+       ],
+       "element": "pronom_objet:ל"
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "לי"
+        ],
+        [
+         "toi (masc.)",
+         "לְךָ"
+        ],
+        [
+         "toi (fém.)",
+         "לָךְ"
+        ],
+        [
+         "lui",
+         "לו"
+        ],
+        [
+         "elle",
+         "לה"
+        ],
+        [
+         "nous",
+         "לנו"
+        ],
+        [
+         "vous (masc.)",
+         "לכם"
+        ],
+        [
+         "vous (fém.)",
+         "לכן"
+        ],
+        [
+         "eux",
+         "להם"
+        ],
+        [
+         "elles",
+         "להן"
+        ]
+       ]
+      }
+     ],
+     "note": "Devant un nom, ל s'accole au nom : יש לדוד ספר. Le français dit souvent « me, te, lui » sans préposition : l'hébreu garde ל. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+    }
+   }
+  }
+ },
+ "declinaison:של": {
+  "type": "declinaison",
+  "base": "של",
+  "forme": "1",
+  "elements": [
+   "preposition:של"
+  ],
+  "short": "של décliné : mon, ton, son…",
+  "details": "של signifie « de » et sert notamment à exprimer la possession. En le déclinant, tu peux dire « mon, ton, son… » ou « à moi, à toi, à lui… » : שלי, שלך, שלו, שלה, שלנו.",
+  "course": {
+   "intro": "Pour dire à qui appartient quelque chose, place la forme de של après le nom.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "nom + של décliné",
+     "meaning": "mon, ton, son…",
+     "rule": "Place la forme de של après le nom : elle indique le possesseur et ne change pas selon le genre ou le nombre de l’objet possédé. Le nom prend généralement l’article ה.",
+     "examples": [
+      {
+       "he": "הארנק שלי נעלם.",
+       "fr": "Mon portefeuille a disparu.",
+       "pointed": "הָאַרְנָק שֶׁלִּי נֶעֱלַם.",
+       "phonetic": "ha-arnak sheli neelam"
+      },
+      {
+       "he": "איפה נמצאת הדירה שלכם?",
+       "fr": "Où se trouve votre appartement ?",
+       "pointed": "אֵיפֹה נִמְצֵאת הַדִּירָה שֶׁלָּכֶם?",
+       "phonetic": "eifo nimtset ha-dira shelakhem"
+      }
+     ],
+     "element": "preposition:של"
+    },
+    {
+     "categorie": "preposition",
+     "term": "état construit + של décliné",
+     "meaning": "mon, ton, son… avec un groupe de noms",
+     "rule": "Place la forme de של après tout le groupe à l’état construit. Pour un groupe de deux noms défini par ה, l’article se place sur le second nom, jamais sur le premier.",
+     "examples": [
+      {
+       "he": "עוגת השוקולד שלהם",
+       "fr": "Leur gâteau au chocolat",
+       "pointed": "עוּגַת הַשּׁוֹקוֹלָד שֶׁלָּהֶם",
+       "phonetic": "ugat ha-shokolad shelahem"
+      }
+     ],
+     "element": "preposition:של"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "שלי",
+       "שֶׁלִּי",
+       "sheli"
+      ],
+      [
+       "toi (masc.)",
+       "שלך",
+       "שֶׁלְּךָ",
+       "shelkha"
+      ],
+      [
+       "toi (fém.)",
+       "שלך",
+       "שֶׁלָּךְ",
+       "shelakh"
+      ],
+      [
+       "lui",
+       "שלו",
+       "שֶׁלּוֹ",
+       "shelo"
+      ],
+      [
+       "elle",
+       "שלה",
+       "שֶׁלָּהּ",
+       "shela"
+      ],
+      [
+       "nous",
+       "שלנו",
+       "שֶׁלָּנוּ",
+       "shelanu"
+      ],
+      [
+       "vous (masc.)",
+       "שלכם",
+       "שֶׁלָּכֶם",
+       "shelakhem"
+      ],
+      [
+       "vous (fém.)",
+       "שלכן",
+       "שֶׁלָּכֶן",
+       "shelakhen"
+      ],
+      [
+       "eux",
+       "שלהם",
+       "שֶׁלָּהֶם",
+       "shelahem"
+      ],
+      [
+       "elles",
+       "שלהן",
+       "שֶׁלָּהֶן",
+       "shelahen"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, שלך s’écrit de la même façon pour « à toi » au masculin et au féminin, mais se prononce « shelkha » au masculin et « shelakh » au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 0",
+   "avant": {
+    "type": "declinaison",
+    "base": "של",
+    "short": "של décliné : mon, ton, son…",
+    "elements": [
+     "preposition:של"
+    ],
+    "details": "של décliné exprime la possession : il se place après le nom, qui prend en général l'article ה. nom + של décliné : mon, ton, son…. état construit + של décliné : Après un état construit, l'article va sur le second nom. La déclinaison : moi שלי ; toi (masc.) שֶׁלְּךָ ; toi (fém.) שֶׁלָּךְ ; lui שלו ; elle שלה ; nous שלנו ; vous (masc.) שלכם ; vous (fém.) שלכן ; eux שלהם ; elles שלהן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+    "course": {
+     "intro": "של décliné exprime la possession : il se place après le nom, qui prend en général l'article ה.",
+     "points": [
+      {
+       "term": "nom + של décliné",
+       "meaning": "mon, ton, son…",
+       "rule": "",
+       "examples": [
+        {
+         "he": "הספר שלהם בבית.",
+         "fr": "Leur livre est à la maison."
+        },
+        {
+         "he": "הארוחה שלי חמה מדי!",
+         "fr": "Mon repas est trop chaud !"
+        }
+       ],
+       "element": "preposition:של"
+      },
+      {
+       "term": "état construit + של décliné",
+       "meaning": "",
+       "rule": "Après un état construit, l'article va sur le second nom.",
+       "examples": [
+        {
+         "he": "עוגת השוקולד שלהם",
+         "fr": "Leur gâteau au chocolat"
+        }
+       ],
+       "element": "preposition:של"
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "שלי"
+        ],
+        [
+         "toi (masc.)",
+         "שֶׁלְּךָ"
+        ],
+        [
+         "toi (fém.)",
+         "שֶׁלָּךְ"
+        ],
+        [
+         "lui",
+         "שלו"
+        ],
+        [
+         "elle",
+         "שלה"
+        ],
+        [
+         "nous",
+         "שלנו"
+        ],
+        [
+         "vous (masc.)",
+         "שלכם"
+        ],
+        [
+         "vous (fém.)",
+         "שלכן"
+        ],
+        [
+         "eux",
+         "שלהם"
+        ],
+        [
+         "elles",
+         "שלהן"
+        ]
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+    }
+   }
+  }
+ },
+ "declinaison:מ": {
+  "type": "declinaison",
+  "base": "מ",
+  "forme": "1",
+  "elements": [
+   "preposition:מ",
+   "pronom_objet:מ"
+  ],
+  "short": "מ décliné : de moi, de toi…",
+  "details": "מ signifie notamment « de », « depuis » ou « que » dans une comparaison. Ses formes déclinées remplacent מ suivi d’un pronom : ממני (« de moi »), ממך (« de toi »), ממנו (« de lui »), מאיתנו (« de nous »). Tu les utilises aussi avec certains verbes, comme לבקש מ (« demander à ») ou למנוע מ (« empêcher de »).",
+  "course": {
+   "intro": "Repère ce qui commande la forme en מ : une comparaison, une expression comme « chacun de… » ou un verbe construit avec מ.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "ממני",
+     "meaning": "de moi ; que moi",
+     "rule": "Dans une comparaison, מ introduit la personne qui sert de référence. Après יותר (« plus ») ou פחות (« moins »), ממני se traduit donc par « que moi ».",
+     "examples": [
+      {
+       "he": "את מכירה אותם יותר טוב ממני.",
+       "fr": "Tu les connais mieux que moi.",
+       "pointed": "אַתְּ מַכִּירָה אוֹתָם יוֹתֵר טוֹב מִמֶּנִּי.",
+       "phonetic": "at makira otam yoter tov mimeni"
+      }
+     ],
+     "element": "preposition:מ",
+     "pointed": "מִמֶּנִּי",
+     "phonetic": "mimeni"
+    },
+    {
+     "categorie": "preposition",
+     "term": "ממנו",
+     "meaning": "de lui ; que lui",
+     "rule": "Après un adjectif comparatif, ממנו indique la personne à laquelle tu compares quelqu’un. L’hébreu peut exprimer « plus… que » avec un adjectif directement suivi de מ, sans ajouter יותר.",
+     "examples": [
+      {
+       "he": "היא נמוכה ממנו.",
+       "fr": "Elle est plus petite que lui.",
+       "pointed": "הִיא נְמוּכָה מִמֶּנּוּ.",
+       "phonetic": "hi nemukha mimenu"
+      }
+     ],
+     "element": "preposition:מ",
+     "pointed": "מִמֶּנּוּ",
+     "phonetic": "mimenu"
+    },
+    {
+     "categorie": "preposition",
+     "term": "מהם",
+     "meaning": "d’eux ; d’entre eux",
+     "rule": "Après כל אחד (« chacun »), מהם signifie « d’entre eux » et renvoie à un groupe masculin ou mixte. Ici, מהם complète « chacun », pas le verbe.",
+     "examples": [
+      {
+       "he": "למה כל אחד מהם מתכוון?",
+       "fr": "Que veut dire chacun d’entre eux ?",
+       "pointed": "לָמָּה כָּל אֶחָד מֵהֶם מִתְכַּוֵּן?",
+       "phonetic": "lama kol ekhad mehem mitkaven"
+      }
+     ],
+     "element": "preposition:מ",
+     "pointed": "מֵהֶם",
+     "phonetic": "mehem"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "ממנה",
+     "meaning": "d’elle ; lui, à elle",
+     "rule": "Avec לבקש מ (« demander à »), ממנה désigne la personne à qui tu demandes quelque chose. Pour demander à cette personne de faire une action, ajoute un infinitif.",
+     "examples": [
+      {
+       "he": "הפקיד ביקש ממנה לבוא אחריו.",
+       "fr": "L’employé lui a demandé de le suivre.",
+       "pointed": "הַפָּקִיד בִּקֵּשׁ מִמֶּנָּה לָבוֹא אַחֲרָיו.",
+       "phonetic": "ha-pakid bikesh mimena la-vo akharav"
+      }
+     ],
+     "element": "pronom_objet:מ",
+     "pointed": "מִמֶּנָּה",
+     "phonetic": "mimena"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "מאיתנו",
+     "meaning": "de nous ; nous",
+     "rule": "Avec למנוע מ (« empêcher de »), מאיתנו désigne les personnes empêchées d’agir : « nous ». L’action empêchée s’exprime par un infinitif.",
+     "examples": [
+      {
+       "he": "זה לא ימנע מאיתנו לבקש ממך עזרה!",
+       "fr": "Ça ne nous empêchera pas de te demander de l’aide !",
+       "pointed": "זֶה לֹא יִמְנַע מֵאִתָּנוּ לְבַקֵּשׁ מִמְּךָ עֶזְרָה!",
+       "phonetic": "ze lo yimna meitanu le-vakesh mimkha ezra"
+      }
+     ],
+     "element": "pronom_objet:מ",
+     "pointed": "מֵאִתָּנוּ",
+     "phonetic": "meitanu"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "מהן",
+     "meaning": "d’elles",
+     "rule": "מהן renvoie à plusieurs personnes ou choses de genre féminin. Avec להיפרד מ (« se séparer de »), cette forme désigne celles dont on se sépare.",
+     "examples": [
+      {
+       "he": "נצטרך לצערי להיפרד מהן.",
+       "fr": "Nous devrons malheureusement nous séparer d’elles.",
+       "pointed": "נִצְטָרֵךְ לְצַעֲרִי לְהִפָּרֵד מֵהֶן.",
+       "phonetic": "nitstarekh le-tsaari le-hipared mehen"
+      }
+     ],
+     "element": "pronom_objet:מ",
+     "pointed": "מֵהֶן",
+     "phonetic": "mehen"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להתחמק מ",
+     "meaning": "éviter quelqu’un ; se dérober à",
+     "rule": "להתחמק se construit avec מ : la forme déclinée désigne la personne que l’on évite. Ne te fie donc pas à la construction française, qui utilise un complément direct.",
+     "examples": [
+      {
+       "he": "הוא מתחמק ממני כבר שבוע.",
+       "fr": "Il m’évite depuis une semaine déjà.",
+       "pointed": "הוּא מִתְחַמֵּק מִמֶּנִּי כְּבָר שָׁבוּעַ.",
+       "phonetic": "hu mitkhamek mimeni kvar shavua"
+      }
+     ],
+     "element": "pronom_objet:מ",
+     "ajout": "harmonisation",
+     "pointed": "לְהִתְחַמֵּק מִ־",
+     "phonetic": "le-hitkhamek mi"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "ממך",
+     "meaning": "de toi",
+     "rule": "Sans nikkoud, ממך s’écrit de la même façon quand tu t’adresses à un garçon ou à une fille, mais la prononciation change. Avec לבקש (« demander »), cette forme se traduit souvent par « te » ou « à toi ».",
+     "examples": [
+      {
+       "he": "אני מבקש ממך עזרה.",
+       "fr": "Je te demande de l’aide.",
+       "pointed": "אֲנִי מְבַקֵּשׁ מִמְּךָ עֶזְרָה.",
+       "phonetic": "ani mevakesh mimkha ezra"
+      }
+     ],
+     "pointed": "מִמְּךָ",
+     "phonetic": "mimkha"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "מכם",
+     "meaning": "de vous",
+     "rule": "Utilise מכם pour t’adresser à plusieurs hommes ou à un groupe mixte. Si tu t’adresses uniquement à des femmes, la forme est מכן.",
+     "examples": [
+      {
+       "he": "אני מקבל מכם הרבה עזרה.",
+       "fr": "Je reçois beaucoup d’aide de votre part.",
+       "pointed": "אֲנִי מְקַבֵּל מִכֶּם הַרְבֵּה עֶזְרָה.",
+       "phonetic": "ani mekabel mikem harbe ezra"
+      },
+      {
+       "he": "אני מקבל מכן הרבה עזרה.",
+       "fr": "Je reçois beaucoup d’aide de votre part, à vous les femmes.",
+       "pointed": "אֲנִי מְקַבֵּל מִכֶּן הַרְבֵּה עֶזְרָה.",
+       "phonetic": "ani mekabel miken harbe ezra"
+      }
+     ],
+     "pointed": "מִכֶּם",
+     "phonetic": "mikem"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "ממני",
+       "מִמֶּנִּי",
+       "mimeni"
+      ],
+      [
+       "toi (masc.)",
+       "ממך",
+       "מִמְּךָ",
+       "mimkha"
+      ],
+      [
+       "toi (fém.)",
+       "ממך",
+       "מִמֵּךְ",
+       "mimekh"
+      ],
+      [
+       "lui",
+       "ממנו",
+       "מִמֶּנּוּ",
+       "mimenu"
+      ],
+      [
+       "elle",
+       "ממנה",
+       "מִמֶּנָּה",
+       "mimena"
+      ],
+      [
+       "nous",
+       "מאיתנו",
+       "מֵאִתָּנוּ",
+       "meitanu"
+      ],
+      [
+       "vous (masc.)",
+       "מכם",
+       "מִכֶּם",
+       "mikem"
+      ],
+      [
+       "vous (fém.)",
+       "מכן",
+       "מִכֶּן",
+       "miken"
+      ],
+      [
+       "eux",
+       "מהם",
+       "מֵהֶם",
+       "mehem"
+      ],
+      [
+       "elles",
+       "מהן",
+       "מֵהֶן",
+       "mehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas déclinée. Avec un verbe, apprends ensemble le verbe et sa préposition : לבקש מ se traduit par « demander à », même si מ signifie souvent « de »."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 0",
+   "avant": {
+    "type": "declinaison",
+    "base": "מ",
+    "short": "La déclinaison de la préposition מ",
+    "elements": [
+     "preposition:מ",
+     "pronom_objet:מ"
+    ],
+    "details": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose. ממני : de moi. ממך : de toi. ממנו : de lui : תומר פחות גבוה ממנו : Tomer est moins grand que lui. ממנה : d’elle : הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre. מאיתנו : de nous : המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir. מכם : de vous. מהם : d’eux. מהן : d’elles. La déclinaison : moi ממני ; toi (masc.) מִמְּךָ ; toi (fém.) מִמֵּךְ ; lui ממנו ; elle ממנה ; nous מאיתנו ; vous (masc.) מכם ; vous (fém.) מכן ; eux מהם ; elles מהן. Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+    "course": {
+     "intro": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose.",
+     "points": [
+      {
+       "term": "ממני",
+       "meaning": "de moi",
+       "rule": "",
+       "examples": []
+      },
+      {
+       "term": "ממך",
+       "meaning": "de toi",
+       "rule": "",
+       "examples": []
+      },
+      {
+       "term": "ממנו",
+       "meaning": "de lui",
+       "rule": "תומר פחות גבוה ממנו : Tomer est moins grand que lui.",
+       "examples": []
+      },
+      {
+       "term": "ממנה",
+       "meaning": "d’elle",
+       "rule": "הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre.",
+       "examples": []
+      },
+      {
+       "term": "מאיתנו",
+       "meaning": "de nous",
+       "rule": "המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir.",
+       "examples": []
+      },
+      {
+       "term": "מכם",
+       "meaning": "de vous",
+       "rule": "",
+       "examples": []
+      },
+      {
+       "term": "מהם",
+       "meaning": "d’eux",
+       "rule": "",
+       "examples": []
+      },
+      {
+       "term": "מהן",
+       "meaning": "d’elles",
+       "rule": "",
+       "examples": []
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "ממני"
+        ],
+        [
+         "toi (masc.)",
+         "מִמְּךָ"
+        ],
+        [
+         "toi (fém.)",
+         "מִמֵּךְ"
+        ],
+        [
+         "lui",
+         "ממנו"
+        ],
+        [
+         "elle",
+         "ממנה"
+        ],
+        [
+         "nous",
+         "מאיתנו"
+        ],
+        [
+         "vous (masc.)",
+         "מכם"
+        ],
+        [
+         "vous (fém.)",
+         "מכן"
+        ],
+        [
+         "eux",
+         "מהם"
+        ],
+        [
+         "elles",
+         "מהן"
+        ]
+       ]
+      }
+     ],
+     "note": "Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+    }
+   }
+  }
+ },
+ "declinaison:עם": {
+  "type": "declinaison",
+  "base": "עם",
+  "forme": "1",
+  "elements": [
+   "preposition:עם",
+   "pronom_objet:עם"
+  ],
+  "short": "עם décliné : avec moi, avec toi…",
+  "details": "עם signifie « avec » et sert notamment à exprimer l'accompagnement ou une relation avec quelqu'un. Pour dire « avec moi », « avec toi » ou « avec nous », tu utilises ses formes déclinées : איתי, איתך, איתנו.",
+  "course": {
+   "intro": "Apprends à dire avec qui tu es ou tu fais quelque chose, et avec qui tu parles ou tu es d'accord.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "איתי",
+     "meaning": "avec moi",
+     "rule": "Utilise איתי pour indiquer que quelqu'un t'accompagne, par exemple dans un déplacement.",
+     "examples": [
+      {
+       "he": "מי רוצה לבוא איתי לתיאטרון?",
+       "fr": "Qui veut venir avec moi au théâtre ?",
+       "pointed": "מִי רוֹצֶה לָבוֹא אִתִּי לַתֵּאַטְרוֹן?",
+       "phonetic": "mi rotse la-vo iti la-teatron"
+      }
+     ],
+     "element": "preposition:עם",
+     "pointed": "אִתִּי",
+     "phonetic": "iti"
+    },
+    {
+     "categorie": "preposition",
+     "term": "איתך",
+     "meaning": "avec toi",
+     "rule": "איתך s'adresse à une seule personne. Dans la tournure מה איתך?, cette forme permet de demander « et toi ? » ou « qu'en est-il de toi ? ».",
+     "examples": [
+      {
+       "he": "אני בסדר, מה איתך?",
+       "fr": "Je vais bien, et toi ?",
+       "pointed": "אֲנִי בְּסֵדֶר, מָה אִתְּךָ?",
+       "phonetic": "ani be-seder ma itkha"
+      }
+     ],
+     "element": "preposition:עם",
+     "pointed": "אִתְּךָ",
+     "phonetic": "itkha"
+    },
+    {
+     "categorie": "preposition",
+     "term": "איתו",
+     "meaning": "avec lui",
+     "rule": "Utilise איתו pour parler d'une personne au masculin singulier. Cette forme peut notamment préciser avec qui tu passes un moment.",
+     "examples": [
+      {
+       "he": "לא תמיד יש לי זמן איכות איתו.",
+       "fr": "Je n'ai pas toujours de temps privilégié avec lui.",
+       "pointed": "לֹא תָּמִיד יֵשׁ לִי זְמַן אֵיכוּת אִתּוֹ.",
+       "phonetic": "lo tamid yesh li zman ekhut ito"
+      }
+     ],
+     "element": "preposition:עם",
+     "pointed": "אִתּוֹ",
+     "phonetic": "ito"
+    },
+    {
+     "categorie": "preposition",
+     "term": "איתה",
+     "meaning": "avec elle",
+     "rule": "Utilise איתה pour parler d'une personne au féminin singulier. Avec un verbe comme להישאר, « rester », cette forme indique en compagnie de qui tu restes.",
+     "examples": [
+      {
+       "he": "אני מעדיף להישאר איתה בבית.",
+       "fr": "Je préfère rester avec elle à la maison.",
+       "pointed": "אֲנִי מַעֲדִיף לְהִשָּׁאֵר אִתָּהּ בַּבַּיִת.",
+       "phonetic": "ani maadif le-hishaer ita ba-bayit"
+      }
+     ],
+     "element": "preposition:עם",
+     "pointed": "אִתָּהּ",
+     "phonetic": "ita"
+    },
+    {
+     "categorie": "preposition",
+     "term": "איתנו",
+     "meaning": "avec nous",
+     "rule": "איתנו désigne un groupe qui comprend la personne qui parle. La forme reste la même, que ce groupe soit masculin, féminin ou mixte.",
+     "examples": [
+      {
+       "he": "אתן לא נשארתן איתנו היום?",
+       "fr": "Vous n'êtes pas restées avec nous aujourd'hui ?",
+       "pointed": "אַתֶּן לֹא נִשְׁאַרְתֶּן אִתָּנוּ הַיּוֹם?",
+       "phonetic": "aten lo nisharten itanu ha-yom"
+      }
+     ],
+     "element": "preposition:עם",
+     "pointed": "אִתָּנוּ",
+     "phonetic": "itanu"
+    },
+    {
+     "categorie": "preposition",
+     "term": "איתם",
+     "meaning": "avec eux",
+     "rule": "Utilise איתם pour un groupe masculin ou mixte. Cette forme peut aussi se rattacher à un nom pour préciser une relation, par exemple un contrat avec des personnes.",
+     "examples": [
+      {
+       "he": "החוזה איתם לא יחודש.",
+       "fr": "Le contrat avec eux ne sera pas renouvelé.",
+       "pointed": "הַחוֹזֶה אִתָּם לֹא יְחֻדַּשׁ.",
+       "phonetic": "ha-khoze itam lo yekhudash"
+      }
+     ],
+     "element": "preposition:עם",
+     "pointed": "אִתָּם",
+     "phonetic": "itam"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לדבר עם",
+     "meaning": "parler avec, parler à",
+     "rule": "Pour indiquer avec qui tu parles, tu peux construire לדבר avec עם. Si tu remplaces cette personne par un pronom, tu déclines עם.",
+     "examples": [
+      {
+       "he": "אני רוצה לדבר איתך.",
+       "fr": "Je veux parler avec toi.",
+       "pointed": "אֲנִי רוֹצֶה לְדַבֵּר אִתְּךָ.",
+       "phonetic": "ani rotse le-daber itkha"
+      },
+      {
+       "he": "היא מדברת איתם.",
+       "fr": "Elle parle avec eux.",
+       "pointed": "הִיא מְדַבֶּרֶת אִתָּם.",
+       "phonetic": "hi medaberet itam"
+      }
+     ],
+     "element": "pronom_objet:עם",
+     "ajout": "harmonisation",
+     "pointed": "לְדַבֵּר עִם",
+     "phonetic": "le-daber im"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להסכים עם",
+     "meaning": "être d'accord avec",
+     "rule": "להסכים se construit avec עם pour désigner la personne avec qui tu es d'accord. La forme déclinée remplace cette personne.",
+     "examples": [
+      {
+       "he": "אני מסכימה איתך.",
+       "fr": "Je suis d'accord avec toi. (C'est une femme qui parle.)",
+       "pointed": "אֲנִי מַסְכִּימָה אִתְּךָ.",
+       "phonetic": "ani maskima itkha"
+      },
+      {
+       "he": "אני לא תמיד מסכים איתו.",
+       "fr": "Je ne suis pas toujours d'accord avec lui. (C'est un homme qui parle.)",
+       "pointed": "אֲנִי לֹא תָּמִיד מַסְכִּים אִתּוֹ.",
+       "phonetic": "ani lo tamid maskim ito"
+      }
+     ],
+     "element": "pronom_objet:עם",
+     "ajout": "harmonisation",
+     "pointed": "לְהַסְכִּים עִם",
+     "phonetic": "le-haskim im"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "איתכם / איתכן / איתן",
+     "meaning": "avec vous / avec vous / avec elles",
+     "rule": "Pour « avec vous », utilise איתכם si tu t'adresses à un groupe masculin ou mixte, et איתכן à un groupe entièrement féminin. איתן signifie « avec elles ».",
+     "examples": [
+      {
+       "he": "אני רוצה לדבר איתכם.",
+       "fr": "Je veux parler avec vous. (À un groupe masculin ou mixte.)",
+       "pointed": "אֲנִי רוֹצֶה לְדַבֵּר אִתְּכֶם.",
+       "phonetic": "ani rotse le-daber itkhem"
+      },
+      {
+       "he": "אני נשאר איתן בבית.",
+       "fr": "Je reste avec elles à la maison.",
+       "pointed": "אֲנִי נִשְׁאָר אִתָּן בַּבַּיִת.",
+       "phonetic": "ani nishar itan ba-bayit"
+      }
+     ],
+     "ajout": "harmonisation",
+     "pointed": "אִתְּכֶם אִתְּכֶן אִתָּן",
+     "phonetic": "itkhem itkhen itan"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "איתי",
+       "אִתִּי",
+       "iti"
+      ],
+      [
+       "toi (masc.)",
+       "איתך",
+       "אִתְּךָ",
+       "itkha"
+      ],
+      [
+       "toi (fém.)",
+       "איתך",
+       "אִתָּךְ",
+       "itakh"
+      ],
+      [
+       "lui",
+       "איתו",
+       "אִתּוֹ",
+       "ito"
+      ],
+      [
+       "elle",
+       "איתה",
+       "אִתָּהּ",
+       "ita"
+      ],
+      [
+       "nous",
+       "איתנו",
+       "אִתָּנוּ",
+       "itanu"
+      ],
+      [
+       "vous (masc.)",
+       "איתכם",
+       "אִתְּכֶם",
+       "itkhem"
+      ],
+      [
+       "vous (fém.)",
+       "איתכן",
+       "אִתְּכֶן",
+       "itkhen"
+      ],
+      [
+       "eux",
+       "איתם",
+       "אִתָּם",
+       "itam"
+      ],
+      [
+       "elles",
+       "איתן",
+       "אִתָּן",
+       "itan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, איתך s'écrit de la même façon pour « avec toi » au masculin et au féminin, mais se prononce it'kha au masculin et itakh au féminin. Ne confonds pas איתי, « avec moi », avec אותי, « me / moi », utilisé comme complément d'objet direct."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 0",
+   "avant": {
+    "type": "declinaison",
+    "base": "עם",
+    "short": "עם : avec un pronom personnel",
+    "elements": [
+     "preposition:עם",
+     "pronom_objet:עם"
+    ],
+    "details": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre. איתי : avec moi. איתך : avec toi. איתו : avec lui. איתה : avec elle. איתנו : avec nous. איתם : avec eux. La déclinaison : moi איתי ; toi (masc.) אִיתְּךָ ; toi (fém.) אִיתָּךְ ; lui איתו ; elle איתה ; nous איתנו ; vous (masc.) איתכם ; vous (fém.) איתכן ; eux איתם ; elles איתן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+    "course": {
+     "intro": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre.",
+     "points": [
+      {
+       "term": "איתי",
+       "meaning": "avec moi",
+       "rule": "",
+       "examples": [
+        {
+         "he": "מי רוצה לבוא איתי לתיאטרון?",
+         "fr": "Qui veut venir avec moi au théâtre ?"
+        }
+       ]
+      },
+      {
+       "term": "איתך",
+       "meaning": "avec toi",
+       "rule": "",
+       "examples": []
+      },
+      {
+       "term": "איתו",
+       "meaning": "avec lui",
+       "rule": "",
+       "examples": []
+      },
+      {
+       "term": "איתה",
+       "meaning": "avec elle",
+       "rule": "",
+       "examples": [
+        {
+         "he": "אני מעדיף להישאר איתה בבית",
+         "fr": "Je préfère rester avec elle à la maison."
+        }
+       ]
+      },
+      {
+       "term": "איתנו",
+       "meaning": "avec nous",
+       "rule": "",
+       "examples": [
+        {
+         "he": "כדאי לך לבוא איתנו",
+         "fr": "Tu ferais bien de venir avec nous."
+        }
+       ]
+      },
+      {
+       "term": "איתם",
+       "meaning": "avec eux",
+       "rule": "",
+       "examples": []
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "איתי"
+        ],
+        [
+         "toi (masc.)",
+         "אִיתְּךָ"
+        ],
+        [
+         "toi (fém.)",
+         "אִיתָּךְ"
+        ],
+        [
+         "lui",
+         "איתו"
+        ],
+        [
+         "elle",
+         "איתה"
+        ],
+        [
+         "nous",
+         "איתנו"
+        ],
+        [
+         "vous (masc.)",
+         "איתכם"
+        ],
+        [
+         "vous (fém.)",
+         "איתכן"
+        ],
+        [
+         "eux",
+         "איתם"
+        ],
+        [
+         "elles",
+         "איתן"
+        ]
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+    }
+   }
+  }
+ },
+ "declinaison:את": {
+  "type": "declinaison",
+  "base": "את",
+  "forme": "1",
+  "elements": [
+   "pronom_objet:את"
+  ],
+  "short": "את déclinée : me, te, le, la, nous, vous, les",
+  "details": "את marque un complément d’objet direct défini en hébreu et ne se traduit généralement pas en français. Ses formes déclinées remplacent ce complément pour t’éviter de répéter un nom : אותי signifie « me », אותך « te », אותו « le » et אותה « la ».",
+  "course": {
+   "intro": "Pour dire qui tu vois, entends ou rencontres, choisis la forme déclinée de את qui convient.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "pronom_objet",
+     "term": "אותו",
+     "meaning": "le",
+     "rule": "Utilise אותו pour remplacer un nom masculin singulier complément direct du verbe. Fie-toi au genre hébreu : חלון (« fenêtre ») est masculin, même si sa traduction française est féminine.",
+     "examples": [
+      {
+       "he": "צריך לפתוח אותו",
+       "fr": "Il faut l’ouvrir.",
+       "pointed": "צָרִיךְ לִפְתֹּחַ אוֹתוֹ",
+       "phonetic": "tsarikh liftoakh oto"
+      },
+      {
+       "he": "אנחנו שומעים אותו",
+       "fr": "Nous l’entendons.",
+       "pointed": "אֲנַחְנוּ שׁוֹמְעִים אוֹתוֹ",
+       "phonetic": "anakhnu shomim oto"
+      }
+     ],
+     "element": "pronom_objet:את",
+     "pointed": "אוֹתוֹ",
+     "phonetic": "oto"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "אותה",
+     "meaning": "la",
+     "rule": "Utilise אותה pour remplacer un nom féminin singulier complément direct du verbe. Cette forme peut désigner une personne ou une chose, par exemple חצאית (« jupe »).",
+     "examples": [
+      {
+       "he": "אני לובשת אותה כשאני הולכת לקולנוע",
+       "fr": "Je la porte quand je vais au cinéma.",
+       "pointed": "אֲנִי לוֹבֶשֶׁת אוֹתָהּ כְּשֶׁאֲנִי הוֹלֶכֶת לַקּוֹלְנוֹעַ",
+       "phonetic": "ani loveshet ota kshe-ani holekhet la-kolnoa"
+      }
+     ],
+     "element": "pronom_objet:את",
+     "pointed": "אוֹתָהּ",
+     "phonetic": "ota"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "אותם",
+     "meaning": "les (masculin)",
+     "rule": "Utilise אותם pour remplacer un complément direct masculin pluriel ou un groupe mixte. Avec לשאול (« demander à quelqu’un »), la personne interrogée est un COD en hébreu : אותם peut donc se traduire par « leur ».",
+     "examples": [
+      {
+       "he": "צריך לשאול אותם",
+       "fr": "Il faut leur demander.",
+       "pointed": "צָרִיךְ לִשְׁאוֹל אוֹתָם",
+       "phonetic": "tsarikh lishol otam"
+      }
+     ],
+     "element": "pronom_objet:את",
+     "pointed": "אוֹתָם",
+     "phonetic": "otam"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לראות",
+     "meaning": "voir",
+     "rule": "Avec לראות, la personne ou la chose vue est un complément direct. Pour la désigner sans répéter son nom, utilise une forme déclinée de את après le verbe.",
+     "examples": [
+      {
+       "he": "אני רואה אותך",
+       "fr": "Je te vois.",
+       "pointed": "אֲנִי רוֹאֶה אוֹתְךָ",
+       "phonetic": "ani roe otkha"
+      }
+     ],
+     "element": "pronom_objet:את",
+     "ajout": "harmonisation",
+     "pointed": "לִרְאוֹת",
+     "phonetic": "lirot"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לפגוש",
+     "meaning": "rencontrer",
+     "rule": "Avec לפגוש, la personne rencontrée est un complément direct. Choisis la forme déclinée selon la personne, le genre et le nombre de ceux que tu rencontres.",
+     "examples": [
+      {
+       "he": "מתי תפגשו אותה?",
+       "fr": "Quand la rencontrerez-vous ?",
+       "pointed": "מָתַי תִּפְגְּשׁוּ אוֹתָהּ?",
+       "phonetic": "matay tifgeshu ota"
+      },
+      {
+       "he": "אשמח לפגוש אתכם.",
+       "fr": "Je serai heureuse de vous rencontrer.",
+       "pointed": "אֶשְׂמַח לִפְגֹּשׁ אֶתְכֶם.",
+       "phonetic": "esmakh lifgosh etkhem"
+      }
+     ],
+     "element": "pronom_objet:את",
+     "ajout": "harmonisation",
+     "pointed": "לִפְגֹּשׁ",
+     "phonetic": "lifgosh"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אותי",
+       "אוֹתִי",
+       "oti"
+      ],
+      [
+       "toi (masc.)",
+       "אותך",
+       "אוֹתְךָ",
+       "otkha"
+      ],
+      [
+       "toi (fém.)",
+       "אותך",
+       "אוֹתָךְ",
+       "otakh"
+      ],
+      [
+       "lui",
+       "אותו",
+       "אוֹתוֹ",
+       "oto"
+      ],
+      [
+       "elle",
+       "אותה",
+       "אוֹתָהּ",
+       "ota"
+      ],
+      [
+       "nous",
+       "אותנו",
+       "אוֹתָנוּ",
+       "otanu"
+      ],
+      [
+       "vous (masc.)",
+       "אתכם",
+       "אֶתְכֶם",
+       "etkhem"
+      ],
+      [
+       "vous (fém.)",
+       "אתכן",
+       "אֶתְכֶן",
+       "etkhen"
+      ],
+      [
+       "eux",
+       "אותם",
+       "אוֹתָם",
+       "otam"
+      ],
+      [
+       "elles",
+       "אותן",
+       "אוֹתָן",
+       "otan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, אותך s’écrit de la même façon pour « toi » au masculin et au féminin, mais se prononce « otkha » au masculin et « otakh » au féminin. Ne confonds pas את, marque du COD présentée ici, avec את au sens de « avec » : leurs formes déclinées sont différentes."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 0",
+   "avant": {
+    "type": "declinaison",
+    "base": "את",
+    "short": "את déclinée : les pronoms COD",
+    "elements": [
+     "pronom_objet:את"
+    ],
+    "details": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom. אותו : le : צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu. אותה : la : אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ». אותם : les (masculin) : צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ». La déclinaison : moi אותי ; toi (masc.) אוֹתְךָ ; toi (fém.) אוֹתָךְ ; lui אותו ; elle אותה ; nous אותנו ; vous (masc.) אתכם ; vous (fém.) אתכן ; eux אותם ; elles אותן. La forme dépend de la personne, du genre et du nombre du complément remplacé. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+    "course": {
+     "intro": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom.",
+     "points": [
+      {
+       "term": "אותו",
+       "meaning": "le",
+       "rule": "צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu.",
+       "examples": [
+        {
+         "he": "צריך לפתוח אותו",
+         "fr": "Il faut l’ouvrir"
+        }
+       ]
+      },
+      {
+       "term": "אותה",
+       "meaning": "la",
+       "rule": "אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ».",
+       "examples": [
+        {
+         "he": "אני לובשת אותה כשאני הולכת לקולנוע",
+         "fr": "Je la porte quand je vais au cinéma"
+        }
+       ]
+      },
+      {
+       "term": "אותם",
+       "meaning": "les (masculin)",
+       "rule": "צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ».",
+       "examples": [
+        {
+         "he": "צריך לשאול אותם",
+         "fr": "Il faut leur demander"
+        }
+       ]
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "אותי"
+        ],
+        [
+         "toi (masc.)",
+         "אוֹתְךָ"
+        ],
+        [
+         "toi (fém.)",
+         "אוֹתָךְ"
+        ],
+        [
+         "lui",
+         "אותו"
+        ],
+        [
+         "elle",
+         "אותה"
+        ],
+        [
+         "nous",
+         "אותנו"
+        ],
+        [
+         "vous (masc.)",
+         "אתכם"
+        ],
+        [
+         "vous (fém.)",
+         "אתכן"
+        ],
+        [
+         "eux",
+         "אותם"
+        ],
+        [
+         "elles",
+         "אותן"
+        ]
+       ]
+      }
+     ],
+     "note": "La forme dépend de la personne, du genre et du nombre du complément remplacé. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+    }
+   }
+  }
+ },
+ "declinaison:ב": {
+  "type": "declinaison",
+  "base": "ב",
+  "forme": "1",
+  "elements": [
+   "preposition:ב",
+   "pronom_objet:ב"
+  ],
+  "short": "ב décliné : en moi, en toi…",
+  "details": "ב signifie souvent « dans » ou « en », mais sa traduction dépend du verbe ou de la tournure. Sa déclinaison te permet de remplacer un nom : בי (« en moi »), בו (« en lui »), בה (« en elle »), בנו (« en nous »), בהם (« en eux »). Selon le contexte, ces formes désignent un lieu ou servent de complément à un verbe construit avec ב.",
+  "course": {
+   "intro": "Pour comprendre ב décliné, repère si la forme indique un lieu ou complète un verbe construit avec ב.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "בו / בה / בהם / בהן",
+     "meaning": "Dedans, dans lequel, dans laquelle, dans lesquels, dans lesquelles",
+     "rule": "Pour reprendre un lieu, choisis la forme selon le genre et le nombre du nom hébreu. Avec ש devant cette forme, tu peux exprimer « où » ou « dans lequel » sans en faire le complément d’un verbe construit avec ב.",
+     "examples": [
+      {
+       "he": "הדירה שבה אני גר גדולה.",
+       "fr": "L’appartement dans lequel j’habite est grand.",
+       "pointed": "הַדִּירָה שֶׁבָּהּ אֲנִי גָּר גְּדוֹלָה.",
+       "phonetic": "ha-dira she-ba ani gar gdola"
+      },
+      {
+       "he": "תארו את שני המקומות שבהם ליאור רז נמצא.",
+       "fr": "Décrivez les deux endroits où Lior Raz se trouve.",
+       "pointed": "תָּאֲרוּ אֶת שְׁנֵי הַמְּקוֹמוֹת שֶׁבָּהֶם לִיאוֹר רָז נִמְצָא.",
+       "phonetic": "taaru et shnei ha-mekomot she-bahem lior raz nimtsa"
+      }
+     ],
+     "element": "preposition:ב",
+     "ajout": "harmonisation",
+     "pointed": "בּוֹ בָּהּ בָּהֶם בָּהֶן",
+     "phonetic": "bo ba bahem bahen"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "verbe + ב décliné",
+     "meaning": "Complément d’un verbe construit avec ב",
+     "rule": "Quand un verbe se construit avec ב, tu gardes cette préposition pour remplacer son complément par un pronom. La traduction française ne contient pas forcément de préposition : retiens chaque verbe avec sa construction hébraïque.",
+     "examples": [
+      {
+       "he": "הוא בוחר בנעליים השחורות. הוא בוחר בהן.",
+       "fr": "Il choisit les chaussures noires. Il les choisit.",
+       "pointed": "הוּא בּוֹחֵר בַּנַּעֲלַיִם הַשְּׁחוֹרוֹת. הוּא בּוֹחֵר בָּהֶן.",
+       "phonetic": "hu bokher ba-naalayim ha-shkhorot hu bokher bahen"
+      }
+     ],
+     "element": "pronom_objet:ב"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להשתמש ב",
+     "meaning": "Utiliser, se servir de",
+     "rule": "En hébreu, להשתמש se construit avec ב, même si « utiliser » prend un complément direct en français. Pour reprendre l’objet utilisé, accorde le suffixe avec le nom hébreu.",
+     "examples": [
+      {
+       "he": "המחשב שבו אני משתמש לא עובד.",
+       "fr": "L’ordinateur que j’utilise ne fonctionne pas.",
+       "pointed": "הַמַּחְשֵׁב שֶׁבּוֹ אֲנִי מִשְׁתַּמֵּשׁ לֹא עוֹבֵד.",
+       "phonetic": "ha-makhshev she-bo ani mishtamesh lo oved"
+      }
+     ],
+     "element": "pronom_objet:ב",
+     "ajout": "harmonisation",
+     "pointed": "לְהִשְׁתַּמֵּשׁ בְּ",
+     "phonetic": "le-hishtamesh be"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להאמין ב",
+     "meaning": "Croire en, avoir confiance en",
+     "rule": "Pour exprimer ta confiance en quelqu’un, utilise להאמין avec ב. La forme déclinée désigne la personne en qui tu crois.",
+     "examples": [
+      {
+       "he": "היא תשחק ותנצח, אני מאמין בה.",
+       "fr": "Elle jouera et elle gagnera, je crois en elle.",
+       "pointed": "הִיא תְּשַׂחֵק וּתְנַצֵּחַ, אֲנִי מַאֲמִין בָּהּ.",
+       "phonetic": "hi tesakhek u-tenatseakh ani maamin ba"
+      }
+     ],
+     "element": "pronom_objet:ב",
+     "ajout": "harmonisation",
+     "pointed": "לְהַאֲמִין בְּ",
+     "phonetic": "le-haamin be"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להיתקל ב",
+     "meaning": "Rencontrer, se heurter à, être confronté à",
+     "rule": "להיתקל se construit avec ב pour introduire la personne, la chose ou la difficulté rencontrée. Pour reprendre ce complément, choisis le suffixe selon son genre et son nombre en hébreu.",
+     "examples": [
+      {
+       "he": "אלה שאלות שנתקלתי בהן.",
+       "fr": "Ce sont des questions auxquelles j’ai été confronté.",
+       "pointed": "אֵלֶּה שְׁאֵלוֹת שֶׁנִּתְקַלְתִּי בָּהֶן.",
+       "phonetic": "ele sheelot she-nitkalti bahen"
+      }
+     ],
+     "element": "pronom_objet:ב",
+     "ajout": "harmonisation",
+     "pointed": "לְהִתָּקֵל בְּ",
+     "phonetic": "le-hitakel be"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "ב : forme 1",
+     "meaning": "Les formes de ב avec un suffixe personnel",
+     "rule": "ב suit le modèle appelé « forme 1 » : בי, בך, בו, בה, בנו, בכם, בכן, בהם, בהן. Retiens particulièrement בהם et בהן : leurs terminaisons sont les mêmes que celles de להם et להן.",
+     "examples": [
+      {
+       "he": "הנעליים יפות, ואני בוחר בהן.",
+       "fr": "Les chaussures sont belles, et je les choisis.",
+       "pointed": "הַנַּעֲלַיִם יָפוֹת, וַאֲנִי בּוֹחֵר בָּהֶן.",
+       "phonetic": "ha-naalayim yafot va-ani bokher bahen"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בי",
+       "בִּי",
+       "bi"
+      ],
+      [
+       "toi (masc.)",
+       "בך",
+       "בְּךָ",
+       "bekha"
+      ],
+      [
+       "toi (fém.)",
+       "בך",
+       "בָּךְ",
+       "bakh"
+      ],
+      [
+       "lui",
+       "בו",
+       "בּוֹ",
+       "bo"
+      ],
+      [
+       "elle",
+       "בה",
+       "בָּהּ",
+       "ba"
+      ],
+      [
+       "nous",
+       "בנו",
+       "בָּנוּ",
+       "banu"
+      ],
+      [
+       "vous (masc.)",
+       "בכם",
+       "בָּכֶם",
+       "bakhem"
+      ],
+      [
+       "vous (fém.)",
+       "בכן",
+       "בָּכֶן",
+       "bakhen"
+      ],
+      [
+       "eux",
+       "בהם",
+       "בָּהֶם",
+       "bahem"
+      ],
+      [
+       "elles",
+       "בהן",
+       "בָּהֶן",
+       "bahen"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, בך s’écrit de la même façon pour « toi » au masculin et au féminin, mais se prononce « bekha » au masculin et « bakh » au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "ב",
+    "short": "ב décliné, complément du verbe",
+    "elements": [
+     "pronom_objet:ב"
+    ],
+    "details": "Après un verbe construit avec ב (לבחור ב…), le complément s'exprime par ב décliné. verbe + ב décliné. La déclinaison : moi בי ; toi (masc.) בְּךָ ; toi (fém.) בָּךְ ; lui בו ; elle בה ; nous בנו ; vous (masc.) בכם ; vous (fém.) בכן ; eux בהם ; elles בהן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+    "course": {
+     "intro": "Après un verbe construit avec ב (לבחור ב…), le complément s'exprime par ב décliné.",
+     "points": [
+      {
+       "term": "verbe + ב décliné",
+       "meaning": "",
+       "rule": "",
+       "examples": [
+        {
+         "he": "הוא בוחר בנעליים השחורות. הוא בוחר בהן.",
+         "fr": "Il choisit les chaussures noires. Il les choisit."
+        }
+       ],
+       "element": "pronom_objet:ב"
+      },
+      {
+       "term": "ב : forme 1",
+       "meaning": "",
+       "rule": "ב suit la forme 1, mais pour « eux » et « elles », les formes בהם et בהן se construisent sur le modèle de להם et להן.",
+       "examples": [
+        {
+         "he": "הנעליים יפות, ואני בוחר בהן.",
+         "fr": "Les chaussures sont belles, et je les choisis."
+        }
+       ],
+       "ajout": "1.28"
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "בי"
+        ],
+        [
+         "toi (masc.)",
+         "בְּךָ"
+        ],
+        [
+         "toi (fém.)",
+         "בָּךְ"
+        ],
+        [
+         "lui",
+         "בו"
+        ],
+        [
+         "elle",
+         "בה"
+        ],
+        [
+         "nous",
+         "בנו"
+        ],
+        [
+         "vous (masc.)",
+         "בכם"
+        ],
+        [
+         "vous (fém.)",
+         "בכן"
+        ],
+        [
+         "eux",
+         "בהם"
+        ],
+        [
+         "elles",
+         "בהן"
+        ]
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+    },
+    "chapitre1": {
+     "statut": "enrichie",
+     "lecons": [
+      "1.28"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:אל": {
+  "type": "declinaison",
+  "base": "אל",
+  "forme": "2",
+  "elements": [
+   "preposition:אל",
+   "pronom_objet:אל"
+  ],
+  "short": "אל décliné : vers moi, à toi…",
+  "details": "אל signifie « vers » ou « à » et peut aussi se traduire par « chez » avec un déplacement. Sa déclinaison te permet de désigner une personne sans répéter son nom : אליי (« vers moi »), אליך (« vers toi », masculin), אליו (« vers lui »), אלינו (« vers nous »). La traduction dépend du verbe ou de l’adjectif qui précède.",
+  "course": {
+   "intro": "Avec אל décliné, tu peux dire vers qui tu vas, à qui tu téléphones ou de qui tu es proche.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "Verbes de mouvement",
+     "meaning": "vers moi, chez toi, chez nous…",
+     "rule": "Après un verbe de déplacement comme לבוא (« venir »), ללכת (« aller ») ou לחזור (« revenir »), אל décliné indique vers qui tu te diriges. Quand la destination est une personne, il correspond souvent à « chez » en français, là où ל peut introduire le nom de cette personne.",
+     "examples": [
+      {
+       "he": "את גם יכולה לבוא אלינו.",
+       "fr": "Tu peux aussi venir chez nous.",
+       "pointed": "אַתְּ גַּם יְכוֹלָה לָבוֹא אֵלֵינוּ.",
+       "phonetic": "at gam yekhola la-vo eleinu"
+      },
+      {
+       "he": "אני מייד חוזר אלייך.",
+       "fr": "Je reviens tout de suite vers toi.",
+       "pointed": "אֲנִי מִיָּד חוֹזֵר אֵלַיִךְ.",
+       "phonetic": "ani miyad khozer elayikh"
+      }
+     ],
+     "element": "preposition:אל"
+    },
+    {
+     "categorie": "preposition",
+     "term": "קרוב אל",
+     "meaning": "proche de, près de",
+     "rule": "Après קרוב, אל décliné indique la personne dont tu es proche, dans l’espace ou affectivement. L’adjectif s’accorde avec la personne qui est proche ; la terminaison de אל renvoie à l’autre personne.",
+     "examples": [
+      {
+       "he": "הם גרים קרוב אליי.",
+       "fr": "Ils habitent près de chez moi.",
+       "pointed": "הֵם גָּרִים קָרוֹב אֵלַי.",
+       "phonetic": "hem garim karov elay"
+      },
+      {
+       "he": "הילדים שלה היו מאוד קרובים אליה.",
+       "fr": "Ses enfants étaient très proches d’elle.",
+       "pointed": "הַיְלָדִים שֶׁלָּהּ הָיוּ מְאוֹד קְרוֹבִים אֵלֶיהָ.",
+       "phonetic": "ha-yeladim shela hayu meod krovim eleha"
+      }
+     ],
+     "element": "preposition:אל",
+     "pointed": "קָרוֹב אֶל",
+     "phonetic": "karov el"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "verbe + אל décliné",
+     "meaning": "à moi, à toi, à lui… selon le verbe",
+     "rule": "Certains verbes se construisent avec אל pour introduire la personne concernée, notamment להתקשר (« téléphoner ») et להתייחס (« prêter attention », « tenir compte de »). Tu déclines alors אל selon cette personne, même si la traduction française utilise une autre construction.",
+     "examples": [
+      {
+       "he": "אני מתקשר אליו אחרי השיעור.",
+       "fr": "Je lui téléphone après le cours.",
+       "pointed": "אֲנִי מִתְקַשֵּׁר אֵלָיו אַחֲרֵי הַשִּׁיעוּר.",
+       "phonetic": "ani mitkasher elav akharei ha-shiur"
+      },
+      {
+       "he": "אל תתייחס אליו.",
+       "fr": "Ne fais pas attention à lui.",
+       "pointed": "אַל תִּתְיַחֵס אֵלָיו.",
+       "phonetic": "al tityakhes elav"
+      }
+     ],
+     "element": "pronom_objet:אל"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להצטרף אל",
+     "meaning": "se joindre à",
+     "rule": "Avec להצטרף, אל décliné désigne la personne ou le groupe que tu rejoins. Devant un nom, tu peux aussi rencontrer la construction avec ל.",
+     "examples": [
+      {
+       "he": "אשמח להצטרף אליכם.",
+       "fr": "Je serai heureuse de me joindre à vous.",
+       "pointed": "אֶשְׂמַח לְהִצְטָרֵף אֲלֵיכֶם.",
+       "phonetic": "esmakh le-hitstaref aleikhem"
+      },
+      {
+       "he": "אתה מצטרף אלינו לארוחת ערב?",
+       "fr": "Tu te joins à nous pour le dîner ?",
+       "pointed": "אַתָּה מִצְטָרֵף אֵלֵינוּ לַאֲרוּחַת עֶרֶב?",
+       "phonetic": "ata mitstaref eleinu la-arukhat erev"
+      }
+     ],
+     "element": "pronom_objet:אל",
+     "pointed": "לְהִצְטָרֵף אֶל",
+     "phonetic": "le-hitstaref el"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "Déclinaison de forme 2",
+     "meaning": "des suffixes qui rappellent ceux des noms au pluriel",
+     "rule": "אל suit la déclinaison dite « de forme 2 », dont les terminaisons rappellent celles des noms au pluriel. Retiens notamment אליי pour « moi », אליו pour « lui », אליה pour « elle » et אלינו pour « nous ».",
+     "examples": [
+      {
+       "he": "הילדים באים אלינו אחרי בית הספר.",
+       "fr": "Les enfants viennent chez nous après l’école.",
+       "pointed": "הַיְלָדִים בָּאִים אֵלֵינוּ אַחֲרֵי בֵּית הַסֵּפֶר.",
+       "phonetic": "ha-yeladim baim eleinu akharei beit ha-sefer"
+      },
+      {
+       "he": "הן גרות במרכז העיר, את גרה קרוב אליהן.",
+       "fr": "Elles habitent dans le centre-ville, tu habites près de chez elles.",
+       "pointed": "הֵן גָּרוֹת בְּמֶרְכַּז הָעִיר, אַתְּ גָּרָה קָרוֹב אֲלֵיהֶן.",
+       "phonetic": "hen garot be-merkaz ha-ir at gara karov aleihen"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אליי",
+       "אֵלַי",
+       "elai"
+      ],
+      [
+       "toi (masc.)",
+       "אליך",
+       "אֵלֶיךָ",
+       "elekha"
+      ],
+      [
+       "toi (fém.)",
+       "אלייך",
+       "אֵלַיִךְ",
+       "elayikh"
+      ],
+      [
+       "lui",
+       "אליו",
+       "אֵלָיו",
+       "elav"
+      ],
+      [
+       "elle",
+       "אליה",
+       "אֵלֶיהָ",
+       "eleha"
+      ],
+      [
+       "nous",
+       "אלינו",
+       "אֵלֵינוּ",
+       "elenu"
+      ],
+      [
+       "vous (masc.)",
+       "אליכם",
+       "אֲלֵיכֶם",
+       "alekhem"
+      ],
+      [
+       "vous (fém.)",
+       "אליכן",
+       "אֲלֵיכֶן",
+       "alekhen"
+      ],
+      [
+       "eux",
+       "אליהם",
+       "אֲלֵיהֶם",
+       "alehem"
+      ],
+      [
+       "elles",
+       "אליהן",
+       "אֲלֵיהֶן",
+       "alehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Pour « toi », écris אליך si tu t’adresses à un homme et אלייך si tu t’adresses à une femme. Ne confonds pas אליי (« vers moi ») avec לי (« à moi ») : le choix dépend de la construction."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "אל",
+    "short": "אל décliné : à moi, vers moi…",
+    "elements": [
+     "pronom_objet:אל"
+    ],
+    "details": "Après un verbe construit avec אל (להתקשר אל, לבוא אל…), la personne s'exprime par אל décliné. verbe + אל décliné : à moi, vers moi…. La déclinaison : moi אליי ; toi (masc.) אליך ; toi (fém.) אלייך ; lui אליו ; elle אליה ; nous אלינו ; vous (masc.) אליכם ; vous (fém.) אליכן ; eux אליהם ; elles אליהן. « toi » : אליך pour un homme, אלייך pour une femme.",
+    "course": {
+     "intro": "Après un verbe construit avec אל (להתקשר אל, לבוא אל…), la personne s'exprime par אל décliné.",
+     "points": [
+      {
+       "term": "verbe + אל décliné",
+       "meaning": "à moi, vers moi…",
+       "rule": "",
+       "examples": [
+        {
+         "he": "אני קורא ספר ואחר כך אני מתקשר אליו.",
+         "fr": "Je lis un livre et après je l'appelle."
+        }
+       ],
+       "element": "pronom_objet:אל"
+      },
+      {
+       "term": "Verbes de mouvement",
+       "meaning": "",
+       "rule": "Après un verbe de mouvement, ל indiquant la destination devient אל quand on remplace le nom par un suffixe personnel.",
+       "examples": [
+        {
+         "he": "אני הולך לרופא ואבא הולך אליו.",
+         "fr": "Je vais chez le médecin et papa va chez lui."
+        }
+       ],
+       "ajout": "1.03"
+      },
+      {
+       "term": "להצטרף אל",
+       "meaning": "se joindre à",
+       "rule": "Avec certains verbes exprimant une relation réciproque, ל devant un nom devient אל devant un suffixe personnel.",
+       "examples": [
+        {
+         "he": "אתה מצטרף אלינו לארוחת ערב?",
+         "fr": "Tu te joins à nous pour le dîner ?"
+        }
+       ],
+       "ajout": "1.03"
+      },
+      {
+       "term": "קרוב אל",
+       "meaning": "proche de",
+       "rule": "Après certains adjectifs de direction ou de proximité, ל devant un nom devient אל devant un suffixe personnel.",
+       "examples": [
+        {
+         "he": "אני קרוב לאמא ואחותי קרובה אליה.",
+         "fr": "Je suis proche de maman et ma sœur est proche d’elle."
+        }
+       ],
+       "ajout": "1.03"
+      },
+      {
+       "term": "Déclinaison de forme 2",
+       "meaning": "",
+       "rule": "אל suit la déclinaison de forme 2, dont les suffixes contiennent souvent un י et rappellent les terminaisons des noms au pluriel.",
+       "examples": [
+        {
+         "he": "הילדים באים אלינו אחרי בית הספר.",
+         "fr": "Les enfants viennent chez nous après l’école."
+        }
+       ],
+       "ajout": "1.03"
+      }
+     ],
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "אליי"
+        ],
+        [
+         "toi (masc.)",
+         "אליך"
+        ],
+        [
+         "toi (fém.)",
+         "אלייך"
+        ],
+        [
+         "lui",
+         "אליו"
+        ],
+        [
+         "elle",
+         "אליה"
+        ],
+        [
+         "nous",
+         "אלינו"
+        ],
+        [
+         "vous (masc.)",
+         "אליכם"
+        ],
+        [
+         "vous (fém.)",
+         "אליכן"
+        ],
+        [
+         "eux",
+         "אליהם"
+        ],
+        [
+         "elles",
+         "אליהן"
+        ]
+       ]
+      }
+     ],
+     "note": "« toi » : אליך pour un homme, אלייך pour une femme."
+    },
+    "chapitre1": {
+     "statut": "enrichie",
+     "lecons": [
+      "1.03",
+      "1.29"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:אצל": {
+  "type": "declinaison",
+  "base": "אצל",
+  "forme": "1",
+  "elements": [
+   "preposition:אצל"
+  ],
+  "short": "אצל décliné : chez moi, chez toi…",
+  "details": "אצל signifie « chez » et situe une personne, un objet ou une activité chez quelqu’un. Avec un suffixe personnel, tu peux préciser chez qui : אצלי (« chez moi »), אצלך (« chez toi »), אצלו (« chez lui »), אצלנו (« chez nous »).",
+  "course": {
+   "intro": "Pour dire chez qui tu es ou chez qui se passe une activité, utilise אצל avec le bon suffixe.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "אצל",
+     "meaning": "chez",
+     "rule": "אצל peut être suivi du nom d’une personne ou porter un suffixe qui la désigne. Il peut aussi indiquer qu’un objet se trouve chez quelqu’un, sans dire que cette personne en est propriétaire.",
+     "examples": [
+      {
+       "he": "מיכל, הספר שלי אצלך?",
+       "fr": "Michal, mon livre est chez toi ?",
+       "pointed": "מִיכַל, הַסֵּפֶר שֶׁלִּי אֶצְלֵךְ?",
+       "phonetic": "mikhal ha-sefer sheli etslekh"
+      },
+      {
+       "he": "היינו אצלם לפני שבוע.",
+       "fr": "Nous étions chez eux il y a une semaine.",
+       "pointed": "הָיִינוּ אֶצְלָם לִפְנֵי שָׁבוּעַ.",
+       "phonetic": "hayinu etslam lifnei shavua"
+      }
+     ],
+     "element": "preposition:אצל",
+     "pointed": "אֵצֶל",
+     "phonetic": "etsel"
+    },
+    {
+     "categorie": "preposition",
+     "term": "לגור, לאכול, להיות, להימצא, להיפגש, להישאר",
+     "meaning": "habiter, manger, être, se trouver, se rencontrer, rester",
+     "rule": "Avec ces verbes, אצל précise le lieu où l’on habite, fait une activité ou se trouve : chez quelqu’un. Choisis le suffixe selon la personne qui accueille, et non selon le sujet du verbe.",
+     "examples": [
+      {
+       "he": "אני נשאר אצלם הערב.",
+       "fr": "Je reste chez eux ce soir.",
+       "pointed": "אֲנִי נִשְׁאָר אֶצְלָם הָעֶרֶב.",
+       "phonetic": "ani nishar etslam ha-erev"
+      },
+      {
+       "he": "דוד, אנחנו נפגשים אצלך היום?",
+       "fr": "David, nous nous rencontrons chez toi aujourd’hui ?",
+       "pointed": "דָּוִד, אֲנַחְנוּ נִפְגָּשִׁים אֶצְלְךָ הַיּוֹם?",
+       "phonetic": "david anakhnu nifgashim etslekha ha-yom"
+      }
+     ],
+     "element": "preposition:אצל",
+     "pointed": "לָגוּר, לֶאֱכֹל, לִהְיוֹת, לְהִמָּצֵא, לְהִפָּגֵשׁ, לְהִשָּׁאֵר",
+     "phonetic": "lagur leekhol lihyot lehimatse lehipagesh lehishaer"
+    },
+    {
+     "categorie": "preposition",
+     "term": "Pas de mouvement vers quelqu’un",
+     "meaning": "distinguer le lieu et la destination",
+     "rule": "Pour indiquer un déplacement vers une personne, utilise אל, qui se décline aussi. אצל sert à situer la présence ou l’activité chez cette personne, pas à exprimer la direction du déplacement.",
+     "examples": [
+      {
+       "he": "אני הולך אליהם כדי לאכול אצלם.",
+       "fr": "Je vais chez eux pour manger chez eux.",
+       "pointed": "אֲנִי הוֹלֵךְ אֲלֵיהֶם כְּדֵי לֶאֱכֹל אֶצְלָם.",
+       "phonetic": "ani holekh aleihem kedei leekhol etslam"
+      }
+     ],
+     "element": "preposition:אצל"
+    },
+    {
+     "categorie": "preposition",
+     "term": "אצלנו בבית",
+     "meaning": "chez nous, à la maison",
+     "rule": "Tu peux ajouter בבית après une forme déclinée de אצל pour préciser qu’il s’agit du domicile. Cette tournure sert notamment à parler des habitudes de la maison.",
+     "examples": [
+      {
+       "he": "אצלנו בבית, מדברים רק בעברית.",
+       "fr": "Chez nous, à la maison, on ne parle qu’hébreu.",
+       "pointed": "אֶצְלֵנוּ בַּבַּיִת, מְדַבְּרִים רַק בְּעִבְרִית.",
+       "phonetic": "etslenu ba-bayit medabrim rak be-ivrit"
+      }
+     ],
+     "element": "preposition:אצל",
+     "ajout": "harmonisation",
+     "pointed": "אֶצְלֵנוּ בַּבַּיִת",
+     "phonetic": "etslenu ba-bayit"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אצלי",
+       "אֶצְלִי",
+       "etsli"
+      ],
+      [
+       "toi (masc.)",
+       "אצלך",
+       "אֶצְלְךָ",
+       "etslekha"
+      ],
+      [
+       "toi (fém.)",
+       "אצלך",
+       "אֶצְלֵךְ",
+       "etslekh"
+      ],
+      [
+       "lui",
+       "אצלו",
+       "אֶצְלוֹ",
+       "etslo"
+      ],
+      [
+       "elle",
+       "אצלה",
+       "אֶצְלָהּ",
+       "etsla"
+      ],
+      [
+       "nous",
+       "אצלנו",
+       "אֶצְלֵנוּ",
+       "etslenu"
+      ],
+      [
+       "vous (masc.)",
+       "אצלכם",
+       "אֶצְלְכֶם",
+       "etslekhem"
+      ],
+      [
+       "vous (fém.)",
+       "אצלכן",
+       "אֶצְלְכֶן",
+       "etslekhen"
+      ],
+      [
+       "eux",
+       "אצלם",
+       "אֶצְלָם",
+       "etslam"
+      ],
+      [
+       "elles",
+       "אצלן",
+       "אֶצְלָן",
+       "etslan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « chez toi » au masculin et au féminin s’écrit de la même façon : אצלך. La prononciation change : etslekha au masculin, etslekh au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "אצל",
+    "forme": "1",
+    "short": "אצל décliné : chez moi, chez toi…",
+    "details": "אצל signifie « chez » et indique le lieu où une personne habite, mange, reste ou se trouve. Cette préposition suit la forme 1 : on lui ajoute des suffixes simples pour dire « chez moi », « chez toi », etc. אני גר אצל ההורים שלי signifie « J’habite chez mes parents ». אתמול הם היו אצלי signifie « Hier, ils étaient chez moi ».",
+    "course": {
+     "intro": "Voici les formes de אצל pour dire chez qui l’on est.",
+     "points": [
+      {
+       "term": "אצל",
+       "meaning": "chez",
+       "rule": "אצל s’emploie devant le nom d’une personne ou avec un suffixe personnel.",
+       "examples": [
+        {
+         "he": "אני גר אצל ההורים שלי",
+         "fr": "J’habite chez mes parents."
+        }
+       ]
+      },
+      {
+       "term": "לגור, לאכול, להיות, להימצא, להיפגש, להישאר",
+       "meaning": "habiter, manger, être, se trouver, se rencontrer, rester",
+       "rule": "אצל accompagne ces verbes pour situer une activité ou une présence chez quelqu’un.",
+       "examples": [
+        {
+         "he": "אתם אוכלים אצל לאה הערב?",
+         "fr": "Vous mangez chez Léa ce soir ?"
+        }
+       ]
+      },
+      {
+       "term": "Pas de mouvement vers quelqu’un",
+       "meaning": "",
+       "rule": "Pour exprimer un déplacement vers une personne, on utilise אל et non אצל.",
+       "examples": [
+        {
+         "he": "אני הולך אל ההורים שלי",
+         "fr": "Je vais chez mes parents."
+        }
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « chez toi » au masculin et au féminin s’écrit de la même façon : אצלך, mais la prononciation change.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "אצלי"
+        ],
+        [
+         "toi (masc.)",
+         "אצלך"
+        ],
+        [
+         "toi (fém.)",
+         "אצלך"
+        ],
+        [
+         "lui",
+         "אצלו"
+        ],
+        [
+         "elle",
+         "אצלה"
+        ],
+        [
+         "nous",
+         "אצלנו"
+        ],
+        [
+         "vous (masc.)",
+         "אצלכם"
+        ],
+        [
+         "vous (fém.)",
+         "אצלכן"
+        ],
+        [
+         "eux",
+         "אצלם"
+        ],
+        [
+         "elles",
+         "אצלן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.12"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:על": {
+  "type": "declinaison",
+  "base": "על",
+  "forme": "2",
+  "elements": [
+   "preposition:על",
+   "pronom_objet:על"
+  ],
+  "short": "על décliné : sur moi, à propos de moi…",
+  "details": "על signifie notamment « sur » ou « à propos de » ; avec certains verbes, il correspond à « à », « de » ou « contre » en français. Sa déclinaison te permet de remplacer un nom par une forme comme עליי (« sur moi »), עליו (« sur lui ») ou עלינו (« sur nous »), dont le sens dépend du contexte.",
+  "course": {
+   "intro": "Avec על décliné, tu peux indiquer où se trouve quelque chose ou de qui tu parles, selon la construction.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "על",
+     "meaning": "sur, dessus",
+     "rule": "Pour situer quelque chose ou quelqu’un, על indique un support ou une surface. Choisis la forme déclinée selon le genre et le nombre du nom remplacé.",
+     "examples": [
+      {
+       "he": "יש הרבה ספרים על השולחן. גם הספר שלי עליו.",
+       "fr": "Il y a beaucoup de livres sur la table. Mon livre est aussi dessus.",
+       "pointed": "יֵשׁ הַרְבֵּה סְפָרִים עַל הַשֻּׁלְחָן. גַּם הַסֵּפֶר שֶׁלִּי עָלָיו.",
+       "phonetic": "yesh harbe sfarim al ha-shulkhan gam ha-sefer sheli alav"
+      },
+      {
+       "he": "יש כיסא שם. אם אתה עייף אתה יכול לשבת עליו.",
+       "fr": "Il y a une chaise là-bas. Si tu es fatigué, tu peux t’asseoir dessus.",
+       "pointed": "יֵשׁ כִּסֵּא שָׁם. אִם אַתָּה עָיֵף אַתָּה יָכוֹל לָשֶׁבֶת עָלָיו.",
+       "phonetic": "yesh kise sham im ata ayef ata yakhol lashevet alav"
+      }
+     ],
+     "element": "preposition:על",
+     "pointed": "עַל",
+     "phonetic": "al"
+    },
+    {
+     "categorie": "preposition",
+     "term": "יש עליך / אין עליך",
+     "meaning": "tu as sur toi / tu n’as pas sur toi",
+     "rule": "Avec יש ou אין, על décliné permet d’indiquer qu’une personne porte quelque chose sur elle, ou non. Tu peux employer cette tournure notamment pour l’argent ou les objets que tu as avec toi.",
+     "examples": [
+      {
+       "he": "תוציא כסף מהכספומט אם אין עליך מזומן.",
+       "fr": "Retire de l’argent au distributeur si tu n’as pas d’espèces sur toi.",
+       "pointed": "תּוֹצִיא כֶּסֶף מֵהַכַּסְפּוֹמָט אִם אֵין עָלֶיךָ מְזֻמָּן.",
+       "phonetic": "totsi kesef me-ha-kaspomat im en alekha mezuman"
+      }
+     ],
+     "element": "preposition:על",
+     "ajout": "harmonisation",
+     "pointed": "יֵשׁ עָלֶיךָ   אֵין עָלֶיךָ",
+     "phonetic": "yesh alekha en alekha"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לחשוב על",
+     "meaning": "penser à",
+     "rule": "Avec לחשוב, על introduit la personne ou la chose à laquelle tu penses. Le français utilise ici « à », mais l’hébreu garde על.",
+     "examples": [
+      {
+       "he": "אני חושב עליה.",
+       "fr": "Je pense à elle.",
+       "pointed": "אֲנִי חוֹשֵׁב עָלֶיהָ.",
+       "phonetic": "ani khoshev aleha"
+      }
+     ],
+     "element": "pronom_objet:על",
+     "pointed": "לַחְשֹׁב עַל",
+     "phonetic": "lakhshov al"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לדבר על",
+     "meaning": "parler de",
+     "rule": "Avec לדבר, על introduit le sujet de la conversation. Sa forme déclinée désigne la personne ou la chose dont on parle, pas l’interlocuteur.",
+     "examples": [
+      {
+       "he": "הם מדברים עלינו כל הזמן.",
+       "fr": "Ils parlent tout le temps de nous.",
+       "pointed": "הֵם מְדַבְּרִים עָלֵינוּ כָּל הַזְּמַן.",
+       "phonetic": "hem medabrim alenu kol ha-zman"
+      }
+     ],
+     "element": "pronom_objet:על",
+     "pointed": "לְדַבֵּר עַל",
+     "phonetic": "ledaber al"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לשמוע על",
+     "meaning": "entendre parler de",
+     "rule": "Avec לשמוע, על indique de qui ou de quoi tu as entendu parler. Cette construction ne signifie pas entendre directement une personne ou un bruit.",
+     "examples": [
+      {
+       "he": "שמעת עליהם?",
+       "fr": "Tu as entendu parler d’eux ?",
+       "pointed": "שָׁמַעְתָּ עֲלֵיהֶם?",
+       "phonetic": "shamata alehem"
+      }
+     ],
+     "element": "pronom_objet:על",
+     "pointed": "לִשְׁמֹעַ עַל",
+     "phonetic": "lishmoa al"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לסמוך על",
+     "meaning": "compter sur, faire confiance à",
+     "rule": "Le verbe לסמוך se construit avec על pour désigner la personne ou la chose sur laquelle tu comptes.",
+     "examples": [
+      {
+       "he": "תיזהרו, אל תסמכו עליו.",
+       "fr": "Faites attention, ne comptez pas sur lui.",
+       "pointed": "תִּזָּהֲרוּ, אַל תִּסְמְכוּ עָלָיו.",
+       "phonetic": "tizaharu al tismekhu alav"
+      }
+     ],
+     "element": "pronom_objet:על",
+     "ajout": "harmonisation",
+     "pointed": "לִסְמֹךְ עַל",
+     "phonetic": "lismokh al"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לצחוק על",
+     "meaning": "se moquer de",
+     "rule": "לצחוק signifie « rire », mais avec על, il signifie « se moquer de ». La forme déclinée désigne la cible de la moquerie.",
+     "examples": [
+      {
+       "he": "אתה צוחק עליי?",
+       "fr": "Tu te moques de moi ?",
+       "pointed": "אַתָּה צוֹחֵק עָלַי?",
+       "phonetic": "ata tsokhek alay"
+      }
+     ],
+     "element": "pronom_objet:על",
+     "ajout": "harmonisation",
+     "pointed": "לִצְחֹק עַל",
+     "phonetic": "litskhok al"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "עליי",
+       "עָלַי",
+       "alay"
+      ],
+      [
+       "toi (masc.)",
+       "עליך",
+       "עָלֶיךָ",
+       "alekha"
+      ],
+      [
+       "toi (fém.)",
+       "עליך",
+       "עָלַיִךְ",
+       "alayikh"
+      ],
+      [
+       "lui",
+       "עליו",
+       "עָלָיו",
+       "alav"
+      ],
+      [
+       "elle",
+       "עליה",
+       "עָלֶיהָ",
+       "aleha"
+      ],
+      [
+       "nous",
+       "עלינו",
+       "עָלֵינוּ",
+       "alenu"
+      ],
+      [
+       "vous (masc.)",
+       "עליכם",
+       "עֲלֵיכֶם",
+       "alekhem"
+      ],
+      [
+       "vous (fém.)",
+       "עליכן",
+       "עֲלֵיכֶן",
+       "alekhen"
+      ],
+      [
+       "eux",
+       "עליהם",
+       "עֲלֵיהֶם",
+       "alehem"
+      ],
+      [
+       "elles",
+       "עליהן",
+       "עֲלֵיהֶן",
+       "alehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, עליך s’écrit de la même façon au masculin et au féminin, mais se prononce différemment : « alékha » au masculin et « alayikh » au féminin. עליי peut aussi s’écrire עלי."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "על",
+    "forme": "2",
+    "short": "על décliné : sur moi, à propos de moi…",
+    "details": "על signifie « sur » ou « à propos de », selon le contexte et le verbe employé. Avec לחשוב, il correspond au français « à » dans « penser à quelqu’un ». Sa déclinaison suit la forme 2, avec des suffixes comme ceux des noms au pluriel : la préposition et le pronom forment un seul mot.",
+    "course": {
+     "intro": "Les formes déclinées de על permettent de dire sur qui ou à propos de qui on parle.",
+     "points": [
+      {
+       "term": "על",
+       "meaning": "sur",
+       "rule": "על indique sur qui ou sur quoi se trouve quelque chose ou quelqu’un.",
+       "examples": [
+        {
+         "he": "הספה נוחה, ואני יושב עליה.",
+         "fr": "Le canapé est confortable et je suis assis dessus."
+        }
+       ]
+      },
+      {
+       "term": "לחשוב על",
+       "meaning": "penser à",
+       "rule": "Le verbe לחשוב se construit avec על pour indiquer à qui ou à quoi l’on pense.",
+       "examples": [
+        {
+         "he": "אני חושבת עליו.",
+         "fr": "Je pense à lui."
+        }
+       ]
+      },
+      {
+       "term": "לדבר על",
+       "meaning": "parler de",
+       "rule": "Le verbe לדבר se construit avec על pour indiquer le sujet de la conversation.",
+       "examples": [
+        {
+         "he": "אנחנו מדברים עליך.",
+         "fr": "Nous parlons de toi."
+        }
+       ]
+      },
+      {
+       "term": "לשמוע על",
+       "meaning": "entendre parler de",
+       "rule": "Le verbe לשמוע suivi de על signifie entendre parler de quelqu’un ou de quelque chose.",
+       "examples": [
+        {
+         "he": "שמעת עליהם?",
+         "fr": "Tu as entendu parler d’eux ?"
+        }
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, les deux formes « sur toi » s’écrivent עליך, mais leur prononciation diffère au masculin et au féminin. La forme עליי peut aussi s’écrire עלי, comme dans la leçon.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "עליי"
+        ],
+        [
+         "toi (masc.)",
+         "עליך"
+        ],
+        [
+         "toi (fém.)",
+         "עליך"
+        ],
+        [
+         "lui",
+         "עליו"
+        ],
+        [
+         "elle",
+         "עליה"
+        ],
+        [
+         "nous",
+         "עלינו"
+        ],
+        [
+         "vous (masc.)",
+         "עליכם"
+        ],
+        [
+         "vous (fém.)",
+         "עליכן"
+        ],
+        [
+         "eux",
+         "עליהם"
+        ],
+        [
+         "elles",
+         "עליהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.14"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:מול": {
+  "type": "declinaison",
+  "base": "מול",
+  "forme": "1",
+  "elements": [
+   "preposition:מול"
+  ],
+  "short": "מול décliné : en face de moi, de toi…",
+  "details": "מול signifie « en face de » et indique une position. En lui ajoutant un suffixe, tu précises la personne qui sert de repère : מולי (« en face de moi »), מולך (« en face de toi »), מולה (« en face d’elle »).",
+  "course": {
+   "intro": "Avec מול décliné, tu peux dire où quelqu’un ou quelque chose se trouve par rapport à toi ou à une autre personne.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "מול",
+     "meaning": "en face de",
+     "rule": "Le suffixe ajouté à מול indique la personne en face de laquelle quelqu’un ou quelque chose se trouve. Tu peux utiliser ces formes pour décrire une position, notamment avec les verbes « être assis », « se tenir » ou « se trouver ».",
+     "examples": [
+      {
+       "he": "אתה מעדיף לשבת מולה או על ידה?",
+       "fr": "Tu préfères t’asseoir en face d’elle ou à côté d’elle ?",
+       "pointed": "אַתָּה מַעֲדִיף לָשֶׁבֶת מוּלָהּ אוֹ עַל יָדָהּ?",
+       "phonetic": "ata maadif lashevet mula o al yada"
+      },
+      {
+       "he": "אני רואה את החנות מהחלון שלי כי החנות נמצאת מולי.",
+       "fr": "Je vois le magasin depuis ma fenêtre car il se trouve en face de moi.",
+       "pointed": "אֲנִי רוֹאֶה אֶת הַחֲנוּת מֵהַחַלּוֹן שֶׁלִּי כִּי הַחֲנוּת נִמְצֵאת מוּלִי.",
+       "phonetic": "ani roe et ha-khanut me-ha-khalon sheli ki ha-khanut nimtset muli"
+      }
+     ],
+     "element": "preposition:מול",
+     "pointed": "מוּל",
+     "phonetic": "mul"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "מולי",
+       "מוּלִי",
+       "muli"
+      ],
+      [
+       "toi (masc.)",
+       "מולך",
+       "מוּלְךָ",
+       "mulkha"
+      ],
+      [
+       "toi (fém.)",
+       "מולך",
+       "מוּלֵךְ",
+       "mulekh"
+      ],
+      [
+       "lui",
+       "מולו",
+       "מוּלוֹ",
+       "mulo"
+      ],
+      [
+       "elle",
+       "מולה",
+       "מוּלָהּ",
+       "mula"
+      ],
+      [
+       "nous",
+       "מולנו",
+       "מוּלֵנוּ",
+       "mulenu"
+      ],
+      [
+       "vous (masc.)",
+       "מולכם",
+       "מוּלְכֶם",
+       "mulkhem"
+      ],
+      [
+       "vous (fém.)",
+       "מולכן",
+       "מוּלְכֶן",
+       "mulkhen"
+      ],
+      [
+       "eux",
+       "מולם",
+       "מוּלָם",
+       "mulam"
+      ],
+      [
+       "elles",
+       "מולן",
+       "מוּלָן",
+       "mulan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, מולך s’écrit de la même façon pour « en face de toi » au masculin et au féminin, mais se prononce « moulkha » au masculin et « moulekh » au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "מול",
+    "forme": "1",
+    "short": "מול décliné : en face de moi, de toi…",
+    "details": "מול signifie « en face de » et sert à indiquer une position. Cette préposition suit la forme 1 : on lui ajoute un suffixe pour préciser la personne. Ainsi, היא יושבת מולי signifie « Elle est assise en face de moi ».",
+    "course": {
+     "intro": "Les formes déclinées de מול permettent de dire « en face de moi », « en face de toi », etc.",
+     "points": [
+      {
+       "term": "מול",
+       "meaning": "en face de",
+       "rule": "Le suffixe ajouté à מול indique la personne en face de laquelle on se trouve.",
+       "examples": [
+        {
+         "he": "היא יושבת מולי",
+         "fr": "Elle est assise en face de moi."
+        }
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « en face de toi » s’écrit מולך au masculin comme au féminin, mais se prononce « moulkha » au masculin et « moulekh » au féminin.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "מולי"
+        ],
+        [
+         "toi (masc.)",
+         "מולך"
+        ],
+        [
+         "toi (fém.)",
+         "מולך"
+        ],
+        [
+         "lui",
+         "מולו"
+        ],
+        [
+         "elle",
+         "מולה"
+        ],
+        [
+         "nous",
+         "מולנו"
+        ],
+        [
+         "vous (masc.)",
+         "מולכם"
+        ],
+        [
+         "vous (fém.)",
+         "מולכן"
+        ],
+        [
+         "eux",
+         "מולם"
+        ],
+        [
+         "elles",
+         "מולן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.28"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:בגלל": {
+  "type": "declinaison",
+  "base": "בגלל",
+  "forme": "1",
+  "elements": [
+   "preposition:בגלל"
+  ],
+  "short": "בגלל décliné : à cause de moi, de toi…",
+  "details": "בגלל signifie « à cause de » et indique la cause d’une situation. En lui ajoutant un suffixe, tu précises la personne en cause : בגללי (« à cause de moi »), בגללך (« à cause de toi »), בגללו (« à cause de lui ») ou בגללם (« à cause d’eux »).",
+  "course": {
+   "intro": "Avec בגלל décliné, tu peux dire à cause de qui une situation se produit.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "בגלל",
+     "meaning": "à cause de",
+     "rule": "Le suffixe indique la personne qui est à l’origine de la situation, souvent présentée comme négative. Cette forme exprime la cause : ce n’est pas un complément imposé par le verbe.",
+     "examples": [
+      {
+       "he": "את צריכה להזדרז! אנחנו מאחרים בגללך!",
+       "fr": "Tu dois te dépêcher ! Nous sommes en retard à cause de toi !",
+       "pointed": "אַתְּ צְרִיכָה לְהִזְדָּרֵז! אֲנַחְנוּ מְאַחֲרִים בִּגְלָלֵךְ!",
+       "phonetic": "at tsrikha le-hizdarez anakhnu meakharim biglalekh"
+      },
+      {
+       "he": "הוא לא מרגיש בנוח בגללם.",
+       "fr": "Il ne se sent pas à l’aise à cause d’eux.",
+       "pointed": "הוּא לֹא מַרְגִּישׁ בְּנוֹחַ בִּגְלָלָם.",
+       "phonetic": "hu lo margish be-noakh biglalam"
+      }
+     ],
+     "element": "preposition:בגלל",
+     "pointed": "בִּגְלַל",
+     "phonetic": "biglal"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בגללי",
+       "בִּגְלָלִי",
+       "biglali"
+      ],
+      [
+       "toi (masc.)",
+       "בגללך",
+       "בִּגְלָלְךָ",
+       "biglalkha"
+      ],
+      [
+       "toi (fém.)",
+       "בגללך",
+       "בִּגְלָלֵךְ",
+       "biglalekh"
+      ],
+      [
+       "lui",
+       "בגללו",
+       "בִּגְלָלוֹ",
+       "biglalo"
+      ],
+      [
+       "elle",
+       "בגללה",
+       "בִּגְלָלָהּ",
+       "biglala"
+      ],
+      [
+       "nous",
+       "בגללנו",
+       "בִּגְלָלֵנוּ",
+       "biglalenu"
+      ],
+      [
+       "vous (masc.)",
+       "בגללכם",
+       "בִּגְלַלְכֶם",
+       "biglalkhem"
+      ],
+      [
+       "vous (fém.)",
+       "בגללכן",
+       "בִּגְלַלְכֶן",
+       "biglalkhen"
+      ],
+      [
+       "eux",
+       "בגללם",
+       "בִּגְלָלָם",
+       "biglalam"
+      ],
+      [
+       "elles",
+       "בגללן",
+       "בִּגְלָלָן",
+       "biglalan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, בגללך s’écrit de la même façon pour « à cause de toi » au masculin et au féminin, mais se prononce différemment : biglalkha au masculin, biglalekh au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "בגלל",
+    "forme": "1",
+    "short": "בגלל décliné : à cause de moi, de toi…",
+    "details": "בגלל signifie « à cause de » et sert à indiquer la cause d’une situation. Avec un suffixe pronominal, cette préposition signifie « à cause de moi », « à cause de toi », etc. Elle suit la forme 1 : les suffixes s’ajoutent directement à בגלל.",
+    "course": {
+     "intro": "Utilisez בגלל avec un suffixe pour indiquer à cause de qui une situation se produit.",
+     "points": [
+      {
+       "term": "בגלל",
+       "meaning": "à cause de",
+       "rule": "Le suffixe indique la personne qui est la cause de la situation.",
+       "examples": [
+        {
+         "he": "אנחנו מאחרים בגללך.",
+         "fr": "Nous sommes en retard à cause de toi."
+        }
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « à cause de toi » au masculin et au féminin s’écrivent de la même façon : בגללך, mais se prononcent différemment.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "בגללי"
+        ],
+        [
+         "toi (masc.)",
+         "בגללך"
+        ],
+        [
+         "toi (fém.)",
+         "בגללך"
+        ],
+        [
+         "lui",
+         "בגללו"
+        ],
+        [
+         "elle",
+         "בגללה"
+        ],
+        [
+         "nous",
+         "בגללנו"
+        ],
+        [
+         "vous (masc.)",
+         "בגללכם"
+        ],
+        [
+         "vous (fém.)",
+         "בגללכן"
+        ],
+        [
+         "eux",
+         "בגללם"
+        ],
+        [
+         "elles",
+         "בגללן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.28"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:נגד": {
+  "type": "declinaison",
+  "base": "נגד",
+  "forme": "1",
+  "elements": [
+   "preposition:נגד"
+  ],
+  "short": "נגד décliné : contre moi, contre toi…",
+  "details": "נגד signifie « contre » et exprime une opposition. Sa déclinaison te permet de préciser contre qui : נגדי (« contre moi »), נגדך (« contre toi »), נגדו (« contre lui ») ou נגדה (« contre elle »). La préposition et le suffixe forment un seul mot.",
+  "course": {
+   "intro": "Avec נגד décliné, tu peux dire contre qui une personne se positionne ou une action est dirigée.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "נגד",
+     "meaning": "contre",
+     "rule": "Le suffixe désigne la personne ou le groupe visé par l’opposition. La forme déclinée peut exprimer une position ou compléter un nom, notamment pour préciser contre qui une guerre est menée.",
+     "examples": [
+      {
+       "he": "אני לא נגדך",
+       "fr": "Je ne suis pas contre toi.",
+       "pointed": "אֲנִי לֹא נֶגְדְּךָ",
+       "phonetic": "ani lo negdekha"
+      },
+      {
+       "he": "ישראל נלחמה בגבורה, התגברה וניצחה במלחמה הזאת ובכל המלחמות נגדה.",
+       "fr": "Israël a combattu avec héroïsme, a surmonté les épreuves et a remporté cette guerre ainsi que toutes les guerres menées contre lui.",
+       "pointed": "יִשְׂרָאֵל נִלְחֲמָה בִּגְבוּרָה, הִתְגַּבְּרָה וְנִצְּחָה בַּמִּלְחָמָה הַזֹּאת וּבְכָל הַמִּלְחָמוֹת נֶגְדָּהּ.",
+       "phonetic": "israel nilkhama bi-gvura hitgabra ve-nitskha ba-milkhama ha-zot u-ve-khol ha-milkhamot negda"
+      }
+     ],
+     "element": "preposition:נגד",
+     "pointed": "נֶגֶד",
+     "phonetic": "neged"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "נגדי",
+       "נֶגְדִּי",
+       "negdi"
+      ],
+      [
+       "toi (masc.)",
+       "נגדך",
+       "נֶגְדְּךָ",
+       "negdekha"
+      ],
+      [
+       "toi (fém.)",
+       "נגדך",
+       "נֶגְדֵּךְ",
+       "negdekh"
+      ],
+      [
+       "lui",
+       "נגדו",
+       "נֶגְדּוֹ",
+       "negdo"
+      ],
+      [
+       "elle",
+       "נגדה",
+       "נֶגְדָּהּ",
+       "negda"
+      ],
+      [
+       "nous",
+       "נגדנו",
+       "נֶגְדֵּנוּ",
+       "negdenu"
+      ],
+      [
+       "vous (masc.)",
+       "נגדכם",
+       "נֶגְדְּכֶם",
+       "negdekhem"
+      ],
+      [
+       "vous (fém.)",
+       "נגדכן",
+       "נֶגְדְּכֶן",
+       "negdekhen"
+      ],
+      [
+       "eux",
+       "נגדם",
+       "נֶגְדָּם",
+       "negdam"
+      ],
+      [
+       "elles",
+       "נגדן",
+       "נֶגְדָּן",
+       "negdan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, נגדך s’écrit de la même façon pour un homme et pour une femme, mais se prononce « negdekha » au masculin et « negdekh » au féminin. Dans la phrase du cours, נגדה renvoie à ישראל, traité au féminin en hébreu."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "נגד",
+    "forme": "1",
+    "short": "נגד décliné : contre moi, contre toi…",
+    "details": "נגד signifie « contre » et sert à exprimer une opposition. Pour dire « contre moi », « contre toi », etc., on ajoute directement à la préposition les suffixes de la forme 1. La préposition et le pronom forment alors un seul mot.",
+    "course": {
+     "intro": "Voici les formes de נגד pour exprimer « contre » avec chaque personne.",
+     "points": [
+      {
+       "term": "נגד",
+       "meaning": "contre",
+       "rule": "Le suffixe indique la personne ou les personnes contre qui l'on est.",
+       "examples": [
+        {
+         "he": "אני לא נגדך",
+         "fr": "Je ne suis pas contre toi."
+        }
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « contre toi » s'écrit נגדך au masculin comme au féminin, mais se prononce « negdekha » au masculin et « negdekh » au féminin.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "נגדי"
+        ],
+        [
+         "toi (masc.)",
+         "נגדך"
+        ],
+        [
+         "toi (fém.)",
+         "נגדך"
+        ],
+        [
+         "lui",
+         "נגדו"
+        ],
+        [
+         "elle",
+         "נגדה"
+        ],
+        [
+         "nous",
+         "נגדנו"
+        ],
+        [
+         "vous (masc.)",
+         "נגדכם"
+        ],
+        [
+         "vous (fém.)",
+         "נגדכן"
+        ],
+        [
+         "eux",
+         "נגדם"
+        ],
+        [
+         "elles",
+         "נגדן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.28"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:בשביל": {
+  "type": "declinaison",
+  "base": "בשביל",
+  "forme": "1",
+  "elements": [
+   "preposition:בשביל",
+   "pronom_objet:בשביל"
+  ],
+  "short": "בשביל décliné : pour moi, pour toi…",
+  "details": "בשביל signifie « pour » et indique à qui une chose est destinée ou pour qui une action est faite. Avec un suffixe, tu précises la personne : בשבילי (« pour moi »), בשבילו (« pour lui »), בשבילנו (« pour nous »), בשבילכן (« pour vous », à plusieurs femmes).",
+  "course": {
+   "intro": "Avec בשביל décliné, tu peux dire pour qui est un cadeau, un conseil ou un effort.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "בשביל",
+     "meaning": "pour, destiné à",
+     "rule": "Tu utilises בשביל avec un suffixe pour indiquer le destinataire d’une chose. La forme peut compléter un nom ou indiquer à qui quelque chose est destiné, sans verbe « être » au présent.",
+     "examples": [
+      {
+       "he": "ויש לי עצה בשבילך.",
+       "fr": "Et j’ai un conseil pour toi.",
+       "pointed": "וְיֵשׁ לִי עֵצָה בִּשְׁבִילְךָ.",
+       "phonetic": "ve-yesh li etsa bishvilkha"
+      },
+      {
+       "he": "ילדים, העוגה שיש על השולחן בשבילכם.",
+       "fr": "Les enfants, le gâteau qu’il y a sur la table est pour vous.",
+       "pointed": "יְלָדִים, הָעוּגָה שֶׁיֵּשׁ עַל הַשּׁוּלְחָן בִּשְׁבִילְכֶם.",
+       "phonetic": "yeladim ha-uga she-yesh al ha-shulkhan bishvilkhem"
+      }
+     ],
+     "element": "preposition:בשביל",
+     "pointed": "בִּשְׁבִיל",
+     "phonetic": "bishvil"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לעשות בשביל",
+     "meaning": "faire pour",
+     "rule": "Avec לעשות (« faire »), בשביל décliné indique pour qui tu fais quelque chose. Le suffixe désigne la personne qui bénéficie de l’action.",
+     "examples": [
+      {
+       "he": "אני מאוד מעריכה את מה שאתם עושים בשבילי.",
+       "fr": "J’apprécie vraiment ce que vous faites pour moi.",
+       "pointed": "אֲנִי מְאוֹד מַעֲרִיכָה אֶת מָה שֶׁאַתֶּם עוֹשִׂים בִּשְׁבִילִי.",
+       "phonetic": "ani meod maarikha et ma she-atem osim bishvili"
+      },
+      {
+       "he": "אני באמת מעריך את כל המאמצים שעשיתם בשבילי.",
+       "fr": "J’apprécie vraiment tous les efforts que vous avez faits pour moi.",
+       "pointed": "אֲנִי בֶּאֱמֶת מַעֲרִיךְ אֶת כָּל הַמַּאֲמַצִּים שֶׁעֲשִׂיתֶם בִּשְׁבִילִי.",
+       "phonetic": "ani be-emet maarikh et kol ha-maamatsim she-asitem bishvili"
+      }
+     ],
+     "element": "pronom_objet:בשביל",
+     "ajout": "harmonisation",
+     "pointed": "לַעֲשׂוֹת בִּשְׁבִיל",
+     "phonetic": "laasot bishvil"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בשבילי",
+       "בִּשְׁבִילִי",
+       "bishvili"
+      ],
+      [
+       "toi (masc.)",
+       "בשבילך",
+       "בִּשְׁבִילְךָ",
+       "bishvilkha"
+      ],
+      [
+       "toi (fém.)",
+       "בשבילך",
+       "בִּשְׁבִילֵךְ",
+       "bishvilekh"
+      ],
+      [
+       "lui",
+       "בשבילו",
+       "בִּשְׁבִילוֹ",
+       "bishvilo"
+      ],
+      [
+       "elle",
+       "בשבילה",
+       "בִּשְׁבִילָהּ",
+       "bishvila"
+      ],
+      [
+       "nous",
+       "בשבילנו",
+       "בִּשְׁבִילֵנוּ",
+       "bishvilenu"
+      ],
+      [
+       "vous (masc.)",
+       "בשבילכם",
+       "בִּשְׁבִילְכֶם",
+       "bishvilkhem"
+      ],
+      [
+       "vous (fém.)",
+       "בשבילכן",
+       "בִּשְׁבִילְכֶן",
+       "bishvilkhen"
+      ],
+      [
+       "eux",
+       "בשבילם",
+       "בִּשְׁבִילָם",
+       "bishvilam"
+      ],
+      [
+       "elles",
+       "בשבילן",
+       "בִּשְׁבִילָן",
+       "bishvilan"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « pour toi » s’écrit בשבילך au masculin comme au féminin, mais se prononce bishvilkha au masculin et bishvilekh au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "בשביל",
+    "forme": "1",
+    "short": "בשביל décliné : pour moi, pour toi…",
+    "details": "בשביל signifie « pour » et indique à qui une chose ou une action est destinée. Cette préposition suit la forme 1 : on lui ajoute un suffixe pour indiquer la personne. קניתי משהו בשבילכן signifie « J’ai acheté quelque chose pour vous », en parlant à plusieurs femmes.",
+    "course": {
+     "intro": "Avec בשביל, le suffixe permet de préciser pour qui une chose est faite ou destinée.",
+     "points": [
+      {
+       "term": "בשביל",
+       "meaning": "pour",
+       "rule": "On ajoute directement à בשביל les suffixes de la forme 1 pour dire « pour moi », « pour toi », « pour lui », etc.",
+       "examples": [
+        {
+         "he": "קניתי משהו בשבילכן",
+         "fr": "J’ai acheté quelque chose pour vous."
+        }
+       ]
+      }
+     ],
+     "note": "Sans nikkoud, « pour toi » au masculin et au féminin s’écrit de la même façon : בשבילך, mais la prononciation est différente.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "בשבילי"
+        ],
+        [
+         "toi (masc.)",
+         "בשבילך"
+        ],
+        [
+         "toi (fém.)",
+         "בשבילך"
+        ],
+        [
+         "lui",
+         "בשבילו"
+        ],
+        [
+         "elle",
+         "בשבילה"
+        ],
+        [
+         "nous",
+         "בשבילנו"
+        ],
+        [
+         "vous (masc.)",
+         "בשבילכם"
+        ],
+        [
+         "vous (fém.)",
+         "בשבילכן"
+        ],
+        [
+         "eux",
+         "בשבילם"
+        ],
+        [
+         "elles",
+         "בשבילן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.28"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:כמו": {
+  "type": "declinaison",
+  "base": "כמו",
+  "forme": "1",
+  "elements": [
+   "preposition:כמו"
+  ],
+  "short": "כמו décliné : comme moi, comme toi…",
+  "details": "כמו signifie « comme » et sert à comparer des personnes, des choses ou des façons de faire. En le déclinant, tu peux dire « comme moi » (כמוני), « comme toi » (כמוך) ou « comme nous » (כמונו), sans ajouter de pronom séparé.",
+  "course": {
+   "intro": "Utilise כמו décliné pour dire à qui quelqu’un ou quelque chose ressemble, ou qui fait la même chose.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "כמו",
+     "meaning": "comme, aussi… que",
+     "rule": "Le suffixe indique la personne à laquelle tu compares quelqu’un, quelque chose ou une action. Après un adjectif, cette comparaison se traduit souvent par « aussi… que ».",
+     "examples": [
+      {
+       "he": "היא גבוהה כמוני.",
+       "fr": "Elle est aussi grande que moi.",
+       "pointed": "הִיא גְּבוֹהָה כָּמוֹנִי.",
+       "phonetic": "hi gvoha kamoni"
+      },
+      {
+       "he": "שכרתם רכב כמונו.",
+       "fr": "Vous avez loué une voiture comme nous.",
+       "pointed": "שְׂכַרְתֶּם רֶכֶב כָּמוֹנוּ.",
+       "phonetic": "skhartem rekhev kamonu"
+      }
+     ],
+     "element": "preposition:כמו",
+     "pointed": "כְּמוֹ",
+     "phonetic": "kmo"
+    },
+    {
+     "categorie": "preposition",
+     "term": "אין כמוך",
+     "meaning": "il n’y a personne comme toi",
+     "rule": "Cette tournure sert souvent à faire un compliment : tu présentes la personne comme unique ou sans égale. Tu peux changer le suffixe pour parler d’une autre personne.",
+     "examples": [
+      {
+       "he": "אין כמוך, ראובן!",
+       "fr": "Il n’y a personne comme toi, Reuven !",
+       "pointed": "אֵין כָּמוֹךָ, רְאוּבֵן!",
+       "phonetic": "en kamokha reuven"
+      }
+     ],
+     "element": "preposition:כמו",
+     "ajout": "harmonisation",
+     "pointed": "אֵין כָּמוֹךָ",
+     "phonetic": "en kamokha"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "כמוהם / כמוהן",
+     "meaning": "comme eux / comme elles",
+     "rule": "À la troisième personne du pluriel, retiens les terminaisons particulières : כמוהם au masculin et כמוהן au féminin. Le choix dépend des personnes auxquelles tu fais la comparaison.",
+     "examples": [
+      {
+       "he": "אנחנו אוכלים כמוהם.",
+       "fr": "Nous mangeons comme eux.",
+       "pointed": "אֲנַחְנוּ אוֹכְלִים כְּמוֹהֶם.",
+       "phonetic": "anakhnu okhlim kmohem"
+      },
+      {
+       "he": "אנחנו לומדות כמוהן.",
+       "fr": "Nous étudions comme elles.",
+       "pointed": "אֲנַחְנוּ לוֹמְדוֹת כְּמוֹהֶן.",
+       "phonetic": "anakhnu lomdot kmohen"
+      }
+     ],
+     "pointed": "כְּמוֹהֶם כְּמוֹהֶן",
+     "phonetic": "kmohem kmohen"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "כמוני",
+       "כָּמוֹנִי",
+       "kamoni"
+      ],
+      [
+       "toi (masc.)",
+       "כמוך",
+       "כָּמוֹךָ",
+       "kamokha"
+      ],
+      [
+       "toi (fém.)",
+       "כמוך",
+       "כָּמוֹךְ",
+       "kamokh"
+      ],
+      [
+       "lui",
+       "כמוהו",
+       "כָּמוֹהוּ",
+       "kamohu"
+      ],
+      [
+       "elle",
+       "כמוה",
+       "כָּמוֹהָ",
+       "kamoha"
+      ],
+      [
+       "nous",
+       "כמונו",
+       "כָּמוֹנוּ",
+       "kamonu"
+      ],
+      [
+       "vous (masc.)",
+       "כמוכם",
+       "כְּמוֹכֶם",
+       "kmokhem"
+      ],
+      [
+       "vous (fém.)",
+       "כמוכן",
+       "כְּמוֹכֶן",
+       "kmokhen"
+      ],
+      [
+       "eux",
+       "כמוהם",
+       "כְּמוֹהֶם",
+       "kmohem"
+      ],
+      [
+       "elles",
+       "כמוהן",
+       "כְּמוֹהֶן",
+       "kmohen"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « comme toi » s’écrit כמוך au masculin comme au féminin, mais se prononce « kamokha » au masculin et « kamokh » au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "כמו",
+    "forme": "1",
+    "short": "כמו décliné : comme moi, comme toi…",
+    "details": "כמו signifie « comme » et sert à comparer ou à exprimer une égalité. Avec un suffixe pronominal, il signifie « comme moi », « comme toi », « comme lui », etc. Il suit la forme 1, mais les formes « comme eux » et « comme elles » ont une terminaison particulière, sur le modèle de להם et להן.",
+    "course": {
+     "intro": "Les formes déclinées de כמו permettent de comparer quelqu'un ou quelque chose à une personne.",
+     "points": [
+      {
+       "term": "כמו",
+       "meaning": "comme, aussi… que",
+       "rule": "כמו suivi d'un suffixe pronominal permet d'exprimer une comparaison ou une égalité avec la personne désignée.",
+       "examples": [
+        {
+         "he": "היא גבוהה כמוני.",
+         "fr": "Elle est aussi grande que moi."
+        },
+        {
+         "he": "הוא עושה הכול כמוהו.",
+         "fr": "Il fait tout comme lui."
+        }
+       ]
+      },
+      {
+       "term": "כמוהם / כמוהן",
+       "meaning": "comme eux / comme elles",
+       "rule": "À la troisième personne du pluriel, כמו prend les terminaisons de להם et להן.",
+       "examples": [
+        {
+         "he": "אנחנו אוכלים כמוהם.",
+         "fr": "Nous mangeons comme eux."
+        },
+        {
+         "he": "אנחנו לומדות כמוהן.",
+         "fr": "Nous étudions comme elles."
+        }
+       ]
+      }
+     ],
+     "note": "Sans voyelles, « comme toi » s'écrit כמוך au masculin comme au féminin, mais se prononce « kamokha » au masculin et « kamokh » au féminin.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "כמוני"
+        ],
+        [
+         "toi (masc.)",
+         "כמוך"
+        ],
+        [
+         "toi (fém.)",
+         "כמוך"
+        ],
+        [
+         "lui",
+         "כמוהו"
+        ],
+        [
+         "elle",
+         "כמוה"
+        ],
+        [
+         "nous",
+         "כמונו"
+        ],
+        [
+         "vous (masc.)",
+         "כמוכם"
+        ],
+        [
+         "vous (fém.)",
+         "כמוכן"
+        ],
+        [
+         "eux",
+         "כמוהם"
+        ],
+        [
+         "elles",
+         "כמוהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.28",
+      "1.35"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:אחרי": {
+  "type": "declinaison",
+  "base": "אחרי",
+  "forme": "2",
+  "elements": [
+   "preposition:אחרי",
+   "pronom_objet:אחרי"
+  ],
+  "short": "אחרי décliné : après moi, après toi…",
+  "details": "אחרי signifie « après » ou « derrière », selon le contexte. En lui ajoutant un suffixe personnel, tu peux dire « après moi » (אחריי), « après toi » (אחריך ou אחרייך) ou « après elle » (אחריה), sans répéter le nom.",
+  "course": {
+   "intro": "Avec אחרי décliné, situe quelqu’un dans un ordre ou indique qui tu suis.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "אחרי",
+     "meaning": "après, derrière",
+     "rule": "Avec un suffixe personnel, אחרי indique après qui ou après quoi quelque chose se situe, dans le temps ou dans un ordre. Le suffixe peut renvoyer à une personne, mais aussi à une chose ou à une activité déjà mentionnée.",
+     "examples": [
+      {
+       "he": "סליחה אדוני אבל היית אחריי בתור.",
+       "fr": "Excusez-moi monsieur, mais vous étiez derrière moi dans la queue.",
+       "pointed": "סְלִיחָה אֲדוֹנִי אֲבָל הָיִיתָ אַחֲרַי בַּתּוֹר.",
+       "phonetic": "slikha adoni aval hayita akharai ba-tor"
+      },
+      {
+       "he": "נכון, אבל מיד אחריה תהיה נסיעה, יוצאים לטיול ברחבי הארץ.",
+       "fr": "C’est vrai, mais juste après celle-ci, il y aura un voyage : on part en excursion à travers le pays.",
+       "pointed": "נָכוֹן, אֲבָל מִיָּד אַחֲרֶיהָ תִּהְיֶה נְסִיעָה, יוֹצְאִים לְטִיּוּל בְּרַחֲבֵי הָאָרֶץ.",
+       "phonetic": "nakhon aval miyad akhareha tihye nesiya yotsim le-tiyul be-rakhavei ha-arets"
+      }
+     ],
+     "element": "preposition:אחרי",
+     "pointed": "אַחֲרֵי",
+     "phonetic": "akharei"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "ללכת אחרי",
+     "meaning": "suivre, marcher derrière",
+     "rule": "Pour dire que tu suis quelqu’un en marchant, tu peux employer ללכת אחרי. La forme déclinée complète le verbe et indique la personne suivie.",
+     "examples": [
+      {
+       "he": "מיכל הולכת אחריו.",
+       "fr": "Michal le suit.",
+       "pointed": "מִיכַל הוֹלֶכֶת אַחֲרָיו.",
+       "phonetic": "mikhal holekhet akharav"
+      },
+      {
+       "he": "שלום, המשרד שם, אתם יכולים ללכת אחריי.",
+       "fr": "Bonjour, le bureau est là-bas, vous pouvez me suivre.",
+       "pointed": "שָׁלוֹם, הַמִּשְׂרָד שָׁם, אַתֶּם יְכוֹלִים לָלֶכֶת אַחֲרַי.",
+       "phonetic": "shalom ha-misrad sham atem yekholim lalekhet akharai"
+      }
+     ],
+     "element": "pronom_objet:אחרי",
+     "ajout": "harmonisation",
+     "pointed": "לָלֶכֶת אַחֲרֵי",
+     "phonetic": "lalekhet akharei"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "לבוא אחרי",
+     "meaning": "suivre, venir derrière",
+     "rule": "Avec לבוא אחרי, tu indiques que quelqu’un vient derrière une autre personne ou la suit. Le suffixe de אחרי précise qui est suivi.",
+     "examples": [
+      {
+       "he": "הפקיד ביקש ממנה לבוא אחריו.",
+       "fr": "L’employé lui a demandé de le suivre.",
+       "pointed": "הַפָּקִיד בִּקֵּשׁ מִמֶּנָּה לָבוֹא אַחֲרָיו.",
+       "phonetic": "ha-pakid bikesh mimena lavo akharav"
+      }
+     ],
+     "element": "pronom_objet:אחרי",
+     "ajout": "harmonisation",
+     "pointed": "לָבוֹא אַחֲרֵי",
+     "phonetic": "lavo akharei"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אחריי",
+       "אַחֲרַי",
+       "akharay"
+      ],
+      [
+       "toi (masc.)",
+       "אחריך",
+       "אַחֲרֶיךָ",
+       "akharekha"
+      ],
+      [
+       "toi (fém.)",
+       "אחרייך",
+       "אַחֲרַיִךְ",
+       "akharayikh"
+      ],
+      [
+       "lui",
+       "אחריו",
+       "אַחֲרָיו",
+       "akharav"
+      ],
+      [
+       "elle",
+       "אחריה",
+       "אַחֲרֶיהָ",
+       "akhareha"
+      ],
+      [
+       "nous",
+       "אחרינו",
+       "אַחֲרֵינוּ",
+       "akhareinu"
+      ],
+      [
+       "vous (masc.)",
+       "אחריכם",
+       "אַחֲרֵיכֶם",
+       "akharekhem"
+      ],
+      [
+       "vous (fém.)",
+       "אחריכן",
+       "אַחֲרֵיכֶן",
+       "akharekhen"
+      ],
+      [
+       "eux",
+       "אחריהם",
+       "אַחֲרֵיהֶם",
+       "akharehem"
+      ],
+      [
+       "elles",
+       "אחריהן",
+       "אַחֲרֵיהֶן",
+       "akharehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Pour « après toi », écris אחריך si tu parles à un homme et אחרייך si tu parles à une femme. Ces deux formes se prononcent différemment."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "אחרי",
+    "forme": "2",
+    "short": "אחרי décliné : après moi, après toi…",
+    "details": "אחרי signifie « après » et sert à situer une personne après une autre dans le temps ou dans un ordre. On lui ajoute des suffixes personnels pour dire « après moi », « après toi », etc. Elle suit la forme 2 : ses terminaisons rappellent celles des noms au pluriel et comportent souvent un yod.",
+    "course": {
+     "intro": "Voici comment dire « après moi », « après toi » et les autres formes personnelles.",
+     "points": [
+      {
+       "term": "אחרי",
+       "meaning": "après",
+       "rule": "Avec un suffixe personnel, אחרי indique après quelle personne une action a lieu ou quelqu'un passe.",
+       "examples": [
+        {
+         "he": "הוא תמיד מגיע אחריי לעבודה.",
+         "fr": "Il arrive toujours après moi au travail."
+        }
+       ]
+      }
+     ],
+     "note": "Pour « après toi », on écrit אחריך si l'on parle à un homme et אחרייך si l'on parle à une femme ; ces deux formes se prononcent différemment.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "אחריי"
+        ],
+        [
+         "toi (masc.)",
+         "אחריך"
+        ],
+        [
+         "toi (fém.)",
+         "אחרייך"
+        ],
+        [
+         "lui",
+         "אחריו"
+        ],
+        [
+         "elle",
+         "אחריה"
+        ],
+        [
+         "nous",
+         "אחרינו"
+        ],
+        [
+         "vous (masc.)",
+         "אחריכם"
+        ],
+        [
+         "vous (fém.)",
+         "אחריכן"
+        ],
+        [
+         "eux",
+         "אחריהם"
+        ],
+        [
+         "elles",
+         "אחריהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.29"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:לפני": {
+  "type": "declinaison",
+  "base": "לפני",
+  "forme": "2",
+  "elements": [
+   "preposition:לפני"
+  ],
+  "short": "לפני décliné : avant moi, avant toi…",
+  "details": "לפני signifie « avant » et peut aussi vouloir dire « devant », notamment dans une file d’attente. Sa déclinaison te permet de préciser la personne concernée : לפניי (« avant moi »), לפנייך (« avant toi », au féminin), לפניו (« avant lui »).",
+  "course": {
+   "intro": "Pour dire qui arrive ou passe avant qui, utilise לפני avec la terminaison qui convient.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "לפני",
+     "meaning": "avant moi, avant toi…",
+     "rule": "La forme déclinée indique avant quelle personne une action a lieu : tu compares le moment de deux arrivées, départs ou autres événements.",
+     "examples": [
+      {
+       "he": "הוא תמיד מגיע לפניי לעבודה.",
+       "fr": "Il arrive toujours avant moi au travail.",
+       "pointed": "הוּא תָּמִיד מַגִּיעַ לְפָנַי לָעֲבוֹדָה.",
+       "phonetic": "hu tamid magia lefanay la-avoda"
+      },
+      {
+       "he": "עליתי לארץ בינואר ואחותי עלתה ביולי. עליתי לפניה.",
+       "fr": "J’ai immigré en Israël en janvier et ma sœur en juillet. J’ai immigré avant elle.",
+       "pointed": "עָלִיתִי לָאָרֶץ בְּיָנוּאָר וַאֲחוֹתִי עָלְתָה בְּיוּלִי. עָלִיתִי לְפָנֶיהָ.",
+       "phonetic": "aliti la-arets be-yanuar va-akhoti alta be-yuli aliti lefaneha"
+      }
+     ],
+     "element": "preposition:לפני",
+     "pointed": "לִפְנֵי",
+     "phonetic": "lifney"
+    },
+    {
+     "categorie": "preposition",
+     "term": "יש מישהו לפניה",
+     "meaning": "il y a quelqu’un avant elle / devant elle",
+     "rule": "Dans une file d’attente, לפני décliné situe quelqu’un devant une autre personne, donc avant elle dans l’ordre de passage.",
+     "examples": [
+      {
+       "he": "היא צריכה להמתין כי יש מישהו לפניה.",
+       "fr": "Elle doit patienter car il y a quelqu’un avant elle.",
+       "pointed": "הִיא צְרִיכָה לְהַמְתִּין כִּי יֵשׁ מִישֶׁהוּ לְפָנֶיהָ.",
+       "phonetic": "hi tsrikha le-hamtin ki yesh mishehu lefaneha"
+      }
+     ],
+     "element": "preposition:לפני",
+     "ajout": "harmonisation",
+     "pointed": "יֵשׁ מִישֶׁהוּ לְפָנֶיהָ",
+     "phonetic": "yesh mishehu lefaneha"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "לפניי",
+       "לְפָנַי",
+       "le-fanay"
+      ],
+      [
+       "toi (masc.)",
+       "לפניך",
+       "לְפָנֶיךָ",
+       "le-fanekha"
+      ],
+      [
+       "toi (fém.)",
+       "לפנייך",
+       "לְפָנַיִךְ",
+       "le-fanayikh"
+      ],
+      [
+       "lui",
+       "לפניו",
+       "לְפָנָיו",
+       "le-fanav"
+      ],
+      [
+       "elle",
+       "לפניה",
+       "לְפָנֶיהָ",
+       "le-faneha"
+      ],
+      [
+       "nous",
+       "לפנינו",
+       "לְפָנֵינוּ",
+       "le-fanenu"
+      ],
+      [
+       "vous (masc.)",
+       "לפניכם",
+       "לִפְנֵיכֶם",
+       "li-fnekhem"
+      ],
+      [
+       "vous (fém.)",
+       "לפניכן",
+       "לִפְנֵיכֶן",
+       "li-fnekhen"
+      ],
+      [
+       "eux",
+       "לפניהם",
+       "לִפְנֵיהֶם",
+       "li-fnehem"
+      ],
+      [
+       "elles",
+       "לפניהן",
+       "לִפְנֵיהֶן",
+       "li-fnehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Pour « avant toi », écris לפניך si tu t’adresses à un homme et לפנייך si tu t’adresses à une femme."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "לפני",
+    "forme": "2",
+    "short": "לפני décliné : avant moi, avant toi…",
+    "details": "לפני signifie « avant » et permet notamment de situer une arrivée par rapport à celle d'une autre personne. Pour dire « avant moi », « avant toi », etc., on lui ajoute les suffixes de la forme 2, qui rappellent les terminaisons des noms au pluriel. On obtient ainsi לפניי, « avant moi ».",
+    "course": {
+     "intro": "Voici comment dire « avant » en précisant la personne concernée.",
+     "points": [
+      {
+       "term": "לפני",
+       "meaning": "avant",
+       "rule": "La forme déclinée indique avant quelle personne une action a lieu.",
+       "examples": [
+        {
+         "he": "הוא תמיד מגיע לפניי לעבודה.",
+         "fr": "Il arrive toujours avant moi au travail."
+        }
+       ]
+      }
+     ],
+     "note": "Pour « avant toi », on écrit לפניך au masculin et לפנייך au féminin.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "לפניי"
+        ],
+        [
+         "toi (masc.)",
+         "לפניך"
+        ],
+        [
+         "toi (fém.)",
+         "לפנייך"
+        ],
+        [
+         "lui",
+         "לפניו"
+        ],
+        [
+         "elle",
+         "לפניה"
+        ],
+        [
+         "nous",
+         "לפנינו"
+        ],
+        [
+         "vous (masc.)",
+         "לפניכם"
+        ],
+        [
+         "vous (fém.)",
+         "לפניכן"
+        ],
+        [
+         "eux",
+         "לפניהם"
+        ],
+        [
+         "elles",
+         "לפניהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.29"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:בלי": {
+  "type": "declinaison",
+  "base": "בלי",
+  "forme": "2",
+  "elements": [
+   "preposition:בלי",
+   "pronom_objet:בלי"
+  ],
+  "short": "בלי décliné : sans moi, sans toi…",
+  "details": "בלי signifie « sans » et indique l’absence d’une personne ou d’une chose. Pour dire « sans moi », « sans toi », etc., tu utilises les formes déclinées : בלעדיי (« sans moi »), בלעדיך (« sans toi », au masculin), בלעדיה (« sans elle »)…",
+  "course": {
+   "intro": "Avec les formes de בלי, tu peux dire qui manque ou sans qui tu fais quelque chose.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "בלי / בלעדי־",
+     "meaning": "sans",
+     "rule": "Devant un nom, tu emploies בלי ; devant un pronom, tu utilises la base בלעד־ avec le suffixe correspondant. La forme déclinée peut préciser sans qui une action se déroule, sans être un complément demandé par le verbe.",
+     "examples": [
+      {
+       "he": "לא בא לי לנסוע בלעדיהם.",
+       "fr": "Je n’ai pas envie de voyager sans eux.",
+       "pointed": "לֹא בָּא לִי לִנְסֹעַ בִּלְעֲדֵיהֶם.",
+       "phonetic": "lo ba li linsoa biladehem"
+      },
+      {
+       "he": "בסוף הוא עשה את הקניות בלעדיה.",
+       "fr": "Finalement, il a fait les courses sans elle.",
+       "pointed": "בַּסּוֹף הוּא עָשָׂה אֶת הַקְּנִיּוֹת בִּלְעָדֶיהָ.",
+       "phonetic": "ba-sof hu asa et ha-kniyot biladeha"
+      }
+     ],
+     "element": "preposition:בלי",
+     "pointed": "בְּלִי בִּלְעֲדֵי־",
+     "phonetic": "bli biladei"
+    },
+    {
+     "categorie": "pronom_objet",
+     "term": "להסתדר בלעדי־",
+     "meaning": "se débrouiller sans",
+     "rule": "Pour dire « se débrouiller sans quelqu’un », tu construis להסתדר avec בלי, ou avec une forme déclinée comme בלעדיכם. Cette forme complète le verbe en indiquant sans qui tu dois te débrouiller.",
+     "examples": [
+      {
+       "he": "קשה לי להסתדר בלעדיכם.",
+       "fr": "J’ai du mal à me débrouiller sans vous.",
+       "pointed": "קָשֶׁה לִי לְהִסְתַּדֵּר בִּלְעֲדֵיכֶם.",
+       "phonetic": "kashe li le-histader biladekhem"
+      },
+      {
+       "he": "לא הייתי מסתדרת בלעדיך. תודה!",
+       "fr": "Je ne m’en serais pas sortie sans toi. Merci !",
+       "pointed": "לֹא הָיִיתִי מִסְתַּדֶּרֶת בִּלְעָדֶיךָ. תּוֹדָה!",
+       "phonetic": "lo hayiti mistaderet biladekha toda"
+      }
+     ],
+     "element": "pronom_objet:בלי",
+     "ajout": "harmonisation",
+     "pointed": "לְהִסְתַּדֵּר בִּלְעֲדֵי־",
+     "phonetic": "le-histader biladei"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בלעדיי",
+       "בִּלְעָדַי",
+       "biladay"
+      ],
+      [
+       "toi (masc.)",
+       "בלעדיך",
+       "בִּלְעָדֶיךָ",
+       "biladekha"
+      ],
+      [
+       "toi (fém.)",
+       "בלעדייך",
+       "בִּלְעָדַיִךְ",
+       "biladayikh"
+      ],
+      [
+       "lui",
+       "בלעדיו",
+       "בִּלְעָדָיו",
+       "biladav"
+      ],
+      [
+       "elle",
+       "בלעדיה",
+       "בִּלְעָדֶיהָ",
+       "biladeha"
+      ],
+      [
+       "nous",
+       "בלעדינו",
+       "בִּלְעָדֵינוּ",
+       "biladenu"
+      ],
+      [
+       "vous (masc.)",
+       "בלעדיכם",
+       "בִּלְעֲדֵיכֶם",
+       "biladekhem"
+      ],
+      [
+       "vous (fém.)",
+       "בלעדיכן",
+       "בִּלְעֲדֵיכֶן",
+       "biladekhen"
+      ],
+      [
+       "eux",
+       "בלעדיהם",
+       "בִּלְעֲדֵיהֶם",
+       "biladehem"
+      ],
+      [
+       "elles",
+       "בלעדיהן",
+       "בִּלְעֲדֵיהֶן",
+       "biladehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Attention à la personne à qui tu parles : « sans toi » s’écrit בלעדיך pour un homme et בלעדייך pour une femme. Pour « sans vous », distingue בלעדיכם (masculin ou groupe mixte) et בלעדיכן (féminin)."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "בלי",
+    "forme": "2",
+    "short": "בלי décliné : sans moi, sans toi…",
+    "details": "בלי signifie « sans » et indique l’absence d’une personne ou d’une chose. Devant un pronom, on utilise la base בלעד־ avec les suffixes de la forme 2, qui rappellent les terminaisons des noms au pluriel. On obtient ainsi בלעדיי (« sans moi »), בלעדיו (« sans lui »), etc.",
+    "course": {
+     "intro": "לא בא לי לנסוע בלעדיהם signifie « Je n’ai pas envie de voyager sans eux. »",
+     "points": [
+      {
+       "term": "בלי / בלעדי־",
+       "meaning": "sans",
+       "rule": "Pour dire « sans » suivi d’un pronom, on remplace בלי par la base בלעד־ suivie du suffixe correspondant.",
+       "examples": [
+        {
+         "he": "לא בא לי לנסוע בלעדיהם.",
+         "fr": "Je n’ai pas envie de voyager sans eux."
+        }
+       ]
+      }
+     ],
+     "note": "« Sans toi » s’écrit בלעדיך quand on parle à un homme et בלעדייך quand on parle à une femme.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "בלעדיי"
+        ],
+        [
+         "toi (masc.)",
+         "בלעדיך"
+        ],
+        [
+         "toi (fém.)",
+         "בלעדייך"
+        ],
+        [
+         "lui",
+         "בלעדיו"
+        ],
+        [
+         "elle",
+         "בלעדיה"
+        ],
+        [
+         "nous",
+         "בלעדינו"
+        ],
+        [
+         "vous (masc.)",
+         "בלעדיכם"
+        ],
+        [
+         "vous (fém.)",
+         "בלעדיכן"
+        ],
+        [
+         "eux",
+         "בלעדיהם"
+        ],
+        [
+         "elles",
+         "בלעדיהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.29"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:מאחורי": {
+  "type": "declinaison",
+  "base": "מאחורי",
+  "forme": "2",
+  "elements": [
+   "preposition:מאחורי"
+  ],
+  "short": "מאחורי décliné : derrière moi, derrière toi…",
+  "details": "מאחורי signifie « derrière » et sert à situer une personne ou une chose. En ajoutant un suffixe personnel, tu précises derrière qui : מאחוריי signifie « derrière moi », מאחוריו « derrière lui » et מאחורינו « derrière nous ».",
+  "course": {
+   "intro": "Pour dire derrière qui se trouve quelqu’un ou quelque chose, utilise une forme déclinée de מאחורי.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "מאחורי",
+     "meaning": "derrière",
+     "rule": "La forme déclinée indique une position derrière la personne désignée par le suffixe. Elle sert à situer quelqu’un ou quelque chose, notamment avec יש ou un verbe de position.",
+     "examples": [
+      {
+       "he": "יש כלב חמוד מאחוריכם.",
+       "fr": "Il y a un chien mignon derrière vous.",
+       "pointed": "יֵשׁ כֶּלֶב חָמוּד מֵאֲחוֹרֵיכֶם.",
+       "phonetic": "yesh kelev khamud meakhoreikhem"
+      },
+      {
+       "he": "מצאתי חניה ממש מאחוריך.",
+       "fr": "J’ai trouvé une place de parking juste derrière toi.",
+       "pointed": "מָצָאתִי חֲנָיָה מַמָּשׁ מֵאֲחוֹרֶיךָ.",
+       "phonetic": "matsati khanaya mamash meakhorekha"
+      }
+     ],
+     "element": "preposition:מאחורי",
+     "pointed": "מֵאֲחוֹרֵי",
+     "phonetic": "meakhorei"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "מאחוריי",
+       "מֵאֲחוֹרַי",
+       "me-akhorai"
+      ],
+      [
+       "toi (masc.)",
+       "מאחוריך",
+       "מֵאֲחוֹרֶיךָ",
+       "me-akhorekha"
+      ],
+      [
+       "toi (fém.)",
+       "מאחורייך",
+       "מֵאֲחוֹרַיִךְ",
+       "me-akhorayikh"
+      ],
+      [
+       "lui",
+       "מאחוריו",
+       "מֵאֲחוֹרָיו",
+       "me-akhorav"
+      ],
+      [
+       "elle",
+       "מאחוריה",
+       "מֵאֲחוֹרֶיהָ",
+       "me-akhoreha"
+      ],
+      [
+       "nous",
+       "מאחורינו",
+       "מֵאֲחוֹרֵינוּ",
+       "me-akhorenu"
+      ],
+      [
+       "vous (masc.)",
+       "מאחוריכם",
+       "מֵאֲחוֹרֵיכֶם",
+       "me-akhorekhem"
+      ],
+      [
+       "vous (fém.)",
+       "מאחוריכן",
+       "מֵאֲחוֹרֵיכֶן",
+       "me-akhorekhen"
+      ],
+      [
+       "eux",
+       "מאחוריהם",
+       "מֵאֲחוֹרֵיהֶם",
+       "me-akhorehem"
+      ],
+      [
+       "elles",
+       "מאחוריהן",
+       "מֵאֲחוֹרֵיהֶן",
+       "me-akhorehen"
+      ]
+     ]
+    }
+   ],
+   "note": "Attention à l’écriture : « derrière moi » s’écrit מאחוריי. Pour « derrière toi », écris מאחוריך si tu parles à un homme et מאחורייך si tu parles à une femme."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "מאחורי",
+    "forme": "2",
+    "short": "מאחורי décliné : derrière moi, derrière toi…",
+    "details": "מאחורי signifie « derrière » et sert à situer une personne ou une chose. Avec un suffixe personnel, cette préposition signifie « derrière moi », « derrière toi », etc. Elle suit la forme 2, avec des terminaisons qui rappellent celles des noms au pluriel et comportent souvent un yod.",
+    "course": {
+     "intro": "Pour dire derrière qui se trouve quelqu’un ou quelque chose, on ajoute un suffixe personnel à מאחורי.",
+     "points": [
+      {
+       "term": "מאחורי",
+       "meaning": "derrière",
+       "rule": "La forme déclinée indique derrière quelle personne se trouve quelqu’un ou quelque chose.",
+       "examples": [
+        {
+         "he": "יש כלב חמוד מאחוריכם.",
+         "fr": "Il y a un chien mignon derrière vous."
+        }
+       ]
+      }
+     ],
+     "note": "« Derrière toi » s’écrit מאחוריך quand on parle à un homme, et מאחורייך quand on parle à une femme.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "מאחוריי"
+        ],
+        [
+         "toi (masc.)",
+         "מאחוריך"
+        ],
+        [
+         "toi (fém.)",
+         "מאחורייך"
+        ],
+        [
+         "lui",
+         "מאחוריו"
+        ],
+        [
+         "elle",
+         "מאחוריה"
+        ],
+        [
+         "nous",
+         "מאחורינו"
+        ],
+        [
+         "vous (masc.)",
+         "מאחוריכם"
+        ],
+        [
+         "vous (fém.)",
+         "מאחוריכן"
+        ],
+        [
+         "eux",
+         "מאחוריהם"
+        ],
+        [
+         "elles",
+         "מאחוריהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.29"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:בין": {
+  "type": "declinaison",
+  "base": "בין",
+  "forme": "hybride",
+  "elements": [
+   "preposition:בין"
+  ],
+  "short": "בין décliné : entre nous, entre vous…",
+  "details": "בין signifie « entre » et sert à parler d’une position ou d’une relation. Ses formes déclinées indiquent les personnes concernées : בינינו signifie « entre nous », ביניכם « entre vous » et ביניהם « entre eux ».",
+  "course": {
+   "intro": "Avec בין décliné, tu peux situer quelqu’un entre plusieurs personnes ou parler de ce qui les unit ou les sépare.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "בין",
+     "meaning": "entre",
+     "rule": "Tu utilises cette préposition pour exprimer une position entre plusieurs personnes ou une relation qui existe entre elles. Le suffixe indique de quelles personnes tu parles.",
+     "examples": [
+      {
+       "he": "הילד יושב בינינו.",
+       "fr": "L’enfant est assis entre nous.",
+       "pointed": "הַיֶּלֶד יוֹשֵׁב בֵּינֵינוּ.",
+       "phonetic": "ha-yeled yoshev benenu"
+      },
+      {
+       "he": "יש בינינו הרבה אהבה.",
+       "fr": "Il y a beaucoup d’amour entre nous.",
+       "pointed": "יֵשׁ בֵּינֵינוּ הַרְבֵּה אַהֲבָה.",
+       "phonetic": "yesh benenu harbe ahava"
+      }
+     ],
+     "element": "preposition:בין",
+     "pointed": "בֵּין",
+     "phonetic": "ben"
+    },
+    {
+     "categorie": "preposition",
+     "term": "ביני לבינה",
+     "meaning": "entre elle et moi",
+     "rule": "Pour nommer séparément les deux personnes, tu peux associer une forme déclinée de בין à une seconde précédée de ל. Chaque suffixe renvoie alors à l’une des deux personnes.",
+     "examples": [
+      {
+       "he": "אין שום דבר ביני לבינה.",
+       "fr": "Il n’y a rien entre elle et moi.",
+       "pointed": "אֵין שׁוּם דָּבָר בֵּינִי לְבֵינָהּ.",
+       "phonetic": "en shum davar beni le-vena"
+      },
+      {
+       "he": "אי אפשר לדעת מה קרה בינו לבינה.",
+       "fr": "Impossible de savoir ce qui s’est passé entre lui et elle.",
+       "pointed": "אִי אֶפְשָׁר לָדַעַת מָה קָרָה בֵּינוֹ לְבֵינָהּ.",
+       "phonetic": "i efshar la-daat ma kara beno le-vena"
+      }
+     ],
+     "element": "preposition:בין",
+     "ajout": "harmonisation",
+     "pointed": "בֵּינִי לְבֵינָהּ",
+     "phonetic": "beni le-vena"
+    },
+    {
+     "categorie": "declinaison",
+     "term": "Déclinaison hybride",
+     "meaning": "des suffixes différents au singulier et au pluriel",
+     "rule": "בין suit le modèle de déclinaison dit « forme 1 » au singulier et « forme 2 » au pluriel. Retiens notamment le י qui apparaît avant les suffixes du pluriel dans ביניכם, ביניכן, ביניהם et ביניהן.",
+     "examples": [
+      {
+       "he": "מה קורה ביניכם?",
+       "fr": "Que se passe-t-il entre vous ?",
+       "pointed": "מָה קוֹרֶה בֵּינֵיכֶם?",
+       "phonetic": "ma kore benekhem"
+      },
+      {
+       "he": "יש בינינו הרבה אהבה.",
+       "fr": "Il y a beaucoup d’amour entre nous.",
+       "pointed": "יֵשׁ בֵּינֵינוּ הַרְבֵּה אַהֲבָה.",
+       "phonetic": "yesh benenu harbe ahava"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "ביני",
+       "בֵּינִי",
+       "beini"
+      ],
+      [
+       "toi (masc.)",
+       "בינך",
+       "בֵּינְךָ",
+       "beinkha"
+      ],
+      [
+       "toi (fém.)",
+       "בינך",
+       "בֵּינֵךְ",
+       "beinekh"
+      ],
+      [
+       "lui",
+       "בינו",
+       "בֵּינוֹ",
+       "beino"
+      ],
+      [
+       "elle",
+       "בינה",
+       "בֵּינָהּ",
+       "beina"
+      ],
+      [
+       "nous",
+       "בינינו",
+       "בֵּינֵינוּ",
+       "beineinu"
+      ],
+      [
+       "vous (masc.)",
+       "ביניכם",
+       "בֵּינֵיכֶם",
+       "beineikhem"
+      ],
+      [
+       "vous (fém.)",
+       "ביניכן",
+       "בֵּינֵיכֶן",
+       "beineikhen"
+      ],
+      [
+       "eux",
+       "ביניהם",
+       "בֵּינֵיהֶם",
+       "beineihem"
+      ],
+      [
+       "elles",
+       "ביניהן",
+       "בֵּינֵיהֶן",
+       "beineihen"
+      ]
+     ]
+    }
+   ],
+   "note": "בינך s’écrit de la même façon pour « toi » au masculin et au féminin, mais se prononce différemment : « beinkha » au masculin et « beinekh » au féminin."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1",
+   "avant": {
+    "type": "declinaison",
+    "base": "בין",
+    "forme": "hybride",
+    "short": "בין décliné : entre moi, entre toi…",
+    "details": "בין signifie « entre » et permet de situer quelque chose entre des personnes ou de parler de leur relation. Sa déclinaison est hybride : elle suit la forme 1 au singulier et la forme 2 au pluriel. Par exemple, אין שום דבר ביני לבינה signifie « Il n’y a rien entre elle et moi ».",
+    "course": {
+     "intro": "Les formes déclinées de בין permettent de dire « entre nous », « entre vous » ou encore « entre eux ».",
+     "points": [
+      {
+       "term": "בין",
+       "meaning": "entre",
+       "rule": "On utilise בין pour parler d’une position ou d’une relation entre des personnes.",
+       "examples": [
+        {
+         "he": "הילד יושב בינינו",
+         "fr": "L’enfant est assis entre nous."
+        }
+       ]
+      },
+      {
+       "term": "Déclinaison hybride",
+       "meaning": "",
+       "rule": "בין prend les suffixes de la forme 1 au singulier et ceux de la forme 2 au pluriel.",
+       "examples": [
+        {
+         "he": "אין שום דבר ביני לבינה",
+         "fr": "Il n’y a rien entre elle et moi."
+        }
+       ]
+      }
+     ],
+     "note": "בינך s’écrit de la même façon pour « toi » au masculin et au féminin, mais se prononce différemment : « beinkha » au masculin, « beinekh » au féminin.",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "ביני"
+        ],
+        [
+         "toi (masc.)",
+         "בינך"
+        ],
+        [
+         "toi (fém.)",
+         "בינך"
+        ],
+        [
+         "lui",
+         "בינו"
+        ],
+        [
+         "elle",
+         "בינה"
+        ],
+        [
+         "nous",
+         "בינינו"
+        ],
+        [
+         "vous (masc.)",
+         "ביניכם"
+        ],
+        [
+         "vous (fém.)",
+         "ביניכן"
+        ],
+        [
+         "eux",
+         "ביניהם"
+        ],
+        [
+         "elles",
+         "ביניהן"
+        ]
+       ]
+      }
+     ]
+    },
+    "chapitre1": {
+     "statut": "nouvelle",
+     "lecons": [
+      "1.29"
+     ]
+    }
+   }
+  }
+ },
+ "declinaison:על יד": {
+  "type": "declinaison",
+  "base": "על יד",
+  "forme": "1",
+  "elements": [
+   "preposition:על יד"
+  ],
+  "short": "על יד décliné : à côté de moi, de toi…",
+  "details": "על יד signifie « à côté de » et indique une proximité dans l’espace. Sa déclinaison te permet de préciser à côté de qui : על ידי (« à côté de moi »), על ידך (« à côté de toi »), על ידה (« à côté d’elle ») ou על ידינו (« à côté de nous »).",
+  "course": {
+   "intro": "Utilise ces formes pour dire à côté de qui tu te trouves, tu t’assieds ou tu habites.",
+   "categories": {
+    "preposition": "Préposition déclinée",
+    "pronom_objet": "Pronom objet",
+    "declinaison": "À retenir"
+   },
+   "points": [
+    {
+     "categorie": "preposition",
+     "term": "על יד",
+     "meaning": "à côté de",
+     "rule": "La forme déclinée indique la personne près de laquelle quelqu’un ou quelque chose se trouve. Tu peux ajouter ממש devant pour insister sur la proximité : « juste à côté ».",
+     "examples": [
+      {
+       "he": "אתה מעדיף לשבת מולה או על ידה?",
+       "fr": "Tu préfères t’asseoir en face d’elle ou à côté d’elle ?",
+       "pointed": "אַתָּה מַעֲדִיף לָשֶׁבֶת מוּלָהּ אוֹ עַל יָדָהּ?",
+       "phonetic": "ata maadif lashevet mula o al yada"
+      },
+      {
+       "he": "הוא שיחק וצייר ולא שם לב בכלל שישבתי ממש על ידו.",
+       "fr": "Il jouait et dessinait et n’a pas du tout remarqué que j’étais assis juste à côté de lui.",
+       "pointed": "הוּא שִׂיחֵק וְצִיֵּר וְלֹא שָׂם לֵב בִּכְלָל שֶׁיָּשַׁבְתִּי מַמָּשׁ עַל יָדוֹ.",
+       "phonetic": "hu sikhek ve-tsiyer ve-lo sam lev bi-khlal she-yashavti mamash al yado"
+      }
+     ],
+     "element": "preposition:על יד",
+     "ajout": "harmonisation",
+     "pointed": "עַל יַד",
+     "phonetic": "al yad"
+    },
+    {
+     "categorie": "preposition",
+     "term": "לגור על יד",
+     "meaning": "habiter à côté de",
+     "rule": "Avec לגור (« habiter »), על יד décliné indique la proximité des lieux d’habitation. Selon le contexte, tu peux le traduire par « à côté de » ou « à côté de chez ».",
+     "examples": [
+      {
+       "he": "ראובן גר ממש על ידה.",
+       "fr": "Reuven habite juste à côté de chez elle.",
+       "pointed": "רְאוּבֵן גָּר מַמָּשׁ עַל יָדָהּ.",
+       "phonetic": "reuven gar mamash al yada"
+      },
+      {
+       "he": "אנחנו גרים בתל אביב. אחותי גרה על ידינו.",
+       "fr": "Nous habitons à Tel Aviv. Ma sœur habite à côté de chez nous.",
+       "pointed": "אֲנַחְנוּ גָּרִים בְּתֵל אָבִיב. אֲחוֹתִי גָּרָה עַל יָדֵינוּ.",
+       "phonetic": "anakhnu garim be-tel aviv akhoti gara al yadenu"
+      }
+     ],
+     "element": "preposition:על יד",
+     "ajout": "harmonisation",
+     "pointed": "לָגוּר עַל יַד",
+     "phonetic": "lagur al yad"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "על ידי",
+       "עַל יָדִי",
+       "al yadi"
+      ],
+      [
+       "toi (masc.)",
+       "על ידך",
+       "עַל יָדְךָ",
+       "al yadkha"
+      ],
+      [
+       "toi (fém.)",
+       "על ידך",
+       "עַל יָדֵךְ",
+       "al yadekh"
+      ],
+      [
+       "lui",
+       "על ידו",
+       "עַל יָדוֹ",
+       "al yado"
+      ],
+      [
+       "elle",
+       "על ידה",
+       "עַל יָדָהּ",
+       "al yada"
+      ],
+      [
+       "nous",
+       "על ידינו",
+       "עַל יָדֵינוּ",
+       "al yadenu"
+      ],
+      [
+       "vous (masc.)",
+       "על ידכם",
+       "עַל יֶדְכֶם",
+       "al yedkhem"
+      ],
+      [
+       "vous (fém.)",
+       "על ידכן",
+       "עַל יֶדְכֶן",
+       "al yedkhen"
+      ],
+      [
+       "eux",
+       "על ידם",
+       "עַל יָדָם",
+       "al yadam"
+      ],
+      [
+       "elles",
+       "על ידן",
+       "עַל יָדָן",
+       "al yadan"
+      ]
+     ]
+    }
+   ],
+   "note": "Dans la langue parlée, on dit aussi ליד : לידי, לידך… Sans nikkoud, על ידך s’écrit de la même façon pour « toi » au masculin et au féminin, mais se prononce différemment."
+  },
+  "harmonisation": {
+   "statut": "harmonisée",
+   "depart": "chapitre 1-4 (nouvelle)",
+   "avant": {
+    "type": "declinaison",
+    "base": "על יד",
+    "short": "",
+    "details": "",
+    "course": {
+     "intro": "",
+     "points": [],
+     "note": "Dans la langue parlée, on dit aussi ליד : לידי, לידך…",
+     "tables": [
+      {
+       "title": "La déclinaison",
+       "columns": [
+        "",
+        "forme"
+       ],
+       "rows": [
+        [
+         "moi",
+         "על ידי"
+        ],
+        [
+         "toi (masc.)",
+         "על ידך"
+        ],
+        [
+         "toi (fém.)",
+         "על ידך"
+        ],
+        [
+         "lui",
+         "על ידו"
+        ],
+        [
+         "elle",
+         "על ידה"
+        ],
+        [
+         "nous",
+         "על ידינו"
+        ],
+        [
+         "vous (masc.)",
+         "על ידכם"
+        ],
+        [
+         "vous (fém.)",
+         "על ידכן"
+        ],
+        [
+         "eux",
+         "על ידם"
+        ],
+        [
+         "elles",
+         "על ידן"
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

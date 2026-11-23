@@ -5037,7 +5037,103 @@
         "chapter": "3",
         "lesson": "09",
         "frequency": 1,
-        "pure": "לחלות"
+        "pure": "לחלות",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "חולה",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "חולים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "חולה",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "חולות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "חליתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "חלית",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "חלית",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "חלה",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "חלתה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "חלינו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "חליתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "חליתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "חלו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "אחלה",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תחלה",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תחלי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "יחלה",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תחלה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נחלה",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תחלו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תחלו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "יחלו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "להפנות": {
         "original": "לְהַפְנוֹת",
@@ -5155,7 +5251,103 @@
         "chapter": "3",
         "lesson": "09",
         "frequency": 1,
-        "pure": "לנזוף"
+        "pure": "לנזוף",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "נוזף",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "נוזפים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "נוזפת",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "נוזפות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "נזפתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "נזפת",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "נזפת",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "נזף",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "נזפה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נזפנו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "נזפתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "נזפתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "נזפו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "אנזוף",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תנזוף",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תנזפי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "ינזוף",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תנזוף",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "ננזוף",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תנזפו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תנזפו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "ינזפו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "להזיק": {
         "original": "לְהַזִּיק לְ",
@@ -5166,7 +5358,103 @@
         "chapter": "3",
         "lesson": "09",
         "frequency": 1,
-        "pure": "להזיק"
+        "pure": "להזיק",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "מזיק",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "מזיקים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "מזיקה",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "מזיקות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "הזקתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "הזקת",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "הזקת",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "הזיק",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "הזיקה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "הזקנו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "הזקתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "הזקתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "הזיקו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "אזיק",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תזיק",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תזיקי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "יזיק",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תזיק",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נזיק",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תזיקו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תזיקו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "יזיקו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "למתוח": {
         "original": "לִמְתֹּוַח",
@@ -32997,7 +33285,103 @@
         "chapter": "3",
         "lesson": "02",
         "frequency": 1,
-        "pure": "להיווצר"
+        "pure": "להיווצר",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "נוצר",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "נוצרים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "נוצרת",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "נוצרות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "נוצרתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "נוצרת",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "נוצרת",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "נוצר",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "נוצרה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נוצרנו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "נוצרתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "נוצרתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "נוצרו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "איווצר",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תיווצר",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תיווצרי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "ייווצר",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תיווצר",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "ניווצר",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תיווצרו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תיווצרו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "ייווצרו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "להיוולד": {
         "original": "לְהִיוָּלֵד",
@@ -33008,7 +33392,103 @@
         "chapter": "3",
         "lesson": "02",
         "frequency": 1,
-        "pure": "להיוולד"
+        "pure": "להיוולד",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "נולד",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "נולדים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "נולדת",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "נולדות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "נולדתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "נולדת",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "נולדת",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "נולד",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "נולדה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נולדנו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "נולדתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "נולדתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "נולדו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "איוולד",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תיוולד",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תיוולדי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "ייוולד",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תיוולד",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "ניוולד",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תיוולדו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תיוולדו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "ייוולדו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "להיווסד": {
         "original": "לְהִיוָּסֵד",
@@ -33019,7 +33499,103 @@
         "chapter": "3",
         "lesson": "02",
         "frequency": 1,
-        "pure": "להיווסד"
+        "pure": "להיווסד",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "נוסד",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "נוסדים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "נוסדת",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "נוסדות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "נוסדתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "נוסדת",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "נוסדת",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "נוסד",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "נוסדה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נוסדנו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "נוסדתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "נוסדתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "נוסדו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "איווסד",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תיווסד",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תיווסדי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "ייווסד",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תיווסד",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "ניווסד",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תיווסדו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תיווסדו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "ייווסדו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "להיקלע": {
         "original": "לְהִיָּקַלע",
@@ -39450,7 +40026,103 @@
         "chapter": "2",
         "lesson": "50",
         "frequency": 1,
-        "pure": "לפנק"
+        "pure": "לפנק",
+        "conjugaisons": {
+            "present": {
+                "0": {
+                    "conjugaison": "מפנק",
+                    "personne": "masculin singulier"
+                },
+                "1": {
+                    "conjugaison": "מפנקים",
+                    "personne": "masculin pluriel"
+                },
+                "2": {
+                    "conjugaison": "מפנקת",
+                    "personne": "féminin singulier"
+                },
+                "3": {
+                    "conjugaison": "מפנקות",
+                    "personne": "féminin pluriel"
+                }
+            },
+            "past": {
+                "0": {
+                    "conjugaison": "פינקתי",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "פינקת",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "פינקת",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "פינק",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "פינקה",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "פינקנו",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "פינקתם",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "פינקתן",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "פינקו",
+                    "personne": "ils/elles"
+                }
+            },
+            "futur": {
+                "0": {
+                    "conjugaison": "אפנק",
+                    "personne": "je"
+                },
+                "1": {
+                    "conjugaison": "תפנק",
+                    "personne": "tu (masculin)"
+                },
+                "2": {
+                    "conjugaison": "תפנקי",
+                    "personne": "tu (féminin)"
+                },
+                "3": {
+                    "conjugaison": "יפנק",
+                    "personne": "il"
+                },
+                "4": {
+                    "conjugaison": "תפנק",
+                    "personne": "elle"
+                },
+                "5": {
+                    "conjugaison": "נפנק",
+                    "personne": "nous"
+                },
+                "6": {
+                    "conjugaison": "תפנקו",
+                    "personne": "vous (masculin)"
+                },
+                "7": {
+                    "conjugaison": "תפנקו",
+                    "personne": "vous (féminin)"
+                },
+                "8": {
+                    "conjugaison": "יפנקו",
+                    "personne": "ils/elles"
+                }
+            }
+        }
     },
     "לנצח": {
         "original": "לְנַצֵּחַ",

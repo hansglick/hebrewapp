@@ -1,0 +1,4349 @@
+{
+ "לקרר": [],
+ "לנער": [
+  {
+   "preposition": "מ",
+   "sens": "détacher quelque chose de quelque chose en secouant",
+   "exemple": "הוא ניער את האבק מהמעיל"
+  }
+ ],
+ "להגיש": [
+  {
+   "preposition": "ל",
+   "sens": "servir, présenter ou soumettre quelque chose à quelqu'un",
+   "exemple": "המלצר הגיש קפה לאורחים"
+  }
+ ],
+ "להתפנק": [
+  {
+   "preposition": "ב",
+   "sens": "se faire plaisir avec quelque chose, s'offrir quelque chose d'agréable",
+   "exemple": "התפנקנו בארוחה טובה"
+  },
+  {
+   "preposition": "על",
+   "sens": "se faire plaisir avec, se régaler de quelque chose, dans la langue familière",
+   "exemple": "התפנקנו על גלידה"
+  }
+ ],
+ "לקנות": [
+  {
+   "preposition": "מ",
+   "sens": "acheter quelque chose à quelqu'un, auprès d'un vendeur",
+   "exemple": "קניתי אופניים מהשכן"
+  },
+  {
+   "preposition": "ל",
+   "sens": "acheter quelque chose pour quelqu'un",
+   "exemple": "קניתי מתנה לאחותי"
+  },
+  {
+   "preposition": "ב",
+   "sens": "acheter pour un certain prix",
+   "exemple": "קניתי את הספר בעשרים שקל"
+  }
+ ],
+ "לפגוש": [
+  {
+   "preposition": "ב",
+   "sens": "rencontrer quelqu'un, notamment par hasard",
+   "exemple": "פגשתי בו במקרה"
+  }
+ ],
+ "לסדר": [
+  {
+   "preposition": "ל",
+   "sens": "arranger, organiser ou obtenir quelque chose pour quelqu'un",
+   "exemple": "היא סידרה לי עבודה"
+  }
+ ],
+ "לחטוף": [
+  {
+   "preposition": "מ",
+   "sens": "arracher quelque chose à quelqu'un ; recevoir un coup ou une réprimande de quelqu'un",
+   "exemple": "הילד חטף את הצעצוע מאחיו"
+  },
+  {
+   "preposition": "ל",
+   "sens": "arracher ou voler quelque chose à quelqu'un, dans la langue familière",
+   "exemple": "חטפו לה את התיק"
+  },
+  {
+   "preposition": "על",
+   "sens": "se faire réprimander ou sanctionner pour quelque chose, dans la langue familière",
+   "exemple": "הוא חטף על האיחור"
+  }
+ ],
+ "לקפוץ": [
+  {
+   "preposition": "על",
+   "sens": "sauter sur quelqu'un ou quelque chose ; saisir une occasion",
+   "exemple": "היא קפצה על ההזדמנות"
+  },
+  {
+   "preposition": "מעל",
+   "sens": "sauter par-dessus un obstacle",
+   "exemple": "הכלב קפץ מעל הגדר"
+  },
+  {
+   "preposition": "ב",
+   "sens": "sauter à la corde",
+   "exemple": "הילדים קופצים בחבל"
+  },
+  {
+   "preposition": "ל",
+   "sens": "passer chez quelqu'un ou faire un saut quelque part",
+   "exemple": "קפצתי לשכנה"
+  }
+ ],
+ "להידחות": [
+  {
+   "preposition": "ל",
+   "sens": "être reporté à une date ou à une échéance",
+   "exemple": "הפגישה נדחתה למחר"
+  },
+  {
+   "preposition": "מ",
+   "sens": "se voir refuser l'admission à un établissement ou à un programme",
+   "exemple": "היא נדחתה מהתוכנית"
+  }
+ ],
+ "להיערך": [
+  {
+   "preposition": "ל",
+   "sens": "se préparer à quelque chose",
+   "exemple": "אנחנו נערכים לבחירות"
+  },
+  {
+   "preposition": "לקראת",
+   "sens": "se préparer en vue de quelque chose",
+   "exemple": "הצוות נערך לקראת הביקור"
+  }
+ ],
+ "לקצר": [
+  {
+   "preposition": "ב",
+   "sens": "raccourcir de telle quantité ; faire court dans ses propos",
+   "exemple": "היא קיצרה את המכנסיים בחמישה סנטימטרים"
+  },
+  {
+   "preposition": "ל",
+   "sens": "raccourcir ou réduire à une longueur ou à une durée donnée",
+   "exemple": "קיצרתי את הטקסט לעמוד אחד"
+  }
+ ],
+ "לסכם": [
+  {
+   "preposition": "עם",
+   "sens": "convenir de quelque chose avec quelqu'un",
+   "exemple": "סיכמתי עם דנה שניפגש מחר"
+  },
+  {
+   "preposition": "על",
+   "sens": "se mettre d'accord sur quelque chose",
+   "exemple": "סיכמנו על המחיר"
+  },
+  {
+   "preposition": "ב",
+   "sens": "conclure ses propos par quelque chose",
+   "exemple": "הוא סיכם את דבריו בהמלצה"
+  }
+ ],
+ "לחדש": [
+  {
+   "preposition": "ל",
+   "sens": "apprendre quelque chose de nouveau à quelqu'un",
+   "exemple": "לא חידשת לי כלום"
+  }
+ ],
+ "לשדר": [
+  {
+   "preposition": "ל",
+   "sens": "diffuser ou transmettre à un destinataire ; communiquer une impression à quelqu'un",
+   "exemple": "הוא שידר לצוות שהכול בסדר"
+  },
+  {
+   "preposition": "ב",
+   "sens": "diffuser à la radio, à la télévision ou sur un autre média",
+   "exemple": "המשחק ישודר בטלוויזיה"
+  }
+ ],
+ "לנעול": [],
+ "להציע": [
+  {
+   "preposition": "ל",
+   "sens": "proposer ou offrir quelque chose à quelqu'un",
+   "exemple": "הצעתי לה עזרה"
+  }
+ ],
+ "להתאמץ": [
+  {
+   "preposition": "ב",
+   "sens": "faire des efforts dans une activité, s'appliquer à quelque chose",
+   "exemple": "הוא מתאמץ בלימודים"
+  }
+ ],
+ "להשתכנע": [
+  {
+   "preposition": "ב",
+   "sens": "être convaincu de la vérité ou de la validité de quelque chose",
+   "exemple": "השתכנעתי באמיתות הדברים"
+  },
+  {
+   "preposition": "מ",
+   "sens": "être convaincu par quelque chose",
+   "exemple": "השתכנעתי מההסבר שלה"
+  }
+ ],
+ "להתקלח": [],
+ "להתגלח": [],
+ "להתלבש": [
+  {
+   "preposition": "ב",
+   "sens": "s'habiller de, se vêtir de",
+   "exemple": "היא התלבשה בבגדים חמים"
+  },
+  {
+   "preposition": "על",
+   "sens": "s'en prendre à, prendre quelqu'un pour cible (familier)",
+   "exemple": "הבוס התלבש על העובד החדש"
+  }
+ ],
+ "להתחבר": [
+  {
+   "preposition": "ל",
+   "sens": "se connecter à ; adhérer à, se sentir en affinité avec",
+   "exemple": "המחשב מתחבר לרשת"
+  },
+  {
+   "preposition": "אל",
+   "sens": "se connecter à, se rattacher à",
+   "exemple": "המכשיר מתחבר אל המחשב"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se lier avec, devenir ami avec",
+   "exemple": "היא התחברה עם השכנים"
+  }
+ ],
+ "להסתדר": [
+  {
+   "preposition": "עם",
+   "sens": "s'entendre avec ; se débrouiller avec, parvenir à gérer",
+   "exemple": "אני מסתדר עם השותף שלי"
+  },
+  {
+   "preposition": "בלי",
+   "sens": "se débrouiller sans, se passer de",
+   "exemple": "נסתדר בלי מכונית"
+  }
+ ],
+ "לבקר": [
+  {
+   "preposition": "ב",
+   "sens": "visiter un lieu, se rendre dans",
+   "exemple": "ביקרנו במוזיאון"
+  },
+  {
+   "preposition": "אצל",
+   "sens": "rendre visite à, aller chez",
+   "exemple": "ביקרתי אצל סבתא"
+  },
+  {
+   "preposition": "על",
+   "sens": "critiquer quelqu'un pour, au sujet de",
+   "exemple": "היא ביקרה אותו על התנהגותו"
+  }
+ ],
+ "לגור": [
+  {
+   "preposition": "ב",
+   "sens": "habiter à, dans",
+   "exemple": "היא גרה בחיפה"
+  },
+  {
+   "preposition": "אצל",
+   "sens": "habiter chez",
+   "exemple": "הוא גר אצל הוריו"
+  },
+  {
+   "preposition": "עם",
+   "sens": "habiter avec",
+   "exemple": "אני גר עם שני שותפים"
+  }
+ ],
+ "לקרוא": [
+  {
+   "preposition": "ל",
+   "sens": "lire à ; appeler quelqu'un, donner un nom à",
+   "exemple": "היא קוראת לילדים סיפור"
+  },
+  {
+   "preposition": "ב",
+   "sens": "lire dans un ouvrage ; lire dans les cartes",
+   "exemple": "הוא קורא בספר"
+  },
+  {
+   "preposition": "על",
+   "sens": "lire sur, au sujet de",
+   "exemple": "קראתי על התגלית החדשה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "appeler, adresser un appel à",
+   "exemple": "היא קראה אל הילדים"
+  }
+ ],
+ "לקום": [
+  {
+   "preposition": "מ",
+   "sens": "se lever de, quitter une position assise ou couchée",
+   "exemple": "הוא קם מהכיסא"
+  },
+  {
+   "preposition": "על",
+   "sens": "se dresser contre, s'en prendre à",
+   "exemple": "הם קמו עליו"
+  }
+ ],
+ "להתרחץ": [],
+ "לאכול": [
+  {
+   "preposition": "מ",
+   "sens": "manger de, prendre une partie d'un aliment",
+   "exemple": "אכלתי מהעוגה"
+  }
+ ],
+ "להתכונן": [
+  {
+   "preposition": "ל",
+   "sens": "se préparer à, pour",
+   "exemple": "אני מתכונן לבחינה"
+  },
+  {
+   "preposition": "לקראת",
+   "sens": "se préparer en vue de",
+   "exemple": "אנחנו מתכוננים לקראת הנסיעה"
+  }
+ ],
+ "לישון": [],
+ "לפתור": [],
+ "לעצום": [],
+ "למנוע": [
+  {
+   "preposition": "מ",
+   "sens": "empêcher quelqu'un de ; priver quelqu'un de",
+   "exemple": "הגשם מנע מאיתנו לצאת"
+  }
+ ],
+ "לארח": [],
+ "להתארח": [
+  {
+   "preposition": "אצל",
+   "sens": "être reçu chez, séjourner chez",
+   "exemple": "התארחנו אצל חברים"
+  },
+  {
+   "preposition": "ב",
+   "sens": "séjourner dans un établissement ; être invité à une émission",
+   "exemple": "התארחנו במלון קטן"
+  }
+ ],
+ "להירדם": [],
+ "להימנע": [
+  {
+   "preposition": "מ",
+   "sens": "s'abstenir de, éviter de",
+   "exemple": "הוא נמנע מעימותים"
+  }
+ ],
+ "להיראות": [
+  {
+   "preposition": "ל",
+   "sens": "sembler à quelqu'un, lui paraître",
+   "exemple": "זה נראה לי הגיוני"
+  },
+  {
+   "preposition": "כמו",
+   "sens": "ressembler à, avoir l'air de",
+   "exemple": "זה נראה כמו חלום"
+  },
+  {
+   "preposition": "בעיני",
+   "sens": "paraître aux yeux de, être perçu par",
+   "exemple": "הרעיון נראה בעיני מעניין"
+  }
+ ],
+ "להיתקל": [
+  {
+   "preposition": "ב",
+   "sens": "se cogner contre ; rencontrer par hasard ; se heurter à",
+   "exemple": "נתקלתי בבעיה"
+  }
+ ],
+ "לשבור": [],
+ "לחפש": [
+  {
+   "preposition": "אחרי",
+   "sens": "chercher quelqu'un ou quelque chose",
+   "exemple": "הם מחפשים אחרי הכלב שנעלם"
+  }
+ ],
+ "לעדכן": [
+  {
+   "preposition": "ב",
+   "sens": "informer quelqu'un de ; le tenir au courant de",
+   "exemple": "עדכנתי אותה בפרטים"
+  },
+  {
+   "preposition": "על",
+   "sens": "informer quelqu'un de quelque chose",
+   "exemple": "עדכנו אותנו על השינוי"
+  },
+  {
+   "preposition": "ל",
+   "sens": "mettre à jour vers une version donnée",
+   "exemple": "עדכנתי את התוכנה לגרסה החדשה"
+  }
+ ],
+ "להשתמש": [
+  {
+   "preposition": "ב",
+   "sens": "utiliser quelque chose ; se servir de",
+   "exemple": "אני משתמש במחשב"
+  }
+ ],
+ "להחזיק": [
+  {
+   "preposition": "ב",
+   "sens": "tenir quelque chose ; détenir ; rester attaché à une opinion",
+   "exemple": "הילד מחזיק ביד שלי"
+  },
+  {
+   "preposition": "מ",
+   "sens": "avoir une haute opinion de quelqu'un, l'estimer (familier)",
+   "exemple": "אני מאוד מחזיק ממנה"
+  }
+ ],
+ "לקרוס": [
+  {
+   "preposition": "תחת",
+   "sens": "s'effondrer sous le poids ou la pression de",
+   "exemple": "המערכת קרסה תחת העומס"
+  }
+ ],
+ "לחלות": [
+  {
+   "preposition": "ב",
+   "sens": "tomber malade de ; contracter une maladie",
+   "exemple": "הוא חלה בשפעת"
+  }
+ ],
+ "להפנות": [
+  {
+   "preposition": "ל",
+   "sens": "adresser ou orienter quelqu'un vers ; diriger quelque chose vers",
+   "exemple": "הרופאה הפנתה אותי למומחה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "adresser à ; diriger vers",
+   "exemple": "הפניתי את השאלה אל המנהל"
+  }
+ ],
+ "לנזוף": [
+  {
+   "preposition": "ב",
+   "sens": "réprimander quelqu'un",
+   "exemple": "המנהל נזף בעובד"
+  },
+  {
+   "preposition": "על",
+   "sens": "réprimander quelqu'un pour quelque chose",
+   "exemple": "המנהל נזף בו על האיחור"
+  }
+ ],
+ "להזיק": [
+  {
+   "preposition": "ל",
+   "sens": "nuire à ; causer du tort à",
+   "exemple": "העישון מזיק לבריאות"
+  }
+ ],
+ "למתוח": [
+  {
+   "preposition": "על",
+   "sens": "critiquer quelqu'un ou quelque chose, dans la locution למתוח ביקורת על",
+   "exemple": "היא מתחה ביקורת על ההחלטה"
+  }
+ ],
+ "ללחוץ": [
+  {
+   "preposition": "על",
+   "sens": "appuyer sur ; faire pression sur",
+   "exemple": "לחצתי על הכפתור"
+  }
+ ],
+ "להילחץ": [
+  {
+   "preposition": "מ",
+   "sens": "stresser à cause de ; s'affoler devant",
+   "exemple": "אל תילחץ מהמבחן"
+  }
+ ],
+ "להלחיץ": [],
+ "לנסות": [
+  {
+   "preposition": "ל",
+   "sens": "essayer de faire quelque chose (devant un infinitif)",
+   "exemple": "ניסיתי לפתוח את הדלת"
+  }
+ ],
+ "לשכנע": [
+  {
+   "preposition": "ב",
+   "sens": "convaincre quelqu'un de la vérité ou du bien-fondé de quelque chose",
+   "exemple": "הוא שכנע אותי בצדקת דבריו"
+  },
+  {
+   "preposition": "ל",
+   "sens": "convaincre quelqu'un de faire quelque chose",
+   "exemple": "שכנעתי אותו לבוא"
+  }
+ ],
+ "לבלות": [
+  {
+   "preposition": "עם",
+   "sens": "passer du temps avec ; sortir avec",
+   "exemple": "ביליתי עם חברים"
+  }
+ ],
+ "לנקות": [
+  {
+   "preposition": "מ",
+   "sens": "débarrasser quelque chose de saletés ou d'éléments indésirables",
+   "exemple": "ניקיתי את השולחן מפירורים"
+  }
+ ],
+ "להתלונן": [
+  {
+   "preposition": "על",
+   "sens": "se plaindre de quelqu'un ou de quelque chose",
+   "exemple": "השכנים התלוננו על הרעש"
+  },
+  {
+   "preposition": "בפני",
+   "sens": "se plaindre auprès de quelqu'un",
+   "exemple": "התלוננתי בפני המנהל"
+  },
+  {
+   "preposition": "ל",
+   "sens": "adresser une plainte à une autorité",
+   "exemple": "היא התלוננה למשטרה על האיומים"
+  }
+ ],
+ "להתגעגע": [
+  {
+   "preposition": "ל",
+   "sens": "ressentir le manque de quelqu'un ou de quelque chose, avoir la nostalgie de",
+   "exemple": "אני מתגעגע למשפחה שלי"
+  },
+  {
+   "preposition": "אל",
+   "sens": "ressentir le manque de quelqu'un ou de quelque chose",
+   "exemple": "אני מתגעגע אלייך"
+  }
+ ],
+ "להתקשר": [
+  {
+   "preposition": "ל",
+   "sens": "téléphoner à",
+   "exemple": "התקשרתי לרופא"
+  },
+  {
+   "preposition": "אל",
+   "sens": "téléphoner à, prendre contact avec",
+   "exemple": "תתקשר אליי מחר"
+  },
+  {
+   "preposition": "עם",
+   "sens": "établir une relation contractuelle avec",
+   "exemple": "החברה התקשרה עם ספק חדש"
+  }
+ ],
+ "ליהנות": [
+  {
+   "preposition": "מ",
+   "sens": "profiter de, bénéficier de, prendre plaisir à",
+   "exemple": "נהניתי מהסרט"
+  }
+ ],
+ "להעסיק": [
+  {
+   "preposition": "ב",
+   "sens": "employer quelqu'un dans une activité, occuper quelqu'un à",
+   "exemple": "העסקתי את הילדים במשחק"
+  },
+  {
+   "preposition": "כ",
+   "sens": "employer quelqu'un comme, en qualité de",
+   "exemple": "החברה מעסיקה אותו כנהג"
+  }
+ ],
+ "להתחיל": [
+  {
+   "preposition": "ב",
+   "sens": "commencer par, commencer une activité",
+   "exemple": "נתחיל בשאלה פשוטה"
+  },
+  {
+   "preposition": "מ",
+   "sens": "commencer par, partir de",
+   "exemple": "נתחיל מההתחלה"
+  },
+  {
+   "preposition": "עם",
+   "sens": "commencer par ; draguer quelqu'un, dans un registre familier",
+   "exemple": "הוא התחיל עם הבחורה"
+  }
+ ],
+ "לשמוע": [
+  {
+   "preposition": "על",
+   "sens": "entendre parler de, apprendre l'existence de",
+   "exemple": "שמעתי על הספר הזה"
+  },
+  {
+   "preposition": "מ",
+   "sens": "apprendre quelque chose de quelqu'un, recevoir des nouvelles de",
+   "exemple": "לא שמעתי ממנו כבר שבוע"
+  },
+  {
+   "preposition": "ל",
+   "sens": "écouter quelqu'un, suivre ses conseils ou lui obéir",
+   "exemple": "כדאי לך לשמוע לי"
+  }
+ ],
+ "לגמור": [
+  {
+   "preposition": "עם",
+   "sens": "en finir avec",
+   "exemple": "גמרתי עם העבודה הזאת"
+  },
+  {
+   "preposition": "על",
+   "sens": "achever, anéantir ou épuiser quelqu'un, dans un registre familier",
+   "exemple": "החום הזה גמר עליי"
+  }
+ ],
+ "לסגור": [
+  {
+   "preposition": "עם",
+   "sens": "conclure un accord avec, se mettre d'accord avec",
+   "exemple": "סגרנו עם הקבלן"
+  },
+  {
+   "preposition": "על",
+   "sens": "se mettre d'accord sur, arrêter définitivement un choix",
+   "exemple": "סגרנו על מחיר"
+  }
+ ],
+ "לשכוח": [
+  {
+   "preposition": "מ",
+   "sens": "oublier quelqu'un ou quelque chose, ne plus y penser",
+   "exemple": "שכחתי מהפגישה"
+  }
+ ],
+ "לשמור": [
+  {
+   "preposition": "על",
+   "sens": "veiller sur, protéger ; préserver ou respecter quelque chose",
+   "exemple": "היא שומרת על הילדים"
+  },
+  {
+   "preposition": "ל",
+   "sens": "garder ou réserver quelque chose à quelqu'un",
+   "exemple": "שמרתי לך מקום"
+  },
+  {
+   "preposition": "מ",
+   "sens": "protéger de, préserver de",
+   "exemple": "הכובע שומר עליי מהשמש"
+  },
+  {
+   "preposition": "מפני",
+   "sens": "protéger contre, préserver de",
+   "exemple": "המעיל שומר עליי מפני הקור"
+  }
+ ],
+ "ללמוד": [
+  {
+   "preposition": "מ",
+   "sens": "apprendre de quelqu'un ou de quelque chose, tirer une leçon de",
+   "exemple": "למדתי הרבה מהניסיון"
+  },
+  {
+   "preposition": "על",
+   "sens": "étudier un sujet, apprendre des choses sur",
+   "exemple": "אנחנו לומדים על גוף האדם"
+  },
+  {
+   "preposition": "ל",
+   "sens": "étudier pour, préparer un examen",
+   "exemple": "אני לומד למבחן"
+  },
+  {
+   "preposition": "אצל",
+   "sens": "étudier auprès de, suivre l'enseignement de",
+   "exemple": "היא לומדת אצל מורה פרטי"
+  }
+ ],
+ "לרכוב": [
+  {
+   "preposition": "על",
+   "sens": "monter à cheval ou sur une monture ; faire du vélo",
+   "exemple": "היא רוכבת על סוס"
+  }
+ ],
+ "לנהוג": [
+  {
+   "preposition": "ב",
+   "sens": "conduire un véhicule ; se comporter envers quelqu'un, traiter quelqu'un",
+   "exemple": "הוא נוהג בי בכבוד"
+  },
+  {
+   "preposition": "כלפי",
+   "sens": "se comporter envers, agir à l'égard de",
+   "exemple": "היא נהגה כלפיי בהגינות"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se comporter avec quelqu'un, traiter quelqu'un",
+   "exemple": "הוא נהג איתי בסבלנות"
+  }
+ ],
+ "לדבר": [
+  {
+   "preposition": "עם",
+   "sens": "parler avec",
+   "exemple": "דיברתי עם השכנה"
+  },
+  {
+   "preposition": "על",
+   "sens": "parler de",
+   "exemple": "דיברנו על העבודה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "parler à, s'adresser à",
+   "exemple": "היא דיברה אל הקהל"
+  },
+  {
+   "preposition": "ל",
+   "sens": "parler à, s'adresser à",
+   "exemple": "הוא מדבר לילדים"
+  },
+  {
+   "preposition": "ב",
+   "sens": "parler dans une langue",
+   "exemple": "אנחנו מדברים בעברית"
+  }
+ ],
+ "לוותר": [
+  {
+   "preposition": "על",
+   "sens": "renoncer à, se passer de",
+   "exemple": "ויתרתי על ההצעה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "céder à quelqu'un, se montrer indulgent envers quelqu'un",
+   "exemple": "הפעם אני מוותר לך"
+  }
+ ],
+ "לקיים": [],
+ "להתייחס": [
+  {
+   "preposition": "אל",
+   "sens": "se rapporter à, tenir compte de ; traiter quelqu'un, se comporter envers lui",
+   "exemple": "הוא מתייחס אליי בכבוד"
+  },
+  {
+   "preposition": "ל",
+   "sens": "se référer à, réagir à ; traiter quelqu'un",
+   "exemple": "היא התייחסה לשאלה שלי"
+  }
+ ],
+ "להתייעץ": [
+  {
+   "preposition": "עם",
+   "sens": "consulter quelqu'un, prendre conseil auprès de",
+   "exemple": "התייעצתי עם רופא"
+  },
+  {
+   "preposition": "על",
+   "sens": "demander conseil sur, se concerter au sujet de",
+   "exemple": "התייעצנו על בחירת בית ספר"
+  },
+  {
+   "preposition": "ב",
+   "sens": "demander conseil sur une question",
+   "exemple": "כדאי להתייעץ בעניין הזה"
+  },
+  {
+   "preposition": "לגבי",
+   "sens": "demander conseil au sujet de",
+   "exemple": "התייעצתי לגבי הטיפול"
+  }
+ ],
+ "להתייאש": [
+  {
+   "preposition": "מ",
+   "sens": "désespérer de, perdre espoir en",
+   "exemple": "התייאשתי מהמצב"
+  }
+ ],
+ "להיפרד": [
+  {
+   "preposition": "מ",
+   "sens": "se séparer de, rompre avec, faire ses adieux à",
+   "exemple": "נפרדתי מהחברים"
+  }
+ ],
+ "להתאפר": [],
+ "להתחתן": [
+  {
+   "preposition": "עם",
+   "sens": "se marier avec quelqu'un",
+   "exemple": "דנה התחתנה עם יואב."
+  }
+ ],
+ "להתרגש": [
+  {
+   "preposition": "מ",
+   "sens": "être ému par quelqu'un ou quelque chose",
+   "exemple": "התרגשתי מהסיפור שלך."
+  },
+  {
+   "preposition": "לקראת",
+   "sens": "être ému ou fébrile à l'approche de quelque chose",
+   "exemple": "היא מתרגשת לקראת החתונה."
+  }
+ ],
+ "להודיע": [
+  {
+   "preposition": "ל",
+   "sens": "annoncer quelque chose à quelqu'un ; informer quelqu'un",
+   "exemple": "הודעתי למנהל על השינוי."
+  },
+  {
+   "preposition": "על",
+   "sens": "annoncer quelque chose ; informer de quelque chose",
+   "exemple": "החברה הודיעה על המבצע."
+  }
+ ],
+ "להציג": [
+  {
+   "preposition": "ל",
+   "sens": "présenter ou montrer quelque chose à quelqu'un",
+   "exemple": "הצגתי לצוות את התוכנית."
+  },
+  {
+   "preposition": "בפני",
+   "sens": "présenter ou exposer quelque chose devant quelqu'un",
+   "exemple": "היא הציגה את המחקר בפני הוועדה."
+  },
+  {
+   "preposition": "כ",
+   "sens": "présenter quelqu'un ou quelque chose comme",
+   "exemple": "הוא הציג אותי כמומחה."
+  }
+ ],
+ "להמתין": [
+  {
+   "preposition": "ל",
+   "sens": "attendre quelqu'un ou quelque chose",
+   "exemple": "אנחנו ממתינים לאוטובוס."
+  }
+ ],
+ "להבריא": [
+  {
+   "preposition": "מ",
+   "sens": "guérir d'une maladie",
+   "exemple": "הוא הבריא מהשפעת."
+  }
+ ],
+ "להדביק": [
+  {
+   "preposition": "ל",
+   "sens": "coller ou fixer quelque chose à quelque chose",
+   "exemple": "הדבקתי את התמונה למחברת."
+  },
+  {
+   "preposition": "על",
+   "sens": "coller quelque chose sur un support",
+   "exemple": "הדבקתי מודעה על הלוח."
+  },
+  {
+   "preposition": "ב",
+   "sens": "contaminer quelqu'un en lui transmettant une maladie",
+   "exemple": "הוא הדביק אותי בשפעת."
+  }
+ ],
+ "להשמין": [
+  {
+   "preposition": "מ",
+   "sens": "grossir à cause de quelque chose",
+   "exemple": "השמנתי מהתרופה הזאת."
+  }
+ ],
+ "להקים": [],
+ "לשגשג": [],
+ "לפרוח": [],
+ "להשקיע": [
+  {
+   "preposition": "ב",
+   "sens": "investir dans quelque chose ; consacrer des moyens ou des efforts à quelqu'un ou quelque chose",
+   "exemple": "היא משקיעה הרבה בלימודים."
+  }
+ ],
+ "להקריב": [
+  {
+   "preposition": "ל",
+   "sens": "offrir un sacrifice à une divinité",
+   "exemple": "הם הקריבו קורבן לאל."
+  },
+  {
+   "preposition": "למען",
+   "sens": "sacrifier quelque chose pour quelqu'un ou pour une cause",
+   "exemple": "היא הקריבה הרבה למען המשפחה."
+  },
+  {
+   "preposition": "בשביל",
+   "sens": "sacrifier quelque chose pour quelqu'un ou quelque chose",
+   "exemple": "הוא הקריב את הקריירה בשביל הילדים."
+  }
+ ],
+ "להשלים": [
+  {
+   "preposition": "עם",
+   "sens": "se réconcilier avec quelqu'un ; accepter quelque chose ou s'y résigner",
+   "exemple": "היא השלימה עם המצב."
+  },
+  {
+   "preposition": "ל",
+   "sens": "compléter pour atteindre une quantité ou un total",
+   "exemple": "השלמתי את הסכום למאה שקלים."
+  }
+ ],
+ "להקל": [
+  {
+   "preposition": "על",
+   "sens": "soulager quelqu'un ; atténuer quelque chose ou en faciliter le déroulement",
+   "exemple": "התרופה מקלה על הכאב."
+  },
+  {
+   "preposition": "ב",
+   "sens": "alléger une peine ; faire preuve de moins de sévérité dans un jugement",
+   "exemple": "השופט הקל בעונש."
+  }
+ ],
+ "לשתף": [
+  {
+   "preposition": "ב",
+   "sens": "associer quelqu'un à quelque chose ; lui faire part de quelque chose",
+   "exemple": "שיתפתי אותה בתוכניות שלי."
+  },
+  {
+   "preposition": "עם",
+   "sens": "partager quelque chose avec quelqu'un, notamment un contenu numérique",
+   "exemple": "שיתפתי את הקובץ עם הצוות."
+  }
+ ],
+ "לפתוח": [
+  {
+   "preposition": "ב",
+   "sens": "commencer par quelque chose ; entamer une activité",
+   "exemple": "היא פתחה בדברי תודה."
+  },
+  {
+   "preposition": "ל",
+   "sens": "ouvrir à quelqu'un",
+   "exemple": "פתחתי לשכנה את הדלת."
+  },
+  {
+   "preposition": "בפני",
+   "sens": "ouvrir ou rendre accessible quelque chose à quelqu'un",
+   "exemple": "הלימודים פתחו בפני אפשרויות חדשות."
+  }
+ ],
+ "לנוח": [
+  {
+   "preposition": "מ",
+   "sens": "se reposer d'une activité ou d'un effort",
+   "exemple": "אני צריך לנוח מהעבודה."
+  }
+ ],
+ "לעזוב": [],
+ "לדפוק": [
+  {
+   "preposition": "על",
+   "sens": "frapper à / sur",
+   "exemple": "מישהו דופק על הדלת"
+  },
+  {
+   "preposition": "ב",
+   "sens": "frapper à / contre",
+   "exemple": "הוא דפק בדלת"
+  }
+ ],
+ "לחדול": [
+  {
+   "preposition": "מ",
+   "sens": "cesser de / mettre fin à",
+   "exemple": "הוא חדל מעישון"
+  }
+ ],
+ "לוודא": [
+  {
+   "preposition": "עם",
+   "sens": "vérifier auprès de / s'assurer de quelque chose avec",
+   "exemple": "וידאתי עם הרופא שהמינון נכון"
+  }
+ ],
+ "לגלות": [
+  {
+   "preposition": "ל",
+   "sens": "révéler quelque chose à",
+   "exemple": "היא גילתה לי סוד"
+  },
+  {
+   "preposition": "על",
+   "sens": "découvrir quelque chose sur / apprendre l'existence de",
+   "exemple": "גיליתי עליו משהו חדש"
+  }
+ ],
+ "לקוות": [
+  {
+   "preposition": "ל",
+   "sens": "espérer quelque chose",
+   "exemple": "אנחנו מקווים לשינוי"
+  }
+ ],
+ "להמצא": [
+  {
+   "preposition": "ב",
+   "sens": "se trouver dans une situation / un état",
+   "exemple": "החברה נמצאת במשבר"
+  }
+ ],
+ "להתרגל": [
+  {
+   "preposition": "ל",
+   "sens": "s'habituer à",
+   "exemple": "התרגלתי לרעש"
+  }
+ ],
+ "להשתזף": [],
+ "לכאוב": [
+  {
+   "preposition": "ל",
+   "sens": "faire mal à quelqu'un, qui éprouve la douleur",
+   "exemple": "כואב לי הראש"
+  },
+  {
+   "preposition": "על",
+   "sens": "avoir de la peine pour / être peiné par",
+   "exemple": "כואב לי על הילדים שנפגעו"
+  }
+ ],
+ "לבדוק": [
+  {
+   "preposition": "עם",
+   "sens": "vérifier auprès de / se renseigner auprès de",
+   "exemple": "אבדוק עם המנהל אם זה אפשרי"
+  }
+ ],
+ "לסבול": [
+  {
+   "preposition": "מ",
+   "sens": "souffrir de",
+   "exemple": "היא סובלת מכאבי גב"
+  }
+ ],
+ "לקבוע": [
+  {
+   "preposition": "עם",
+   "sens": "convenir d'un rendez-vous / d'une activité avec",
+   "exemple": "קבעתי עם דנה להיפגש"
+  },
+  {
+   "preposition": "ל",
+   "sens": "fixer / attribuer quelque chose à quelqu'un",
+   "exemple": "המזכירה קבעה לי תור"
+  }
+ ],
+ "להחליט": [
+  {
+   "preposition": "על",
+   "sens": "décider de / arrêter son choix sur",
+   "exemple": "החלטנו על תוכנית חדשה"
+  }
+ ],
+ "להבדק": [
+  {
+   "preposition": "אצל",
+   "sens": "se faire examiner par / chez un professionnel de santé",
+   "exemple": "נבדקתי אצל רופא עיניים"
+  },
+  {
+   "preposition": "ל",
+   "sens": "se faire dépister pour",
+   "exemple": "הלכתי להיבדק לקורונה"
+  }
+ ],
+ "לצלוח": [],
+ "להחזיר": [
+  {
+   "preposition": "ל",
+   "sens": "rendre à / ramener à / remettre dans",
+   "exemple": "החזרתי לדנה את הספר"
+  },
+  {
+   "preposition": "מ",
+   "sens": "ramener de / faire revenir de",
+   "exemple": "החזרתי את הילדים מהגן"
+  },
+  {
+   "preposition": "על",
+   "sens": "rendre la pareille pour / se venger de",
+   "exemple": "הוא החזיר לי על העלבון"
+  }
+ ],
+ "לפרסם": [
+  {
+   "preposition": "ב",
+   "sens": "publier dans / sur un support",
+   "exemple": "היא פרסמה מאמר בעיתון"
+  }
+ ],
+ "לעניין": [
+  {
+   "preposition": "ב",
+   "sens": "intéresser quelqu'un à / proposer quelque chose à quelqu'un",
+   "exemple": "אפשר לעניין אותך בהצעה חדשה?"
+  }
+ ],
+ "להוריד": [
+  {
+   "preposition": "מ",
+   "sens": "faire descendre de / enlever de / télécharger depuis",
+   "exemple": "הורדתי את הקובץ מהאתר"
+  },
+  {
+   "preposition": "ל",
+   "sens": "faire descendre à / abaisser à / télécharger sur",
+   "exemple": "הורדתי את המחיר למאה שקלים"
+  },
+  {
+   "preposition": "ב",
+   "sens": "baisser de / réduire de, pour indiquer l'ampleur de la réduction",
+   "exemple": "הוא הוריד את המחיר בעשרים שקלים"
+  }
+ ],
+ "להתעניין": [
+  {
+   "preposition": "ב",
+   "sens": "s'intéresser à / se renseigner sur",
+   "exemple": "היא מתעניינת בהיסטוריה"
+  }
+ ],
+ "לשכור": [
+  {
+   "preposition": "מ",
+   "sens": "louer quelque chose à quelqu'un, auprès d'un propriétaire",
+   "exemple": "שכרנו דירה מחבר"
+  }
+ ],
+ "לצאת": [
+  {
+   "preposition": "מ",
+   "sens": "sortir de",
+   "exemple": "היא יצאה מהבית"
+  },
+  {
+   "preposition": "ל",
+   "sens": "partir pour, se mettre en route pour une activité",
+   "exemple": "הוא יצא לעבודה"
+  },
+  {
+   "preposition": "עם",
+   "sens": "sortir avec quelqu'un, notamment dans une relation amoureuse",
+   "exemple": "היא יוצאת עם דני"
+  },
+  {
+   "preposition": "נגד",
+   "sens": "s'élever contre, prendre position contre",
+   "exemple": "הם יצאו נגד ההחלטה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "faire publiquement une déclaration, lancer un appel ou une annonce",
+   "exemple": "השר יצא בהצהרה"
+  }
+ ],
+ "לאסוף": [
+  {
+   "preposition": "מ",
+   "sens": "ramasser quelque chose de, récupérer quelqu'un à son lieu de départ",
+   "exemple": "אספתי את הילדים מהגן"
+  }
+ ],
+ "לבטל": [],
+ "לצרף": [
+  {
+   "preposition": "ל",
+   "sens": "joindre à, ajouter à, intégrer à un groupe",
+   "exemple": "צירפתי תמונה להודעה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "joindre à, rattacher à",
+   "exemple": "צרפו את הטופס אל הבקשה"
+  }
+ ],
+ "להתאים": [
+  {
+   "preposition": "ל",
+   "sens": "convenir à, correspondre à ; adapter quelque chose à",
+   "exemple": "התאמנו את התוכנית לצרכים שלך"
+  },
+  {
+   "preposition": "בין",
+   "sens": "assortir, établir une correspondance entre",
+   "exemple": "צריך להתאים בין המילים לתמונות"
+  }
+ ],
+ "להתראות": [
+  {
+   "preposition": "עם",
+   "sens": "se voir avec, rencontrer régulièrement",
+   "exemple": "אני מתראה עם חברים"
+  }
+ ],
+ "לשים": [
+  {
+   "preposition": "ב",
+   "sens": "mettre dans",
+   "exemple": "שמתי את המפתחות בתיק"
+  },
+  {
+   "preposition": "על",
+   "sens": "mettre sur, poser sur",
+   "exemple": "שמתי את הספר על השולחן"
+  }
+ ],
+ "להדאיג": [],
+ "להכעיס": [],
+ "לפנות": [
+  {
+   "preposition": "מ",
+   "sens": "débarrasser un lieu de quelque chose, le vider de son contenu",
+   "exemple": "פינינו את החדר מהרהיטים"
+  },
+  {
+   "preposition": "ל",
+   "sens": "évacuer quelqu'un ou quelque chose vers",
+   "exemple": "פינו את הפצוע לבית החולים"
+  }
+ ],
+ "לעשן": [],
+ "לסחוב": [
+  {
+   "preposition": "מ",
+   "sens": "piquer, dérober quelque chose à quelqu'un (familier)",
+   "exemple": "הוא סחב ממני עט"
+  }
+ ],
+ "לסמוך": [
+  {
+   "preposition": "על",
+   "sens": "compter sur, faire confiance à",
+   "exemple": "אני סומך עליך"
+  }
+ ],
+ "לבלוע": [],
+ "לטשטש": [],
+ "להשתגע": [
+  {
+   "preposition": "מ",
+   "sens": "devenir fou à cause de, être rendu fou par",
+   "exemple": "אני משתגע מהרעש הזה"
+  },
+  {
+   "preposition": "על",
+   "sens": "être fou de, adorer (familier)",
+   "exemple": "היא משתגעת על השיר הזה"
+  }
+ ],
+ "להתחייב": [
+  {
+   "preposition": "ל",
+   "sens": "s'engager à, s'obliger à",
+   "exemple": "הוא התחייב לתשלום מלא"
+  },
+  {
+   "preposition": "על",
+   "sens": "s'engager sur, garantir un prix, un délai ou un résultat",
+   "exemple": "אני לא יכול להתחייב על המחיר"
+  },
+  {
+   "preposition": "בפני",
+   "sens": "s'engager devant quelqu'un, lui donner sa parole",
+   "exemple": "הוא התחייב בפני הלקוחות לסיים בזמן"
+  },
+  {
+   "preposition": "כלפי",
+   "sens": "s'engager envers",
+   "exemple": "החברה התחייבה כלפי העובדים לשמור על שכרם"
+  }
+ ],
+ "לנשוך": [
+  {
+   "preposition": "ב",
+   "sens": "mordre dans ; mordre quelqu'un à une partie du corps",
+   "exemple": "הכלב נשך אותי ביד"
+  }
+ ],
+ "להסתובב": [
+  {
+   "preposition": "עם",
+   "sens": "fréquenter quelqu'un, traîner avec",
+   "exemple": "הוא מסתובב עם חברים"
+  },
+  {
+   "preposition": "אל",
+   "sens": "se retourner vers",
+   "exemple": "היא הסתובבה אלי"
+  },
+  {
+   "preposition": "סביב",
+   "sens": "tourner autour de",
+   "exemple": "הוא הסתובב סביב עצמו"
+  }
+ ],
+ "לריב": [
+  {
+   "preposition": "עם",
+   "sens": "se disputer avec quelqu'un",
+   "exemple": "הוא רב עם אחיו"
+  },
+  {
+   "preposition": "על",
+   "sens": "se disputer au sujet de quelque chose",
+   "exemple": "הם רבים על כסף"
+  }
+ ],
+ "לחבר": [
+  {
+   "preposition": "ל",
+   "sens": "connecter, relier quelque chose à quelque chose",
+   "exemple": "חיברתי את המחשב למסך"
+  },
+  {
+   "preposition": "אל",
+   "sens": "connecter, relier quelque chose à quelque chose",
+   "exemple": "חיברתי את הכבל אל המחשב"
+  },
+  {
+   "preposition": "בין",
+   "sens": "relier entre eux des éléments, établir un lien entre",
+   "exemple": "הגשר מחבר בין שני הכפרים"
+  }
+ ],
+ "לשתות": [
+  {
+   "preposition": "מ",
+   "sens": "boire à même un récipient, boire de l'eau provenant de",
+   "exemple": "הוא שותה מהבקבוק"
+  }
+ ],
+ "לרצות": [
+  {
+   "preposition": "ב",
+   "sens": "vouloir, désirer quelqu'un ou quelque chose",
+   "exemple": "הם רוצים בשינוי"
+  }
+ ],
+ "לבוא": [
+  {
+   "preposition": "ל",
+   "sens": "venir à, venir chez",
+   "exemple": "היא באה לפגישה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "venir vers quelqu'un, venir chez quelqu'un",
+   "exemple": "הוא בא אליי"
+  },
+  {
+   "preposition": "מ",
+   "sens": "venir de, être originaire de",
+   "exemple": "היא באה מצרפת"
+  }
+ ],
+ "להבין": [
+  {
+   "preposition": "ב",
+   "sens": "s'y connaître en, comprendre quelque chose à un domaine",
+   "exemple": "היא מבינה במחשבים"
+  },
+  {
+   "preposition": "מ",
+   "sens": "comprendre, déduire quelque chose de",
+   "exemple": "הבנתי מהתשובה שהוא מסרב"
+  }
+ ],
+ "להוציא": [
+  {
+   "preposition": "מ",
+   "sens": "sortir, retirer ou extraire quelque chose de",
+   "exemple": "הוצאתי את המפתחות מהתיק"
+  },
+  {
+   "preposition": "ל",
+   "sens": "faire sortir, emmener quelqu'un à une sortie ou une activité",
+   "exemple": "הוצאתי את הכלב לטיול"
+  },
+  {
+   "preposition": "על",
+   "sens": "dépenser de l'argent pour quelque chose",
+   "exemple": "הוא מוציא הרבה כסף על בגדים"
+  }
+ ],
+ "להמשיך": [
+  {
+   "preposition": "ב",
+   "sens": "continuer, poursuivre une activité",
+   "exemple": "היא ממשיכה בעבודתה"
+  },
+  {
+   "preposition": "עם",
+   "sens": "continuer avec, poursuivre en conservant quelque chose",
+   "exemple": "נמשיך עם אותה תוכנית"
+  },
+  {
+   "preposition": "ל",
+   "sens": "passer à, poursuivre vers l'étape suivante",
+   "exemple": "נמשיך לשלב הבא"
+  },
+  {
+   "preposition": "מ",
+   "sens": "reprendre, continuer à partir de",
+   "exemple": "נמשיך מהנקודה שבה עצרנו"
+  }
+ ],
+ "להשאר": [
+  {
+   "preposition": "עם",
+   "sens": "rester avec, se retrouver avec quelque chose que l'on conserve",
+   "exemple": "נשארתי עם הרבה שאלות"
+  },
+  {
+   "preposition": "ל",
+   "sens": "rester à quelqu'un, lui rester",
+   "exemple": "נשאר לי קצת כסף"
+  }
+ ],
+ "לחשוב": [
+  {
+   "preposition": "על",
+   "sens": "penser à, réfléchir à ; avoir une opinion sur",
+   "exemple": "אני חושב על ההצעה שלך"
+  }
+ ],
+ "ללכלך": [
+  {
+   "preposition": "על",
+   "sens": "dire du mal de, dénigrer quelqu'un (familier)",
+   "exemple": "הוא מלכלך על כולם"
+  }
+ ],
+ "להראות": [
+  {
+   "preposition": "ל",
+   "sens": "montrer quelque chose à quelqu'un",
+   "exemple": "הראיתי לה את התמונה"
+  },
+  {
+   "preposition": "על",
+   "sens": "indiquer, témoigner de quelque chose (usage courant)",
+   "exemple": "זה מראה על חוסר סבלנות"
+  }
+ ],
+ "להסכים": [
+  {
+   "preposition": "עם",
+   "sens": "être d'accord avec quelqu'un ou avec une opinion",
+   "exemple": "אני מסכים עם הדעה שלך"
+  },
+  {
+   "preposition": "ל",
+   "sens": "consentir à, accepter une proposition ou une condition",
+   "exemple": "היא הסכימה להצעה"
+  },
+  {
+   "preposition": "על",
+   "sens": "se mettre d'accord sur quelque chose",
+   "exemple": "הסכמנו על המחיר"
+  }
+ ],
+ "להתמקח": [
+  {
+   "preposition": "עם",
+   "sens": "marchander, négocier avec quelqu'un",
+   "exemple": "היא התמקחה עם המוכר"
+  },
+  {
+   "preposition": "על",
+   "sens": "marchander, négocier sur un prix ou des conditions",
+   "exemple": "הם התמקחו על המחיר"
+  }
+ ],
+ "להצטרף": [
+  {
+   "preposition": "ל",
+   "sens": "se joindre à, rejoindre un groupe ou une activité",
+   "exemple": "היא הצטרפה לקבוצה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "se joindre à quelqu'un, rejoindre quelqu'un",
+   "exemple": "הוא הצטרף אלינו"
+  }
+ ],
+ "לאפשר": [
+  {
+   "preposition": "ל",
+   "sens": "permettre à quelqu'un de faire quelque chose",
+   "exemple": "העבודה מאפשרת לי ללמוד"
+  }
+ ],
+ "לשנוא": [],
+ "לפחד": [
+  {
+   "preposition": "מ",
+   "sens": "avoir peur de quelqu'un ou de quelque chose",
+   "exemple": "הילד מפחד מכלבים"
+  },
+  {
+   "preposition": "על",
+   "sens": "avoir peur pour quelqu'un ou quelque chose",
+   "exemple": "אני מפחד על הילדים"
+  }
+ ],
+ "לקבל": [
+  {
+   "preposition": "מ",
+   "sens": "recevoir, obtenir quelque chose de quelqu'un",
+   "exemple": "קיבלתי מתנה מחבר"
+  },
+  {
+   "preposition": "ל",
+   "sens": "accepter, admettre quelqu'un à un poste ou dans un programme",
+   "exemple": "קיבלו אותה לעבודה"
+  },
+  {
+   "preposition": "על",
+   "sens": "prendre sur soi, assumer une responsabilité ou un engagement",
+   "exemple": "קיבלתי על עצמי את האחריות"
+  }
+ ],
+ "להתלבט": [
+  {
+   "preposition": "בין",
+   "sens": "hésiter entre plusieurs possibilités",
+   "exemple": "אני מתלבט בין שתי אפשרויות"
+  },
+  {
+   "preposition": "לגבי",
+   "sens": "hésiter au sujet de, être indécis quant à",
+   "exemple": "אני מתלבט לגבי ההצעה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "s'interroger sur une question, hésiter à son sujet",
+   "exemple": "אנחנו מתלבטים בשאלה הזאת"
+  }
+ ],
+ "להיאלץ": [
+  {
+   "preposition": "ל",
+   "sens": "être contraint de faire quelque chose",
+   "exemple": "נאלצתי לבטל את הפגישה"
+  }
+ ],
+ "להיבדק": [
+  {
+   "preposition": "אצל",
+   "sens": "se faire examiner par un professionnel de santé",
+   "exemple": "כדאי להיבדק אצל רופא"
+  },
+  {
+   "preposition": "ל",
+   "sens": "se faire dépister pour une maladie",
+   "exemple": "הלכתי להיבדק לקורונה"
+  }
+ ],
+ "להישקל": [],
+ "להישאר": [
+  {
+   "preposition": "עם",
+   "sens": "rester avec quelqu'un ou quelque chose ; se retrouver avec quelque chose",
+   "exemple": "נשארתי עם הילדים"
+  },
+  {
+   "preposition": "ב",
+   "sens": "rester dans un état ou à un poste",
+   "exemple": "היא נשארה בתפקיד"
+  },
+  {
+   "preposition": "ל",
+   "sens": "rester à quelqu'un, lui rester disponible",
+   "exemple": "נשאר לי מעט כסף"
+  }
+ ],
+ "למצוא": [
+  {
+   "preposition": "ב",
+   "sens": "trouver en quelqu'un ou dans quelque chose une qualité, une ressource ou un intérêt",
+   "exemple": "מצאתי בו חבר אמיתי"
+  },
+  {
+   "preposition": "ל",
+   "sens": "trouver quelque chose à quelqu'un",
+   "exemple": "מצאתי לה עבודה"
+  }
+ ],
+ "לרהט": [
+  {
+   "preposition": "ב",
+   "sens": "meubler de, garnir de meubles",
+   "exemple": "ריהטנו את הדירה ברהיטים פשוטים"
+  }
+ ],
+ "לערוך": [],
+ "לעשות": [
+  {
+   "preposition": "ל",
+   "sens": "faire quelque chose à quelqu'un ou pour quelqu'un",
+   "exemple": "עשיתי לך קפה"
+  },
+  {
+   "preposition": "מ",
+   "sens": "faire quelque chose de, transformer en",
+   "exemple": "עשינו מהחדר משרד"
+  },
+  {
+   "preposition": "ב",
+   "sens": "faire quelque chose de quelque chose, en disposer ou l'utiliser",
+   "exemple": "מה עשית בכסף?"
+  },
+  {
+   "preposition": "עם",
+   "sens": "faire quelque chose avec quelqu'un ou quelque chose ; savoir quoi en faire",
+   "exemple": "מה עושים עם זה?"
+  }
+ ],
+ "לחזור": [
+  {
+   "preposition": "ל",
+   "sens": "revenir à un endroit, à une activité ou à un état",
+   "exemple": "חזרתי לעבודה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "revenir vers quelqu'un ou à quelque chose",
+   "exemple": "אחזור אליך מחר"
+  },
+  {
+   "preposition": "מ",
+   "sens": "revenir de quelque part ; revenir sur une décision ou une position",
+   "exemple": "חזרנו מהטיול"
+  },
+  {
+   "preposition": "על",
+   "sens": "répéter quelque chose ; réviser une matière",
+   "exemple": "חזרתי על השאלה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "se rétracter, revenir sur ses propos, avec un pronom renvoyant au sujet",
+   "exemple": "אני חוזר בי"
+  }
+ ],
+ "לארוז": [
+  {
+   "preposition": "ב",
+   "sens": "emballer dans un matériau ou ranger dans un contenant",
+   "exemple": "ארזתי את המתנה בנייר צבעוני"
+  }
+ ],
+ "לנחות": [
+  {
+   "preposition": "ב",
+   "sens": "atterrir à un endroit",
+   "exemple": "המטוס נחת בפריז"
+  },
+  {
+   "preposition": "על",
+   "sens": "atterrir sur une surface ; tomber sur quelqu'un, au figuré",
+   "exemple": "המסוק נחת על הגג"
+  }
+ ],
+ "למסור": [
+  {
+   "preposition": "ל",
+   "sens": "remettre, transmettre ou confier quelque chose à quelqu'un",
+   "exemple": "מסרתי לה את המכתב"
+  }
+ ],
+ "לעכב": [],
+ "לכבס": [],
+ "לגהץ": [],
+ "לקפל": [
+  {
+   "preposition": "ל",
+   "sens": "plier en un certain nombre de parties ou selon une forme résultante",
+   "exemple": "קיפלתי את הדף לשניים"
+  }
+ ],
+ "להתעכב": [
+  {
+   "preposition": "על",
+   "sens": "s'attarder sur un sujet ou un détail",
+   "exemple": "לא נתעכב על הפרטים"
+  },
+  {
+   "preposition": "עם",
+   "sens": "tarder à effectuer ou à fournir quelque chose",
+   "exemple": "התעכבתי עם התשלום"
+  }
+ ],
+ "להתעקש": [
+  {
+   "preposition": "על",
+   "sens": "insister sur quelque chose, le réclamer avec insistance",
+   "exemple": "היא התעקשה על תשובה ברורה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "s'obstiner à faire quelque chose, tenir absolument à le faire",
+   "exemple": "הוא התעקש לשלם"
+  }
+ ],
+ "להמריא": [
+  {
+   "preposition": "מ",
+   "sens": "décoller de, prendre son envol depuis",
+   "exemple": "המטוס המריא מנתב״ג"
+  },
+  {
+   "preposition": "ל",
+   "sens": "décoller à destination de ; s'élever à une certaine altitude",
+   "exemple": "המטוס המריא ללונדון"
+  }
+ ],
+ "לאכזב": [],
+ "לבזבז": [
+  {
+   "preposition": "על",
+   "sens": "gaspiller de l'argent ou du temps pour quelque chose",
+   "exemple": "הוא בזבז כסף על שטויות"
+  }
+ ],
+ "לכעוס": [
+  {
+   "preposition": "על",
+   "sens": "être en colère contre quelqu'un ou à propos de quelque chose",
+   "exemple": "היא כועסת עליי"
+  }
+ ],
+ "לארגן": [
+  {
+   "preposition": "ל",
+   "sens": "organiser ou procurer quelque chose pour quelqu'un",
+   "exemple": "ארגנו לדנה מסיבת הפתעה"
+  }
+ ],
+ "להתכוון": [
+  {
+   "preposition": "ל",
+   "sens": "avoir l'intention de faire ; vouloir dire quelque chose ou faire référence à quelqu'un",
+   "exemple": "לא התכוונתי לזה"
+  }
+ ],
+ "להכין": [
+  {
+   "preposition": "ל",
+   "sens": "préparer quelque chose pour quelqu'un ; préparer quelqu'un à quelque chose",
+   "exemple": "היא מכינה את התלמידים לבחינה"
+  },
+  {
+   "preposition": "לקראת",
+   "sens": "préparer quelqu'un ou quelque chose en vue de quelque chose",
+   "exemple": "הכנו את הבית לקראת החורף"
+  }
+ ],
+ "להגיד": [
+  {
+   "preposition": "ל",
+   "sens": "dire quelque chose à quelqu'un",
+   "exemple": "תגיד לי את האמת"
+  },
+  {
+   "preposition": "על",
+   "sens": "dire quelque chose de quelqu'un ou à propos de quelque chose",
+   "exemple": "מה אתה אומר על הרעיון?"
+  }
+ ],
+ "לשים לב": [
+  {
+   "preposition": "ל",
+   "sens": "faire attention à quelqu'un ou à quelque chose ; remarquer quelque chose",
+   "exemple": "שים לב לפרטים"
+  }
+ ],
+ "להחנות": [],
+ "להיכנס": [
+  {
+   "preposition": "ל",
+   "sens": "entrer dans un lieu, un état ou une activité",
+   "exemple": "היא נכנסה לחדר"
+  },
+  {
+   "preposition": "אל",
+   "sens": "entrer dans un lieu ou chez quelqu'un",
+   "exemple": "הוא נכנס אל הרופא"
+  },
+  {
+   "preposition": "ב",
+   "sens": "heurter quelqu'un ou quelque chose ; s'en prendre à quelqu'un, familièrement",
+   "exemple": "המכונית נכנסה בעץ"
+  }
+ ],
+ "להסתכל": [
+  {
+   "preposition": "על",
+   "sens": "regarder quelqu'un ou quelque chose ; considérer quelque chose",
+   "exemple": "היא מסתכלת על התמונה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "regarder dans quelque chose ; examiner ou consulter quelque chose",
+   "exemple": "הוא הסתכל במראה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "regarder vers quelque chose",
+   "exemple": "היא הסתכלה אל האופק"
+  }
+ ],
+ "להיזכר": [
+  {
+   "preposition": "ב",
+   "sens": "se souvenir de quelqu'un ou de quelque chose",
+   "exemple": "נזכרתי בשם שלו"
+  }
+ ],
+ "להיכבש": [],
+ "לרקוד": [
+  {
+   "preposition": "עם",
+   "sens": "danser avec quelqu'un",
+   "exemple": "היא רקדה עם בן הזוג שלה"
+  }
+ ],
+ "לגרום": [
+  {
+   "preposition": "ל",
+   "sens": "causer quelque chose ; faire faire quelque chose à quelqu'un",
+   "exemple": "הרעש גרם לי להתעורר"
+  }
+ ],
+ "להאשים": [
+  {
+   "preposition": "ב",
+   "sens": "accuser quelqu'un de quelque chose ; lui imputer quelque chose",
+   "exemple": "הם האשימו אותו בגניבה"
+  }
+ ],
+ "להיאשם": [
+  {
+   "preposition": "ב",
+   "sens": "être accusé de quelque chose",
+   "exemple": "הוא נאשם בגניבה"
+  }
+ ],
+ "להיעלם": [
+  {
+   "preposition": "מ",
+   "sens": "disparaître de quelque chose, notamment de la vue ou de la mémoire",
+   "exemple": "הפרט הזה נעלם מזיכרוני"
+  },
+  {
+   "preposition": "ל",
+   "sens": "disparaître à quelqu'un, lui devenir introuvable",
+   "exemple": "נעלמו לי המפתחות"
+  }
+ ],
+ "לחמם": [
+  {
+   "preposition": "ל",
+   "sens": "chauffer ou réchauffer quelque chose pour quelqu'un",
+   "exemple": "חיממתי לילד מרק"
+  }
+ ],
+ "לעצבן": [],
+ "לשעמם": [],
+ "לקלקל": [
+  {
+   "preposition": "ל",
+   "sens": "gâcher quelque chose à quelqu'un",
+   "exemple": "אל תקלקל לי את ההפתעה"
+  }
+ ],
+ "להתקלקל": [],
+ "להתארגן": [
+  {
+   "preposition": "ל",
+   "sens": "s'organiser pour, se préparer à",
+   "exemple": "אנחנו מתארגנים לנסיעה"
+  },
+  {
+   "preposition": "לקראת",
+   "sens": "se préparer en vue de",
+   "exemple": "אנחנו מתארגנים לקראת המעבר"
+  },
+  {
+   "preposition": "על",
+   "sens": "se procurer, s'arranger pour obtenir quelque chose (familier)",
+   "exemple": "התארגנו על רכב לסוף השבוע"
+  }
+ ],
+ "להירשם": [
+  {
+   "preposition": "ל",
+   "sens": "s'inscrire à",
+   "exemple": "נרשמתי לקורס עברית"
+  },
+  {
+   "preposition": "ב",
+   "sens": "s'inscrire dans un registre ou auprès d'un organisme",
+   "exemple": "הוא נרשם בלשכת התעסוקה"
+  }
+ ],
+ "לכתוב": [
+  {
+   "preposition": "ל",
+   "sens": "écrire à quelqu'un",
+   "exemple": "כתבתי לדנה הודעה"
+  },
+  {
+   "preposition": "על",
+   "sens": "écrire sur, au sujet de",
+   "exemple": "היא כותבת על החיים בעיר"
+  }
+ ],
+ "לשבת": [
+  {
+   "preposition": "על",
+   "sens": "travailler sur, se pencher sur (familier)",
+   "exemple": "ישבנו על התוכנית כל הערב"
+  },
+  {
+   "preposition": "ב",
+   "sens": "siéger dans, être membre de",
+   "exemple": "היא יושבת בוועדת הכספים"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se réunir avec quelqu'un pour discuter ou travailler",
+   "exemple": "ישבתי עם המנהל וסיכמנו את הפרטים"
+  }
+ ],
+ "לבחור": [
+  {
+   "preposition": "ב",
+   "sens": "choisir quelqu'un ou quelque chose, voter pour",
+   "exemple": "בחרנו בהצעה שלך"
+  },
+  {
+   "preposition": "מ",
+   "sens": "choisir parmi, sélectionner dans un ensemble",
+   "exemple": "בחרתי שלוש תמונות מהאלבום"
+  },
+  {
+   "preposition": "בין",
+   "sens": "choisir entre",
+   "exemple": "צריך לבחור בין שתי האפשרויות"
+  },
+  {
+   "preposition": "ל",
+   "sens": "choisir ou élire quelqu'un comme, à un poste de",
+   "exemple": "בחרו בדנה לנציגת הכיתה"
+  }
+ ],
+ "לחגוג": [
+  {
+   "preposition": "עם",
+   "sens": "fêter, célébrer avec",
+   "exemple": "חגגנו עם כל המשפחה"
+  }
+ ],
+ "לפטפט": [
+  {
+   "preposition": "עם",
+   "sens": "bavarder avec",
+   "exemple": "פטפטתי עם השכנה"
+  },
+  {
+   "preposition": "על",
+   "sens": "bavarder de, au sujet de",
+   "exemple": "פטפטנו על העבודה"
+  }
+ ],
+ "לשנות": [
+  {
+   "preposition": "ב",
+   "sens": "modifier quelque chose à, apporter des changements à",
+   "exemple": "מה היית משנה בתוכנית?"
+  },
+  {
+   "preposition": "מ",
+   "sens": "changer quelque chose à partir d'un état ou d'une valeur initiale",
+   "exemple": "שינינו את התאריך מיום שני ליום שלישי"
+  },
+  {
+   "preposition": "ל",
+   "sens": "changer quelque chose en, remplacer une valeur par une autre",
+   "exemple": "שיניתי את הסיסמה לסיסמה חדשה"
+  }
+ ],
+ "יכול": [
+  {
+   "preposition": "ל",
+   "sens": "pouvoir faire quelque chose, être capable de",
+   "exemple": "אני יכול לעזור"
+  }
+ ],
+ "ללחוש": [
+  {
+   "preposition": "ל",
+   "sens": "chuchoter à quelqu'un",
+   "exemple": "היא לחשה לי סוד"
+  },
+  {
+   "preposition": "על",
+   "sens": "parler à voix basse de, au sujet de",
+   "exemple": "הם לחשו על ההפתעה"
+  }
+ ],
+ "לנצל": [
+  {
+   "preposition": "ל",
+   "sens": "utiliser, mettre à profit quelque chose pour",
+   "exemple": "ניצלתי את ההפסקה למנוחה"
+  }
+ ],
+ "להרדים": [],
+ "לטעום": [
+  {
+   "preposition": "מ",
+   "sens": "goûter à, prendre un peu de",
+   "exemple": "טעמתי מהעוגה"
+  }
+ ],
+ "לאהוב": [
+  {
+   "preposition": "ב",
+   "sens": "aimer ou apprécier un aspect chez quelqu'un ou dans quelque chose",
+   "exemple": "אני אוהב בך את הכנות"
+  }
+ ],
+ "ליפול": [
+  {
+   "preposition": "על",
+   "sens": "tomber sur quelqu'un ; incomber à quelqu'un",
+   "exemple": "כל האחריות נפלה עליי"
+  },
+  {
+   "preposition": "ל",
+   "sens": "tomber dans un piège ou une situation défavorable",
+   "exemple": "הוא נפל למלכודת"
+  },
+  {
+   "preposition": "ב",
+   "sens": "se faire prendre à un piège ; échouer à une épreuve",
+   "exemple": "הוא נפל בפח"
+  },
+  {
+   "preposition": "מ",
+   "sens": "être inférieur à, généralement dans une comparaison négative",
+   "exemple": "היא לא נופלת ממנו בכישרון"
+  },
+  {
+   "preposition": "עם",
+   "sens": "mal tomber avec, avoir la malchance de tomber sur (familier)",
+   "exemple": "נפלנו עם קבלן לא אמין"
+  }
+ ],
+ "להצטרך": [
+  {
+   "preposition": "ל",
+   "sens": "avoir besoin de",
+   "exemple": "נצטרך לעוד זמן"
+  }
+ ],
+ "להשתדל": [
+  {
+   "preposition": "ל",
+   "sens": "s'efforcer de, faire de son mieux pour",
+   "exemple": "אני משתדל להגיע בזמן"
+  }
+ ],
+ "לאחל": [
+  {
+   "preposition": "ל",
+   "sens": "souhaiter quelque chose à quelqu'un",
+   "exemple": "אני מאחל לך הצלחה"
+  }
+ ],
+ "להתפלא": [
+  {
+   "preposition": "על",
+   "sens": "s'étonner de quelque chose",
+   "exemple": "התפלאתי על התשובה שלו"
+  },
+  {
+   "preposition": "מ",
+   "sens": "s'étonner de quelque chose, être surpris par",
+   "exemple": "התפלאתי מהתוצאה"
+  }
+ ],
+ "להזמין": [
+  {
+   "preposition": "ל",
+   "sens": "inviter quelqu'un à un événement ou à une activité",
+   "exemple": "הזמנתי אותה למסיבה"
+  },
+  {
+   "preposition": "מ",
+   "sens": "commander quelque chose auprès de",
+   "exemple": "הזמנו אוכל מהמסעדה"
+  }
+ ],
+ "להשתנות": [],
+ "להעמיס": [
+  {
+   "preposition": "על",
+   "sens": "charger quelque chose sur ; imposer une charge à",
+   "exemple": "העמסנו ארגזים על המשאית"
+  },
+  {
+   "preposition": "ב",
+   "sens": "charger un véhicule ou un contenant de quelque chose",
+   "exemple": "העמסנו את המשאית בארגזים"
+  }
+ ],
+ "להתלהב": [
+  {
+   "preposition": "מ",
+   "sens": "s'enthousiasmer pour, être emballé par",
+   "exemple": "היא התלהבה מהרעיון"
+  }
+ ],
+ "לנסוע": [
+  {
+   "preposition": "ל",
+   "sens": "aller ou se rendre à",
+   "exemple": "נסענו לחיפה"
+  },
+  {
+   "preposition": "מ",
+   "sens": "partir de, voyager depuis",
+   "exemple": "נסענו מתל אביב לחיפה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "voyager en, se déplacer en utilisant un moyen de transport",
+   "exemple": "היא נוסעת ברכבת"
+  },
+  {
+   "preposition": "אל",
+   "sens": "se rendre chez ou vers",
+   "exemple": "נסענו אל ההורים"
+  }
+ ],
+ "להספיק": [
+  {
+   "preposition": "ל",
+   "sens": "suffire à ou pour",
+   "exemple": "האוכל יספיק לכולם"
+  }
+ ],
+ "לקלוט": [
+  {
+   "preposition": "מ",
+   "sens": "capter ou recevoir quelque chose provenant de",
+   "exemple": "המקלט קולט אותות מהלוויין"
+  }
+ ],
+ "להיכשל": [
+  {
+   "preposition": "ב",
+   "sens": "échouer à une épreuve ou dans une entreprise",
+   "exemple": "הוא נכשל במבחן"
+  }
+ ],
+ "להתקבל": [
+  {
+   "preposition": "ל",
+   "sens": "être admis à ou dans ; être accepté pour un poste",
+   "exemple": "היא התקבלה לעבודה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "être admis dans un établissement ; être accueilli avec",
+   "exemple": "ההצעה התקבלה בהתלהבות"
+  },
+  {
+   "preposition": "על",
+   "sens": "être accepté par, être jugé acceptable par",
+   "exemple": "ההסבר לא התקבל על דעתי"
+  }
+ ],
+ "להגשים": [],
+ "לחשוש": [
+  {
+   "preposition": "מ",
+   "sens": "craindre quelqu'un ou quelque chose",
+   "exemple": "היא חוששת מהתגובה שלו"
+  },
+  {
+   "preposition": "ל",
+   "sens": "craindre pour, s'inquiéter pour",
+   "exemple": "אנחנו חוששים לשלומו"
+  }
+ ],
+ "לצלול": [
+  {
+   "preposition": "ל",
+   "sens": "plonger dans ou vers ; s'immerger dans un sujet",
+   "exemple": "הוא צלל לעומק הנושא"
+  }
+ ],
+ "להתרסק": [
+  {
+   "preposition": "על",
+   "sens": "s'écraser sur",
+   "exemple": "המסוק התרסק על הקרקע"
+  },
+  {
+   "preposition": "ל",
+   "sens": "s'écraser dans, tomber en s'écrasant dans",
+   "exemple": "המטוס התרסק לים"
+  }
+ ],
+ "למקם": [
+  {
+   "preposition": "ב",
+   "sens": "placer ou situer dans",
+   "exemple": "מיקמנו את השולחן במרכז החדר"
+  },
+  {
+   "preposition": "על",
+   "sens": "placer sur",
+   "exemple": "מיקמנו את המצלמה על הגג"
+  },
+  {
+   "preposition": "ליד",
+   "sens": "placer à côté de",
+   "exemple": "מיקמנו את הכורסה ליד החלון"
+  },
+  {
+   "preposition": "מול",
+   "sens": "placer en face de",
+   "exemple": "מיקמנו את הספה מול הטלוויזיה"
+  },
+  {
+   "preposition": "בין",
+   "sens": "placer entre",
+   "exemple": "מיקמנו את השולחן בין החלונות"
+  }
+ ],
+ "להיתקע": [
+  {
+   "preposition": "ב",
+   "sens": "rester coincé dans ; buter sur un obstacle",
+   "exemple": "המפתח נתקע במנעול"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se retrouver coincé avec quelque chose ou quelqu'un",
+   "exemple": "נתקענו עם רכב מקולקל"
+  },
+  {
+   "preposition": "על",
+   "sens": "rester bloqué sur une question ou une étape",
+   "exemple": "נתקעתי על השאלה האחרונה"
+  }
+ ],
+ "לטפל": [
+  {
+   "preposition": "ב",
+   "sens": "s'occuper de ; soigner ; traiter un problème",
+   "exemple": "היא מטפלת בילדים"
+  }
+ ],
+ "לבשל": [
+  {
+   "preposition": "ל",
+   "sens": "cuisiner ou préparer à manger pour quelqu'un",
+   "exemple": "הוא מבשל לילדים"
+  }
+ ],
+ "לצפות": [
+  {
+   "preposition": "ל",
+   "sens": "s'attendre à ; attendre ou espérer quelque chose",
+   "exemple": "אנחנו מצפים לתשובה"
+  },
+  {
+   "preposition": "מ",
+   "sens": "attendre quelque chose de quelqu'un",
+   "exemple": "אני מצפה ממך להתנצל"
+  },
+  {
+   "preposition": "ב",
+   "sens": "regarder, assister à un spectacle ou à une retransmission",
+   "exemple": "צפינו במשחק"
+  }
+ ],
+ "להסס": [
+  {
+   "preposition": "בין",
+   "sens": "hésiter entre plusieurs possibilités",
+   "exemple": "היא היססה בין שתי אפשרויות"
+  },
+  {
+   "preposition": "לגבי",
+   "sens": "hésiter au sujet de, avoir des réserves sur",
+   "exemple": "אני מהסס לגבי ההצעה"
+  }
+ ],
+ "להכיר": [
+  {
+   "preposition": "ב",
+   "sens": "reconnaître, admettre quelque chose",
+   "exemple": "הוא הכיר בטעות שלו"
+  },
+  {
+   "preposition": "ל",
+   "sens": "être reconnaissant à quelqu'un, dans la locution להכיר תודה",
+   "exemple": "אני מכיר לך תודה"
+  }
+ ],
+ "להאמין": [
+  {
+   "preposition": "ב",
+   "sens": "croire en quelqu'un ou en quelque chose",
+   "exemple": "אני מאמין בך"
+  },
+  {
+   "preposition": "ל",
+   "sens": "croire quelqu'un, ajouter foi à ses propos",
+   "exemple": "אני מאמין לך"
+  }
+ ],
+ "לשיר": [
+  {
+   "preposition": "ל",
+   "sens": "chanter à quelqu'un, pour quelqu'un",
+   "exemple": "היא שרה לילד"
+  },
+  {
+   "preposition": "על",
+   "sens": "chanter sur un sujet, chanter quelque chose",
+   "exemple": "הוא שר על אהבה"
+  }
+ ],
+ "להגיע": [
+  {
+   "preposition": "ל",
+   "sens": "arriver à, parvenir à, atteindre",
+   "exemple": "הגענו למסקנה ברורה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "arriver auprès de, parvenir à",
+   "exemple": "המסר הגיע אל הציבור"
+  },
+  {
+   "preposition": "מ",
+   "sens": "arriver de, provenir de",
+   "exemple": "המשלוח הגיע מצרפת"
+  },
+  {
+   "preposition": "עד",
+   "sens": "atteindre, arriver jusqu'à",
+   "exemple": "המים הגיעו עד הברכיים"
+  }
+ ],
+ "להזדרז": [
+  {
+   "preposition": "ל",
+   "sens": "se dépêcher de faire quelque chose",
+   "exemple": "הוא הזדרז לענות"
+  },
+  {
+   "preposition": "ב",
+   "sens": "se dépêcher dans l'accomplissement de quelque chose",
+   "exemple": "כדאי להזדרז בהרשמה"
+  }
+ ],
+ "להתעורר": [
+  {
+   "preposition": "מ",
+   "sens": "se réveiller d'un état de sommeil ou à cause de quelque chose",
+   "exemple": "התעוררתי מהרעש"
+  },
+  {
+   "preposition": "ל",
+   "sens": "se réveiller face à une situation, prendre conscience de",
+   "exemple": "התעוררנו למציאות חדשה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "naître, s'éveiller chez quelqu'un, en parlant d'un sentiment ou d'une idée",
+   "exemple": "התעורר בי חשד"
+  }
+ ],
+ "להיפגש": [
+  {
+   "preposition": "עם",
+   "sens": "rencontrer quelqu'un, avoir rendez-vous avec quelqu'un",
+   "exemple": "נפגשתי עם חברה"
+  }
+ ],
+ "להיחתך": [
+  {
+   "preposition": "ב",
+   "sens": "se couper avec un objet tranchant",
+   "exemple": "נחתכתי בסכין"
+  }
+ ],
+ "להיפצע": [
+  {
+   "preposition": "ב",
+   "sens": "être blessé à une partie du corps",
+   "exemple": "הוא נפצע ברגל"
+  },
+  {
+   "preposition": "מ",
+   "sens": "être blessé par quelque chose",
+   "exemple": "הוא נפצע מרסיס"
+  }
+ ],
+ "להיבהל": [
+  {
+   "preposition": "מ",
+   "sens": "prendre peur à cause de quelqu'un ou de quelque chose, s'effrayer de",
+   "exemple": "הילד נבהל מהכלב"
+  }
+ ],
+ "להיעזר": [
+  {
+   "preposition": "ב",
+   "sens": "se faire aider par quelqu'un, s'aider de quelque chose",
+   "exemple": "נעזרתי במילון"
+  }
+ ],
+ "להירגע": [
+  {
+   "preposition": "מ",
+   "sens": "se remettre de, se calmer après une émotion ou une agitation",
+   "exemple": "היא נרגעה מהבהלה"
+  }
+ ],
+ "להבהיל": [
+  {
+   "preposition": "ל",
+   "sens": "transporter ou faire venir quelqu'un d'urgence à",
+   "exemple": "הבהילו אותו לבית החולים"
+  },
+  {
+   "preposition": "אל",
+   "sens": "faire venir ou conduire quelqu'un d'urgence auprès de",
+   "exemple": "הבהילו רופא אל החולה"
+  }
+ ],
+ "להעניש": [
+  {
+   "preposition": "על",
+   "sens": "punir quelqu'un pour quelque chose",
+   "exemple": "הענישו אותו על השקר"
+  },
+  {
+   "preposition": "ב",
+   "sens": "punir quelqu'un d'une peine, lui infliger une sanction",
+   "exemple": "הענישו אותו בקנס"
+  }
+ ],
+ "להפחיד": [],
+ "להעדיף": [
+  {
+   "preposition": "על",
+   "sens": "préférer quelqu'un ou quelque chose à quelqu'un ou quelque chose d'autre",
+   "exemple": "אני מעדיף תה על קפה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "préférer faire quelque chose",
+   "exemple": "אני מעדיף להישאר בבית"
+  }
+ ],
+ "לאלץ": [
+  {
+   "preposition": "ל",
+   "sens": "forcer, contraindre quelqu'un à quelque chose ou à faire quelque chose",
+   "exemple": "אילצו אותו להתפטר"
+  }
+ ],
+ "להתרוצץ": [],
+ "להתמוטט": [],
+ "להכבות": [],
+ "לפקוח": [
+  {
+   "preposition": "על",
+   "sens": "garder un œil sur, surveiller (dans לפקוח עין על)",
+   "exemple": "צריך לפקוח עין על הילדים"
+  }
+ ],
+ "לתקוע": [
+  {
+   "preposition": "ב",
+   "sens": "enfoncer dans ; sonner d'un instrument à vent",
+   "exemple": "הוא תקע מסמר בקיר"
+  }
+ ],
+ "לכבות": [],
+ "לחלץ": [
+  {
+   "preposition": "מ",
+   "sens": "extraire de, dégager de, tirer de",
+   "exemple": "חילצו את הנהג מהמכונית"
+  }
+ ],
+ "להישבע": [
+  {
+   "preposition": "ל",
+   "sens": "jurer à quelqu'un",
+   "exemple": "הוא נשבע לי שיחזור"
+  },
+  {
+   "preposition": "ב",
+   "sens": "jurer par quelqu'un ou quelque chose",
+   "exemple": "הוא נשבע בחיי אמו"
+  },
+  {
+   "preposition": "על",
+   "sens": "jurer sur quelque chose",
+   "exemple": "הוא נשבע על התנך"
+  }
+ ],
+ "לשוחח": [
+  {
+   "preposition": "עם",
+   "sens": "discuter avec",
+   "exemple": "שוחחתי עם השכנה"
+  },
+  {
+   "preposition": "על",
+   "sens": "discuter de",
+   "exemple": "שוחחנו על התוכנית"
+  }
+ ],
+ "לענות": [
+  {
+   "preposition": "ל",
+   "sens": "répondre à quelqu'un, à un appel ou à un message",
+   "exemple": "היא ענתה לי מיד"
+  },
+  {
+   "preposition": "על",
+   "sens": "répondre à une question ; satisfaire à une exigence",
+   "exemple": "הוא ענה על כל השאלות"
+  }
+ ],
+ "לומר": [
+  {
+   "preposition": "ל",
+   "sens": "dire à quelqu'un",
+   "exemple": "אמרתי לה את האמת"
+  },
+  {
+   "preposition": "על",
+   "sens": "dire quelque chose de, à propos de",
+   "exemple": "מה אמרת עליו?"
+  }
+ ],
+ "לעלות": [
+  {
+   "preposition": "על",
+   "sens": "monter dans ou sur ; surpasser ; découvrir ou comprendre",
+   "exemple": "עלינו על האוטובוס"
+  },
+  {
+   "preposition": "ב",
+   "sens": "augmenter en ; coûter en, entraîner la perte de",
+   "exemple": "הוא עלה במשקל"
+  },
+  {
+   "preposition": "ל",
+   "sens": "coûter à quelqu'un ; accéder à un niveau ou à un rang",
+   "exemple": "התיקון עלה לי הרבה כסף"
+  }
+ ],
+ "לרדת": [
+  {
+   "preposition": "מ",
+   "sens": "descendre de ; renoncer à une idée ou à un projet",
+   "exemple": "בסוף ירדנו מהרעיון"
+  },
+  {
+   "preposition": "על",
+   "sens": "se moquer de, critiquer vivement (familier)",
+   "exemple": "למה אתה יורד עליו?"
+  },
+  {
+   "preposition": "ל",
+   "sens": "descendre à un niveau ; entrer dans les détails",
+   "exemple": "צריך לרדת לפרטים"
+  },
+  {
+   "preposition": "ב",
+   "sens": "diminuer en poids, en prix ou en niveau",
+   "exemple": "המחיר ירד בעשרה אחוזים"
+  }
+ ],
+ "לחתוך": [
+  {
+   "preposition": "ל",
+   "sens": "couper en morceaux d'une certaine forme",
+   "exemple": "חתכתי את הבצל לקוביות"
+  },
+  {
+   "preposition": "מ",
+   "sens": "couper, détacher une partie de",
+   "exemple": "היא חתכה פרוסה מהלחם"
+  }
+ ],
+ "לפצוע": [],
+ "לרמוז": [
+  {
+   "preposition": "ל",
+   "sens": "faire comprendre à quelqu'un par une allusion",
+   "exemple": "רמזתי לו שהגיע הזמן ללכת"
+  },
+  {
+   "preposition": "על",
+   "sens": "faire allusion à, laisser présager",
+   "exemple": "הוא רמז על שינוי בתוכנית"
+  }
+ ],
+ "להשיג": [
+  {
+   "preposition": "מ",
+   "sens": "obtenir de quelqu'un ou d'un organisme",
+   "exemple": "השגתי אישור מהעירייה"
+  },
+  {
+   "preposition": "על",
+   "sens": "contester une décision, formuler une objection à",
+   "exemple": "אפשר להשיג על ההחלטה"
+  }
+ ],
+ "לאבד": [],
+ "להעריך": [
+  {
+   "preposition": "ב",
+   "sens": "estimer, évaluer à un montant",
+   "exemple": "העריכו את הנזק במיליון שקל"
+  },
+  {
+   "preposition": "על",
+   "sens": "apprécier quelqu'un pour quelque chose",
+   "exemple": "אני מעריך אותך על הכנות שלך"
+  }
+ ],
+ "להיות": [
+  {
+   "preposition": "ל",
+   "sens": "avoir, dans une construction possessive avec le possesseur introduit par ל",
+   "exemple": "מחר יהיה לי זמן"
+  },
+  {
+   "preposition": "עם",
+   "sens": "être avec, accompagner ou soutenir quelqu'un",
+   "exemple": "אני איתך בהחלטה הזאת"
+  },
+  {
+   "preposition": "בעד",
+   "sens": "être pour, être favorable à",
+   "exemple": "אני בעד ההצעה"
+  },
+  {
+   "preposition": "נגד",
+   "sens": "être contre, être opposé à",
+   "exemple": "הם נגד השינוי"
+  }
+ ],
+ "למשוך": [
+  {
+   "preposition": "ב",
+   "sens": "tirer sur",
+   "exemple": "הילד משך בחבל"
+  },
+  {
+   "preposition": "מ",
+   "sens": "retirer de, extraire de",
+   "exemple": "משכתי כסף מהחשבון"
+  },
+  {
+   "preposition": "ל",
+   "sens": "attirer vers, attirer dans",
+   "exemple": "המבצע משך לקוחות לחנות"
+  },
+  {
+   "preposition": "אל",
+   "sens": "tirer ou attirer vers",
+   "exemple": "היא משכה את הילד אליה"
+  }
+ ],
+ "לשלוח": [
+  {
+   "preposition": "ל",
+   "sens": "envoyer à un destinataire ; envoyer à une activité ou à un examen",
+   "exemple": "שלחתי לה הודעה"
+  },
+  {
+   "preposition": "אל",
+   "sens": "envoyer à, adresser à",
+   "exemple": "שלחו את המטופל אל המומחה"
+  }
+ ],
+ "להפקיד": [
+  {
+   "preposition": "ב",
+   "sens": "déposer dans un établissement ou sur un compte",
+   "exemple": "הפקדתי כסף בחשבון"
+  },
+  {
+   "preposition": "אצל",
+   "sens": "déposer chez, confier à la garde de",
+   "exemple": "הפקדתי את המפתח אצל השכן"
+  },
+  {
+   "preposition": "על",
+   "sens": "charger quelqu'un de, préposer quelqu'un à",
+   "exemple": "הפקידו אותה על ניהול הפרויקט"
+  }
+ ],
+ "לתקן": [],
+ "להיסגר": [
+  {
+   "preposition": "על",
+   "sens": "se décider pour, arrêter son choix sur (familier)",
+   "exemple": "עוד לא נסגרנו על תאריך."
+  },
+  {
+   "preposition": "בפני",
+   "sens": "se fermer à quelqu'un, lui devenir inaccessible",
+   "exemple": "דלתות רבות נסגרו בפניו."
+  }
+ ],
+ "להינעל": [
+  {
+   "preposition": "על",
+   "sens": "se fixer sur, rester obstinément attaché à (familier)",
+   "exemple": "הוא ננעל על הרעיון הזה."
+  }
+ ],
+ "להרגיע": [
+  {
+   "preposition": "לגבי",
+   "sens": "rassurer quelqu'un au sujet de",
+   "exemple": "הרופאה הרגיעה אותי לגבי התוצאות."
+  }
+ ],
+ "לשגע": [],
+ "לנגן": [
+  {
+   "preposition": "ב",
+   "sens": "jouer d'un instrument",
+   "exemple": "היא מנגנת בפסנתר."
+  },
+  {
+   "preposition": "על",
+   "sens": "jouer d'un instrument",
+   "exemple": "הוא מנגן על גיטרה."
+  },
+  {
+   "preposition": "ל",
+   "sens": "jouer de la musique pour quelqu'un",
+   "exemple": "היא ניגנה לילדים שיר."
+  }
+ ],
+ "להמליץ": [
+  {
+   "preposition": "על",
+   "sens": "recommander quelqu'un ou quelque chose",
+   "exemple": "אני ממליץ על הספר הזה."
+  },
+  {
+   "preposition": "ל",
+   "sens": "recommander quelque chose à quelqu'un, conseiller à quelqu'un",
+   "exemple": "הרופאה המליצה לי על מנוחה."
+  },
+  {
+   "preposition": "בפני",
+   "sens": "recommander quelqu'un ou quelque chose auprès de",
+   "exemple": "המלצתי עליו בפני המנהלת."
+  }
+ ],
+ "לגוון": [
+  {
+   "preposition": "ב",
+   "sens": "diversifier ou agrémenter quelque chose avec",
+   "exemple": "כדאי לגוון את התפריט בירקות."
+  }
+ ],
+ "להחשיב": [
+  {
+   "preposition": "ל",
+   "sens": "considérer quelqu'un ou quelque chose comme",
+   "exemple": "אני מחשיב אותו לחבר קרוב."
+  },
+  {
+   "preposition": "כ",
+   "sens": "considérer quelqu'un ou quelque chose comme",
+   "exemple": "אני מחשיב את הניסיון הזה כהצלחה."
+  }
+ ],
+ "לחכות": [
+  {
+   "preposition": "ל",
+   "sens": "attendre quelqu'un ou quelque chose",
+   "exemple": "אני מחכה לאוטובוס."
+  },
+  {
+   "preposition": "עם",
+   "sens": "attendre avant de faire quelque chose, différer",
+   "exemple": "נחכה עם ההחלטה."
+  }
+ ],
+ "לשמוח": [
+  {
+   "preposition": "ב",
+   "sens": "se réjouir de, trouver de la joie dans",
+   "exemple": "היא שמחה בהצלחתו."
+  },
+  {
+   "preposition": "על",
+   "sens": "se réjouir de, être heureux à propos de",
+   "exemple": "שמחתי על הבשורה."
+  },
+  {
+   "preposition": "בשביל",
+   "sens": "être heureux pour quelqu'un",
+   "exemple": "אני שמח בשבילך."
+  }
+ ],
+ "להצטער": [
+  {
+   "preposition": "על",
+   "sens": "regretter quelque chose, être désolé de",
+   "exemple": "אני מצטער על הטעות."
+  },
+  {
+   "preposition": "בשביל",
+   "sens": "être désolé pour quelqu'un, compatir avec lui",
+   "exemple": "אני מצטער בשבילך."
+  }
+ ],
+ "לפרנס": [],
+ "להרוויח": [
+  {
+   "preposition": "מ",
+   "sens": "tirer un bénéfice de, gagner de l'argent grâce à",
+   "exemple": "הוא הרוויח הרבה מהעסקה."
+  },
+  {
+   "preposition": "על",
+   "sens": "faire un bénéfice sur",
+   "exemple": "הרווחתי מאה שקל על כל כרטיס."
+  }
+ ],
+ "לזכות": [
+  {
+   "preposition": "ב",
+   "sens": "remporter, obtenir, bénéficier de",
+   "exemple": "היא זכתה בפרס הראשון."
+  },
+  {
+   "preposition": "ל",
+   "sens": "avoir le privilège de, se voir accorder",
+   "exemple": "הספר זכה להצלחה רבה."
+  }
+ ],
+ "להתיש": [],
+ "לפתח": [],
+ "לספק": [
+  {
+   "preposition": "ל",
+   "sens": "fournir quelque chose à quelqu'un",
+   "exemple": "החברה מספקת ציוד לבתי ספר."
+  }
+ ],
+ "להתחמק": [
+  {
+   "preposition": "מ",
+   "sens": "esquiver, se dérober à, éviter quelqu'un ou quelque chose",
+   "exemple": "הוא מתחמק מהשאלה."
+  }
+ ],
+ "להשתפר": [
+  {
+   "preposition": "ב",
+   "sens": "s'améliorer en, progresser dans un domaine",
+   "exemple": "היא השתפרה במתמטיקה."
+  }
+ ],
+ "להיפעם": [
+  {
+   "preposition": "מ",
+   "sens": "être émerveillé par",
+   "exemple": "נפעמתי מהיופי של הנוף"
+  }
+ ],
+ "להקשיב": [
+  {
+   "preposition": "ל",
+   "sens": "écouter quelqu'un ou quelque chose",
+   "exemple": "היא מקשיבה למוזיקה"
+  }
+ ],
+ "להגזים": [
+  {
+   "preposition": "ב",
+   "sens": "exagérer dans quelque chose, abuser de quelque chose",
+   "exemple": "הוא הגזים בתיאור האירוע"
+  },
+  {
+   "preposition": "עם",
+   "sens": "abuser de quelque chose, en mettre ou en faire trop, dans l'usage familier",
+   "exemple": "הגזמת עם המלח"
+  }
+ ],
+ "להמציא": [
+  {
+   "preposition": "ל",
+   "sens": "inventer quelque chose pour quelqu'un ; fournir un document à quelqu'un",
+   "exemple": "יש להמציא למשרד אישור רפואי"
+  }
+ ],
+ "להודות": [
+  {
+   "preposition": "ב",
+   "sens": "avouer quelque chose, reconnaître un fait ou une faute",
+   "exemple": "הוא הודה בטעות"
+  },
+  {
+   "preposition": "ל",
+   "sens": "remercier quelqu'un",
+   "exemple": "הודיתי לה על העזרה"
+  },
+  {
+   "preposition": "על",
+   "sens": "remercier de quelque chose ou pour quelque chose",
+   "exemple": "היא הודתה על ההזמנה"
+  }
+ ],
+ "להיענש": [
+  {
+   "preposition": "על",
+   "sens": "être puni pour quelque chose",
+   "exemple": "הוא נענש על השקר"
+  },
+  {
+   "preposition": "ב",
+   "sens": "être puni d'une sanction, être condamné à une peine",
+   "exemple": "הוא נענש בקנס כבד"
+  }
+ ],
+ "להרשות": [
+  {
+   "preposition": "ל",
+   "sens": "permettre à quelqu'un de faire quelque chose",
+   "exemple": "הרשיתי לילדים לצאת"
+  }
+ ],
+ "לפגוע": [
+  {
+   "preposition": "ב",
+   "sens": "blesser quelqu'un, porter atteinte à quelque chose ; toucher une cible",
+   "exemple": "הדברים שלו פגעו בי"
+  }
+ ],
+ "להעליב": [],
+ "להביך": [],
+ "ליצור": [
+  {
+   "preposition": "מ",
+   "sens": "créer quelque chose à partir d'une matière ou d'un élément",
+   "exemple": "היא יצרה פסל מחימר"
+  }
+ ],
+ "להיווצר": [
+  {
+   "preposition": "מ",
+   "sens": "se former à partir de quelque chose, résulter de quelque chose",
+   "exemple": "הבעיה נוצרה מחוסר תיאום"
+  }
+ ],
+ "להיוולד": [
+  {
+   "preposition": "ל",
+   "sens": "naître de tels parents, naître dans telle famille",
+   "exemple": "היא נולדה להורים צעירים"
+  },
+  {
+   "preposition": "עם",
+   "sens": "naître avec une caractéristique ou une affection",
+   "exemple": "הוא נולד עם מום בלב"
+  },
+  {
+   "preposition": "מ",
+   "sens": "naître de quelque chose, en découler, au sens figuré",
+   "exemple": "הרעיון נולד משיחה מקרית"
+  }
+ ],
+ "להיווסד": [],
+ "להיקלע": [
+  {
+   "preposition": "ל",
+   "sens": "se retrouver involontairement dans une situation ou un endroit",
+   "exemple": "החברה נקלעה למשבר"
+  }
+ ],
+ "לצמצם": [
+  {
+   "preposition": "ב",
+   "sens": "réduire ses dépenses ou sa consommation dans un domaine",
+   "exemple": "אנחנו צריכים לצמצם בהוצאות"
+  },
+  {
+   "preposition": "ל",
+   "sens": "réduire quelque chose à une quantité ou à un niveau",
+   "exemple": "צמצמנו את הרשימה לעשרה שמות"
+  },
+  {
+   "preposition": "מ",
+   "sens": "réduire quelque chose en partant d'une quantité ou d'un niveau initial",
+   "exemple": "צמצמנו את הצוות מעשרה עובדים לשישה"
+  }
+ ],
+ "לפטר": [
+  {
+   "preposition": "מ",
+   "sens": "licencier quelqu'un de son emploi, le démettre de ses fonctions",
+   "exemple": "פיטרו אותו מהעבודה"
+  }
+ ],
+ "להטריד": [
+  {
+   "preposition": "ב",
+   "sens": "importuner quelqu'un avec quelque chose, notamment des questions ou des demandes",
+   "exemple": "הוא הטריד אותי בשאלות"
+  }
+ ],
+ "לברר": [
+  {
+   "preposition": "עם",
+   "sens": "vérifier ou éclaircir quelque chose avec quelqu'un",
+   "exemple": "אברר עם המנהל מה קרה"
+  },
+  {
+   "preposition": "אצל",
+   "sens": "se renseigner auprès de quelqu'un",
+   "exemple": "ביררתי אצל המזכירה מתי הפגישה"
+  },
+  {
+   "preposition": "על",
+   "sens": "se renseigner sur quelqu'un ou quelque chose",
+   "exemple": "אני רוצה לברר על הקורס"
+  }
+ ],
+ "לטייל": [],
+ "לאפות": [],
+ "ללמד": [
+  {
+   "preposition": "ל",
+   "sens": "apprendre à quelqu'un à faire quelque chose, avec un infinitif",
+   "exemple": "היא מלמדת את הילדים לשחות"
+  },
+  {
+   "preposition": "על",
+   "sens": "enseigner des choses sur ; indiquer, témoigner de",
+   "exemple": "הנתונים מלמדים על שיפור"
+  }
+ ],
+ "לפספס": [],
+ "לשפר": [],
+ "לצלצל": [
+  {
+   "preposition": "ל",
+   "sens": "téléphoner à",
+   "exemple": "תצלצל לי מחר"
+  },
+  {
+   "preposition": "אל",
+   "sens": "téléphoner à",
+   "exemple": "היא צלצלה אליי"
+  },
+  {
+   "preposition": "ב",
+   "sens": "sonner à, faire sonner une cloche ou une sonnette",
+   "exemple": "הוא צלצל בפעמון"
+  }
+ ],
+ "להעיר": [
+  {
+   "preposition": "מ",
+   "sens": "réveiller quelqu'un de son sommeil",
+   "exemple": "הרעש העיר אותי משינה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "faire une remarque à quelqu'un",
+   "exemple": "המורה העירה לתלמיד"
+  },
+  {
+   "preposition": "על",
+   "sens": "faire une remarque sur, à propos de",
+   "exemple": "היא העירה על הטעות"
+  }
+ ],
+ "להצליח": [
+  {
+   "preposition": "ב",
+   "sens": "réussir dans un domaine, à une épreuve",
+   "exemple": "היא הצליחה בבחינה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "réussir à faire quelque chose, avec un infinitif",
+   "exemple": "הצלחתי לפתור את הבעיה"
+  },
+  {
+   "preposition": "עם",
+   "sens": "avoir du succès auprès de, réussir avec",
+   "exemple": "הוא מצליח עם נשים"
+  }
+ ],
+ "לטלפן": [
+  {
+   "preposition": "ל",
+   "sens": "téléphoner à",
+   "exemple": "טלפנתי לרופא"
+  },
+  {
+   "preposition": "אל",
+   "sens": "téléphoner à",
+   "exemple": "היא טלפנה אליי"
+  }
+ ],
+ "לאחר": [
+  {
+   "preposition": "ל",
+   "sens": "être en retard à, pour",
+   "exemple": "הוא איחר לפגישה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "avoir un certain retard ; être en retard dans l'accomplissement de",
+   "exemple": "הוא איחר בתשלום"
+  }
+ ],
+ "להבטיח": [
+  {
+   "preposition": "ל",
+   "sens": "promettre quelque chose à quelqu'un ; promettre de faire quelque chose, avec un infinitif",
+   "exemple": "הבטחתי לה לעזור"
+  }
+ ],
+ "לתת": [
+  {
+   "preposition": "ל",
+   "sens": "donner à ; laisser quelqu'un faire quelque chose",
+   "exemple": "נתתי לה ספר"
+  }
+ ],
+ "לדעת": [
+  {
+   "preposition": "על",
+   "sens": "savoir quelque chose sur, avoir connaissance de",
+   "exemple": "לא ידעתי על השינוי"
+  },
+  {
+   "preposition": "ל",
+   "sens": "savoir faire quelque chose, avec un infinitif",
+   "exemple": "היא יודעת לשחות"
+  }
+ ],
+ "לקרות": [
+  {
+   "preposition": "ל",
+   "sens": "arriver à quelqu'un ou à quelque chose",
+   "exemple": "מה קרה לך?"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se passer concernant ; devenir, en parlant d'une affaire en cours",
+   "exemple": "מה קורה עם הבקשה שלי?"
+  }
+ ],
+ "להחשב": [
+  {
+   "preposition": "ל",
+   "sens": "être considéré comme",
+   "exemple": "הוא נחשב למומחה"
+  },
+  {
+   "preposition": "כ",
+   "sens": "être considéré comme, être compté comme",
+   "exemple": "ההיעדרות נחשבת כחופשה"
+  }
+ ],
+ "לציין": [
+  {
+   "preposition": "בפני",
+   "sens": "signaler, mentionner quelque chose à quelqu'un",
+   "exemple": "ציינתי בפני המנהל שיש בעיה"
+  }
+ ],
+ "להתקדם": [
+  {
+   "preposition": "ב",
+   "sens": "progresser dans un domaine ou une activité",
+   "exemple": "היא מתקדמת בלימודים"
+  },
+  {
+   "preposition": "ל",
+   "sens": "accéder à un poste supérieur, passer à une étape plus avancée",
+   "exemple": "היא התקדמה לתפקיד ניהולי"
+  },
+  {
+   "preposition": "עם",
+   "sens": "avancer dans la réalisation de quelque chose",
+   "exemple": "איך אתם מתקדמים עם הפרויקט?"
+  }
+ ],
+ "להגן": [
+  {
+   "preposition": "על",
+   "sens": "protéger, défendre quelqu'un ou quelque chose",
+   "exemple": "היא מגנה על הילדים"
+  },
+  {
+   "preposition": "מפני",
+   "sens": "protéger contre, de",
+   "exemple": "הכובע מגן מפני השמש"
+  },
+  {
+   "preposition": "מ",
+   "sens": "protéger de, contre",
+   "exemple": "המעיל מגן מהקור"
+  }
+ ],
+ "לדאוג": [
+  {
+   "preposition": "ל",
+   "sens": "s'inquiéter pour ; s'occuper de, veiller à",
+   "exemple": "היא דואגת לילדים"
+  },
+  {
+   "preposition": "מ",
+   "sens": "s'inquiéter de, se faire du souci à propos de",
+   "exemple": "אני דואג מהמצב"
+  }
+ ],
+ "להזכיר": [
+  {
+   "preposition": "ל",
+   "sens": "rappeler quelque chose à quelqu'un ; faire penser quelqu'un à",
+   "exemple": "תזכיר לי את הפגישה"
+  },
+  {
+   "preposition": "על",
+   "sens": "rappeler à quelqu'un l'existence de quelque chose, en usage courant",
+   "exemple": "תזכיר לי על הפגישה"
+  }
+ ],
+ "להסמיק": [
+  {
+   "preposition": "מ",
+   "sens": "rougir de, sous l'effet de",
+   "exemple": "היא הסמיקה ממבוכה"
+  }
+ ],
+ "להזהיר": [
+  {
+   "preposition": "מ",
+   "sens": "avertir quelqu'un d'un danger, le mettre en garde contre",
+   "exemple": "היא הזהירה אותי מהסכנה."
+  },
+  {
+   "preposition": "מפני",
+   "sens": "mettre quelqu'un en garde contre",
+   "exemple": "הוא הזהיר אותנו מפני הונאות."
+  }
+ ],
+ "לצחוק": [
+  {
+   "preposition": "על",
+   "sens": "se moquer de, rire de quelqu'un ou de quelque chose",
+   "exemple": "אל תצחק עליי."
+  },
+  {
+   "preposition": "מ",
+   "sens": "rire de quelque chose qui amuse",
+   "exemple": "צחקנו מהבדיחה."
+  },
+  {
+   "preposition": "עם",
+   "sens": "rire avec quelqu'un",
+   "exemple": "אני צוחק איתך, לא עליך."
+  }
+ ],
+ "לראות": [
+  {
+   "preposition": "ב",
+   "sens": "voir en quelqu'un ou dans quelque chose ; considérer comme",
+   "exemple": "אני רואה בו חבר."
+  }
+ ],
+ "לחייך": [
+  {
+   "preposition": "ל",
+   "sens": "sourire à quelqu'un",
+   "exemple": "היא חייכה לי."
+  },
+  {
+   "preposition": "אל",
+   "sens": "sourire à quelqu'un, adresser un sourire à",
+   "exemple": "הילד חייך אליי."
+  }
+ ],
+ "להציל": [
+  {
+   "preposition": "מ",
+   "sens": "sauver quelqu'un de quelque chose",
+   "exemple": "המציל הציל אותו מטביעה."
+  },
+  {
+   "preposition": "מפני",
+   "sens": "sauver quelqu'un d'un danger, le préserver de",
+   "exemple": "הטיפול הציל אותו מפני מוות."
+  }
+ ],
+ "ללכת": [
+  {
+   "preposition": "ל",
+   "sens": "aller à, se rendre à une destination",
+   "exemple": "אני הולך לעבודה."
+  },
+  {
+   "preposition": "אל",
+   "sens": "aller vers quelqu'un ou quelque chose",
+   "exemple": "הילד הלך אל אמו."
+  },
+  {
+   "preposition": "אחרי",
+   "sens": "suivre quelqu'un, suivre ses idées ou son exemple",
+   "exemple": "הם הלכו אחרי המנהיג."
+  },
+  {
+   "preposition": "על",
+   "sens": "opter pour, choisir ; tenter quelque chose",
+   "exemple": "בסוף הלכנו על האפשרות הזולה."
+  },
+  {
+   "preposition": "עם",
+   "sens": "suivre quelqu'un dans son choix, se rallier à",
+   "exemple": "אני הולך איתך בעניין הזה."
+  }
+ ],
+ "לשלם": [
+  {
+   "preposition": "ל",
+   "sens": "payer quelqu'un, verser de l'argent à",
+   "exemple": "שילמתי לחשמלאי."
+  },
+  {
+   "preposition": "על",
+   "sens": "payer pour quelque chose ; payer les conséquences de",
+   "exemple": "שילמתי על הארוחה."
+  },
+  {
+   "preposition": "עבור",
+   "sens": "payer pour un bien ou un service",
+   "exemple": "שילמנו עבור המשלוח."
+  },
+  {
+   "preposition": "ב",
+   "sens": "payer avec un moyen de paiement ; payer de quelque chose",
+   "exemple": "אפשר לשלם בכרטיס אשראי."
+  }
+ ],
+ "למהר": [
+  {
+   "preposition": "ל",
+   "sens": "se hâter de faire quelque chose ; se dépêcher de se rendre à",
+   "exemple": "הוא מיהר לענות."
+  }
+ ],
+ "למלא": [
+  {
+   "preposition": "ב",
+   "sens": "remplir quelque chose de quelque chose",
+   "exemple": "היא מילאה את הכוס במים."
+  }
+ ],
+ "להתפרנס": [
+  {
+   "preposition": "מ",
+   "sens": "vivre de, gagner sa vie grâce à",
+   "exemple": "היא מתפרנסת מתרגום."
+  }
+ ],
+ "להתפתח": [
+  {
+   "preposition": "ל",
+   "sens": "évoluer en, se transformer progressivement en",
+   "exemple": "השיחה התפתחה לוויכוח."
+  },
+  {
+   "preposition": "מ",
+   "sens": "se développer à partir de",
+   "exemple": "הפרויקט התפתח מרעיון קטן."
+  }
+ ],
+ "להסתפק": [
+  {
+   "preposition": "ב",
+   "sens": "se contenter de",
+   "exemple": "אני מסתפק בכוס מים."
+  }
+ ],
+ "להצטלם": [
+  {
+   "preposition": "עם",
+   "sens": "se faire photographier avec quelqu'un",
+   "exemple": "היא הצטלמה עם השחקן."
+  },
+  {
+   "preposition": "ל",
+   "sens": "poser pour une photo, une publication ou une campagne",
+   "exemple": "הוא הצטלם לקמפיין חדש."
+  }
+ ],
+ "לטוס": [
+  {
+   "preposition": "ל",
+   "sens": "aller en avion à, prendre l'avion pour",
+   "exemple": "מחר אנחנו טסים לפריז."
+  },
+  {
+   "preposition": "מ",
+   "sens": "prendre l'avion depuis, partir en avion de",
+   "exemple": "היא טסה מלונדון לתל אביב."
+  }
+ ],
+ "לרוץ": [
+  {
+   "preposition": "ל",
+   "sens": "courir à ou vers ; se présenter à un poste électif",
+   "exemple": "היא רצה לראשות העיר."
+  },
+  {
+   "preposition": "אל",
+   "sens": "courir vers quelqu'un ou quelque chose",
+   "exemple": "הילד רץ אל אביו."
+  },
+  {
+   "preposition": "אחרי",
+   "sens": "courir après, poursuivre",
+   "exemple": "הכלב רץ אחרי הכדור."
+  },
+  {
+   "preposition": "ב",
+   "sens": "se présenter à des élections",
+   "exemple": "הוא רץ בבחירות המקומיות."
+  }
+ ],
+ "למדוד": [
+  {
+   "preposition": "ב",
+   "sens": "mesurer en une unité donnée ; évaluer selon un critère",
+   "exemple": "אנחנו מודדים את המרחק בקילומטרים."
+  }
+ ],
+ "להימצא": [
+  {
+   "preposition": "ב",
+   "sens": "se trouver dans un état ou une situation",
+   "exemple": "החברה נמצאת במשבר."
+  }
+ ],
+ "להחליף": [
+  {
+   "preposition": "ב",
+   "sens": "remplacer quelque chose par autre chose, échanger contre",
+   "exemple": "החלפתי את הסוכר בדבש."
+  },
+  {
+   "preposition": "עם",
+   "sens": "échanger quelque chose avec quelqu'un",
+   "exemple": "החלפתי איתו מספרי טלפון."
+  },
+  {
+   "preposition": "בין",
+   "sens": "confondre deux choses, prendre l'une pour l'autre",
+   "exemple": "הוא תמיד מחליף בין ימין לשמאל."
+  },
+  {
+   "preposition": "ל",
+   "sens": "échanger quelque chose pour un autre modèle, une autre taille ou une autre catégorie",
+   "exemple": "אפשר להחליף את החולצה למידה גדולה יותר?"
+  }
+ ],
+ "לשאול": [
+  {
+   "preposition": "על",
+   "sens": "poser des questions sur, se renseigner sur",
+   "exemple": "היא שאלה על המחיר."
+  },
+  {
+   "preposition": "מ",
+   "sens": "emprunter quelque chose à quelqu'un ou à un organisme",
+   "exemple": "שאלתי ספר מהספרייה."
+  },
+  {
+   "preposition": "ל",
+   "sens": "prendre des nouvelles de quelqu'un, s'enquérir de son état",
+   "exemple": "הוא שאל לשלומה."
+  }
+ ],
+ "למכור": [
+  {
+   "preposition": "ל",
+   "sens": "vendre à quelqu'un",
+   "exemple": "מכרתי את האופניים לשכן."
+  },
+  {
+   "preposition": "ב",
+   "sens": "vendre à un certain prix",
+   "exemple": "היא מכרה את השולחן במאתיים שקל."
+  },
+  {
+   "preposition": "תמורת",
+   "sens": "vendre contre une somme ou une contrepartie",
+   "exemple": "הוא מכר את הרכב תמורת סכום נמוך."
+  }
+ ],
+ "לדרוש": [
+  {
+   "preposition": "מ",
+   "sens": "exiger quelque chose de quelqu'un",
+   "exemple": "היא דרשה ממנו הסבר"
+  }
+ ],
+ "לפעול": [
+  {
+   "preposition": "ל",
+   "sens": "agir pour, œuvrer à",
+   "exemple": "הם פועלים לשינוי החוק"
+  },
+  {
+   "preposition": "נגד",
+   "sens": "agir contre",
+   "exemple": "הארגון פועל נגד האפליה"
+  },
+  {
+   "preposition": "על",
+   "sens": "agir sur, produire un effet sur",
+   "exemple": "התרופה פועלת על מערכת העצבים"
+  },
+  {
+   "preposition": "ב",
+   "sens": "exercer une activité dans un domaine",
+   "exemple": "העמותה פועלת בתחום החינוך"
+  }
+ ],
+ "להקפיד": [
+  {
+   "preposition": "על",
+   "sens": "veiller scrupuleusement à, être strict sur",
+   "exemple": "היא מקפידה על כל פרט"
+  },
+  {
+   "preposition": "עם",
+   "sens": "être strict avec quelqu'un",
+   "exemple": "המורה מקפיד עם התלמידים"
+  }
+ ],
+ "לדמיין": [
+  {
+   "preposition": "ל",
+   "sens": "s'imaginer quelque chose, se représenter quelque chose",
+   "exemple": "דמיינתי לעצמי חיים אחרים"
+  }
+ ],
+ "לעבוד": [
+  {
+   "preposition": "ב",
+   "sens": "travailler dans un domaine ou un établissement",
+   "exemple": "היא עובדת בהוראה"
+  },
+  {
+   "preposition": "על",
+   "sens": "travailler sur ; familièrement, tromper quelqu'un ou lui faire une blague",
+   "exemple": "אנחנו עובדים על פרויקט חדש"
+  },
+  {
+   "preposition": "אצל",
+   "sens": "travailler chez, être employé par",
+   "exemple": "הוא עובד אצל קבלן"
+  },
+  {
+   "preposition": "עם",
+   "sens": "travailler avec",
+   "exemple": "היא עובדת עם ילדים"
+  },
+  {
+   "preposition": "בשביל",
+   "sens": "travailler pour quelqu'un",
+   "exemple": "אני עובד בשביל החברה הזאת"
+  }
+ ],
+ "לספר": [
+  {
+   "preposition": "ל",
+   "sens": "raconter quelque chose à quelqu'un",
+   "exemple": "סיפרתי לה סיפור"
+  },
+  {
+   "preposition": "על",
+   "sens": "raconter, parler de quelqu'un ou de quelque chose",
+   "exemple": "הוא סיפר על הטיול"
+  }
+ ],
+ "לסיים": [
+  {
+   "preposition": "ב",
+   "sens": "terminer par, conclure par",
+   "exemple": "היא סיימה את הנאום בבדיחה"
+  },
+  {
+   "preposition": "עם",
+   "sens": "en finir avec, avoir terminé avec",
+   "exemple": "סיימתי עם העבודה הזאת"
+  }
+ ],
+ "לגעת": [
+  {
+   "preposition": "ב",
+   "sens": "toucher à ; aborder un sujet",
+   "exemple": "אל תיגע בכבל"
+  },
+  {
+   "preposition": "ל",
+   "sens": "concerner quelqu'un ou quelque chose, avoir trait à",
+   "exemple": "זה נוגע לכולנו"
+  }
+ ],
+ "להזהר": [
+  {
+   "preposition": "מ",
+   "sens": "se méfier de, prendre garde à",
+   "exemple": "תיזהר מהכלב"
+  },
+  {
+   "preposition": "ב",
+   "sens": "être prudent dans, faire attention à",
+   "exemple": "היא נזהרת בדבריה"
+  },
+  {
+   "preposition": "עם",
+   "sens": "faire attention avec, manier avec précaution",
+   "exemple": "תיזהר עם הסכין"
+  }
+ ],
+ "למות": [
+  {
+   "preposition": "מ",
+   "sens": "mourir de, au sens propre ou figuré",
+   "exemple": "אני מת מעייפות"
+  },
+  {
+   "preposition": "על",
+   "sens": "raffoler de, adorer quelqu'un ou quelque chose, familièrement",
+   "exemple": "היא מתה על שוקולד"
+  }
+ ],
+ "לטפס": [
+  {
+   "preposition": "על",
+   "sens": "grimper sur, escalader",
+   "exemple": "הילד טיפס על העץ"
+  },
+  {
+   "preposition": "ב",
+   "sens": "monter le long de ; gravir les échelons de",
+   "exemple": "הוא מטפס בסולם הדרגות"
+  }
+ ],
+ "לדחוף": [
+  {
+   "preposition": "ל",
+   "sens": "pousser à, inciter à ; pousser vers ou dans",
+   "exemple": "היא דחפה אותו לשינוי"
+  }
+ ],
+ "לעמוד": [
+  {
+   "preposition": "ב",
+   "sens": "satisfaire à, respecter une exigence ; résister à une épreuve",
+   "exemple": "הוא עמד בכל הדרישות"
+  },
+  {
+   "preposition": "על",
+   "sens": "insister sur, tenir à ; discerner ou comprendre",
+   "exemple": "היא עמדה על זכותה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "être à la disposition de, être au service de",
+   "exemple": "הצוות עומד לרשותכם"
+  },
+  {
+   "preposition": "מול",
+   "sens": "faire face à, affronter",
+   "exemple": "אנחנו עומדים מול אתגר גדול"
+  },
+  {
+   "preposition": "לצד",
+   "sens": "se tenir aux côtés de, soutenir",
+   "exemple": "היא עמדה לצד חברתה"
+  }
+ ],
+ "להישבר": [
+  {
+   "preposition": "מ",
+   "sens": "craquer sous l'effet de, être brisé moralement par",
+   "exemple": "הוא נשבר מהלחץ"
+  },
+  {
+   "preposition": "ל",
+   "sens": "en avoir assez, dans la tournure familière impersonnelle נשבר למישהו",
+   "exemple": "נשבר לי מכל התירוצים"
+  }
+ ],
+ "לפנק": [
+  {
+   "preposition": "ב",
+   "sens": "gâter quelqu'un avec, lui faire plaisir en lui offrant",
+   "exemple": "היא פינקה אותנו בארוחה טובה"
+  }
+ ],
+ "לנצח": [
+  {
+   "preposition": "ב",
+   "sens": "gagner à, remporter une compétition ou une épreuve",
+   "exemple": "הקבוצה ניצחה במשחק"
+  },
+  {
+   "preposition": "על",
+   "sens": "diriger un orchestre ; superviser une opération",
+   "exemple": "היא מנצחת על התזמורת"
+  }
+ ],
+ "לנשום": [],
+ "להחמיא": [
+  {
+   "preposition": "ל",
+   "sens": "faire un compliment à ; être flatteur pour",
+   "exemple": "הוא החמיא לה"
+  },
+  {
+   "preposition": "על",
+   "sens": "complimenter quelqu'un sur, pour",
+   "exemple": "היא החמיאה לו על ההופעה"
+  }
+ ],
+ "לזכור": [],
+ "לרשום": [
+  {
+   "preposition": "ל",
+   "sens": "noter ou prescrire quelque chose à quelqu'un ; inscrire quelqu'un à une activité",
+   "exemple": "רשמתי את הילד לחוג"
+  },
+  {
+   "preposition": "ב",
+   "sens": "inscrire dans un registre ou auprès d'une institution",
+   "exemple": "היא רשמה את בנה בגן"
+  }
+ ],
+ "לבקש": [
+  {
+   "preposition": "מ",
+   "sens": "demander quelque chose à quelqu'un",
+   "exemple": "ביקשתי מדנה עזרה"
+  }
+ ],
+ "לשחק": [
+  {
+   "preposition": "ב",
+   "sens": "jouer à un jeu, avec un objet ou dans une équipe ; jouer avec les sentiments de quelqu'un",
+   "exemple": "הילדים משחקים בכדור"
+  },
+  {
+   "preposition": "עם",
+   "sens": "jouer avec quelqu'un",
+   "exemple": "היא משחקת עם אחיה"
+  },
+  {
+   "preposition": "נגד",
+   "sens": "jouer contre quelqu'un ou une équipe",
+   "exemple": "מחר נשחק נגד הקבוצה הזאת"
+  },
+  {
+   "preposition": "על",
+   "sens": "jouer sur les sentiments ou les faiblesses de quelqu'un",
+   "exemple": "הוא משחק על הפחדים שלהם"
+  }
+ ],
+ "להשתולל": [],
+ "לחיות": [
+  {
+   "preposition": "עם",
+   "sens": "vivre avec quelqu'un ; vivre avec une difficulté ou s'en accommoder",
+   "exemple": "היא למדה לחיות עם הכאב"
+  },
+  {
+   "preposition": "מ",
+   "sens": "vivre de, tirer sa subsistance de",
+   "exemple": "הוא חי מקצבה"
+  },
+  {
+   "preposition": "על",
+   "sens": "vivre de, se nourrir essentiellement de ; vivre aux dépens de",
+   "exemple": "הוא חי על לחם וגבינה"
+  },
+  {
+   "preposition": "ב",
+   "sens": "vivre dans un état psychologique ou une illusion",
+   "exemple": "הוא חי באשליות"
+  },
+  {
+   "preposition": "למען",
+   "sens": "vivre pour quelqu'un ou pour une cause",
+   "exemple": "היא חיה למען ילדיה"
+  }
+ ],
+ "להתחרט": [
+  {
+   "preposition": "על",
+   "sens": "regretter quelque chose, se repentir de",
+   "exemple": "אני מתחרט על ההחלטה"
+  }
+ ],
+ "להשמיד": [],
+ "להלחם": [
+  {
+   "preposition": "ב",
+   "sens": "combattre quelqu'un ou quelque chose, lutter contre",
+   "exemple": "אנחנו נלחמים בשחיתות"
+  },
+  {
+   "preposition": "נגד",
+   "sens": "combattre contre, lutter contre",
+   "exemple": "הם נלחמים נגד האויב"
+  },
+  {
+   "preposition": "על",
+   "sens": "se battre pour obtenir, conserver ou défendre quelque chose",
+   "exemple": "היא נלחמת על זכויותיה"
+  },
+  {
+   "preposition": "למען",
+   "sens": "lutter pour quelqu'un ou en faveur d'une cause",
+   "exemple": "הם נלחמים למען השלום"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se battre avec quelqu'un, comme adversaire ou comme allié selon le contexte",
+   "exemple": "הוא נלחם עם אחיו נגד האויב"
+  }
+ ],
+ "להתגבר": [
+  {
+   "preposition": "על",
+   "sens": "surmonter quelque chose, venir à bout de",
+   "exemple": "היא התגברה על הפחד"
+  }
+ ],
+ "לכבוש": [],
+ "לתקשר": [
+  {
+   "preposition": "עם",
+   "sens": "communiquer avec",
+   "exemple": "קשה לי לתקשר איתו"
+  }
+ ],
+ "לחלוק": [
+  {
+   "preposition": "עם",
+   "sens": "partager quelque chose avec quelqu'un",
+   "exemple": "חלקתי עם דנה את החוויה"
+  },
+  {
+   "preposition": "על",
+   "sens": "être en désaccord avec quelqu'un ou contester une opinion",
+   "exemple": "אני חולק על דעתך"
+  },
+  {
+   "preposition": "ב",
+   "sens": "avoir part à quelque chose, partager des bénéfices ou une responsabilité",
+   "exemple": "השותפים חולקים ברווחים"
+  },
+  {
+   "preposition": "ל",
+   "sens": "rendre hommage à, témoigner du respect à, dans la construction לחלוק כבוד ל",
+   "exemple": "חלקנו כבוד למורה"
+  }
+ ],
+ "לרכוש": [
+  {
+   "preposition": "מ",
+   "sens": "acheter ou acquérir quelque chose auprès de quelqu'un",
+   "exemple": "רכשנו דירה מהקבלן"
+  }
+ ],
+ "לחשוף": [
+  {
+   "preposition": "ל",
+   "sens": "exposer quelqu'un ou quelque chose à",
+   "exemple": "הטיפול חושף את העור לשמש"
+  },
+  {
+   "preposition": "בפני",
+   "sens": "révéler ou dévoiler quelque chose à quelqu'un",
+   "exemple": "היא חשפה בפניי את הסוד"
+  }
+ ],
+ "להיחשף": [
+  {
+   "preposition": "ל",
+   "sens": "être exposé à ; découvrir ou entrer en contact avec",
+   "exemple": "נחשפנו לרעיונות חדשים"
+  },
+  {
+   "preposition": "בפני",
+   "sens": "se dévoiler à quelqu'un ; être révélé à quelqu'un",
+   "exemple": "הסוד נחשף בפני כולם"
+  }
+ ],
+ "לחסוך": [
+  {
+   "preposition": "ב",
+   "sens": "économiser sur quelque chose, en réduire la consommation",
+   "exemple": "צריך לחסוך במים"
+  },
+  {
+   "preposition": "מ",
+   "sens": "épargner quelque chose de pénible à quelqu'un",
+   "exemple": "היא חסכה ממני את המבוכה"
+  },
+  {
+   "preposition": "ל",
+   "sens": "faire économiser ou épargner quelque chose à quelqu'un ; économiser pour un achat ou un projet",
+   "exemple": "אנחנו חוסכים לדירה"
+  }
+ ],
+ "לצלם": [],
+ "להרגיש": [
+  {
+   "preposition": "ב",
+   "sens": "percevoir quelque chose, remarquer un changement ou une présence",
+   "exemple": "לא הרגשתי בשינוי"
+  }
+ ],
+ "לצייר": [],
+ "לקלח": [],
+ "להסביר": [
+  {
+   "preposition": "ל",
+   "sens": "expliquer quelque chose à quelqu'un",
+   "exemple": "הסברתי לדנה את הבעיה"
+  },
+  {
+   "preposition": "על",
+   "sens": "donner des explications sur un sujet",
+   "exemple": "המדריך הסביר על המסלול"
+  }
+ ],
+ "לגשת": [
+  {
+   "preposition": "ל",
+   "sens": "s'approcher de, s'adresser à ; aborder une tâche ou se présenter à une épreuve",
+   "exemple": "היא ניגשה למנהל."
+  },
+  {
+   "preposition": "אל",
+   "sens": "s'approcher de, aller vers quelqu'un",
+   "exemple": "הוא ניגש אל השומר."
+  }
+ ],
+ "לעזור": [
+  {
+   "preposition": "ל",
+   "sens": "aider quelqu'un",
+   "exemple": "היא עוזרת לאחיה."
+  },
+  {
+   "preposition": "ב",
+   "sens": "aider à une tâche, aider dans un domaine",
+   "exemple": "הוא עזר לי בשיעורי הבית."
+  }
+ ],
+ "ללבוש": [],
+ "לרחוץ": [],
+ "לחשמל": [],
+ "לזרוק": [
+  {
+   "preposition": "ל",
+   "sens": "lancer quelque chose à quelqu'un",
+   "exemple": "זרקתי לדני את הכדור."
+  },
+  {
+   "preposition": "אל",
+   "sens": "lancer quelque chose vers quelqu'un ou quelque chose",
+   "exemple": "הוא זרק את הכדור אל השוער."
+  },
+  {
+   "preposition": "על",
+   "sens": "jeter quelque chose sur quelqu'un ou quelque chose",
+   "exemple": "הם זרקו עליו אבנים."
+  },
+  {
+   "preposition": "מ",
+   "sens": "expulser quelqu'un de, exclure quelqu'un de",
+   "exemple": "זרקו אותו מהקבוצה."
+  }
+ ],
+ "לקרוע": [
+  {
+   "preposition": "ל",
+   "sens": "déchirer en morceaux, mettre en pièces",
+   "exemple": "הוא קרע את המכתב לגזרים."
+  },
+  {
+   "preposition": "מ",
+   "sens": "arracher ou détacher quelque chose de",
+   "exemple": "היא קרעה דף מהמחברת."
+  }
+ ],
+ "לצדוק": [
+  {
+   "preposition": "ב",
+   "sens": "avoir raison dans une affirmation, un jugement ou une décision",
+   "exemple": "צדקת בהערכה שלך."
+  }
+ ],
+ "למחזר": [],
+ "להשאיר": [
+  {
+   "preposition": "ל",
+   "sens": "laisser quelque chose à quelqu'un ou pour quelqu'un",
+   "exemple": "השארתי לך הודעה."
+  },
+  {
+   "preposition": "עם",
+   "sens": "laisser quelqu'un avec quelque chose ou quelqu'un",
+   "exemple": "השאירו אותי עם כל העבודה."
+  },
+  {
+   "preposition": "ב",
+   "sens": "laisser ou maintenir quelqu'un dans un état",
+   "exemple": "הסיפור השאיר אותנו במתח."
+  }
+ ],
+ "להתכלות": [],
+ "לפלוט": [],
+ "להישמר": [
+  {
+   "preposition": "מ",
+   "sens": "se garder de, se prémunir contre",
+   "exemple": "יש להישמר מהונאות."
+  },
+  {
+   "preposition": "מפני",
+   "sens": "se garder de, se protéger contre",
+   "exemple": "יש להישמר מפני סכנות."
+  }
+ ],
+ "להיזהר": [
+  {
+   "preposition": "מ",
+   "sens": "se méfier de, faire attention à un danger",
+   "exemple": "תיזהר מהכלב."
+  },
+  {
+   "preposition": "מפני",
+   "sens": "se méfier de, se prémunir contre",
+   "exemple": "היזהרו מפני נוכלים."
+  },
+  {
+   "preposition": "ב",
+   "sens": "faire attention à ses paroles ou à ses actes",
+   "exemple": "היזהר בדבריך."
+  },
+  {
+   "preposition": "עם",
+   "sens": "faire attention avec quelque chose, manier quelque chose avec précaution",
+   "exemple": "תיזהר עם הסכין."
+  }
+ ],
+ "לייעץ": [
+  {
+   "preposition": "ל",
+   "sens": "donner des conseils à quelqu'un",
+   "exemple": "היא מייעצת ללקוחות."
+  },
+  {
+   "preposition": "ב",
+   "sens": "conseiller en matière de, apporter des conseils dans un domaine",
+   "exemple": "הוא מייעץ בענייני מס."
+  },
+  {
+   "preposition": "לגבי",
+   "sens": "conseiller au sujet de",
+   "exemple": "היא ייעצה לי לגבי בחירת מקצוע."
+  }
+ ],
+ "להרכיב": [
+  {
+   "preposition": "מ",
+   "sens": "assembler ou composer quelque chose à partir de plusieurs éléments",
+   "exemple": "הרכבנו דגם מחלקים ישנים."
+  },
+  {
+   "preposition": "על",
+   "sens": "monter ou fixer quelque chose sur ; transporter quelqu'un sur un deux-roues",
+   "exemple": "הוא הרכיב אותי על האופנוע."
+  }
+ ],
+ "להתבגר": [],
+ "לעצור": [
+  {
+   "preposition": "מ",
+   "sens": "empêcher quelqu'un de faire quelque chose",
+   "exemple": "שום דבר לא יעצור אותי מלנסות."
+  },
+  {
+   "preposition": "על",
+   "sens": "arrêter quelqu'un pour une infraction, en langue courante",
+   "exemple": "עצרו אותו על גניבה."
+  }
+ ],
+ "לכוון": [
+  {
+   "preposition": "ל",
+   "sens": "orienter vers, viser un objectif ; régler sur une valeur",
+   "exemple": "כיוונתי את המזגן לעשרים מעלות."
+  },
+  {
+   "preposition": "אל",
+   "sens": "diriger ou braquer quelque chose vers une cible",
+   "exemple": "היא כיוונה את המצלמה אל הבמה."
+  },
+  {
+   "preposition": "על",
+   "sens": "braquer une arme sur quelqu'un ou quelque chose",
+   "exemple": "הוא כיוון עליי אקדח."
+  }
+ ],
+ "להפעיל": [
+  {
+   "preposition": "על",
+   "sens": "exercer une pression, une force ou une influence sur",
+   "exemple": "הם הפעילו עליו לחץ."
+  },
+  {
+   "preposition": "נגד",
+   "sens": "employer une force ou un moyen contre quelqu'un",
+   "exemple": "המשטרה הפעילה כוח נגד המפגינים."
+  }
+ ],
+ "להפסיק": [],
+ "לתאר": [
+  {
+   "preposition": "ל",
+   "sens": "décrire quelque chose à quelqu'un",
+   "exemple": "היא תיארה לי את המצב"
+  }
+ ],
+ "להופיע": [
+  {
+   "preposition": "ב",
+   "sens": "jouer dans un film ou un spectacle ; apparaître dans une publication",
+   "exemple": "היא הופיעה בסרט חדש"
+  },
+  {
+   "preposition": "בפני",
+   "sens": "se produire devant un public ; comparaître devant une instance",
+   "exemple": "הלהקה הופיעה בפני קהל גדול"
+  },
+  {
+   "preposition": "כ",
+   "sens": "apparaître ou se présenter en tant que",
+   "exemple": "הוא הופיע כעד במשפט"
+  },
+  {
+   "preposition": "עם",
+   "sens": "se produire avec un autre artiste",
+   "exemple": "היא הופיעה עם זמר מפורסם"
+  }
+ ],
+ "להביא": [
+  {
+   "preposition": "ל",
+   "sens": "apporter quelque chose à quelqu'un ; conduire à un résultat, entraîner",
+   "exemple": "השינוי הביא לשיפור במצב"
+  },
+  {
+   "preposition": "בפני",
+   "sens": "soumettre ou présenter quelque chose à quelqu'un ou à une instance",
+   "exemple": "היא הביאה את ההצעה בפני הוועדה"
+  },
+  {
+   "preposition": "על",
+   "sens": "attirer ou faire s'abattre un malheur sur quelqu'un",
+   "exemple": "הוא הביא צרות על משפחתו"
+  }
+ ],
+ "להפוך": [
+  {
+   "preposition": "ל",
+   "sens": "devenir ; transformer quelqu'un ou quelque chose en",
+   "exemple": "הם הפכו את החדר למשרד"
+  }
+ ],
+ "לרתק": [
+  {
+   "preposition": "ל",
+   "sens": "clouer ou immobiliser à ; captiver au point de tenir rivé à",
+   "exemple": "הסרט ריתק אותי למסך"
+  }
+ ],
+ "לקשקש": [
+  {
+   "preposition": "עם",
+   "sens": "bavarder avec quelqu'un",
+   "exemple": "היא קשקשה עם חברה"
+  },
+  {
+   "preposition": "על",
+   "sens": "bavarder ou raconter des sornettes sur un sujet",
+   "exemple": "הם קשקשו על פוליטיקה"
+  }
+ ],
+ "להסתפר": [
+  {
+   "preposition": "אצל",
+   "sens": "se faire couper les cheveux chez un coiffeur",
+   "exemple": "אני מסתפר אצל אותו ספר"
+  }
+ ],
+ "להשתעמם": [
+  {
+   "preposition": "מ",
+   "sens": "s'ennuyer à cause de ; trouver quelqu'un ou quelque chose ennuyeux",
+   "exemple": "השתעממתי מההרצאה"
+  }
+ ],
+ "להתעלם": [
+  {
+   "preposition": "מ",
+   "sens": "ignorer quelqu'un ou quelque chose ; ne pas tenir compte de",
+   "exemple": "הוא התעלם מהשאלה"
+  }
+ ],
+ "להתאכזב": [
+  {
+   "preposition": "מ",
+   "sens": "être déçu de ou par quelqu'un ou quelque chose",
+   "exemple": "התאכזבתי מהתוצאה"
+  }
+ ],
+ "לקחת": [
+  {
+   "preposition": "מ",
+   "sens": "prendre quelque chose à quelqu'un ou auprès de quelqu'un",
+   "exemple": "לקחתי ממנו את המפתח"
+  },
+  {
+   "preposition": "ל",
+   "sens": "emmener quelqu'un à ou chez ; prendre du temps à quelqu'un",
+   "exemple": "לקח לי שעה להבין"
+  },
+  {
+   "preposition": "על",
+   "sens": "prendre sur soi, assumer une tâche ou une responsabilité",
+   "exemple": "היא לקחה על עצמה את האחריות"
+  }
+ ],
+ "להתנצל": [
+  {
+   "preposition": "בפני",
+   "sens": "présenter ses excuses à quelqu'un",
+   "exemple": "הוא התנצל בפני השכנה"
+  },
+  {
+   "preposition": "על",
+   "sens": "s'excuser de ou pour quelque chose",
+   "exemple": "היא התנצלה על האיחור"
+  }
+ ],
+ "לדחות": [
+  {
+   "preposition": "ל",
+   "sens": "reporter quelque chose à une date ou à une échéance ultérieure",
+   "exemple": "דחינו את הפגישה למחר"
+  }
+ ]
+}

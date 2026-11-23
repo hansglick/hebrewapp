@@ -1,0 +1,4088 @@
+{
+ "concept:2.05a": {
+  "type": "concept",
+  "concept": "2.05a",
+  "short": "L’impératif négatif avec אל",
+  "details": "Pour dire à quelqu’un de ne pas faire quelque chose, on utilise אל suivi d’un verbe au futur. אל se place juste devant le verbe, et non לא. La forme du verbe dépend de la personne à qui l’on parle.",
+  "course": {
+   "intro": "Voici comment exprimer une interdiction ou une consigne négative.",
+   "points": [
+    {
+     "term": "אל",
+     "meaning": "ne… pas",
+     "rule": "Pour exprimer une interdiction, on place אל, et non לא, juste devant le verbe conjugué au futur.",
+     "examples": [
+      {
+       "he": "אל תאכל כאן!",
+       "fr": "Ne mange pas ici !"
+      }
+     ]
+    },
+    {
+     "term": "Au singulier",
+     "meaning": "",
+     "rule": "Le verbe au futur prend la forme masculine ou féminine selon la personne à qui l’on s’adresse.",
+     "examples": [
+      {
+       "he": "אל תדאג!",
+       "fr": "Ne t’inquiète pas ! (à un homme)"
+      },
+      {
+       "he": "אל תדאגי!",
+       "fr": "Ne t’inquiète pas ! (à une femme)"
+      }
+     ]
+    },
+    {
+     "term": "Au pluriel",
+     "meaning": "",
+     "rule": "Pour s’adresser à plusieurs personnes, on utilise אל suivi du verbe au futur à la deuxième personne du pluriel.",
+     "examples": [
+      {
+       "he": "אל תדאגו!",
+       "fr": "Ne vous inquiétez pas ! (à plusieurs personnes)"
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.05"
+   ]
+  }
+ },
+ "concept:2.05b": {
+  "type": "concept",
+  "concept": "2.05b",
+  "short": "L’emploi et l’accord de חסר",
+  "details": "חסר sert à dire qu’une chose ou une personne manque. Il fonctionne comme un adjectif : sa forme dépend du genre et du nombre de ce qui manque. Il ne s’accorde pas avec la personne à qui il manque quelque chose.",
+  "course": {
+   "intro": "Voici les quatre formes à choisir selon ce qui manque.",
+   "points": [
+    {
+     "term": "חסר",
+     "meaning": "manquant, au masculin singulier",
+     "rule": "On emploie חסר lorsque ce qui manque est masculin singulier.",
+     "examples": [
+      {
+       "he": "חסר מלח.",
+       "fr": "Il manque du sel."
+      }
+     ]
+    },
+    {
+     "term": "חסרה",
+     "meaning": "manquante, au féminin singulier",
+     "rule": "On emploie חסרה lorsque ce qui manque est féminin singulier.",
+     "examples": [
+      {
+       "he": "חסרה לי צלחת.",
+       "fr": "Il me manque une assiette."
+      }
+     ]
+    },
+    {
+     "term": "חסרים",
+     "meaning": "manquants, au masculin pluriel",
+     "rule": "On emploie חסרים lorsque ce qui manque est masculin pluriel.",
+     "examples": [
+      {
+       "he": "חסרים תלמידים.",
+       "fr": "Il manque des élèves."
+      }
+     ]
+    },
+    {
+     "term": "חסרות",
+     "meaning": "manquantes, au féminin pluriel",
+     "rule": "On emploie חסרות lorsque ce qui manque est féminin pluriel.",
+     "examples": [
+      {
+       "he": "חסרות לי שתי כוסות.",
+       "fr": "Il me manque deux verres."
+      }
+     ]
+    }
+   ],
+   "note": "Pour choisir la forme, demandez-vous : « Qu’est-ce qui manque ? », et non « À qui cela manque-t-il ? »."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.05"
+   ]
+  }
+ },
+ "concept:2.06a": {
+  "type": "concept",
+  "concept": "2.06a",
+  "short": "להיות : être au futur",
+  "details": "Le verbe להיות (« être ») a une conjugaison particulière au futur. Il faut apprendre la forme associée à chaque personne, même si plusieurs personnes partagent la même forme.",
+  "course": {
+   "intro": "Voici les formes de להיות au futur, avec les pronoms personnels.",
+   "points": [
+    {
+     "term": "אני אהיה",
+     "meaning": "Je serai",
+     "rule": "À la première personne du singulier, on utilise אהיה.",
+     "examples": [
+      {
+       "he": "אני אהיה בבית מחר.",
+       "fr": "Je serai à la maison demain."
+      }
+     ]
+    },
+    {
+     "term": "אתה תהיה / את תהיי",
+     "meaning": "Tu seras (masculin / féminin)",
+     "rule": "À la deuxième personne du singulier, on utilise תהיה au masculin et תהיי au féminin.",
+     "examples": [
+      {
+       "he": "אתה תהיה בבית מחר.",
+       "fr": "Tu seras à la maison demain."
+      },
+      {
+       "he": "את תהיי בבית מחר.",
+       "fr": "Tu seras à la maison demain."
+      }
+     ]
+    },
+    {
+     "term": "הוא יהיה / היא תהיה",
+     "meaning": "Il sera / Elle sera",
+     "rule": "À la troisième personne du singulier, on utilise יהיה au masculin et תהיה au féminin.",
+     "examples": [
+      {
+       "he": "הוא יהיה בעבודה מחר.",
+       "fr": "Il sera au travail demain."
+      },
+      {
+       "he": "היא תהיה בבית מחר.",
+       "fr": "Elle sera à la maison demain."
+      }
+     ]
+    },
+    {
+     "term": "אנחנו נהיה",
+     "meaning": "Nous serons",
+     "rule": "À la première personne du pluriel, on utilise נהיה au masculin comme au féminin.",
+     "examples": [
+      {
+       "he": "אנחנו נהיה בבית מחר.",
+       "fr": "Nous serons à la maison demain."
+      }
+     ]
+    },
+    {
+     "term": "אתם תהיו / אתן תהיו",
+     "meaning": "Vous serez (masculin / féminin)",
+     "rule": "À la deuxième personne du pluriel, on utilise couramment תהיו au masculin comme au féminin.",
+     "examples": [
+      {
+       "he": "אתם תהיו בבית מחר.",
+       "fr": "Vous serez à la maison demain."
+      },
+      {
+       "he": "אתן תהיו בבית מחר.",
+       "fr": "Vous serez à la maison demain."
+      }
+     ]
+    },
+    {
+     "term": "הם יהיו / הן יהיו",
+     "meaning": "Ils seront / Elles seront",
+     "rule": "À la troisième personne du pluriel, on utilise couramment יהיו au masculin comme au féminin.",
+     "examples": [
+      {
+       "he": "הם יהיו בבית מחר.",
+       "fr": "Ils seront à la maison demain."
+      },
+      {
+       "he": "הן יהיו בבית מחר.",
+       "fr": "Elles seront à la maison demain."
+      }
+     ]
+    }
+   ],
+   "note": "Attention : תהיה correspond à « tu seras » au masculin, mais aussi à « elle sera » ; le pronom ou le contexte permet de comprendre."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.06"
+   ]
+  }
+ },
+ "concept:2.11": {
+  "type": "declinaison_autre",
+  "concept": "2.11",
+  "short": "Nous deux, vous trois : nombres et suffixes",
+  "details": "En hébreu, un nombre peut recevoir un suffixe de personne pour dire « nous deux », « vous trois » ou « eux quatre ». Ce suffixe s’ajoute à la forme construite du nombre, c’est-à-dire sa forme de liaison. La forme obtenue indique combien de personnes composent le groupe, de qui l’on parle et si le groupe est masculin ou féminin.",
+  "course": {
+   "intro": "Voici les formes qui permettent de désigner toutes les personnes d’un groupe précis.",
+   "points": [
+    {
+     "term": "שנינו / שתינו",
+     "meaning": "nous deux, au masculin / au féminin",
+     "rule": "Pour « nous deux », le suffixe est identique, mais la base du nombre change selon le genre du groupe.",
+     "examples": [
+      {
+       "he": "שנינו אוכלים בבית.",
+       "fr": "Nous mangeons tous les deux à la maison."
+      },
+      {
+       "he": "שתינו אוכלות בבית.",
+       "fr": "Nous mangeons toutes les deux à la maison."
+      }
+     ]
+    },
+    {
+     "term": "שניכם / שתיכן",
+     "meaning": "vous deux, au masculin / au féminin",
+     "rule": "Pour s’adresser à deux personnes, la base du nombre et le suffixe changent selon le genre du groupe.",
+     "examples": [
+      {
+       "he": "שניכם באים לארוחה.",
+       "fr": "Vous venez tous les deux au repas."
+      },
+      {
+       "he": "שתיכן באות לארוחה.",
+       "fr": "Vous venez toutes les deux au repas."
+      }
+     ]
+    },
+    {
+     "term": "שניהם / שתיהן",
+     "meaning": "eux deux / elles deux",
+     "rule": "Pour parler de deux autres personnes, la forme du nombre et du suffixe distingue le masculin du féminin.",
+     "examples": [
+      {
+       "he": "שניהם בבית.",
+       "fr": "Ils sont tous les deux à la maison."
+      },
+      {
+       "he": "שתיהן בבית.",
+       "fr": "Elles sont toutes les deux à la maison."
+      }
+     ]
+    },
+    {
+     "term": "שלושתכם / שלושתכן",
+     "meaning": "vous trois, au masculin / au féminin",
+     "rule": "Pour s’adresser à trois personnes, le suffixe distingue le masculin du féminin.",
+     "examples": [
+      {
+       "he": "שלושתכם עובדים היום.",
+       "fr": "Vous travaillez tous les trois aujourd’hui."
+      },
+      {
+       "he": "שלושתכן עובדות היום.",
+       "fr": "Vous travaillez toutes les trois aujourd’hui."
+      }
+     ]
+    },
+    {
+     "term": "ארבעתם / ארבעתן",
+     "meaning": "eux quatre / elles quatre",
+     "rule": "Pour parler de quatre autres personnes, le suffixe distingue le masculin du féminin.",
+     "examples": [
+      {
+       "he": "ארבעתם לומדים בבית.",
+       "fr": "Ils étudient tous les quatre à la maison."
+      },
+      {
+       "he": "ארבעתן לומדות בבית.",
+       "fr": "Elles étudient toutes les quatre à la maison."
+      }
+     ]
+    }
+   ],
+   "note": "Pour un groupe composé d’hommes et de femmes, on emploie la forme masculine.",
+   "tables": [
+    {
+     "title": "Deux",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "nous (masc.)",
+       "שנינו",
+       "שְׁנֵינוּ",
+       "shneynu"
+      ],
+      [
+       "nous (fém.)",
+       "שתינו",
+       "שְׁתֵּינוּ",
+       "shteynu"
+      ],
+      [
+       "vous (masc.)",
+       "שניכם",
+       "שְׁנֵיכֶם",
+       "shneykhem"
+      ],
+      [
+       "vous (fém.)",
+       "שתיכן",
+       "שְׁתֵּיכֶן",
+       "shteykhen"
+      ],
+      [
+       "eux",
+       "שניהם",
+       "שְׁנֵיהֶם",
+       "shneyhem"
+      ],
+      [
+       "elles",
+       "שתיהן",
+       "שְׁתֵּיהֶן",
+       "shteyhen"
+      ]
+     ]
+    },
+    {
+     "title": "Trois",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "nous",
+       "שלושתנו",
+       "שְׁלוֹשְׁתֵּנוּ",
+       "shloshtenu"
+      ],
+      [
+       "vous (masc.)",
+       "שלושתכם",
+       "שְׁלוֹשְׁתְּכֶם",
+       "shloshtekhem"
+      ],
+      [
+       "vous (fém.)",
+       "שלושתכן",
+       "שְׁלוֹשְׁתְּכֶן",
+       "shloshtekhen"
+      ],
+      [
+       "eux",
+       "שלושתם",
+       "שְׁלוֹשְׁתָּם",
+       "shloshtam"
+      ],
+      [
+       "elles",
+       "שלושתן",
+       "שְׁלוֹשְׁתָּן",
+       "shloshtan"
+      ]
+     ]
+    },
+    {
+     "title": "Quatre",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "nous",
+       "ארבעתנו",
+       "אַרְבַּעְתֵּנוּ",
+       "arbatenu"
+      ],
+      [
+       "vous (masc.)",
+       "ארבעתכם",
+       "אַרְבַּעְתְּכֶם",
+       "arbatkhem"
+      ],
+      [
+       "vous (fém.)",
+       "ארבעתכן",
+       "אַרְבַּעְתְּכֶן",
+       "arbatkhen"
+      ],
+      [
+       "eux",
+       "ארבעתם",
+       "אַרְבַּעְתָּם",
+       "arbatam"
+      ],
+      [
+       "elles",
+       "ארבעתן",
+       "אַרְבַּעְתָּן",
+       "arbatan"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.11"
+   ]
+  }
+ },
+ "concept:2.12": {
+  "type": "declinaison_autre",
+  "concept": "2.12",
+  "short": "Exprimer la possession avec un suffixe",
+  "details": "En hébreu, on peut ajouter un suffixe directement à un nom singulier pour exprimer la possession, à la place de של. Cette construction est fréquente à l’écrit et apparaît aussi à l’oral, notamment dans des expressions courantes et le vocabulaire de la famille. Le ה final devient ת avant le suffixe, et le nom ainsi formé ne prend jamais l’article défini.",
+  "course": {
+   "intro": "Voici comment reconnaître les noms qui portent directement une marque de possession.",
+   "points": [
+    {
+     "term": "Suffixe de possession",
+     "meaning": "",
+     "rule": "Un suffixe ajouté à la fin du nom indique à qui appartient ce qu’il désigne et remplace la construction avec של.",
+     "examples": [
+      {
+       "he": "זה ספרי.",
+       "fr": "C’est mon livre."
+      }
+     ]
+    },
+    {
+     "term": "À l’écrit et à l’oral",
+     "meaning": "",
+     "rule": "Cette construction, fréquente à l’écrit pour former des expressions courtes, s’emploie aussi à l’oral dans des expressions figées et des mots de liaison.",
+     "examples": [
+      {
+       "he": "לצערי, אין לחם בבית.",
+       "fr": "Malheureusement, il n’y a pas de pain à la maison."
+      },
+      {
+       "he": "מה שלומך היום?",
+       "fr": "Comment vas-tu aujourd’hui ?"
+      }
+     ]
+    },
+    {
+     "term": "Le ה final devient ת",
+     "meaning": "",
+     "rule": "Quand le nom se termine par ה, cette lettre devient ת avant l’ajout du suffixe.",
+     "examples": [
+      {
+       "he": "לדעתי, האוכל טעים.",
+       "fr": "À mon avis, le repas est bon."
+      }
+     ]
+    },
+    {
+     "term": "בעלי / אשתי",
+     "meaning": "mon mari / ma femme",
+     "rule": "Les suffixes de possession s’emploient aussi à l’oral avec des mots désignant les membres de la famille.",
+     "examples": [
+      {
+       "he": "בעלי בבית.",
+       "fr": "Mon mari est à la maison."
+      },
+      {
+       "he": "אשתי בעבודה.",
+       "fr": "Ma femme est au travail."
+      }
+     ]
+    },
+    {
+     "term": "Pas d’article défini",
+     "meaning": "",
+     "rule": "Un nom portant un suffixe de possession ne prend jamais l’article défini ה.",
+     "examples": [
+      {
+       "he": "ביתי קרוב לבית הספר.",
+       "fr": "Ma maison est près de l’école."
+      }
+     ]
+    }
+   ],
+   "note": "Dans לדעתי, le nom de départ est דעה ; dans מה שלומך, c’est שלום.",
+   "tables": [
+    {
+     "title": "Le nom בית (maison)",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "ביתי",
+       "בֵּיתִי",
+       "beyti"
+      ],
+      [
+       "toi (masc.)",
+       "ביתך",
+       "בֵּיתְךָ",
+       "beytkha"
+      ],
+      [
+       "toi (fém.)",
+       "ביתך",
+       "בֵּיתֵךְ",
+       "beytekh"
+      ],
+      [
+       "lui",
+       "ביתו",
+       "בֵּיתוֹ",
+       "beyto"
+      ],
+      [
+       "elle",
+       "ביתה",
+       "בֵּיתָהּ",
+       "beyta"
+      ],
+      [
+       "nous",
+       "ביתנו",
+       "בֵּיתֵנוּ",
+       "beytenu"
+      ],
+      [
+       "vous (masc.)",
+       "ביתכם",
+       "בֵּיתְכֶם",
+       "beytkhem"
+      ],
+      [
+       "vous (fém.)",
+       "ביתכן",
+       "בֵּיתְכֶן",
+       "beytkhen"
+      ],
+      [
+       "eux",
+       "ביתם",
+       "בֵּיתָם",
+       "beytam"
+      ],
+      [
+       "elles",
+       "ביתן",
+       "בֵּיתָן",
+       "beytan"
+      ]
+     ]
+    },
+    {
+     "title": "Le nom דעה (avis) : le ה final devient ת",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "דעתי",
+       "דַּעְתִּי",
+       "daati"
+      ],
+      [
+       "toi (masc.)",
+       "דעתך",
+       "דַּעְתְּךָ",
+       "daatkha"
+      ],
+      [
+       "toi (fém.)",
+       "דעתך",
+       "דַּעְתֵּךְ",
+       "daatekh"
+      ],
+      [
+       "lui",
+       "דעתו",
+       "דַּעְתּוֹ",
+       "daato"
+      ],
+      [
+       "elle",
+       "דעתה",
+       "דַּעְתָּהּ",
+       "daata"
+      ],
+      [
+       "nous",
+       "דעתנו",
+       "דַּעְתֵּנוּ",
+       "daatenu"
+      ],
+      [
+       "vous (masc.)",
+       "דעתכם",
+       "דַּעְתְּכֶם",
+       "daatkhem"
+      ],
+      [
+       "vous (fém.)",
+       "דעתכן",
+       "דַּעְתְּכֶן",
+       "daatkhen"
+      ],
+      [
+       "eux",
+       "דעתם",
+       "דַּעְתָּם",
+       "daatam"
+      ],
+      [
+       "elles",
+       "דעתן",
+       "דַּעְתָּן",
+       "daatan"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.12"
+   ]
+  }
+ },
+ "concept:2.29b": {
+  "type": "declinaison_autre",
+  "concept": "2.29b",
+  "short": "בזכות : grâce à moi, à toi…",
+  "details": "בזכות signifie « grâce à ». On lui ajoute une terminaison pour indiquer la personne grâce à qui quelque chose arrive : moi, toi, lui, elle, nous, vous, eux ou elles.",
+  "course": {
+   "intro": "Voici les formes de בזכות selon la personne désignée.",
+   "points": [
+    {
+     "term": "בזכותי",
+     "meaning": "grâce à moi",
+     "rule": "La terminaison י renvoie à la personne qui parle.",
+     "examples": [
+      {
+       "he": "בזכותי יש עוגה בבית.",
+       "fr": "Grâce à moi, il y a un gâteau à la maison."
+      }
+     ]
+    },
+    {
+     "term": "בזכותך",
+     "meaning": "grâce à toi",
+     "rule": "Sans voyelles écrites, cette forme s'écrit de la même façon au masculin et au féminin, mais se prononce différemment.",
+     "examples": [
+      {
+       "he": "בזכותך אני מבין את השיעור.",
+       "fr": "Grâce à toi, je comprends la leçon."
+      }
+     ]
+    },
+    {
+     "term": "בזכותו / בזכותה",
+     "meaning": "grâce à lui / grâce à elle",
+     "rule": "La terminaison ו renvoie à un homme ou à un garçon, et la terminaison ה à une femme ou à une fille.",
+     "examples": [
+      {
+       "he": "היא קיבלה את העבודה בזכותו.",
+       "fr": "Elle a obtenu le poste grâce à lui."
+      },
+      {
+       "he": "בזכותה אנחנו אוכלים מוקדם.",
+       "fr": "Grâce à elle, nous mangeons tôt."
+      }
+     ]
+    },
+    {
+     "term": "בזכותנו",
+     "meaning": "grâce à nous",
+     "rule": "La terminaison נו renvoie à un groupe qui comprend la personne qui parle.",
+     "examples": [
+      {
+       "he": "בזכותנו הבית נקי.",
+       "fr": "Grâce à nous, la maison est propre."
+      }
+     ]
+    },
+    {
+     "term": "בזכותכם / בזכותכן",
+     "meaning": "grâce à vous",
+     "rule": "On utilise בזכותכם pour plusieurs hommes ou un groupe mixte, et בזכותכן pour plusieurs femmes.",
+     "examples": [
+      {
+       "he": "בזכותכם יש לנו זמן לנוח.",
+       "fr": "Grâce à vous, nous avons le temps de nous reposer."
+      },
+      {
+       "he": "בזכותכן המסיבה מוכנה.",
+       "fr": "Grâce à vous, tout est prêt pour la fête."
+      }
+     ]
+    },
+    {
+     "term": "בזכותם / בזכותן",
+     "meaning": "grâce à eux / grâce à elles",
+     "rule": "On utilise בזכותם pour plusieurs hommes ou un groupe mixte, et בזכותן pour plusieurs femmes.",
+     "examples": [
+      {
+       "he": "בזכותם הגענו הביתה בזמן.",
+       "fr": "Grâce à eux, nous sommes arrivés à la maison à temps."
+      },
+      {
+       "he": "בזכותן יש אוכל לכולם.",
+       "fr": "Grâce à elles, il y a à manger pour tout le monde."
+      }
+     ]
+    }
+   ],
+   "note": "La terminaison désigne la personne que l'on remercie pour le résultat, pas forcément le sujet de la phrase.",
+   "tables": [
+    {
+     "title": "La déclinaison de בזכות",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בזכותי",
+       "בִּזְכוּתִי",
+       "bi-zkhuti"
+      ],
+      [
+       "toi (masc.)",
+       "בזכותך",
+       "בִּזְכוּתְךָ",
+       "bi-zkhutkha"
+      ],
+      [
+       "toi (fém.)",
+       "בזכותך",
+       "בִּזְכוּתֵךְ",
+       "bi-zkhutekh"
+      ],
+      [
+       "lui",
+       "בזכותו",
+       "בִּזְכוּתוֹ",
+       "bi-zkhuto"
+      ],
+      [
+       "elle",
+       "בזכותה",
+       "בִּזְכוּתָהּ",
+       "bi-zkhuta"
+      ],
+      [
+       "nous",
+       "בזכותנו",
+       "בִּזְכוּתֵנוּ",
+       "bi-zkhutenu"
+      ],
+      [
+       "vous (masc.)",
+       "בזכותכם",
+       "בִּזְכוּתְכֶם",
+       "bi-zkhutkhem"
+      ],
+      [
+       "vous (fém.)",
+       "בזכותכן",
+       "בִּזְכוּתְכֶן",
+       "bi-zkhutkhen"
+      ],
+      [
+       "eux",
+       "בזכותם",
+       "בִּזְכוּתָם",
+       "bi-zkhutam"
+      ],
+      [
+       "elles",
+       "בזכותן",
+       "בִּזְכוּתָן",
+       "bi-zkhutan"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.29"
+   ]
+  }
+ },
+ "concept:3.06b": {
+  "type": "declinaison_autre",
+  "concept": "3.06b",
+  "short": "רוב : formes suffixées et accord",
+  "details": "Le nom רוב signifie « la plupart » et peut recevoir un suffixe qui indique le groupe concerné. רובנו signifie « la plupart d’entre nous », רובם « la plupart d’entre eux » et רובן « la plupart d’entre elles ». Le verbe se met généralement au pluriel, au masculin ou au féminin selon le groupe désigné.",
+  "course": {
+   "intro": "Le suffixe ajouté à רוב permet de préciser de qui l’on parle.",
+   "points": [
+    {
+     "term": "רובנו",
+     "meaning": "la plupart d’entre nous",
+     "rule": "Le suffixe נו désigne un groupe dont la personne qui parle fait partie.",
+     "examples": [
+      {
+       "he": "רובנו אוכלים בבית.",
+       "fr": "La plupart d’entre nous mangent à la maison."
+      }
+     ]
+    },
+    {
+     "term": "רובם",
+     "meaning": "la plupart d’entre eux",
+     "rule": "Le suffixe ם renvoie à un groupe masculin ou mixte déjà identifié.",
+     "examples": [
+      {
+       "he": "רובם עובדים היום.",
+       "fr": "La plupart d’entre eux travaillent aujourd’hui."
+      }
+     ]
+    },
+    {
+     "term": "רובן",
+     "meaning": "la plupart d’entre elles",
+     "rule": "Le suffixe ן renvoie à un groupe féminin déjà identifié.",
+     "examples": [
+      {
+       "he": "רובן גרות כאן.",
+       "fr": "La plupart d’entre elles habitent ici."
+      }
+     ]
+    },
+    {
+     "term": "Accord du verbe",
+     "meaning": "",
+     "rule": "Avec ces formes, le verbe se met généralement au pluriel et, lorsque sa forme marque le genre, s’accorde avec le groupe désigné.",
+     "examples": [
+      {
+       "he": "רובנו עייפות היום.",
+       "fr": "La plupart d’entre nous sont fatiguées aujourd’hui."
+      }
+     ]
+    }
+   ],
+   "note": "רובנו peut désigner un groupe masculin, féminin ou mixte : sa terminaison ne précise pas le genre.",
+   "tables": [
+    {
+     "title": "La déclinaison de רוב",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "nous",
+       "רובנו",
+       "רוּבֵּנוּ",
+       "rubenu"
+      ],
+      [
+       "vous (masc.)",
+       "רובכם",
+       "רוּבְּכֶם",
+       "rubkhem"
+      ],
+      [
+       "vous (fém.)",
+       "רובכן",
+       "רוּבְּכֶן",
+       "rubkhen"
+      ],
+      [
+       "eux",
+       "רובם",
+       "רוּבָּם",
+       "rubam"
+      ],
+      [
+       "elles",
+       "רובן",
+       "רוּבָּן",
+       "ruban"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "3.06"
+   ]
+  }
+ },
+ "concept:2.13b": {
+  "type": "concept",
+  "concept": "2.13b",
+  "short": "Dire : להגיד et לומר",
+  "details": "להגיד et לומר signifient tous les deux « dire ». להגיד est très courant à l’infinitif. Au présent et au passé, on utilise les formes de לומר.",
+  "course": {
+   "intro": "Pour exprimer « dire », il faut distinguer l’infinitif des formes du présent et du passé.",
+   "points": [
+    {
+     "term": "להגיד",
+     "meaning": "dire",
+     "rule": "להגיד s’emploie très couramment à l’infinitif, mais ses formes ne s’utilisent pas au présent ni au passé dans la langue courante.",
+     "examples": [
+      {
+       "he": "שכחתי להגיד להם",
+       "fr": "J’ai oublié de leur dire."
+      }
+     ]
+    },
+    {
+     "term": "לומר",
+     "meaning": "dire",
+     "rule": "Au présent et au passé, on utilise les formes du verbe לומר.",
+     "examples": [
+      {
+       "he": "אמא אומרת שהאוכל מוכן",
+       "fr": "Maman dit que le repas est prêt."
+      },
+      {
+       "he": "אמרתי לילדים לבוא הביתה",
+       "fr": "J’ai dit aux enfants de rentrer à la maison."
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.13"
+   ]
+  }
+ },
+ "concept:2.17a": {
+  "type": "concept",
+  "concept": "2.17a",
+  "short": "בסוף et סוף סוף : quelle différence ?",
+  "details": "בסוף signifie « finalement » ou « au bout du compte » et présente le résultat d’une situation. סוף סוף signifie « enfin » et souligne qu’une longue attente se termine.",
+  "course": {
+   "intro": "Le choix entre ces deux expressions dépend de ce que l’on veut souligner.",
+   "points": [
+    {
+     "term": "בסוף",
+     "meaning": "finalement, au bout du compte",
+     "rule": "בסוף indique le résultat final d’une situation, sans insister sur une longue attente.",
+     "examples": [
+      {
+       "he": "הוא היה אמור לבוא אבל בסוף הוא לא בא.",
+       "fr": "Il était censé venir, mais finalement il n’est pas venu."
+      }
+     ]
+    },
+    {
+     "term": "סוף סוף",
+     "meaning": "enfin",
+     "rule": "סוף סוף souligne qu’un événement se produit après une longue attente.",
+     "examples": [
+      {
+       "he": "סוף סוף הגעתם הביתה!",
+       "fr": "Vous êtes enfin arrivés à la maison !"
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.17"
+   ]
+  }
+ },
+ "concept:2.17b": {
+  "type": "concept",
+  "concept": "2.17b",
+  "short": "מדינה et ארץ : État ou pays",
+  "details": "מדינה désigne un État comme entité politique ou institutionnelle. ארץ désigne plutôt un pays au sens géographique ou une terre. Avec l’article défini, הארץ désigne souvent Israël dans la conversation courante.",
+  "course": {
+   "intro": "Le choix du mot dépend de la façon dont on parle du pays.",
+   "points": [
+    {
+     "term": "מדינה",
+     "meaning": "État, pays au sens politique",
+     "rule": "On emploie מדינה pour parler d’un pays comme entité politique ou institutionnelle.",
+     "examples": [
+      {
+       "he": "צרפת היא מדינה דמוקרטית.",
+       "fr": "La France est un État démocratique."
+      }
+     ]
+    },
+    {
+     "term": "ארץ",
+     "meaning": "Pays, terre",
+     "rule": "On emploie ארץ pour parler d’un pays au sens géographique ou d’une terre.",
+     "examples": [
+      {
+       "he": "ישראל היא ארץ יפה.",
+       "fr": "Israël est un beau pays."
+      }
+     ]
+    },
+    {
+     "term": "הארץ",
+     "meaning": "Le pays ; souvent Israël",
+     "rule": "Dans la conversation courante, ארץ avec l’article défini désigne souvent Israël.",
+     "examples": [
+      {
+       "he": "אני גר בארץ.",
+       "fr": "J’habite en Israël."
+      }
+     ]
+    }
+   ],
+   "note": "Dans בארץ, l’article défini est intégré à la préposition ב : הארץ n’apparaît donc pas tel quel."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.17"
+   ]
+  }
+ },
+ "concept:2.17c": {
+  "type": "concept",
+  "concept": "2.17c",
+  "short": "Demander un service avec תעשה לי טובה",
+  "details": "L’expression courante תעשה לי טובה signifie « rends-moi service » ou « fais-moi une faveur ». Elle permet de demander de l’aide dans la vie quotidienne et peut être suivie de la demande précise.",
+  "course": {
+   "intro": "Voici comment utiliser cette expression pour demander un service.",
+   "points": [
+    {
+     "term": "תעשה לי טובה",
+     "meaning": "Rends-moi service ; fais-moi une faveur",
+     "rule": "Cette forme s’utilise pour demander un service à un homme.",
+     "examples": [
+      {
+       "he": "תעשה לי טובה ותפתח את הדלת.",
+       "fr": "Rends-moi service et ouvre la porte."
+      }
+     ]
+    },
+    {
+     "term": "Préciser le service demandé",
+     "meaning": "",
+     "rule": "On peut faire suivre l’expression directement de la demande précise.",
+     "examples": [
+      {
+       "he": "תעשה לי טובה, תקנה חלב בדרך הביתה.",
+       "fr": "Rends-moi service, achète du lait en rentrant à la maison."
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.17"
+   ]
+  }
+ },
+ "concept:2.19": {
+  "type": "concept",
+  "concept": "2.19",
+  "short": "להספיק : suffire ou avoir le temps",
+  "details": "Le verbe להספיק a deux sens principaux : « suffire » et « avoir le temps de faire quelque chose ». Pour exprimer le temps disponible, on le conjugue et on le fait généralement suivre d’un infinitif. La forme מספיק peut aussi signifier « assez » devant un adjectif.",
+  "course": {
+   "intro": "Le contexte permet de comprendre si מספיק exprime une quantité suffisante, un degré ou le temps de faire une action.",
+   "points": [
+    {
+     "term": "להספיק",
+     "meaning": "suffire, être assez",
+     "rule": "Pour dire qu’une chose suffit à quelqu’un, on utilise le verbe conjugué avec ל suivi de la personne concernée.",
+     "examples": [
+      {
+       "he": "האורז מספיק לי.",
+       "fr": "Le riz me suffit."
+      },
+      {
+       "he": "זה מספיק לך?",
+       "fr": "Ça te suffit ?"
+      }
+     ]
+    },
+    {
+     "term": "מספיק + adjectif",
+     "meaning": "assez",
+     "rule": "Devant un adjectif, מספיק indique que la qualité exprimée atteint un degré suffisant.",
+     "examples": [
+      {
+       "he": "היא מספיק גדולה כדי לנסוע לבד.",
+       "fr": "Elle est assez grande pour voyager seule."
+      }
+     ]
+    },
+    {
+     "term": "להספיק + infinitif",
+     "meaning": "avoir le temps de faire quelque chose",
+     "rule": "Pour exprimer le fait d’avoir le temps de faire une action, on conjugue להספיק et on le fait suivre de l’infinitif de cette action.",
+     "examples": [
+      {
+       "he": "הספקת לאכול לפני העבודה?",
+       "fr": "Tu as eu le temps de manger avant le travail ?"
+      }
+     ]
+    },
+    {
+     "term": "לא + להספיק au passé",
+     "meaning": "ne pas avoir eu le temps",
+     "rule": "Pour dire qu’on n’a pas eu le temps de faire une action, on place לא devant le verbe להספיק conjugué au passé, suivi d’un infinitif.",
+     "examples": [
+      {
+       "he": "לא הספקנו לסיים את המבחן.",
+       "fr": "Nous n’avons pas eu le temps de finir l’examen."
+      }
+     ]
+    }
+   ],
+   "note": "להספיק appartient au binyan Hifil."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.19"
+   ]
+  }
+ },
+ "concept:2.21a": {
+  "type": "concept",
+  "concept": "2.21a",
+  "short": "Exprimer l’obligation avec חייב",
+  "details": "חייב exprime une obligation forte, plus forte que צריך : on n’a pas le choix. Au présent, il s’accorde en genre et en nombre avec le sujet. Au passé et au futur, on ajoute devant חייב le verbe להיות conjugué au temps voulu.",
+  "course": {
+   "intro": "Voici comment exprimer une obligation au présent, au passé et au futur.",
+   "points": [
+    {
+     "term": "חייב",
+     "meaning": "devoir, être obligé de",
+     "rule": "חייב exprime une obligation forte et se construit avec un verbe à l’infinitif.",
+     "examples": [
+      {
+       "he": "אני חייב ללכת לעבודה.",
+       "fr": "Je dois aller au travail."
+      }
+     ]
+    },
+    {
+     "term": "Accord au présent",
+     "meaning": "",
+     "rule": "On emploie חייב au masculin singulier, חייבת au féminin singulier, חייבים au masculin pluriel et חייבות au féminin pluriel.",
+     "examples": [
+      {
+       "he": "הוא חייב ללמוד.",
+       "fr": "Il doit étudier."
+      },
+      {
+       "he": "היא חייבת ללמוד.",
+       "fr": "Elle doit étudier."
+      },
+      {
+       "he": "הם חייבים ללמוד.",
+       "fr": "Ils doivent étudier."
+      },
+      {
+       "he": "הן חייבות ללמוד.",
+       "fr": "Elles doivent étudier."
+      }
+     ]
+    },
+    {
+     "term": "להיות au passé",
+     "meaning": "",
+     "rule": "Au passé, on place להיות conjugué au passé devant חייב, qui reste accordé avec le sujet.",
+     "examples": [
+      {
+       "he": "הייתי חייב לחזור הביתה מוקדם.",
+       "fr": "J’étais obligé de rentrer tôt à la maison."
+      },
+      {
+       "he": "היא הייתה חייבת לעבוד.",
+       "fr": "Elle était obligée de travailler."
+      }
+     ]
+    },
+    {
+     "term": "להיות au futur",
+     "meaning": "",
+     "rule": "Au futur, on place להיות conjugué au futur devant חייב, qui reste accordé avec le sujet.",
+     "examples": [
+      {
+       "he": "אהיה חייב לעבוד מחר.",
+       "fr": "Je serai obligé de travailler demain."
+      },
+      {
+       "he": "הן יהיו חייבות לקום מוקדם.",
+       "fr": "Elles seront obligées de se lever tôt."
+      }
+     ]
+    }
+   ],
+   "note": "Au présent, on n’ajoute pas le verbe להיות."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.21"
+   ]
+  }
+ },
+ "concept:2.21b": {
+  "type": "concept",
+  "concept": "2.21b",
+  "short": "Dire « personne ne » en hébreu",
+  "details": "La tournure אף אחד לא signifie « personne ne » : elle indique qu'aucune personne ne fait l'action. Le mot לא se place juste avant le verbe. Pour répondre simplement « personne » à une question, on peut dire אף אחד.",
+  "course": {
+   "intro": "Voici comment exprimer qu'aucune personne ne fait une action.",
+   "points": [
+    {
+     "term": "אף אחד לא",
+     "meaning": "personne ne",
+     "rule": "On place אף אחד avant לא, puis לא juste avant le verbe.",
+     "examples": [
+      {
+       "he": "אף אחד לא רוצה קפה.",
+       "fr": "Personne ne veut de café."
+      },
+      {
+       "he": "אף אחד לא עובד היום.",
+       "fr": "Personne ne travaille aujourd'hui."
+      }
+     ]
+    },
+    {
+     "term": "אף אחד",
+     "meaning": "personne",
+     "rule": "Dans une réponse courte à une question, אף אחד peut s'employer seul.",
+     "examples": [
+      {
+       "he": "אף אחד.",
+       "fr": "Personne."
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.21"
+   ]
+  }
+ },
+ "concept:2.22": {
+  "type": "declinaison_autre",
+  "concept": "2.22",
+  "short": "Dire « ça me plaît » en hébreu",
+  "details": "L'expression למצוא חן בעיני signifie « plaire à », littéralement « trouver grâce aux yeux de ». Le verbe למצוא s'accorde avec la chose qui plaît et change selon le temps. La terminaison de בעיני indique à qui cette chose plaît.",
+  "course": {
+   "intro": "Pour utiliser cette expression, repérez ce qui plaît et à qui cela plaît.",
+   "points": [
+    {
+     "term": "למצוא חן בעיני",
+     "meaning": "plaire à",
+     "rule": "On utilise le verbe למצוא suivi de חן et de בעיני avec une terminaison qui désigne la personne à qui quelque chose plaît.",
+     "examples": [
+      {
+       "he": "הספר הזה מוצא חן בעיניי.",
+       "fr": "Ce livre me plaît."
+      }
+     ]
+    },
+    {
+     "term": "L'accord avec ce qui plaît",
+     "meaning": "",
+     "rule": "Le verbe למצוא s'accorde en genre et en nombre avec la chose ou les choses qui plaisent.",
+     "examples": [
+      {
+       "he": "החולצה הזאת מוצאת חן בעיניי.",
+       "fr": "Cette chemise me plaît."
+      },
+      {
+       "he": "המתנות מוצאות חן בעיניהם.",
+       "fr": "Les cadeaux leur plaisent, à eux."
+      }
+     ]
+    },
+    {
+     "term": "Le temps du verbe",
+     "meaning": "",
+     "rule": "Le verbe למצוא se conjugue au présent, au passé ou au futur selon le moment dont on parle.",
+     "examples": [
+      {
+       "he": "הספר מאוד מצא חן בעיניה.",
+       "fr": "Le livre lui a beaucoup plu, à elle."
+      },
+      {
+       "he": "החולצה הזאת תמצא חן בעיניי.",
+       "fr": "Cette chemise me plaira."
+      }
+     ]
+    },
+    {
+     "term": "בעיניי, בעיניה, בעיניהם",
+     "meaning": "à mes yeux, à ses yeux (à elle), à leurs yeux (à eux)",
+     "rule": "La forme בעיני reçoit un suffixe possessif correspondant à la personne à qui la chose plaît.",
+     "examples": [
+      {
+       "he": "הבית מוצא חן בעיניי.",
+       "fr": "La maison me plaît."
+      },
+      {
+       "he": "הבית מוצא חן בעיניה.",
+       "fr": "La maison lui plaît, à elle."
+      }
+     ]
+    }
+   ],
+   "note": "Attention : le sujet grammatical est ce qui plaît, et non la personne qui apprécie.",
+   "tables": [
+    {
+     "title": "La déclinaison de בעיני",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בעיניי",
+       "בְּעֵינַי",
+       "be-enay"
+      ],
+      [
+       "toi (masc.)",
+       "בעיניך",
+       "בְּעֵינֶיךָ",
+       "be-enekha"
+      ],
+      [
+       "toi (fém.)",
+       "בעינייך",
+       "בְּעֵינַיִךְ",
+       "be-enayikh"
+      ],
+      [
+       "lui",
+       "בעיניו",
+       "בְּעֵינָיו",
+       "be-enav"
+      ],
+      [
+       "elle",
+       "בעיניה",
+       "בְּעֵינֶיהָ",
+       "be-eneha"
+      ],
+      [
+       "nous",
+       "בעינינו",
+       "בְּעֵינֵינוּ",
+       "be-enenu"
+      ],
+      [
+       "vous (masc.)",
+       "בעיניכם",
+       "בְּעֵינֵיכֶם",
+       "be-enekhem"
+      ],
+      [
+       "vous (fém.)",
+       "בעיניכן",
+       "בְּעֵינֵיכֶן",
+       "be-enekhen"
+      ],
+      [
+       "eux",
+       "בעיניהם",
+       "בְּעֵינֵיהֶם",
+       "be-enehem"
+      ],
+      [
+       "elles",
+       "בעיניהן",
+       "בְּעֵינֵיהֶן",
+       "be-enehen"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.22"
+   ]
+  }
+ },
+ "concept:2.25a": {
+  "type": "concept",
+  "concept": "2.25a",
+  "short": "עשוי, אמור, עלול : trois nuances",
+  "details": "Ces trois mots se placent devant un verbe à l’infinitif. עשוי exprime une possibilité, tandis que אמור indique ce qui est prévu ou attendu. עלול exprime un risque, généralement associé à quelque chose de négatif.",
+  "course": {
+   "intro": "Le choix du modal dépend du sens que vous voulez donner à la phrase.",
+   "points": [
+    {
+     "term": "עשוי",
+     "meaning": "être susceptible de, pouvoir",
+     "rule": "עשוי suivi d’un infinitif présente une action comme possible, sans la présenter comme un risque.",
+     "examples": [
+      {
+       "he": "הוא עשוי להגיע לארוחת ערב.",
+       "fr": "Il se peut qu’il vienne dîner."
+      }
+     ]
+    },
+    {
+     "term": "אמור",
+     "meaning": "être censé",
+     "rule": "אמור suivi d’un infinitif indique qu’une action est prévue ou attendue.",
+     "examples": [
+      {
+       "he": "הם אמורים להגיע עוד מעט.",
+       "fr": "Ils sont censés arriver bientôt."
+      }
+     ]
+    },
+    {
+     "term": "עלול",
+     "meaning": "risquer de",
+     "rule": "עלול suivi d’un infinitif présente une possibilité généralement négative ou indésirable.",
+     "examples": [
+      {
+       "he": "אתה עלול ליפול.",
+       "fr": "Tu risques de tomber."
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.25"
+   ]
+  }
+ },
+ "concept:2.25c": {
+  "type": "concept",
+  "concept": "2.25c",
+  "short": "Exprimer la réciprocité : l’un l’autre",
+  "details": "Pour exprimer une action réciproque, on utilise אחד, une préposition, puis השני. Les deux éléments s’accordent au féminin si toutes les personnes concernées sont des femmes. La préposition dépend du verbe employé.",
+  "course": {
+   "intro": "Voici comment choisir la forme et la préposition pour dire « l’un l’autre ».",
+   "points": [
+    {
+     "term": "אחד + préposition + השני",
+     "meaning": "l’un l’autre",
+     "rule": "Pour des hommes ou un groupe mixte, on utilise אחד et השני, tous deux au masculin singulier.",
+     "examples": [
+      {
+       "he": "הם מדברים אחד עם השני.",
+       "fr": "Ils parlent l’un avec l’autre."
+      }
+     ]
+    },
+    {
+     "term": "אחת + préposition + השנייה",
+     "meaning": "l’une l’autre",
+     "rule": "Pour des femmes uniquement, on utilise אחת et השנייה, toutes deux au féminin singulier.",
+     "examples": [
+      {
+       "he": "הן מדברות אחת עם השנייה.",
+       "fr": "Elles parlent l’une avec l’autre."
+      }
+     ]
+    },
+    {
+     "term": "Choix de la préposition",
+     "meaning": "",
+     "rule": "La préposition demandée par le verbe se place entre les deux éléments de l’expression.",
+     "examples": [
+      {
+       "he": "הם עוזרים אחד לשני בבית.",
+       "fr": "Ils s’aident à la maison."
+      },
+      {
+       "he": "הן דואגות אחת לשנייה.",
+       "fr": "Elles se soucient l’une de l’autre."
+      }
+     ]
+    }
+   ],
+   "note": "Avec la préposition ל, le ה de השני ou השנייה disparaît à l’écrit : לשני, לשנייה."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.25"
+   ]
+  }
+ },
+ "concept:2.26": {
+  "type": "concept",
+  "concept": "2.26",
+  "short": "Les relatives avec préposition et rappel",
+  "details": "Pour dire « dont », « dans lequel » ou « avec qui », l’hébreu utilise ש et une préposition déclinée qui rappelle le nom concerné. On dit ainsi littéralement « que… sur lui » plutôt que « dont ». La préposition dépend du verbe ou de l’expression utilisée, et sa terminaison correspond au genre et au nombre du nom repris.",
+  "course": {
+   "intro": "Voici comment construire ces relatives et choisir la forme de rappel.",
+   "points": [
+    {
+     "term": "Construction",
+     "meaning": "",
+     "rule": "ש s’attache au mot suivant, et la préposition de rappel peut venir juste après ש ou plus loin dans la proposition.",
+     "examples": [
+      {
+       "he": "זה הספר שדיברתי איתך עליו.",
+       "fr": "C’est le livre dont je t’ai parlé."
+      }
+     ]
+    },
+    {
+     "term": "Accord du rappel",
+     "meaning": "",
+     "rule": "La terminaison de la préposition de rappel correspond au genre et au nombre du nom repris.",
+     "examples": [
+      {
+       "he": "הכיסאות שעליהם אנחנו יושבים נוחים.",
+       "fr": "Les chaises sur lesquelles nous sommes assis sont confortables."
+      }
+     ]
+    },
+    {
+     "term": "ש... עליו / עליה",
+     "meaning": "dont ; sur lequel / sur laquelle",
+     "rule": "Avec לדבר על, la préposition על reprend la personne ou la chose dont on parle.",
+     "examples": [
+      {
+       "he": "הסרט שדיברנו עליו מצחיק.",
+       "fr": "Le film dont nous avons parlé est drôle."
+      },
+      {
+       "he": "המסעדה שדיברנו עליה קרובה לבית.",
+       "fr": "Le restaurant dont nous avons parlé est près de la maison."
+      }
+     ]
+    },
+    {
+     "term": "שבו / שבה",
+     "meaning": "dans lequel / dans laquelle",
+     "rule": "Pour reprendre un lieu avec ב, on utilise בו au masculin singulier et בה au féminin singulier.",
+     "examples": [
+      {
+       "he": "הבית שבו אני גר קטן.",
+       "fr": "La maison dans laquelle j’habite est petite."
+      },
+      {
+       "he": "הדירה שבה אני גר גדולה.",
+       "fr": "L’appartement dans lequel j’habite est grand."
+      }
+     ]
+    },
+    {
+     "term": "שאיתו / שאיתה",
+     "meaning": "avec qui ; avec lequel / avec laquelle",
+     "rule": "Pour reprendre une personne avec עם, on utilise איתו au masculin singulier et איתה au féminin singulier.",
+     "examples": [
+      {
+       "he": "הילד שאיתו אני משחק נחמד.",
+       "fr": "Le garçon avec qui je joue est gentil."
+      },
+      {
+       "he": "החברה שאיתה אני לומד גרה קרוב.",
+       "fr": "L’amie avec qui j’étudie habite près d’ici."
+      }
+     ]
+    },
+    {
+     "term": "שאליו / שאליה",
+     "meaning": "vers lequel / vers laquelle ; où",
+     "rule": "Pour reprendre une destination avec אל, on utilise אליו au masculin singulier et אליה au féminin singulier.",
+     "examples": [
+      {
+       "he": "המקום שאליו אנחנו הולכים קרוב.",
+       "fr": "L’endroit où nous allons est proche."
+      },
+      {
+       "he": "המסעדה שאליה אנחנו הולכים פתוחה.",
+       "fr": "Le restaurant où nous allons est ouvert."
+      }
+     ]
+    }
+   ],
+   "note": "Le genre à suivre est celui du nom hébreu, pas celui de sa traduction française : בית est masculin, tandis que דירה est féminin."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.26",
+    "3.01"
+   ]
+  }
+ },
+ "concept:2.32": {
+  "type": "declinaison_autre",
+  "concept": "2.32",
+  "short": "עצם : moi-même, toi-même, soi-même",
+  "details": "Le mot עצם avec un suffixe permet de parler de soi-même. Sa forme dépend de la personne concernée : moi, toi, lui, elle, nous, vous ou eux. Il s’emploie avec différentes prépositions selon la construction, notamment pour dire « pour soi-même » ou « par soi-même ».",
+  "course": {
+   "intro": "Pour choisir la bonne forme, repérez la personne concernée et la préposition nécessaire.",
+   "points": [
+    {
+     "term": "Les formes de עצם",
+     "meaning": "",
+     "rule": "Les formes sont עצמי (moi-même), עצמך (toi-même), עצמו (lui-même), עצמה (elle-même), עצמנו (nous-mêmes), עצמכם (vous-mêmes, masculin), עצמכן (vous-mêmes, féminin), עצמם (eux-mêmes) et עצמן (elles-mêmes).",
+     "examples": [
+      {
+       "he": "היא מכירה את עצמה",
+       "fr": "Elle se connaît elle-même."
+      }
+     ]
+    },
+    {
+     "term": "את עצמי",
+     "meaning": "moi-même, me",
+     "rule": "Quand le sujet est aussi le complément direct du verbe, on place את devant la forme de עצם qui lui correspond.",
+     "examples": [
+      {
+       "he": "אני רואה את עצמי במראה",
+       "fr": "Je me vois dans le miroir."
+      }
+     ]
+    },
+    {
+     "term": "לעצמי",
+     "meaning": "pour moi-même, me",
+     "rule": "La préposition ל se place devant la forme de עצם pour indiquer que le sujet fait quelque chose pour lui-même.",
+     "examples": [
+      {
+       "he": "אני מכין לעצמי קפה",
+       "fr": "Je me prépare un café."
+      },
+      {
+       "he": "היא קונה לעצמה ספר",
+       "fr": "Elle s’achète un livre."
+      }
+     ]
+    },
+    {
+     "term": "על עצמי",
+     "meaning": "sur moi-même, de moi-même",
+     "rule": "Avec un verbe construit avec על, on conserve cette préposition devant la forme de עצם correspondant au sujet.",
+     "examples": [
+      {
+       "he": "הוא מספר על עצמו",
+       "fr": "Il parle de lui."
+      }
+     ]
+    },
+    {
+     "term": "בעצמי",
+     "meaning": "moi-même, par moi-même",
+     "rule": "ב suivi de עצם décliné souligne que le sujet accomplit l’action lui-même, notamment sans aide.",
+     "examples": [
+      {
+       "he": "עשיתי את השיעורים בעצמי",
+       "fr": "J’ai fait mes devoirs par moi-même."
+      },
+      {
+       "he": "עשית את זה בעצמך?",
+       "fr": "Tu l’as fait toi-même ?"
+      }
+     ]
+    },
+    {
+     "term": "בטוח בעצמו",
+     "meaning": "sûr de lui",
+     "rule": "Dans l’expression בטוח ב, la préposition ב est conservée devant עצם décliné pour exprimer la confiance en soi.",
+     "examples": [
+      {
+       "he": "הם בטוחים בעצמם",
+       "fr": "Ils sont sûrs d’eux."
+      },
+      {
+       "he": "היא בטוחה בעצמה",
+       "fr": "Elle est sûre d’elle."
+      }
+     ]
+    }
+   ],
+   "note": "Sans voyelles, עצמך s’écrit de la même façon pour « toi-même » au masculin et au féminin. Attention : בעצם sans suffixe signifie généralement « en fait », et non « par soi-même ».",
+   "tables": [
+    {
+     "title": "La déclinaison de עצם",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "עצמי",
+       "עַצְמִי",
+       "atsmi"
+      ],
+      [
+       "toi (masc.)",
+       "עצמך",
+       "עַצְמְךָ",
+       "atsmekha"
+      ],
+      [
+       "toi (fém.)",
+       "עצמך",
+       "עַצְמֵךְ",
+       "atsmekh"
+      ],
+      [
+       "lui",
+       "עצמו",
+       "עַצְמוֹ",
+       "atsmo"
+      ],
+      [
+       "elle",
+       "עצמה",
+       "עַצְמָהּ",
+       "atsma"
+      ],
+      [
+       "nous",
+       "עצמנו",
+       "עַצְמֵנוּ",
+       "atsmenu"
+      ],
+      [
+       "vous (masc.)",
+       "עצמכם",
+       "עַצְמְכֶם",
+       "atsmekhem"
+      ],
+      [
+       "vous (fém.)",
+       "עצמכן",
+       "עַצְמְכֶן",
+       "atsmekhen"
+      ],
+      [
+       "eux",
+       "עצמם",
+       "עַצְמָם",
+       "atsmam"
+      ],
+      [
+       "elles",
+       "עצמן",
+       "עַצְמָן",
+       "atsman"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.32",
+    "2.29"
+   ]
+  }
+ },
+ "concept:2.33": {
+  "type": "concept",
+  "concept": "2.33",
+  "short": "ככל ש... ככה : plus… plus…",
+  "details": "La structure ככל ש... ככה exprime une évolution parallèle entre deux actions ou deux états. Elle correspond généralement à « plus… plus… » ou à « au fur et à mesure que ». La leçon présente aussi l’expression fixe ככל האפשר, qui signifie « autant que possible ».",
+  "course": {
+   "intro": "Cette construction relie un premier changement à celui qui en découle.",
+   "points": [
+    {
+     "term": "ככל ש... ככה",
+     "meaning": "plus… plus…",
+     "rule": "ככל ש introduit la première proposition et ככה introduit la seconde, qui exprime l’évolution correspondante.",
+     "examples": [
+      {
+       "he": "ככל שיהיו יותר אנשים, ככה יהיה יותר שמח.",
+       "fr": "Plus il y aura de monde, plus l’ambiance sera joyeuse."
+      }
+     ]
+    },
+    {
+     "term": "Le futur",
+     "meaning": "",
+     "rule": "Après ככל ש, le verbe est souvent au futur pour présenter une action envisagée ou qui se poursuit.",
+     "examples": [
+      {
+       "he": "ככל שתלמד יותר, ככה תדע יותר.",
+       "fr": "Plus tu étudieras, plus tu sauras."
+      }
+     ]
+    },
+    {
+     "term": "ככל האפשר",
+     "meaning": "autant que possible",
+     "rule": "ככל האפשר est une expression fixe qui indique qu’on fait quelque chose dans la mesure du possible.",
+     "examples": [
+      {
+       "he": "אני מנסה לנוח ככל האפשר.",
+       "fr": "J’essaie de me reposer autant que possible."
+      }
+     ]
+    }
+   ],
+   "note": "Le ש de ככל ש s’attache au mot qui suit."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.33"
+   ]
+  }
+ },
+ "concept:2.34": {
+  "type": "concept",
+  "concept": "2.34",
+  "short": "נוח ל : confort et convenance",
+  "details": "L'expression נוח ל permet de dire qu'un objet est confortable ou qu'une situation convient à quelqu'un. La personne concernée est introduite par ל, qui prend notamment les formes לי, לך, לו et לה. On ne dit donc pas forcément « je » comme en français : on présente plutôt ce qui est confortable ou pratique pour la personne.",
+  "course": {
+   "intro": "Voici comment exprimer le confort ou la convenance avec נוח ל.",
+   "points": [
+    {
+     "term": "נוח ל",
+     "meaning": "confortable pour ; qui convient à",
+     "rule": "L'objet ou la situation est présenté comme confortable ou pratique, et ל introduit la personne concernée.",
+     "examples": [
+      {
+       "he": "הכיסא הזה נוח לי.",
+       "fr": "Cette chaise est confortable pour moi."
+      },
+      {
+       "he": "יום שני נוח לדנה.",
+       "fr": "Lundi convient à Dana."
+      }
+     ]
+    },
+    {
+     "term": "לי, לך, לו, לה",
+     "meaning": "pour moi, pour toi, pour lui, pour elle",
+     "rule": "La préposition ל prend une forme différente selon la personne à qui quelque chose convient.",
+     "examples": [
+      {
+       "he": "נוח לך כאן?",
+       "fr": "Tu es bien ici ?"
+      },
+      {
+       "he": "הכיסא הזה נוח לה.",
+       "fr": "Cette chaise est confortable pour elle."
+      }
+     ]
+    },
+    {
+     "term": "לא נוח ל",
+     "meaning": "pas confortable pour ; qui ne convient pas à",
+     "rule": "On place לא devant נוח pour dire qu'un objet est inconfortable ou qu'une situation ne convient pas.",
+     "examples": [
+      {
+       "he": "לא נוח לי ללמוד ביום שני.",
+       "fr": "Ce n'est pas pratique pour moi d'étudier le lundi."
+      },
+      {
+       "he": "המקום הזה לא נוח לי.",
+       "fr": "Je ne suis pas à l'aise à cette place."
+      }
+     ]
+    }
+   ],
+   "note": "Selon le contexte, נוח לי peut se traduire par « je suis bien », « c'est pratique pour moi » ou « cela me convient »."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.34"
+   ]
+  }
+ },
+ "concept:2.37": {
+  "type": "concept",
+  "concept": "2.37",
+  "short": "Former le nom d’action selon le בניין",
+  "details": "Le nom d’action, appelé שם הפעולה, exprime l’action désignée par un verbe, comme « écriture » pour « écrire ». Sa formation dépend du בניין, la forme à laquelle appartient le verbe. Les formes פעל, פיעל, הפעיל et התפעל ont chacune un modèle fréquent qui aide à reconnaître et à mémoriser les mots d’une même racine.",
+  "course": {
+   "intro": "Voici les modèles de formation pour les quatre formes étudiées.",
+   "points": [
+    {
+     "term": "פעל",
+     "meaning": "",
+     "rule": "Au בניין פעל, le nom d’action suit souvent le modèle קטילה, avec un י à l’intérieur et un ה final.",
+     "examples": [
+      {
+       "he": "אני אוהב לכתוב, אבל הכתיבה קשה לי.",
+       "fr": "J’aime écrire, mais l’écriture est difficile pour moi."
+      }
+     ]
+    },
+    {
+     "term": "פיעל",
+     "meaning": "",
+     "rule": "Au בניין פיעל, le nom d’action suit généralement le modèle קיטול, avec un י après la première consonne de la racine et un ו après la deuxième.",
+     "examples": [
+      {
+       "he": "אנחנו באים לבקר את סבתא, והיא שמחה על הביקור.",
+       "fr": "Nous venons rendre visite à mamie, et elle est contente de notre visite."
+      }
+     ]
+    },
+    {
+     "term": "הפעיל",
+     "meaning": "",
+     "rule": "Au בניין הפעיל, le nom d’action suit généralement le modèle הקטלה, avec un ה au début et un ה à la fin.",
+     "examples": [
+      {
+       "he": "אני רוצה להזמין את דנה, אבל ההזמנה לא מוכנה.",
+       "fr": "Je veux inviter Dana, mais l’invitation n’est pas prête."
+      }
+     ]
+    },
+    {
+     "term": "התפעל",
+     "meaning": "",
+     "rule": "Au בניין התפעל, le nom d’action suit généralement le modèle התקטלות, avec הת au début et ות à la fin.",
+     "examples": [
+      {
+       "he": "יש התרגשות גדולה בבית לפני המסיבה.",
+       "fr": "Il y a beaucoup d’excitation à la maison avant la fête."
+      }
+     ]
+    }
+   ],
+   "note": "Apprenez les mots par paires : לכתוב — כתיבה, לבקר — ביקור, להזמין — הזמנה, להתרגש — התרגשות."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.37"
+   ]
+  }
+ },
+ "concept:2.41": {
+  "type": "concept",
+  "concept": "2.41",
+  "short": "Exprimer la simultanéité et traduire le gérondif",
+  "details": "L'hébreu n'a pas une seule tournure pour traduire « en » ou « tout en » suivis d'un participe présent. Selon le contexte, on utilise ב avec un nom d'action, תוך כדי, בזמן ש ou באותו זמן. Si le gérondif français indique plutôt une succession, on emploie כש pour dire « quand » ou « lorsque ».",
+  "course": {
+   "intro": "Voici les principales tournures à choisir selon le lien entre les deux actions.",
+   "points": [
+    {
+     "term": "ב + nom d'action",
+     "meaning": "en faisant quelque chose",
+     "rule": "Le préfixe ב s'attache à un nom d'action pour exprimer une action qui accompagne l'action principale.",
+     "examples": [
+      {
+       "he": "באתי בריצה.",
+       "fr": "Je suis venu en courant."
+      }
+     ]
+    },
+    {
+     "term": "תוך כדי",
+     "meaning": "tout en, pendant",
+     "rule": "תוך כדי souligne qu'une action se déroule pendant une autre et peut précéder un nom d'action, une proposition introduite par ש ou s'employer seul.",
+     "examples": [
+      {
+       "he": "היא שרה תוך כדי בישול.",
+       "fr": "Elle chante tout en cuisinant."
+      },
+      {
+       "he": "הוא אוכל תוך כדי שהוא קורא.",
+       "fr": "Il mange tout en lisant."
+      },
+      {
+       "he": "הם כותבים ותוך כדי גם מדברים.",
+       "fr": "Ils écrivent et, en même temps, ils parlent."
+      }
+     ]
+    },
+    {
+     "term": "בזמן ש",
+     "meaning": "pendant que",
+     "rule": "בזמן ש introduit une proposition qui indique ce qui se passe pendant une autre action, avec ש attaché au mot suivant.",
+     "examples": [
+      {
+       "he": "בזמן שהוא דיבר, אני אכלתי.",
+       "fr": "Pendant qu'il parlait, je mangeais."
+      }
+     ]
+    },
+    {
+     "term": "באותו זמן",
+     "meaning": "en même temps",
+     "rule": "באותו זמן indique que deux actions ont lieu au même moment.",
+     "examples": [
+      {
+       "he": "היא ציירה ואכלה באותו זמן.",
+       "fr": "Elle dessinait et mangeait en même temps."
+      }
+     ]
+    },
+    {
+     "term": "כש",
+     "meaning": "quand, lorsque",
+     "rule": "Quand le gérondif français exprime plutôt une succession qu'une simultanéité stricte, כש s'attache au début de la proposition qui donne le repère temporel.",
+     "examples": [
+      {
+       "he": "כשהוא חזר הביתה, הוא ישב וחשב.",
+       "fr": "En rentrant chez lui, il s'est assis et a réfléchi."
+      }
+     ]
+    }
+   ],
+   "note": "Le nom d'action, appelé שם הפעולה, est un nom qui désigne une action : בישול signifie « cuisine » au sens de « fait de cuisiner »."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.41"
+   ]
+  }
+ },
+ "concept:2.42": {
+  "type": "concept",
+  "concept": "2.42",
+  "short": "Exprimer « devenir » en hébreu",
+  "details": "L’hébreu utilise plusieurs tournures pour traduire « devenir ». Pour un changement d’état exprimé par un adjectif, on emploie נהיה, surtout au passé. Pour un changement de statut exprimé par un nom, on utilise להפוך suivi de ל ; la tournure להפוך להיות peut introduire un nom ou un adjectif.",
+  "course": {
+   "intro": "Voici les trois tournures à choisir selon le résultat du changement.",
+   "points": [
+    {
+     "term": "נהיה",
+     "meaning": "devenir",
+     "rule": "Ce verbe s’utilise surtout au passé, suivi d’un adjectif, pour exprimer un changement d’état.",
+     "examples": [
+      {
+       "he": "הוא נהיה נחמד",
+       "fr": "Il est devenu sympa."
+      }
+     ]
+    },
+    {
+     "term": "להפוך ל",
+     "meaning": "devenir, se transformer en",
+     "rule": "Cette tournure s’utilise à tous les temps avec ל attaché au nom qui indique le nouveau statut.",
+     "examples": [
+      {
+       "he": "אחי יהפוך לאבא בקרוב",
+       "fr": "Mon frère deviendra bientôt papa."
+      }
+     ]
+    },
+    {
+     "term": "להפוך להיות",
+     "meaning": "devenir",
+     "rule": "Cette tournure s’utilise à tous les temps, suivie d’un nom ou d’un adjectif, pour exprimer un changement de statut ou de qualité.",
+     "examples": [
+      {
+       "he": "היא הפכה להיות המנהלת בחברה",
+       "fr": "Elle est devenue la directrice de l’entreprise."
+      },
+      {
+       "he": "הבית הפך להיות קטן מדי",
+       "fr": "La maison est devenue trop petite."
+      }
+     ]
+    }
+   ],
+   "note": "להפוך et להיות sont des infinitifs : dans la phrase, on conjugue להפוך, tandis que להיות reste à l’infinitif."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.42"
+   ]
+  }
+ },
+ "concept:2.43": {
+  "type": "declinaison_autre",
+  "concept": "2.43",
+  "short": "Exprimer la cause et la faute",
+  "details": "Le verbe לגרום, suivi de ל, permet d’exprimer une cause ou de dire qu’une chose fait agir quelqu’un. Pour dire « c’est de ma faute » ou « c’est de ta faute », on utilise ב devant le nom אשמה, avec un suffixe qui indique la personne concernée. On ajoute לא pour dire que ce n’est pas de sa faute.",
+  "course": {
+   "intro": "Voici comment exprimer ce qui provoque une situation et à qui revient la faute.",
+   "points": [
+    {
+     "term": "לגרום ל",
+     "meaning": "causer, provoquer",
+     "rule": "Le verbe לגרום se construit avec ל, qui peut porter un suffixe indiquant la personne concernée.",
+     "examples": [
+      {
+       "he": "הרעש גורם לי כאב ראש.",
+       "fr": "Le bruit me donne mal à la tête."
+      }
+     ]
+    },
+    {
+     "term": "Avec un infinitif",
+     "meaning": "",
+     "rule": "Pour exprimer une action provoquée, on place un infinitif après la personne introduite par ל.",
+     "examples": [
+      {
+       "he": "הסרט גרם לי לבכות.",
+       "fr": "Le film m’a fait pleurer."
+      }
+     ]
+    },
+    {
+     "term": "באשמתי",
+     "meaning": "de ma faute",
+     "rule": "Pour attribuer la faute à soi-même, on ajoute ב devant אשמה et le suffixe correspondant à « moi ».",
+     "examples": [
+      {
+       "he": "זה באשמתי.",
+       "fr": "C’est de ma faute."
+      }
+     ]
+    },
+    {
+     "term": "באשמתך",
+     "meaning": "de ta faute",
+     "rule": "Le suffixe du nom אשמה change selon la personne à qui l’on attribue la faute.",
+     "examples": [
+      {
+       "he": "זה באשמתך.",
+       "fr": "C’est de ta faute."
+      }
+     ]
+    },
+    {
+     "term": "זה לא באשמתי",
+     "meaning": "ce n’est pas de ma faute",
+     "rule": "Pour nier la responsabilité, on place לא entre זה et la forme construite avec ב.",
+     "examples": [
+      {
+       "he": "זה לא באשמתי, זה לא באשמתך.",
+       "fr": "Ce n’est pas de ma faute, ce n’est pas de ta faute."
+      }
+     ]
+    }
+   ],
+   "note": "Sans voyelles, באשמתך s’écrit de la même façon lorsqu’on s’adresse à un homme ou à une femme.",
+   "tables": [
+    {
+     "title": "La déclinaison de באשמת",
+     "columns": [
+      "",
+      "forme",
+      "nikkoud",
+      "prononciation"
+     ],
+     "rows": [
+      [
+       "moi",
+       "באשמתי",
+       "בְּאַשְׁמָתִי",
+       "be-ashmati"
+      ],
+      [
+       "toi (masc.)",
+       "באשמתך",
+       "בְּאַשְׁמָתְךָ",
+       "be-ashmatkha"
+      ],
+      [
+       "toi (fém.)",
+       "באשמתך",
+       "בְּאַשְׁמָתֵךְ",
+       "be-ashmatekh"
+      ],
+      [
+       "lui",
+       "באשמתו",
+       "בְּאַשְׁמָתוֹ",
+       "be-ashmato"
+      ],
+      [
+       "elle",
+       "באשמתה",
+       "בְּאַשְׁמָתָהּ",
+       "be-ashmata"
+      ],
+      [
+       "nous",
+       "באשמתנו",
+       "בְּאַשְׁמָתֵנוּ",
+       "be-ashmatenu"
+      ],
+      [
+       "vous (masc.)",
+       "באשמתכם",
+       "בְּאַשְׁמַתְכֶם",
+       "be-ashmatkhem"
+      ],
+      [
+       "vous (fém.)",
+       "באשמתכן",
+       "בְּאַשְׁמַתְכֶן",
+       "be-ashmatkhen"
+      ],
+      [
+       "eux",
+       "באשמתם",
+       "בְּאַשְׁמָתָם",
+       "be-ashmatam"
+      ],
+      [
+       "elles",
+       "באשמתן",
+       "בְּאַשְׁמָתָן",
+       "be-ashmatan"
+      ]
+     ]
+    }
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.43"
+   ]
+  }
+ },
+ "concept:2.44": {
+  "type": "concept",
+  "concept": "2.44",
+  "short": "Les connecteurs logiques en hébreu",
+  "details": "Les connecteurs logiques, appelés מילות קישור, servent à relier les idées et à organiser le discours. On les choisit selon leur fonction : commencer, situer dans le temps, opposer, expliquer, ajouter ou conclure. Ils permettent de construire des phrases plus fluides et plus précises.",
+  "course": {
+   "intro": "Voici six grandes fonctions des connecteurs présentés dans les deux leçons.",
+   "points": [
+    {
+     "term": "Introduire et énumérer",
+     "meaning": "",
+     "rule": "קודם כול signifie « d’abord » et אחר כך signifie « ensuite » pour présenter des actions ou des idées dans l’ordre.",
+     "examples": [
+      {
+       "he": "קודם כול נאכל, אחר כך נצא לקניות.",
+       "fr": "D’abord, nous mangerons, puis nous irons faire les courses."
+      }
+     ]
+    },
+    {
+     "term": "Situer dans le temps",
+     "meaning": "",
+     "rule": "לפני signifie « avant » et אחרי signifie « après » pour situer une action par rapport à un moment ou à une autre action.",
+     "examples": [
+      {
+       "he": "אני שותה קפה לפני העבודה.",
+       "fr": "Je bois un café avant le travail."
+      },
+      {
+       "he": "אנחנו נחים אחרי הארוחה.",
+       "fr": "Nous nous reposons après le repas."
+      }
+     ]
+    },
+    {
+     "term": "Opposer",
+     "meaning": "",
+     "rule": "אבל signifie « mais » et relie deux idées opposées, tandis que למרות signifie « malgré » et se place devant un nom ou un groupe nominal.",
+     "examples": [
+      {
+       "he": "אני רוצה לצאת, אבל אני עייף.",
+       "fr": "Je veux sortir, mais je suis fatigué."
+      },
+      {
+       "he": "יצאנו לטיול למרות הגשם.",
+       "fr": "Nous sommes sortis nous promener malgré la pluie."
+      }
+     ]
+    },
+    {
+     "term": "Expliquer une raison",
+     "meaning": "",
+     "rule": "כי signifie « parce que » et introduit une proposition, tandis que בגלל signifie « à cause de » et introduit un nom ou un groupe nominal.",
+     "examples": [
+      {
+       "he": "אני נשאר בבית כי אני חולה.",
+       "fr": "Je reste à la maison parce que je suis malade."
+      },
+      {
+       "he": "החנות סגורה בגלל החג.",
+       "fr": "Le magasin est fermé à cause de la fête."
+      }
+     ]
+    },
+    {
+     "term": "Ajouter une information",
+     "meaning": "",
+     "rule": "גם signifie « aussi » et בנוסף לכך signifie « de plus » pour ajouter une information à ce qui est déjà dit.",
+     "examples": [
+      {
+       "he": "קניתי לחם וגם חלב.",
+       "fr": "J’ai acheté du pain et aussi du lait."
+      },
+      {
+       "he": "הדירה גדולה, ובנוסף לכך היא קרובה לעבודה.",
+       "fr": "L’appartement est grand et, de plus, il est près du travail."
+      }
+     ]
+    },
+    {
+     "term": "Conclure",
+     "meaning": "",
+     "rule": "בקיצור signifie « bref » et לסיכום signifie « en résumé » pour terminer un propos en retenant l’essentiel.",
+     "examples": [
+      {
+       "he": "בקיצור, היה כיף!",
+       "fr": "Bref, c’était super !"
+      },
+      {
+       "he": "לסיכום, אנחנו מרוצים מהדירה.",
+       "fr": "En résumé, nous sommes contents de l’appartement."
+      }
+     ]
+    }
+   ],
+   "note": "קודם כל et קודם כול sont deux graphies courantes de la même expression : « d’abord »."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.44",
+    "2.46"
+   ]
+  }
+ },
+ "concept:2.45": {
+  "type": "concept",
+  "concept": "2.45",
+  "short": "Exprimer une envie en hébreu",
+  "details": "Pour dire qu’on a envie de quelque chose, on utilise couramment יש לי חשק, בא לי ou מתחשק לי. Ces tournures ne se construisent pas comme un verbe français conjugué : לי indique ici la personne qui ressent l’envie. On peut ensuite préciser une chose avec un nom, ou une action avec un verbe à l’infinitif.",
+  "course": {
+   "intro": "Voici trois façons courantes de dire « j’ai envie » et les règles pour les construire.",
+   "points": [
+    {
+     "term": "יש לי חשק",
+     "meaning": "J’ai envie",
+     "rule": "Après יש לי חשק, on met ל devant un nom, ou on emploie un verbe à l’infinitif.",
+     "examples": [
+      {
+       "he": "יש לי חשק לגלידה.",
+       "fr": "J’ai envie d’une glace."
+      },
+      {
+       "he": "יש לי חשק לראות סרט.",
+       "fr": "J’ai envie de regarder un film."
+      }
+     ]
+    },
+    {
+     "term": "בא לי",
+     "meaning": "Ça me dit / j’ai envie",
+     "rule": "Après בא לי, on place directement un nom ou un verbe à l’infinitif.",
+     "examples": [
+      {
+       "he": "בא לי קפה.",
+       "fr": "J’ai envie d’un café."
+      },
+      {
+       "he": "בא לי לאכול פיצה.",
+       "fr": "J’ai envie de manger une pizza."
+      }
+     ]
+    },
+    {
+     "term": "מתחשק לי",
+     "meaning": "Il me prend l’envie / j’ai envie",
+     "rule": "Après מתחשק לי, on place directement un nom ou un verbe à l’infinitif.",
+     "examples": [
+      {
+       "he": "מתחשק לי תה.",
+       "fr": "J’ai envie d’un thé."
+      },
+      {
+       "he": "מתחשק לי ללכת לים.",
+       "fr": "J’ai envie d’aller à la mer."
+      }
+     ]
+    },
+    {
+     "term": "ל + pronom",
+     "meaning": "À moi, à toi…",
+     "rule": "La préposition ל se combine avec un pronom pour indiquer qui ressent l’envie.",
+     "examples": [
+      {
+       "he": "בא לך קפה?",
+       "fr": "Tu as envie d’un café ?"
+      }
+     ]
+    }
+   ],
+   "note": "Attention à la différence devant un nom : יש לי חשק לקפה, mais בא לי קפה et מתחשק לי קפה."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.45"
+   ]
+  }
+ },
+ "concept:2.47a": {
+  "type": "concept",
+  "concept": "2.47a",
+  "short": "Se perdre : ללכת לאיבוד",
+  "details": "Pour dire « se perdre », l’hébreu utilise l’expression ללכת לאיבוד, littéralement « aller à la perte ». Le verbe ללכת se conjugue selon le sujet et le temps. Le mot לאיבוד reste toujours invariable.",
+  "course": {
+   "intro": "Voici comment employer ללכת לאיבוד pour parler d’une personne qui se perd.",
+   "points": [
+    {
+     "term": "ללכת לאיבוד",
+     "meaning": "se perdre",
+     "rule": "Cette expression permet de dire qu’une personne ne retrouve plus son chemin.",
+     "examples": [
+      {
+       "he": "הלכתי לאיבוד בעיר.",
+       "fr": "Je me suis perdu en ville."
+      }
+     ]
+    },
+    {
+     "term": "Conjugaison",
+     "meaning": "",
+     "rule": "Seul ללכת se conjugue selon le sujet et le temps, tandis que לאיבוד ne change pas.",
+     "examples": [
+      {
+       "he": "הוא הולך לאיבוד בעיר.",
+       "fr": "Il se perd en ville."
+      },
+      {
+       "he": "בלי מפה נלך לאיבוד.",
+       "fr": "Sans carte, nous allons nous perdre."
+      }
+     ]
+    }
+   ],
+   "note": "Le « se » français ne se traduit pas par un mot séparé dans cette expression."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.47"
+   ]
+  }
+ },
+ "concept:2.47b": {
+  "type": "concept",
+  "concept": "2.47b",
+  "short": "Exprimer le soulagement avec לנשום לרווחה",
+  "details": "Pour dire « se sentir soulagé », l’hébreu utilise l’expression לנשום לרווחה, littéralement « respirer avec soulagement ». Cette expression n’a pas de forme pronominale : seul le verbe לנשום se conjugue, tandis que לרווחה reste inchangé.",
+  "course": {
+   "intro": "Voici comment exprimer le soulagement avec לנשום לרווחה.",
+   "points": [
+    {
+     "term": "לנשום לרווחה",
+     "meaning": "Se sentir soulagé, pousser un soupir de soulagement",
+     "rule": "Cette expression associe le verbe לנשום, « respirer », au mot לרווחה pour exprimer le soulagement.",
+     "examples": [
+      {
+       "he": "נשמתי לרווחה כשהילד הגיע הביתה.",
+       "fr": "J’ai poussé un soupir de soulagement quand l’enfant est rentré à la maison."
+      }
+     ]
+    },
+    {
+     "term": "Conjugaison",
+     "meaning": "",
+     "rule": "Le verbe לנשום se conjugue selon le sujet et le temps, tandis que לרווחה reste toujours inchangé.",
+     "examples": [
+      {
+       "he": "אנחנו נושמים לרווחה כי הכל בסדר.",
+       "fr": "Nous sommes soulagés parce que tout va bien."
+      }
+     ]
+    }
+   ],
+   "note": "Il n’y a pas de mot correspondant au « se » français dans cette expression."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "2.47"
+   ]
+  }
+ },
+ "concept:3.03a": {
+  "type": "concept",
+  "concept": "3.03a",
+  "short": "Partager : לחלק, לחלוק ou לשתף ?",
+  "details": "Le français « partager » correspond à plusieurs verbes en hébreu. לחלק signifie diviser en parts ou distribuer, tandis que לחלוק sert ici à partager quelque chose de concret avec quelqu’un. לשתף s’emploie pour faire participer quelqu’un à une expérience ou partager avec lui des sentiments, des idées ou des problèmes.",
+  "course": {
+   "intro": "Choisissez le verbe selon ce que vous partagez et la manière de le partager.",
+   "points": [
+    {
+     "term": "לחלק",
+     "meaning": "diviser, distribuer",
+     "rule": "לחלק s’utilise pour diviser quelque chose en plusieurs parts ou le distribuer à plusieurs personnes.",
+     "examples": [
+      {
+       "he": "אני מחלק את העוגה לשניים.",
+       "fr": "Je partage le gâteau en deux."
+      },
+      {
+       "he": "אני מחלק עוגיות לילדים.",
+       "fr": "Je distribue des biscuits aux enfants."
+      }
+     ]
+    },
+    {
+     "term": "לחלוק",
+     "meaning": "partager quelque chose avec quelqu’un",
+     "rule": "Pour partager un objet, un repas ou un espace, on utilise לחלוק, avec את devant la chose définie et עם devant la personne.",
+     "examples": [
+      {
+       "he": "אני רוצה לחלוק איתך את העוגה.",
+       "fr": "Je veux partager le gâteau avec toi."
+      },
+      {
+       "he": "אני חולק את החדר עם אחי.",
+       "fr": "Je partage la chambre avec mon frère."
+      }
+     ]
+    },
+    {
+     "term": "לשתף",
+     "meaning": "faire participer, partager une expérience ou des sentiments",
+     "rule": "לשתף s’utilise pour faire participer quelqu’un à une expérience ou lui faire part de sentiments, d’idées ou de problèmes.",
+     "examples": [
+      {
+       "he": "אני משתף את המשפחה בבעיות שלי.",
+       "fr": "Je partage mes problèmes avec ma famille."
+      }
+     ]
+    }
+   ],
+   "note": "Avec לחלוק, את introduit la chose définie que l’on partage ; avec לשתף, את peut introduire la personne à qui l’on se confie."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "3.03",
+    "3.04"
+   ]
+  }
+ },
+ "concept:3.07": {
+  "type": "concept",
+  "concept": "3.07",
+  "short": "De l’actif au pronominal ou au passif",
+  "details": "En hébreu, une même racine peut servir à former un verbe actif et un verbe pronominal, souvent en changeant de construction verbale, appelée binyan. Le passage de פיעל à התפעל peut exprimer une action sur soi ou un changement vécu par le sujet. Un participe passif peut aussi décrire l’état qui résulte d’une action.",
+  "course": {
+   "intro": "Voici quatre transformations qui permettent de comparer l’action et ce que vit le sujet.",
+   "points": [
+    {
+     "term": "לפרנס → להתפרנס",
+     "meaning": "subvenir aux besoins de quelqu’un → gagner sa vie",
+     "rule": "Le passage de פיעל à התפעל conserve la racine mais fait passer du fait de faire vivre quelqu’un au fait de gagner sa propre vie.",
+     "examples": [
+      {
+       "he": "אבא מפרנס את המשפחה.",
+       "fr": "Papa subvient aux besoins de la famille."
+      },
+      {
+       "he": "אמא מתפרנסת מעבודה בבית.",
+       "fr": "Maman gagne sa vie en travaillant à la maison."
+      }
+     ]
+    },
+    {
+     "term": "לפתח → להתפתח",
+     "meaning": "développer → se développer",
+     "rule": "La forme active indique que le sujet développe quelque chose, tandis que la forme pronominale indique que le sujet lui-même se développe.",
+     "examples": [
+      {
+       "he": "הילד מפתח רעיון למשחק.",
+       "fr": "L’enfant développe une idée de jeu."
+      },
+      {
+       "he": "הילד מתפתח מהר.",
+       "fr": "L’enfant se développe vite."
+      }
+     ]
+    },
+    {
+     "term": "למלא → להתמלא",
+     "meaning": "remplir → se remplir",
+     "rule": "La forme active présente celui qui remplit, tandis que la forme pronominale présente ce qui se remplit.",
+     "examples": [
+      {
+       "he": "אני ממלא את הכוס במים.",
+       "fr": "Je remplis le verre d’eau."
+      },
+      {
+       "he": "הכוס מתמלאת במים.",
+       "fr": "Le verre se remplit d’eau."
+      }
+     ]
+    },
+    {
+     "term": "להתיש → מותש",
+     "meaning": "épuiser → épuisé",
+     "rule": "Le participe passif décrit l’état du sujet qui résulte de l’action exprimée par le verbe actif.",
+     "examples": [
+      {
+       "he": "העבודה מתישה אותי.",
+       "fr": "Le travail m’épuise."
+      },
+      {
+       "he": "אני מותש אחרי העבודה.",
+       "fr": "Je suis épuisé après le travail."
+      }
+     ]
+    }
+   ],
+   "note": "La forme התפעל n’est pas automatiquement passive : son sens dépend du verbe."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "3.07"
+   ]
+  }
+ },
+ "concept:4.02": {
+  "type": "concept",
+  "concept": "4.02",
+  "short": "ה devant un verbe au présent",
+  "details": "Devant un verbe au présent, la lettre ה peut introduire une précision sur une personne ou une chose. Elle joue alors le rôle d’un pronom relatif, traduit par « qui » ou « que » en français, comme le préfixe ש. Cet emploi de ה est possible uniquement avec un verbe au présent.",
+  "course": {
+   "intro": "Voici comment reconnaître et utiliser ce ה relatif.",
+   "points": [
+    {
+     "term": "ה",
+     "meaning": "qui, que",
+     "rule": "Placé devant un verbe au présent, ה introduit une précision sur la personne ou la chose dont on parle.",
+     "examples": [
+      {
+       "he": "הילד היושב ליד הדלת הוא אחי.",
+       "fr": "Le garçon qui est assis près de la porte est mon frère."
+      }
+     ]
+    },
+    {
+     "term": "ה / ש",
+     "meaning": "qui, que",
+     "rule": "Devant un verbe au présent, le préfixe relatif ה joue le même rôle que le préfixe relatif ש.",
+     "examples": [
+      {
+       "he": "הילדה הגרה כאן היא חברה שלי.",
+       "fr": "La fille qui habite ici est une amie à moi."
+      },
+      {
+       "he": "הילדה שגרה כאן היא חברה שלי.",
+       "fr": "La fille qui habite ici est une amie à moi."
+      }
+     ]
+    },
+    {
+     "term": "Uniquement au présent",
+     "meaning": "",
+     "rule": "Le ה relatif s’emploie uniquement devant un verbe au présent, jamais devant un verbe au passé ou au futur.",
+     "examples": [
+      {
+       "he": "האישה העובדת בחנות היא אמא שלי.",
+       "fr": "La femme qui travaille dans le magasin est ma mère."
+      }
+     ]
+    }
+   ],
+   "note": "À distinguer du ה placé devant un nom, qui sert d’article défini : « le », « la » ou « les »."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.02"
+   ]
+  }
+ },
+ "concept:4.03a": {
+  "type": "concept",
+  "concept": "4.03a",
+  "short": "Trois expressions familières du quotidien",
+  "details": "בול, כולה et קטע sont très courants en hébreu parlé. בול exprime une correspondance exacte, tandis que כולה minimise l’importance d’une chose. קטע permet notamment de marquer l’étonnement ou d’évoquer une ambiance.",
+  "course": {
+   "intro": "Ces trois expressions donnent un ton familier aux échanges du quotidien.",
+   "points": [
+    {
+     "term": "בול",
+     "meaning": "exactement, pile",
+     "rule": "בול indique que quelque chose correspond exactement à ce qui convient ou à ce qui est attendu.",
+     "examples": [
+      {
+       "he": "החולצה הזאת מתאימה לך בול.",
+       "fr": "Cette chemise te va pile poil."
+      }
+     ]
+    },
+    {
+     "term": "כולה",
+     "meaning": "juste, seulement",
+     "rule": "כולה sert à minimiser l’importance de ce dont on parle.",
+     "examples": [
+      {
+       "he": "זה כולה משחק.",
+       "fr": "C’est juste un jeu."
+      }
+     ]
+    },
+    {
+     "term": "קטע",
+     "meaning": "un truc, une situation, une ambiance",
+     "rule": "קטע peut évoquer une situation ou une ambiance particulière et, dans איזה קטע, exprimer l’étonnement.",
+     "examples": [
+      {
+       "he": "איזה קטע, גם אתה קונה פה!",
+       "fr": "Tiens, toi aussi tu fais tes courses ici !"
+      }
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.03"
+   ]
+  }
+ },
+ "concept:4.03b": {
+  "type": "concept",
+  "concept": "4.03b",
+  "short": "Prêter et emprunter : argent et objets",
+  "details": "En hébreu, le choix du verbe dépend de ce qu’on prête ou emprunte : de l’argent ou un objet. Pour l’argent, on utilise ללוות et להלוות ; pour les objets, לשאול et להשאיל.",
+  "course": {
+   "intro": "Voici les quatre verbes à distinguer pour parler d’un prêt.",
+   "points": [
+    {
+     "term": "ללוות",
+     "meaning": "Emprunter de l’argent",
+     "rule": "On utilise ללוות quand on reçoit de l’argent qu’on devra rendre.",
+     "examples": [
+      {
+       "he": "אני צריך ללוות כסף מאחי.",
+       "fr": "J’ai besoin d’emprunter de l’argent à mon frère."
+      }
+     ]
+    },
+    {
+     "term": "להלוות",
+     "meaning": "Prêter de l’argent",
+     "rule": "On utilise להלוות quand on donne de l’argent que l’autre devra rendre.",
+     "examples": [
+      {
+       "he": "הוא הלווה לי כסף.",
+       "fr": "Il m’a prêté de l’argent."
+      }
+     ]
+    },
+    {
+     "term": "לשאול",
+     "meaning": "Emprunter un objet",
+     "rule": "On utilise לשאול quand on prend un objet pour un temps et qu’on doit le rendre.",
+     "examples": [
+      {
+       "he": "אני שואל ספר מהספרייה.",
+       "fr": "J’emprunte un livre à la bibliothèque."
+      }
+     ]
+    },
+    {
+     "term": "להשאיל",
+     "meaning": "Prêter un objet",
+     "rule": "On utilise להשאיל quand on laisse quelqu’un utiliser un objet qu’il devra rendre.",
+     "examples": [
+      {
+       "he": "אני משאיל את האופניים שלי לאחי.",
+       "fr": "Je prête mon vélo à mon frère."
+      }
+     ]
+    }
+   ],
+   "note": "Pour retenir la différence : celui qui emprunte reçoit, celui qui prête donne pour un temps."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.03"
+   ]
+  }
+ },
+ "concept:4.04": {
+  "type": "concept",
+  "concept": "4.04",
+  "short": "La racine secondaire augmentée",
+  "details": "Une racine secondaire, appelée שורש תנייני, est une nouvelle racine créée à partir d’un mot existant, souvent un nom. Une lettre supplémentaire, comme מ ou ת, devient une partie de cette nouvelle racine, généralement composée de quatre lettres. Le nouveau verbe garde un lien de sens avec le mot de départ et se conjugue selon les règles habituelles des verbes à quatre lettres.",
+  "course": {
+   "intro": "Voici comment une lettre supplémentaire permet de former de nouveaux verbes.",
+   "points": [
+    {
+     "term": "מחזור / למחזר / מיחזור",
+     "meaning": "cycle / recycler / recyclage",
+     "rule": "Le nom מחזור vient de la racine חזר, et son מ est conservé dans la nouvelle racine מחזר.",
+     "examples": [
+      {
+       "he": "אנחנו ממחזרים בקבוקים בבית.",
+       "fr": "Nous recyclons les bouteilles à la maison."
+      },
+      {
+       "he": "יש פח מיחזור ליד הבית.",
+       "fr": "Il y a un bac de recyclage près de la maison."
+      }
+     ]
+    },
+    {
+     "term": "לכתוב / לשכתב",
+     "meaning": "écrire / réécrire",
+     "rule": "L’ajout de ש à la racine כתב permet de former la racine secondaire שכתב.",
+     "examples": [
+      {
+       "he": "אני צריך לשכתב את המכתב.",
+       "fr": "Je dois réécrire la lettre."
+      }
+     ]
+    },
+    {
+     "term": "לרכז / למרכז",
+     "meaning": "concentrer, regrouper / centraliser, centrer",
+     "rule": "L’ajout de מ à la racine רכז permet de former la racine secondaire מרכז.",
+     "examples": [
+      {
+       "he": "אפשר למרכז את התמונה במסמך.",
+       "fr": "On peut centrer l’image dans le document."
+      }
+     ]
+    },
+    {
+     "term": "להגביר / לתגבר",
+     "meaning": "augmenter / renforcer",
+     "rule": "L’ajout de ת à la racine גבר permet de former la racine secondaire תגבר.",
+     "examples": [
+      {
+       "he": "צריך לתגבר את הצוות בחנות.",
+       "fr": "Il faut renforcer l’équipe du magasin."
+      }
+     ]
+    },
+    {
+     "term": "עברית / לעברת",
+     "meaning": "hébreu / hébraïser, adapter à l’hébreu",
+     "rule": "Le nom עברית sert à former la racine secondaire עברת, dans laquelle le ת devient une lettre de la racine.",
+     "examples": [
+      {
+       "he": "המשפחה רוצה לעברת את שם המשפחה.",
+       "fr": "La famille veut hébraïser son nom de famille."
+      }
+     ]
+    }
+   ],
+   "note": "La lettre ajoutée fait désormais partie de la racine : elle n’est plus un simple préfixe ou suffixe."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.04"
+   ]
+  }
+ },
+ "concept:4.05": {
+  "type": "concept",
+  "concept": "4.05",
+  "short": "Former des noms négatifs avec אי",
+  "details": "En hébreu, אי se place devant un nom pour exprimer l'absence ou le contraire de ce qu'il désigne. Il joue un rôle proche des préfixes français « in- », « im- », « dés- » ou « mal- ». L'ensemble forme un nom composé qui exprime une idée négative.",
+  "course": {
+   "intro": "Voici quatre noms courants formés avec אי.",
+   "points": [
+    {
+     "term": "אי נוחות",
+     "meaning": "inconfort, gêne",
+     "rule": "Devant נוחות, qui signifie « confort », אי exprime l'absence de confort.",
+     "examples": [
+      {
+       "he": "הכיסא הזה גורם לי אי נוחות.",
+       "fr": "Cette chaise me cause de l'inconfort."
+      }
+     ]
+    },
+    {
+     "term": "אי הסכמה",
+     "meaning": "désaccord",
+     "rule": "Devant הסכמה, qui signifie « accord », אי indique l'absence d'accord.",
+     "examples": [
+      {
+       "he": "יש בינינו אי הסכמה על המחיר.",
+       "fr": "Nous sommes en désaccord sur le prix."
+      }
+     ]
+    },
+    {
+     "term": "אי הבנה",
+     "meaning": "malentendu, incompréhension",
+     "rule": "Devant הבנה, qui signifie « compréhension », אי indique un manque de compréhension.",
+     "examples": [
+      {
+       "he": "הייתה אי הבנה לגבי שעת הארוחה.",
+       "fr": "Il y a eu un malentendu sur l'heure du repas."
+      }
+     ]
+    },
+    {
+     "term": "אי צדק",
+     "meaning": "injustice",
+     "rule": "Devant צדק, qui signifie « justice », אי exprime l'absence de justice.",
+     "examples": [
+      {
+       "he": "זה אי צדק לשלם לה פחות.",
+       "fr": "C'est une injustice de la payer moins."
+      }
+     ]
+    }
+   ],
+   "note": "אי sert ici à former un nom négatif, et non à nier une phrase entière."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.05"
+   ]
+  }
+ },
+ "concept:4.08": {
+  "type": "concept",
+  "concept": "4.08",
+  "short": "חיב : engagement, obligation et facturation",
+  "details": "En hébreu, une racine de trois lettres permet de former plusieurs mots aux sens liés. Avec la racine חיב, on forme notamment להתחייב, « s’engager », et לחייב, « obliger » ou « débiter ». Ces verbes donnent les noms התחייבות, « engagement », et חיוב, « débit » ou « facturation ».",
+  "course": {
+   "intro": "Voici les mots à distinguer selon qu’on parle d’un engagement, d’une obligation ou d’un paiement.",
+   "points": [
+    {
+     "term": "להתחייב",
+     "meaning": "s’engager",
+     "rule": "À la forme hitpael, ce verbe exprime le fait de prendre un engagement et peut être suivi d’un infinitif introduit par ל.",
+     "examples": [
+      {
+       "he": "התחייבתי להחזיר את הספר מחר.",
+       "fr": "Je me suis engagé à rendre le livre demain."
+      }
+     ]
+    },
+    {
+     "term": "התחייבות",
+     "meaning": "engagement",
+     "rule": "Ce nom est formé à partir de להתחייב et désigne l’engagement pris.",
+     "examples": [
+      {
+       "he": "המנוי הזה הוא ללא התחייבות.",
+       "fr": "Cet abonnement est sans engagement."
+      }
+     ]
+    },
+    {
+     "term": "לחייב",
+     "meaning": "obliger ; débiter, facturer",
+     "rule": "À la forme piel, ce verbe signifie imposer une obligation ou porter une somme à payer sur un compte ou une carte.",
+     "examples": [
+      {
+       "he": "העבודה מחייבת אותי לקום מוקדם.",
+       "fr": "Le travail m’oblige à me lever tôt."
+      },
+      {
+       "he": "החנות חייבה את כרטיס האשראי שלי.",
+       "fr": "Le magasin a débité ma carte bancaire."
+      }
+     ]
+    },
+    {
+     "term": "חיוב",
+     "meaning": "débit, facturation",
+     "rule": "Ce nom est formé à partir de לחייב et désigne, dans un contexte financier, un débit ou une facturation.",
+     "examples": [
+      {
+       "he": "יש חיוב חדש בחשבון שלי.",
+       "fr": "Il y a un nouveau débit sur mon compte."
+      }
+     ]
+    }
+   ],
+   "note": "Une même racine donne donc des sens liés, mais le contexte permet de distinguer l’engagement personnel, l’obligation et la facturation."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.08"
+   ]
+  }
+ },
+ "concept:4.09": {
+  "type": "concept",
+  "concept": "4.09",
+  "short": "Le préfixe תת : sous- ou sub-",
+  "details": "Le préfixe תת exprime l’idée de « sous », « inférieur » ou « sub- ». Il s’ajoute à un nom ou à un adjectif, souvent avec un trait d’union, pour former un nouveau mot. Il peut indiquer une position physique inférieure ou un état en dessous d’une certaine norme.",
+  "course": {
+   "intro": "Voici quatre mots courants pour comprendre le sens de ce préfixe.",
+   "points": [
+    {
+     "term": "תת-מודע",
+     "meaning": "subconscient",
+     "rule": "Dans ce nom, תת indique ce qui se situe sous le niveau conscient.",
+     "examples": [
+      {
+       "he": "זה בא מהתת-מודע שלי.",
+       "fr": "Cela vient de mon subconscient."
+      }
+     ]
+    },
+    {
+     "term": "תת-תזונה",
+     "meaning": "sous-alimentation",
+     "rule": "Dans ce nom, תת indique une alimentation insuffisante par rapport aux besoins.",
+     "examples": [
+      {
+       "he": "הילד סובל מתת-תזונה.",
+       "fr": "L’enfant souffre de sous-alimentation."
+      }
+     ]
+    },
+    {
+     "term": "תת-ימי",
+     "meaning": "sous-marin",
+     "rule": "Dans cet adjectif, תת indique une position sous la mer.",
+     "examples": [
+      {
+       "he": "אנחנו רואים סרט על העולם התת-ימי.",
+       "fr": "Nous regardons un film sur le monde sous-marin."
+      }
+     ]
+    },
+    {
+     "term": "תת-קרקעי",
+     "meaning": "souterrain",
+     "rule": "Dans cet adjectif, תת indique une position sous la terre.",
+     "examples": [
+      {
+       "he": "יש חניון תת-קרקעי ליד הבית.",
+       "fr": "Il y a un parking souterrain près de la maison."
+      }
+     ]
+    }
+   ],
+   "note": "תת se prononce « tat » ; le trait d’union hébraïque s’appelle le makaf."
+  },
+  "chapitres2_4": {
+   "statut": "nouvelle",
+   "lecons": [
+    "4.09"
+   ]
+  }
+ },
+ "concept:1.23": {
+  "type": "concept",
+  "concept": "1.23",
+  "short": "יכול au passé : formes et emplois",
+  "details": "Au passé, יכול (« pouvoir ») a une conjugaison particulière dont les formes sont à apprendre par cœur. Selon le contexte, ces formes signifient « avoir pu » ou « pouvoir » à l’imparfait. On peut aussi exprimer une capacité passée avec להיות au passé suivi de יכול.",
+  "course": {
+   "intro": "Voici les formes à retenir pour dire ce qu’une personne a pu ou n’a pas pu faire.",
+   "points": [
+    {
+     "term": "יכולתי",
+     "meaning": "j’ai pu",
+     "rule": "Avec אני, on utilise יכולתי au masculin comme au féminin.",
+     "examples": [
+      {
+       "he": "לא יכולתי לבוא לעבודה.",
+       "fr": "Je n’ai pas pu venir au travail."
+      }
+     ]
+    },
+    {
+     "term": "יכולת",
+     "meaning": "tu as pu",
+     "rule": "Avec אתה et את, la forme יכולת s’écrit de la même façon sans voyelles, mais se prononce différemment au masculin et au féminin.",
+     "examples": [
+      {
+       "he": "אתה יכולת לבוא.",
+       "fr": "Tu as pu venir."
+      },
+      {
+       "he": "את יכולת לנוח בבית.",
+       "fr": "Tu as pu te reposer à la maison."
+      }
+     ]
+    },
+    {
+     "term": "יכל / יכול",
+     "meaning": "il a pu",
+     "rule": "Avec הוא, on rencontre les écritures יכל et יכול selon les ouvrages, sans différence de sens ni d’usage.",
+     "examples": [
+      {
+       "he": "הוא לא יכל לסיים את העבודה.",
+       "fr": "Il n’a pas pu terminer le travail."
+      }
+     ]
+    },
+    {
+     "term": "יכלה",
+     "meaning": "elle a pu",
+     "rule": "Avec היא, on utilise la forme יכלה.",
+     "examples": [
+      {
+       "he": "היא לא יכלה לבוא לארוחה.",
+       "fr": "Elle n’a pas pu venir au repas."
+      }
+     ]
+    },
+    {
+     "term": "יכולנו",
+     "meaning": "nous avons pu",
+     "rule": "Avec אנחנו, on utilise יכולנו au masculin comme au féminin.",
+     "examples": [
+      {
+       "he": "יכולנו לאכול יחד בבית.",
+       "fr": "Nous avons pu manger ensemble à la maison."
+      }
+     ]
+    },
+    {
+     "term": "יכולתם / יכולתן / יכלו",
+     "meaning": "vous avez pu / ils ou elles ont pu",
+     "rule": "Au pluriel, on utilise יכולתם avec אתם, יכולתן avec אתן et יכלו avec הם ou הן.",
+     "examples": [
+      {
+       "he": "אתם לא יכולתם לבוא.",
+       "fr": "Vous n’avez pas pu venir."
+      },
+      {
+       "he": "אתן יכולתן לנוח בבית.",
+       "fr": "Vous avez pu vous reposer à la maison."
+      },
+      {
+       "he": "הם לא יכלו לפתוח את הדלת.",
+       "fr": "Ils n’ont pas pu ouvrir la porte."
+      },
+      {
+       "he": "הן יכלו לאכול יחד.",
+       "fr": "Elles ont pu manger ensemble."
+      }
+     ]
+    },
+    {
+     "term": "Deux sens au passé",
+     "meaning": "",
+     "rule": "Selon le contexte, les formes de יכול au passé se traduisent par « j’ai pu », « tu as pu », etc., ou par « je pouvais », « tu pouvais », etc.",
+     "examples": [
+      {
+       "he": "כשהייתי ילד, יכולתי לשחק בחוץ כל יום.",
+       "fr": "Quand j’étais enfant, je pouvais jouer dehors tous les jours."
+      }
+     ],
+     "ajout": "2.01"
+    },
+    {
+     "term": "היה יכול",
+     "meaning": "il pouvait / il a pu",
+     "rule": "Pour exprimer une capacité passée, on peut aussi employer להיות au passé suivi de יכול, en accordant les deux formes avec le sujet.",
+     "examples": [
+      {
+       "he": "הוא היה יכול לעזור בבית.",
+       "fr": "Il pouvait aider à la maison."
+      },
+      {
+       "he": "היא היתה יכולה לבוא לארוחה.",
+       "fr": "Elle pouvait venir au repas."
+      }
+     ],
+     "ajout": "2.01"
+    }
+   ],
+   "note": "Attention : la leçon donne יכולה pour « elle pouvait », mais cette forme s’emploie normalement au présent ; au passé, retenez יכלה ou היתה יכולה."
+  },
+  "chapitre1": {
+   "statut": "nouvelle",
+   "lecons": [
+    "1.23"
+   ]
+  },
+  "note_ajout_2.01": "Attention : la leçon donne יכולה pour « elle pouvait », mais cette forme s’emploie normalement au présent ; au passé, retenez יכלה ou היתה יכולה.",
+  "chapitres2_4": {
+   "statut": "enrichie",
+   "lecons": [
+    "2.01"
+   ],
+   "short_avant": "יכול au passé : une conjugaison particulière",
+   "details_avant": "Au passé, le verbe יכול (« pouvoir ») a une conjugaison particulière, qui ne suit pas le modèle régulier. On retrouve souvent le son « o » dans ses formes. Il faut donc les apprendre par cœur."
+  }
+ },
+ "concept:1.11b": {
+  "type": "concept",
+  "concept": "1.11b",
+  "short": "Pendant et pendant que : durée, événement, simultanéité",
+  "details": "Pour dire « pendant », on utilise במשך devant une durée et ב devant un événement, comme les vacances ou un cours. Pour dire « pendant que », on utilise בזמן ש devant une action qui se déroule en même temps qu’une autre.",
+  "course": {
+   "intro": "Le choix dépend de ce qui suit : une durée ou un événement.",
+   "points": [
+    {
+     "term": "במשך",
+     "meaning": "pendant",
+     "rule": "במשך se place devant une durée précise pour indiquer combien de temps une action dure.",
+     "examples": [
+      {
+       "he": "למדתי עברית במשך שנתיים.",
+       "fr": "J’ai appris l’hébreu pendant deux ans."
+      }
+     ]
+    },
+    {
+     "term": "ב",
+     "meaning": "pendant",
+     "rule": "ב se place devant un événement pour indiquer à quel moment une action a lieu.",
+     "examples": [
+      {
+       "he": "נחתי בחופשה.",
+       "fr": "Je me suis reposée pendant les vacances."
+      }
+     ]
+    },
+    {
+     "term": "בזמן ש",
+     "meaning": "pendant que",
+     "rule": "בזמן ש introduit une action qui se déroule en même temps qu’une autre, tandis que במשך est suivi d’une durée.",
+     "examples": [
+      {
+       "he": "הם ישנו בזמן שעבדתי.",
+       "fr": "Ils dormaient pendant que je travaillais."
+      }
+     ],
+     "ajout": "2.13"
+    }
+   ],
+   "note": "ב s’attache directement au mot qui suit, tandis que במשך s’écrit séparément. Dans בזמן ש, ש s’attache au mot qui suit, tandis que בזמן reste séparé."
+  },
+  "chapitre1": {
+   "statut": "nouvelle",
+   "lecons": [
+    "1.11"
+   ]
+  },
+  "note_ajout_2.13": "Dans בזמן ש, ש s’attache au mot qui suit, tandis que בזמן reste séparé.",
+  "chapitres2_4": {
+   "statut": "enrichie",
+   "lecons": [
+    "2.13"
+   ],
+   "short_avant": "Pendant : במשך ou ב ?",
+   "details_avant": "Pour dire « pendant », on utilise במשך devant une durée précise. Devant un événement, comme les vacances ou un cours, on utilise la préposition ב."
+  }
+ },
+ "concept:1.08": {
+  "type": "concept",
+  "concept": "1.08",
+  "short": "Exprimer la possession au passé et au futur",
+  "details": "En hébreu, « avoir » au passé et au futur s’exprime avec le verbe être (להיות) au temps voulu et la préposition ל, adaptée au possesseur. Le verbe s’accorde en genre et en nombre avec la chose possédée, et non avec le possesseur. Au passé, on emploie היה, היתה ou היו ; au futur, יהיה, תהיה ou יהיו, selon que la chose possédée est au masculin singulier, au féminin singulier ou au pluriel.",
+  "course": {
+   "intro": "Pour dire qui avait quoi, on choisit la forme du verbe selon la chose possédée.",
+   "points": [
+    {
+     "term": "La tournure de possession",
+     "meaning": "",
+     "rule": "On associe le verbe להיות au passé à la préposition ל, adaptée au possesseur ou placée devant son nom.",
+     "examples": [
+      {
+       "he": "היה לרוני ספר.",
+       "fr": "Rony avait un livre."
+      }
+     ]
+    },
+    {
+     "term": "היה",
+     "meaning": "avais, avait…",
+     "rule": "On utilise היה quand la chose possédée est un nom masculin singulier.",
+     "examples": [
+      {
+       "he": "היה לי ספר.",
+       "fr": "J’avais un livre."
+      }
+     ]
+    },
+    {
+     "term": "היתה",
+     "meaning": "avais, avait…",
+     "rule": "On utilise היתה quand la chose possédée est un nom féminin singulier.",
+     "examples": [
+      {
+       "he": "היתה לי עוגה.",
+       "fr": "J’avais un gâteau."
+      }
+     ]
+    },
+    {
+     "term": "היו",
+     "meaning": "avais, avait…",
+     "rule": "On utilise היו quand les choses ou les personnes possédées sont au pluriel, au masculin comme au féminin.",
+     "examples": [
+      {
+       "he": "לחנה היו חברים.",
+       "fr": "Hanna avait des amis."
+      }
+     ]
+    },
+    {
+     "term": "יהיה",
+     "meaning": "aurai, auras, aura…",
+     "rule": "Pour exprimer la possession au futur avec une chose au masculin singulier, on utilise יהיה avec la préposition ל adaptée au possesseur.",
+     "examples": [
+      {
+       "he": "יהיה לי ספר.",
+       "fr": "J’aurai un livre."
+      }
+     ],
+     "ajout": "2.07"
+    },
+    {
+     "term": "תהיה",
+     "meaning": "aurai, auras, aura…",
+     "rule": "Pour exprimer la possession au futur avec une chose au féminin singulier, on utilise תהיה avec la préposition ל adaptée au possesseur.",
+     "examples": [
+      {
+       "he": "תהיה לנו דירה.",
+       "fr": "Nous aurons un appartement."
+      }
+     ],
+     "ajout": "2.07"
+    },
+    {
+     "term": "יהיו",
+     "meaning": "aurai, auras, aura…",
+     "rule": "Pour exprimer la possession au futur avec des choses ou des personnes au pluriel, on utilise יהיו avec la préposition ל adaptée au possesseur.",
+     "examples": [
+      {
+       "he": "יהיו לדנה מבחנים.",
+       "fr": "Dana aura des examens."
+      }
+     ],
+     "ajout": "2.07"
+    }
+   ],
+   "note": "Pour choisir la forme du verbe, on tient compte du genre du nom en hébreu, pas de celui de sa traduction française."
+  },
+  "chapitre1": {
+   "statut": "nouvelle",
+   "lecons": [
+    "1.08"
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "enrichie",
+   "lecons": [
+    "2.07"
+   ],
+   "short_avant": "Exprimer la possession au passé",
+   "details_avant": "En hébreu, « avoir » au passé s’exprime par une tournure particulière : le verbe être (להיות) au passé, avec la préposition ל qui indique le possesseur. Cette préposition prend différentes formes selon la personne : לי, לך, לו, etc. Le verbe s’accorde avec la chose possédée, et non avec le possesseur : היה au masculin singulier, היתה au féminin singulier et היו au pluriel."
+  }
+ },
+ "concept:1.20": {
+  "type": "concept",
+  "concept": "1.20",
+  "short": "לכאוב : l’accord au présent et au passé",
+  "details": "Pour dire qu’on a mal, on utilise לכאוב avec la préposition ל, qui indique la personne qui ressent la douleur. Le verbe s’accorde avec la partie du corps, et non avec cette personne. Au présent, les parties du corps féminines de forme duelle demandent le féminin pluriel כואבות. Au passé, on utilise כאב au masculin singulier, כאבה au féminin singulier et כאבו au pluriel, y compris pour les formes duelles.",
+  "course": {
+   "intro": "Voici comment construire une phrase pour dire où l’on a mal.",
+   "points": [
+    {
+     "term": "לכאוב + ל",
+     "meaning": "faire mal à",
+     "rule": "La préposition ל change de forme selon la personne qui ressent la douleur.",
+     "examples": [
+      {
+       "he": "כואב לי הראש.",
+       "fr": "J’ai mal à la tête."
+      },
+      {
+       "he": "כואב לו הראש.",
+       "fr": "Il a mal à la tête."
+      },
+      {
+       "he": "כואב לה הראש.",
+       "fr": "Elle a mal à la tête."
+      }
+     ]
+    },
+    {
+     "term": "כואב",
+     "meaning": "fait mal — masculin singulier",
+     "rule": "Au présent, on emploie כואב lorsque la partie du corps est un nom masculin singulier.",
+     "examples": [
+      {
+       "he": "כואב לי הגב.",
+       "fr": "J’ai mal au dos."
+      }
+     ]
+    },
+    {
+     "term": "כואבת",
+     "meaning": "fait mal — féminin singulier",
+     "rule": "Au présent, on emploie כואבת lorsque la partie du corps est un nom féminin singulier.",
+     "examples": [
+      {
+       "he": "כואבת לה הבטן.",
+       "fr": "Elle a mal au ventre."
+      }
+     ]
+    },
+    {
+     "term": "כואבות",
+     "meaning": "font mal — féminin pluriel",
+     "rule": "Les parties du corps féminines qui ont une forme duelle, indiquant une paire, demandent le verbe au féminin pluriel.",
+     "examples": [
+      {
+       "he": "כואבות לי האוזניים.",
+       "fr": "J’ai mal aux oreilles."
+      },
+      {
+       "he": "כואבות לו הרגליים.",
+       "fr": "Il a mal aux jambes."
+      }
+     ]
+    },
+    {
+     "term": "כאב",
+     "meaning": "a fait mal — masculin singulier",
+     "rule": "Au passé aussi, le verbe s’accorde avec la partie du corps et prend la forme כאב au masculin singulier.",
+     "examples": [
+      {
+       "he": "אתמול כאב לו הגב.",
+       "fr": "Hier, il a eu mal au dos."
+      }
+     ]
+    },
+    {
+     "term": "כאבה",
+     "meaning": "a fait mal — féminin singulier",
+     "rule": "Au passé, on emploie כאבה lorsque la partie du corps est un nom féminin singulier.",
+     "examples": [
+      {
+       "he": "אתמול כאבה לי הבטן.",
+       "fr": "Hier, j’ai eu mal au ventre."
+      }
+     ],
+     "ajout": "2.25"
+    },
+    {
+     "term": "כאבו",
+     "meaning": "ont fait mal — pluriel",
+     "rule": "Au passé, on emploie כאבו lorsque la partie du corps est au pluriel, au masculin comme au féminin, y compris pour les formes duelles.",
+     "examples": [
+      {
+       "he": "אתמול כאבו לי העיניים.",
+       "fr": "Hier, j’ai eu mal aux yeux."
+      }
+     ],
+     "ajout": "2.25"
+    }
+   ],
+   "note": "Apprenez le genre avec chaque nom de partie du corps : toutes les parties du corps ne sont pas féminines."
+  },
+  "chapitre1": {
+   "statut": "nouvelle",
+   "lecons": [
+    "1.20"
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "enrichie",
+   "lecons": [
+    "2.25"
+   ],
+   "short_avant": "Exprimer la douleur avec לכאוב",
+   "details_avant": "Pour dire qu’on a mal, on utilise le verbe לכאוב avec la préposition ל, qui indique la personne qui ressent la douleur. La partie du corps est le sujet : le verbe s’accorde donc avec elle en genre et en nombre. Certaines parties du corps qui vont par deux ont une forme duelle et demandent un accord au féminin pluriel."
+  }
+ },
+ "concept:0.19": {
+  "type": "concept",
+  "concept": "0.19",
+  "short": "Les nombres cardinaux : accord, place et état construit",
+  "details": "Les nombres cardinaux s'accordent avec le genre du nom ; pour compter sans nom, on emploie le féminin. Un se place après le nom, les autres nombres avant, et deux prend alors une forme courte. Les dizaines se combinent avec les unités grâce à ו ; les centaines et les milliers ont leurs propres formes, dont מאתיים et אלפיים. Devant un nom défini, on emploie l'état construit : de 3 à 10, la terminaison masculine change, tandis que la forme féminine reste identique.",
+  "course": {
+   "intro": "Le nombre s'accorde avec le genre du nom compté. Attention : de 3 à 10, c'est la forme en ה qui va avec un nom masculin. Pour compter (un, deux, trois…), on emploie le féminin.",
+   "points": [
+    {
+     "term": "accord en genre",
+     "meaning": "",
+     "rule": "Le nombre prend la forme du genre du nom compté.",
+     "examples": [
+      {
+       "he": "שלושה ילדים",
+       "fr": "trois enfants",
+       "tokens": [
+        "שלושה",
+        "ילדים"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "ארבע מיטות",
+       "fr": "quatre lits",
+       "tokens": [
+        "ארבע",
+        "מיטות"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אחד / אחת",
+     "meaning": "un / une",
+     "rule": "Un se place après le nom.",
+     "examples": [
+      {
+       "he": "ספר אחד",
+       "fr": "un livre",
+       "tokens": [
+        "ספר",
+        "אחד"
+       ],
+       "roles": {
+        "nombre": [
+         1
+        ],
+        "nom": [
+         0
+        ]
+       }
+      },
+      {
+       "he": "עוגה אחת",
+       "fr": "un gâteau",
+       "tokens": [
+        "עוגה",
+        "אחת"
+       ],
+       "roles": {
+        "nombre": [
+         1
+        ],
+        "nom": [
+         0
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "שני / שתי",
+     "meaning": "deux, devant un nom",
+     "rule": "Les autres nombres se placent avant le nom ; deux prend alors la forme courte.",
+     "examples": [
+      {
+       "he": "שני ספרים",
+       "fr": "deux livres",
+       "tokens": [
+        "שני",
+        "ספרים"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "שתי עוגות",
+       "fr": "deux gâteaux",
+       "tokens": [
+        "שתי",
+        "עוגות"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "dizaine + ו + unité",
+     "meaning": "",
+     "rule": "On relie l'unité à la dizaine par ו, au genre du nom.",
+     "examples": [
+      {
+       "he": "עשרים ואחת",
+       "fr": "vingt et un (fém.)",
+       "tokens": [
+        "עשרים",
+        "ואחת"
+       ],
+       "roles": {
+        "nombre": [
+         0,
+         1
+        ]
+       }
+      },
+      {
+       "he": "עשרים ואחד",
+       "fr": "vingt et un (masc.)",
+       "tokens": [
+        "עשרים",
+        "ואחד"
+       ],
+       "roles": {
+        "nombre": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "מאות",
+     "meaning": "centaines",
+     "rule": "Pour former les centaines à partir de 300, on place un chiffre au féminin devant מאות.",
+     "examples": [
+      {
+       "he": "המיטה עולה חמש מאות שקלים.",
+       "fr": "Le lit coûte cinq cents shekels."
+      }
+     ],
+     "ajout": "1.16"
+    },
+    {
+     "term": "אלפים",
+     "meaning": "milliers",
+     "rule": "Pour former les milliers à partir de 3000, on place un chiffre au masculin devant אלפים, sous sa forme de liaison.",
+     "examples": [
+      {
+       "he": "המחשב עולה שלושת אלפים שקלים.",
+       "fr": "L’ordinateur coûte trois mille shekels."
+      }
+     ],
+     "ajout": "1.16"
+    },
+    {
+     "term": "מאתיים / אלפיים",
+     "meaning": "deux cents / deux mille",
+     "rule": "Les nombres 200 et 2000 ont des formes spéciales au duel, reconnaissables à leur terminaison יים.",
+     "examples": [
+      {
+       "he": "השולחן עולה מאתיים שקלים.",
+       "fr": "La table coûte deux cents shekels."
+      },
+      {
+       "he": "המחשב עולה אלפיים שקלים.",
+       "fr": "L’ordinateur coûte deux mille shekels."
+      }
+     ],
+     "ajout": "1.16"
+    },
+    {
+     "term": "État construit",
+     "meaning": "",
+     "rule": "Devant un nom défini par ה ou par un suffixe possessif, le nombre prend sa forme construite, sans recevoir lui-même l'article ה.",
+     "examples": [
+      {
+       "he": "שני הספרים על השולחן.",
+       "fr": "Les deux livres sont sur la table."
+      },
+      {
+       "he": "שתי המחברות בתיק.",
+       "fr": "Les deux cahiers sont dans le sac."
+      },
+      {
+       "he": "שני אחיי בבית.",
+       "fr": "Mes deux frères sont à la maison."
+      }
+     ],
+     "ajout": "2.48"
+    },
+    {
+     "term": "De 3 à 10 au masculin défini",
+     "meaning": "",
+     "rule": "À l'état construit, les nombres masculins de 3 à 10 remplacent leur ה final par ת.",
+     "examples": [
+      {
+       "he": "שלושת הילדים בבית.",
+       "fr": "Les trois enfants sont à la maison."
+      },
+      {
+       "he": "חמשת האחים שלי באים למסיבה.",
+       "fr": "Mes cinq frères viennent à la fête."
+      }
+     ],
+     "ajout": "2.48"
+    },
+    {
+     "term": "De 3 à 10 au féminin défini",
+     "meaning": "",
+     "rule": "Au féminin, les nombres de 3 à 10 gardent la même forme à l'état construit.",
+     "examples": [
+      {
+       "he": "שלוש הבנות שלי בבית.",
+       "fr": "Mes trois filles sont à la maison."
+      },
+      {
+       "he": "ארבע העוגות על השולחן.",
+       "fr": "Les quatre gâteaux sont sur la table."
+      }
+     ],
+     "ajout": "2.48"
+    }
+   ],
+   "tables": [
+    {
+     "title": "De 1 à 19",
+     "columns": [
+      "",
+      "féminin",
+      "masculin"
+     ],
+     "rows": [
+      [
+       "1",
+       "אחת",
+       "אחד"
+      ],
+      [
+       "2",
+       "שתיים",
+       "שניים"
+      ],
+      [
+       "3",
+       "שלוש",
+       "שלושה"
+      ],
+      [
+       "4",
+       "ארבע",
+       "ארבעה"
+      ],
+      [
+       "5",
+       "חמש",
+       "חמישה"
+      ],
+      [
+       "6",
+       "שש",
+       "שישה"
+      ],
+      [
+       "7",
+       "שבע",
+       "שבעה"
+      ],
+      [
+       "8",
+       "שמונה",
+       "שמונה"
+      ],
+      [
+       "9",
+       "תשע",
+       "תשעה"
+      ],
+      [
+       "10",
+       "עשר",
+       "עשרה"
+      ],
+      [
+       "11",
+       "אחת עשרה",
+       "אחד עשר"
+      ],
+      [
+       "12",
+       "שתים עשרה",
+       "שנים עשר"
+      ],
+      [
+       "13",
+       "שלוש עשרה",
+       "שלושה עשר"
+      ],
+      [
+       "14",
+       "ארבע עשרה",
+       "ארבעה עשר"
+      ],
+      [
+       "15",
+       "חמש עשרה",
+       "חמישה עשר"
+      ],
+      [
+       "16",
+       "שש עשרה",
+       "שישה עשר"
+      ],
+      [
+       "17",
+       "שבע עשרה",
+       "שבעה עשר"
+      ],
+      [
+       "18",
+       "שמונה עשרה",
+       "שמונה עשר"
+      ],
+      [
+       "19",
+       "תשע עשרה",
+       "תשעה עשר"
+      ]
+     ]
+    },
+    {
+     "title": "Dizaines et cent (même forme aux deux genres)",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "20",
+       "עשרים"
+      ],
+      [
+       "30",
+       "שלושים"
+      ],
+      [
+       "40",
+       "ארבעים"
+      ],
+      [
+       "50",
+       "חמישים"
+      ],
+      [
+       "60",
+       "שישים"
+      ],
+      [
+       "70",
+       "שבעים"
+      ],
+      [
+       "80",
+       "שמונים"
+      ],
+      [
+       "90",
+       "תשעים"
+      ],
+      [
+       "100",
+       "מאה"
+      ]
+     ]
+    }
+   ],
+   "note": ""
+  },
+  "chapitre1": {
+   "statut": "enrichie",
+   "lecons": [
+    "1.16"
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "enrichie",
+   "lecons": [
+    "2.48"
+   ],
+   "short_avant": "Les nombres cardinaux : accord et place",
+   "details_avant": "Le nombre s'accorde avec le genre du nom compté. Attention : de 3 à 10, c'est la forme en ה qui va avec un nom masculin. Pour compter (un, deux, trois…), on emploie le féminin. accord en genre : Le nombre prend la forme du genre du nom compté. אחד / אחת : un / une : Un se place après le nom. שני / שתי : deux, devant un nom : Les autres nombres se placent avant le nom ; deux prend alors la forme courte. dizaine + ו + unité : On relie l'unité à la dizaine par ו, au genre du nom. De 1 à 19 : 1 אחת אחד ; 2 שתיים שניים ; 3 שלוש שלושה ; 4 ארבע ארבעה ; 5 חמש חמישה ; 6 שש שישה ; 7 שבע שבעה ; 8 שמונה שמונה ; 9 תשע תשעה ; 10 עשר עשרה ; 11 אחת עשרה אחד עשר ; 12 שתים עשרה שנים עשר ; 13 שלוש עשרה שלושה עשר ; 14 ארבע עשרה ארבעה עשר ; 15 חמש עשרה חמישה עשר ; 16 שש עשרה שישה עשר ; 17 שבע עשרה שבעה עשר ; 18 שמונה עשרה שמונה עשר ; 19 תשע עשרה תשעה עשר. Dizaines et cent (même forme aux deux genres) : 20 עשרים ; 30 שלושים ; 40 ארבעים ; 50 חמישים ; 60 שישים ; 70 שבעים ; 80 שמונים ; 90 תשעים ; 100 מאה."
+  }
+ },
+ "concept:1.19": {
+  "type": "concept",
+  "concept": "1.19",
+  "short": "Le פועל : passif et participes adjectifs",
+  "details": "Le binyan פועל est le passif de פיעל : il exprime une action reçue ou son résultat. Au présent, ses participes commencent par מ et servent très souvent d'adjectifs, accordés en genre et en nombre avec le nom ou le sujet. Ce binyan n'a pas d'infinitif. Dans son emploi verbal courant, il s'utilise surtout à la troisième personne.",
+  "course": {
+   "intro": "Pour utiliser ces participes, il faut reconnaître leur construction et choisir la bonne forme d'accord.",
+   "points": [
+    {
+     "term": "Construction",
+     "meaning": "",
+     "rule": "Le participe passé correspondant à un verbe de forme פיעל se construit à partir de sa racine avec le préfixe מ.",
+     "examples": [
+      {
+       "he": "הבית מסודר.",
+       "fr": "La maison est rangée."
+      }
+     ]
+    },
+    {
+     "term": "Un emploi d'adjectif",
+     "meaning": "",
+     "rule": "Le participe passé s'utilise comme un adjectif pour décrire l'état du nom ou du sujet.",
+     "examples": [
+      {
+       "he": "האוכל מבושל.",
+       "fr": "La nourriture est cuite."
+      }
+     ]
+    },
+    {
+     "term": "מטופל / מטופלת",
+     "meaning": "pris en charge / prise en charge",
+     "rule": "Au singulier, le participe prend la forme masculine ou féminine selon le genre du nom ou du sujet.",
+     "examples": [
+      {
+       "he": "הילד מטופל.",
+       "fr": "Le garçon est pris en charge."
+      },
+      {
+       "he": "הילדה מטופלת.",
+       "fr": "La fille est prise en charge."
+      }
+     ]
+    },
+    {
+     "term": "מטופלים / מטופלות",
+     "meaning": "pris en charge / prises en charge",
+     "rule": "Au pluriel, le participe se termine par ים au masculin et par ות au féminin.",
+     "examples": [
+      {
+       "he": "הילדים מטופלים.",
+       "fr": "Les garçons sont pris en charge."
+      },
+      {
+       "he": "הילדות מטופלות.",
+       "fr": "Les filles sont prises en charge."
+      }
+     ]
+    },
+    {
+     "term": "פועל",
+     "meaning": "forme passive de פיעל",
+     "rule": "Le binyan פועל correspond au passif du binyan פיעל : le sujet reçoit l'action au lieu de la faire.",
+     "examples": [
+      {
+       "he": "אמא מסדרת את החדר.",
+       "fr": "Maman range la chambre."
+      },
+      {
+       "he": "החדר מסודר.",
+       "fr": "La chambre est rangée."
+      }
+     ],
+     "ajout": "2.35"
+    },
+    {
+     "term": "Pas d'infinitif",
+     "meaning": "",
+     "rule": "Le binyan פועל ne possède pas d'infinitif.",
+     "examples": [
+      {
+       "he": "אני רוצה שהחדר יהיה מסודר.",
+       "fr": "Je veux que la chambre soit rangée."
+      }
+     ],
+     "ajout": "2.35"
+    },
+    {
+     "term": "Surtout à la troisième personne",
+     "meaning": "",
+     "rule": "Dans son emploi verbal courant, פועל s'utilise surtout à la troisième personne, les autres personnes étant très rares.",
+     "examples": [
+      {
+       "he": "החדר סודר אתמול.",
+       "fr": "La chambre a été rangée hier."
+      }
+     ],
+     "ajout": "2.35"
+    }
+   ],
+   "note": "L'accord suit le genre du mot hébreu, pas celui de sa traduction française : בית est masculin, même si « maison » est féminin."
+  },
+  "chapitre1": {
+   "statut": "nouvelle",
+   "lecons": [
+    "1.19"
+   ]
+  },
+  "chapitres2_4": {
+   "statut": "enrichie",
+   "lecons": [
+    "2.35"
+   ],
+   "short_avant": "Les participes passés issus de פיעל",
+   "details_avant": "Les participes passés issus de la forme active פיעל ont un sens passif : ils indiquent qu'une personne ou une chose reçoit une action ou en présente le résultat. Ils commencent par מ et se construisent à partir de la racine du verbe. Ils fonctionnent comme des adjectifs et s'accordent en genre et en nombre avec le nom ou le sujet."
+  }
+ }
+}

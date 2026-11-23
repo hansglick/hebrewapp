@@ -1,0 +1,5771 @@
+{
+ "concept:0.31": {
+  "type": "concept",
+  "concept": "0.31",
+  "short": "Les nombres ordinaux : place et accord",
+  "details": "L'ordinal se place après le nom et s'accorde avec lui en genre et en nombre, comme un adjectif ; si le nom porte l'article ה, l'ordinal le porte aussi. nom + ordinal : Après le nom, avec l'article si le nom est défini. au-delà de 10 : On emploie le nombre cardinal, après le nom, avec l'article. De 1er à 10e : 1er ראשון ראשונה ראשונים ראשונות ; 2e שני שנייה שניים שניות ; 3e שלישי שלישית שלישיים שלישיות ; 4e רביעי רביעית רביעיים רביעיות ; 5e חמישי חמישית חמישיים חמישיות ; 6e שישי שישית שישיים שישיות ; 7e שביעי שביעית שביעיים שביעיות ; 8e שמיני שמינית שמיניים שמיניות ; 9e תשיעי תשיעית תשיעיים תשיעיות ; 10e עשירי עשירית עשיריים עשיריות. Les jours de la semaine (avec les ordinaux) : dimanche יום ראשון ; lundi יום שני ; mardi יום שלישי ; mercredi יום רביעי ; jeudi יום חמישי ; vendredi יום שישי ; samedi שבת. Samedi ne se dit pas avec un ordinal : שבת.",
+  "course": {
+   "intro": "L'ordinal se place après le nom et s'accorde avec lui en genre et en nombre, comme un adjectif ; si le nom porte l'article ה, l'ordinal le porte aussi.",
+   "points": [
+    {
+     "term": "nom + ordinal",
+     "meaning": "",
+     "rule": "Après le nom, avec l'article si le nom est défini.",
+     "examples": [
+      {
+       "he": "החודש הרביעי",
+       "fr": "le quatrième mois",
+       "tokens": [
+        "החודש",
+        "הרביעי"
+       ],
+       "roles": {
+        "ordinal": [
+         1
+        ],
+        "nom": [
+         0
+        ]
+       }
+      },
+      {
+       "he": "המכונית השנייה",
+       "fr": "la deuxième voiture",
+       "tokens": [
+        "המכונית",
+        "השנייה"
+       ],
+       "roles": {
+        "ordinal": [
+         1
+        ],
+        "nom": [
+         0
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "au-delà de 10",
+     "meaning": "",
+     "rule": "On emploie le nombre cardinal, après le nom, avec l'article.",
+     "examples": [
+      {
+       "he": "הקומה האחת עשרה",
+       "fr": "le onzième étage",
+       "tokens": [
+        "הקומה",
+        "האחת",
+        "עשרה"
+       ],
+       "roles": {
+        "ordinal": [
+         1,
+         2
+        ],
+        "nom": [
+         0
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "De 1er à 10e",
+     "columns": [
+      "",
+      "masc. sing.",
+      "fém. sing.",
+      "masc. plur.",
+      "fém. plur."
+     ],
+     "rows": [
+      [
+       "1er",
+       "ראשון",
+       "ראשונה",
+       "ראשונים",
+       "ראשונות"
+      ],
+      [
+       "2e",
+       "שני",
+       "שנייה",
+       "שניים",
+       "שניות"
+      ],
+      [
+       "3e",
+       "שלישי",
+       "שלישית",
+       "שלישיים",
+       "שלישיות"
+      ],
+      [
+       "4e",
+       "רביעי",
+       "רביעית",
+       "רביעיים",
+       "רביעיות"
+      ],
+      [
+       "5e",
+       "חמישי",
+       "חמישית",
+       "חמישיים",
+       "חמישיות"
+      ],
+      [
+       "6e",
+       "שישי",
+       "שישית",
+       "שישיים",
+       "שישיות"
+      ],
+      [
+       "7e",
+       "שביעי",
+       "שביעית",
+       "שביעיים",
+       "שביעיות"
+      ],
+      [
+       "8e",
+       "שמיני",
+       "שמינית",
+       "שמיניים",
+       "שמיניות"
+      ],
+      [
+       "9e",
+       "תשיעי",
+       "תשיעית",
+       "תשיעיים",
+       "תשיעיות"
+      ],
+      [
+       "10e",
+       "עשירי",
+       "עשירית",
+       "עשיריים",
+       "עשיריות"
+      ]
+     ]
+    },
+    {
+     "title": "Les jours de la semaine (avec les ordinaux)",
+     "columns": [
+      "",
+      "en hébreu"
+     ],
+     "rows": [
+      [
+       "dimanche",
+       "יום ראשון"
+      ],
+      [
+       "lundi",
+       "יום שני"
+      ],
+      [
+       "mardi",
+       "יום שלישי"
+      ],
+      [
+       "mercredi",
+       "יום רביעי"
+      ],
+      [
+       "jeudi",
+       "יום חמישי"
+      ],
+      [
+       "vendredi",
+       "יום שישי"
+      ],
+      [
+       "samedi",
+       "שבת"
+      ]
+     ]
+    }
+   ],
+   "note": "Samedi ne se dit pas avec un ordinal : שבת."
+  }
+ },
+ "concept:0.32": {
+  "type": "concept",
+  "concept": "0.32",
+  "short": "Le duel : la paire ou le double",
+  "details": "Le duel exprime une paire ou le double pour certains noms, notamment des unités de temps. Il se forme à partir du singulier avec la terminaison יים ; pour les noms féminins en ה, cette lettre devient souvent ת. On le rencontre dans ידיים (les mains) et נעליים (les chaussures), qui désignent des éléments allant par paire. Dans פעמיים ביום (deux fois par jour), il exprime le double.",
+  "course": {
+   "intro": "Le duel exprime une paire ou le double pour certains noms, notamment des unités de temps.",
+   "points": [
+    {
+     "term": "יים",
+     "meaning": "terminaison du duel",
+     "rule": "Ajoute cette terminaison au singulier.",
+     "examples": [
+      {
+       "he": "אני נשאר בבית יומיים.",
+       "fr": "Je reste deux jours à la maison.",
+       "genere": true,
+       "tokens": [
+        "אני",
+        "נשאר",
+        "בבית",
+        "יומיים"
+       ],
+       "roles": {
+        "mots": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "ה → ת",
+     "meaning": "noms féminins en ה",
+     "rule": "Le ה final devient souvent ת devant la terminaison du duel.",
+     "examples": [
+      {
+       "he": "אני לומד עברית שעתיים ביום.",
+       "fr": "J’étudie l’hébreu deux heures par jour.",
+       "genere": true,
+       "tokens": [
+        "אני",
+        "לומד",
+        "עברית",
+        "שעתיים",
+        "ביום"
+       ],
+       "roles": {
+        "mots": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "ידיים, נעליים",
+     "meaning": "les mains, les chaussures",
+     "rule": "Ces noms désignent des éléments allant par paire.",
+     "examples": [
+      {
+       "he": "ידיים",
+       "fr": "les mains",
+       "tokens": [
+        "ידיים"
+       ],
+       "roles": {
+        "mots": [
+         0
+        ]
+       }
+      },
+      {
+       "he": "נעליים",
+       "fr": "les chaussures",
+       "tokens": [
+        "נעליים"
+       ],
+       "roles": {
+        "mots": [
+         0
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "פעמיים ביום",
+     "meaning": "deux fois par jour",
+     "rule": "Le duel exprime ici le double.",
+     "examples": [
+      {
+       "he": "פעמיים ביום",
+       "fr": "deux fois par jour",
+       "tokens": [
+        "פעמיים",
+        "ביום"
+       ],
+       "roles": {
+        "mots": [
+         0
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.33a": {
+  "type": "concept",
+  "concept": "0.33a",
+  "short": "Les pronoms indéfinis משהו et מישהו",
+  "details": "משהו signifie « quelque chose » et désigne une chose indéterminée. מישהו et מישהי signifient « quelqu’un » et désignent une personne indéterminée, respectivement au masculin et au féminin. Exemple : אני רוצה לומר לך משהו (Je veux te dire quelque chose). Autre exemple : היא אמרה לי משהו על נסיעה לחופשה (Elle m’a dit quelque chose au sujet d’un voyage de vacances).",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "משהו",
+     "meaning": "quelque chose",
+     "rule": "Désigne une chose indéterminée.",
+     "examples": [
+      {
+       "he": "אני רוצה לומר לך משהו",
+       "fr": "Je veux te dire quelque chose.",
+       "tokens": [
+        "אני",
+        "רוצה",
+        "לומר",
+        "לך",
+        "משהו"
+       ],
+       "roles": {
+        "mots": [
+         4
+        ]
+       }
+      },
+      {
+       "he": "היא אמרה לי משהו על נסיעה לחופשה",
+       "fr": "Elle m’a dit quelque chose au sujet d’un voyage de vacances.",
+       "tokens": [
+        "היא",
+        "אמרה",
+        "לי",
+        "משהו",
+        "על",
+        "נסיעה",
+        "לחופשה"
+       ],
+       "roles": {
+        "mots": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "מישהו",
+     "meaning": "quelqu’un (masculin)",
+     "rule": "Désigne une personne indéterminée au masculin.",
+     "examples": [
+      {
+       "he": "מישהו מחכה ליד הדלת.",
+       "fr": "Quelqu’un attend près de la porte.",
+       "genere": true,
+       "tokens": [
+        "מישהו",
+        "מחכה",
+        "ליד",
+        "הדלת"
+       ],
+       "roles": {
+        "mots": [
+         0
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "מישהי",
+     "meaning": "quelqu’un (féminin)",
+     "rule": "Désigne une personne indéterminée au féminin.",
+     "examples": [
+      {
+       "he": "מישהי מחכה לך בחוץ.",
+       "fr": "Quelqu’un t’attend dehors.",
+       "genere": true,
+       "tokens": [
+        "מישהי",
+        "מחכה",
+        "לך",
+        "בחוץ"
+       ],
+       "roles": {
+        "mots": [
+         0
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.33b": {
+  "type": "concept",
+  "concept": "0.33b",
+  "short": "La possibilité avec אפשר et אי אפשר",
+  "details": "אפשר signifie « il est possible, on peut », et אי אפשר signifie « il est impossible, on ne peut pas ». Ces expressions sont invariables et suivies d’un verbe à l’infinitif. Elles expriment la capacité, la permission ou l’interdiction. אפשר להתחיל להזמין (On peut commencer à commander). אפשר לבקש ממך מים? (Peut-on te demander de l’eau ?). הוא שואל אותו אם אפשר לקבל בקבוק יין (Il lui demande si on peut avoir une bouteille de vin).",
+  "course": {
+   "intro": "Ces expressions servent à exprimer la capacité, la permission ou l’interdiction.",
+   "points": [
+    {
+     "term": "אפשר",
+     "meaning": "il est possible, on peut",
+     "rule": "אפשר להתחיל להזמין — On peut commencer à commander ; אפשר לבקש ממך מים? — Peut-on te demander de l’eau ? ; הוא שואל אותו אם אפשר לקבל בקבוק יין — Il lui demande si on peut avoir une bouteille de vin.",
+     "examples": [
+      {
+       "he": "אפשר להתחיל להזמין",
+       "fr": "On peut commencer à commander",
+       "tokens": [
+        "אפשר",
+        "להתחיל",
+        "להזמין"
+       ],
+       "roles": {
+        "marqueur": [
+         0
+        ],
+        "demande": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "אפשר לבקש ממך מים?",
+       "fr": "Peut-on te demander de l’eau ?",
+       "tokens": [
+        "אפשר",
+        "לבקש",
+        "ממך",
+        "מים"
+       ],
+       "roles": {
+        "marqueur": [
+         0
+        ],
+        "demande": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "הוא שואל אותו אם אפשר לקבל בקבוק יין",
+       "fr": "Il lui demande si on peut avoir une bouteille de vin",
+       "tokens": [
+        "הוא",
+        "שואל",
+        "אותו",
+        "אם",
+        "אפשר",
+        "לקבל",
+        "בקבוק",
+        "יין"
+       ],
+       "roles": {
+        "marqueur": [
+         4
+        ],
+        "demande": [
+         5
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אי אפשר",
+     "meaning": "il est impossible, on ne peut pas",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אי אפשר לקנות לחם כי החנות סגורה.",
+       "fr": "On ne peut pas acheter de pain parce que le magasin est fermé.",
+       "genere": true,
+       "tokens": [
+        "אי",
+        "אפשר",
+        "לקנות",
+        "לחם",
+        "כי",
+        "החנות",
+        "סגורה"
+       ],
+       "roles": {
+        "marqueur": [
+         0,
+         1
+        ],
+        "demande": [
+         2
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "Ces deux expressions sont invariables et suivies d’un verbe à l’infinitif."
+  }
+ },
+ "concept:0.36": {
+  "type": "concept",
+  "concept": "0.36",
+  "short": "את déclinée : les pronoms COD",
+  "details": "La particule את se décline pour remplacer un complément d’objet direct défini et éviter de répéter un nom. Sa forme dépend de la personne, du genre et du nombre du complément remplacé. On emploie notamment אותו pour « le », אותה pour « la » et אותם pour « les » au masculin. צריך לפתוח אותו (Il faut l’ouvrir) : אותו remplace ici « la fenêtre », un nom masculin en hébreu. אני לובשת אותה כשאני הולכת לקולנוע (Je la porte quand je vais au cinéma) : אותה remplace « la jupe ». צריך לשאול אותם (Il faut leur demander) : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ».",
+  "course": {
+   "intro": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom.",
+   "points": [
+    {
+     "term": "אותו",
+     "meaning": "le",
+     "rule": "צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu.",
+     "examples": [
+      {
+       "he": "צריך לפתוח אותו",
+       "fr": "Il faut l’ouvrir"
+      }
+     ]
+    },
+    {
+     "term": "אותה",
+     "meaning": "la",
+     "rule": "אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ».",
+     "examples": [
+      {
+       "he": "אני לובשת אותה כשאני הולכת לקולנוע",
+       "fr": "Je la porte quand je vais au cinéma"
+      }
+     ]
+    },
+    {
+     "term": "אותם",
+     "meaning": "les (masculin)",
+     "rule": "צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ».",
+     "examples": [
+      {
+       "he": "צריך לשאול אותם",
+       "fr": "Il faut leur demander"
+      }
+     ]
+    }
+   ],
+   "note": "La forme dépend de la personne, du genre et du nombre du complément remplacé."
+  }
+ },
+ "concept:0.37": {
+  "type": "concept",
+  "concept": "0.37",
+  "short": "Demander des nouvelles avec שלום",
+  "details": "Pour demander comment va quelqu’un, on emploie מה suivi de שלום muni d’un suffixe pronominal. Ce suffixe varie selon la personne dont on demande des nouvelles. מה שלומך? (Comment vas-tu ?) s’adresse ici à un homme. מה שלומו? (Comment va-t-il ?) demande des nouvelles d’un homme. מה שלומכם? (Comment allez-vous ?) s’adresse à plusieurs personnes au masculin.",
+  "course": {
+   "intro": "Pour demander des nouvelles, tu emploies מה suivi de שלום avec un suffixe pronominal qui varie selon la personne.",
+   "points": [
+    {
+     "term": "מה שלומך?",
+     "meaning": "Comment vas-tu ?",
+     "rule": "Tu t’adresses ici à un homme.",
+     "examples": [
+      {
+       "he": "מה שלומך?",
+       "fr": "Comment vas-tu ?",
+       "tokens": [
+        "מה",
+        "שלומך"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "מה שלומו?",
+     "meaning": "Comment va-t-il ?",
+     "rule": "Tu demandes des nouvelles d’un homme.",
+     "examples": [
+      {
+       "he": "מה שלומו?",
+       "fr": "Comment va-t-il ?",
+       "tokens": [
+        "מה",
+        "שלומו"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "מה שלומכם?",
+     "meaning": "Comment allez-vous ?",
+     "rule": "Tu t’adresses à plusieurs personnes au masculin.",
+     "examples": [
+      {
+       "he": "מה שלומכם?",
+       "fr": "Comment allez-vous ?",
+       "tokens": [
+        "מה",
+        "שלומכם"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.39": {
+  "type": "concept",
+  "concept": "0.39",
+  "short": "Les prépositions avec קרוב et רחוק",
+  "details": "Pour dire « proche de », on emploie קרוב avec la préposition ל : היא גרה קרוב לעבודה (Elle habite près de son travail). Pour dire « loin de », on emploie רחוק avec la préposition מ : הדירה שלהם רחוקה ממרכז העיר (Leur appartement est loin du centre-ville). Ces prépositions s’écrivent attachées au mot qui suit : גבעתיים קרובה לתל אביב (Givatayim est proche de Tel-Aviv). Contrairement au français, on n’utilise donc pas la même préposition dans les deux constructions.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "קרוב ל",
+     "meaning": "proche de",
+     "rule": "Tu emploies קרוב avec ל : היא גרה קרוב לעבודה — Elle habite près de son travail.",
+     "examples": [
+      {
+       "he": "היא גרה קרוב לעבודה",
+       "fr": "Elle habite près de son travail.",
+       "tokens": [
+        "היא",
+        "גרה",
+        "קרוב",
+        "לעבודה"
+       ],
+       "roles": {
+        "karov": [
+         2
+        ],
+        "lieu": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "רחוק מ",
+     "meaning": "loin de",
+     "rule": "Tu emploies רחוק avec מ : הדירה שלהם רחוקה ממרכז העיר — Leur appartement est loin du centre-ville.",
+     "examples": [
+      {
+       "he": "הדירה שלהם רחוקה ממרכז העיר",
+       "fr": "Leur appartement est loin du centre-ville.",
+       "tokens": [
+        "הדירה",
+        "שלהם",
+        "רחוקה",
+        "ממרכז",
+        "העיר"
+       ],
+       "roles": {
+        "karov": [
+         2
+        ],
+        "lieu": [
+         3,
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "Prépositions attachées",
+     "meaning": "",
+     "rule": "Tu écris ל et מ attachées au mot qui suit.",
+     "examples": [
+      {
+       "he": "גבעתיים קרובה לתל אביב",
+       "fr": "Givatayim est proche de Tel-Aviv.",
+       "tokens": [
+        "גבעתיים",
+        "קרובה",
+        "לתל",
+        "אביב"
+       ],
+       "roles": {
+        "karov": [
+         1
+        ],
+        "lieu": [
+         2,
+         3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "Contrairement au français, tu n’utilises pas la même préposition dans les deux constructions."
+  }
+ },
+ "concept:0.40a": {
+  "type": "concept",
+  "concept": "0.40a",
+  "short": "La déclinaison de la préposition מ",
+  "details": "La préposition מ (« de », « depuis », « que ») prend des formes différentes avec les pronoms personnels : ממני, ממך, ממנו, ממנה, מאיתנו, מכם, מהם, מהן. Ces formes servent à exprimer la provenance, la comparaison ou la personne à qui l’on demande quelque chose. הוא מבקש ממנה לקרוא לו ספר (Il lui demande de lui lire un livre). תומר פחות גבוה ממנו (Tomer est moins grand que lui). המורה מבקשת מאיתנו לשבת (L’enseignante nous demande de nous asseoir). Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée.",
+  "course": {
+   "intro": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose.",
+   "points": [
+    {
+     "term": "ממני",
+     "meaning": "de moi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "ממך",
+     "meaning": "de toi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "ממנו",
+     "meaning": "de lui",
+     "rule": "תומר פחות גבוה ממנו : Tomer est moins grand que lui.",
+     "examples": []
+    },
+    {
+     "term": "ממנה",
+     "meaning": "d’elle",
+     "rule": "הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre.",
+     "examples": []
+    },
+    {
+     "term": "מאיתנו",
+     "meaning": "de nous",
+     "rule": "המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir.",
+     "examples": []
+    },
+    {
+     "term": "מכם",
+     "meaning": "de vous",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "מהם",
+     "meaning": "d’eux",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "מהן",
+     "meaning": "d’elles",
+     "rule": "",
+     "examples": []
+    }
+   ],
+   "note": "Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée."
+  }
+ },
+ "concept:0.40b": {
+  "type": "concept",
+  "concept": "0.40b",
+  "short": "Demander : לשאול ou לבקש",
+  "details": "לשאול signifie « demander » au sens de poser une question ou de demander une information. לבקש signifie demander une faveur, une action ou un objet ; la personne sollicitée est introduite par מ. ההורים שואלים את הבנים שלהם אם הם עייפים (Les parents demandent à leurs fils s’ils sont fatigués). המורה מבקשת מאיתנו לשבת (L’enseignante nous demande de nous asseoir). דוד, אפשר לבקש ממך מים? (David, peut-on te demander de l’eau ?).",
+  "course": {
+   "intro": "Choisis le verbe selon ce que tu demandes.",
+   "points": [
+    {
+     "term": "לשאול",
+     "meaning": "demander une information",
+     "rule": "Tu l’emploies pour poser une question ou demander une information.",
+     "examples": [
+      {
+       "he": "ההורים שואלים את הבנים שלהם אם הם עייפים",
+       "fr": "Les parents demandent à leurs fils s’ils sont fatigués.",
+       "tokens": [
+        "ההורים",
+        "שואלים",
+        "את",
+        "הבנים",
+        "שלהם",
+        "אם",
+        "הם",
+        "עייפים"
+       ],
+       "roles": {
+        "verbe": [
+         1
+        ],
+        "complement": [
+         2,
+         3,
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "לבקש",
+     "meaning": "demander une faveur, une action ou un objet",
+     "rule": "La personne à qui tu demandes est introduite par מ.",
+     "examples": [
+      {
+       "he": "המורה מבקשת מאיתנו לשבת",
+       "fr": "L’enseignante nous demande de nous asseoir.",
+       "tokens": [
+        "המורה",
+        "מבקשת",
+        "מאיתנו",
+        "לשבת"
+       ],
+       "roles": {
+        "verbe": [
+         1
+        ],
+        "complement": [
+         2
+        ]
+       }
+      },
+      {
+       "he": "דוד, אפשר לבקש ממך מים?",
+       "fr": "David, peut-on te demander de l’eau ?",
+       "tokens": [
+        "דוד",
+        "אפשר",
+        "לבקש",
+        "ממך",
+        "מים"
+       ],
+       "roles": {
+        "verbe": [
+         2
+        ],
+        "complement": [
+         3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.41": {
+  "type": "concept",
+  "concept": "0.41",
+  "short": "Demander poliment avec לקבל",
+  "details": "Pour demander poliment quelque chose, l’hébreu utilise לקבל, « recevoir », là où le français emploie « avoir ». La formule אפשר לקבל signifie ainsi « est-il possible d’avoir » : אפשר לקבל בקבוק יין (Est-il possible d’avoir une bouteille de vin ?). On ne traduit donc pas ici « avoir » par une expression de possession.",
+  "course": {
+   "intro": "Pour demander poliment quelque chose, tu utilises לקבל.",
+   "points": [
+    {
+     "term": "לקבל",
+     "meaning": "recevoir",
+     "rule": "Dans cette demande, le français « avoir » se traduit par לקבל, et non par une expression de possession.",
+     "examples": [
+      {
+       "he": "אפשר לקבל כוס מים בבקשה?",
+       "fr": "Puis-je avoir un verre d’eau, s’il vous plaît ?",
+       "genere": true,
+       "tokens": [
+        "אפשר",
+        "לקבל",
+        "כוס",
+        "מים",
+        "בבקשה"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         1,
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אפשר לקבל",
+     "meaning": "est-il possible d’avoir",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אפשר לקבל בקבוק יין",
+       "fr": "Est-il possible d’avoir une bouteille de vin ?",
+       "tokens": [
+        "אפשר",
+        "לקבל",
+        "בקבוק",
+        "יין"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.42a": {
+  "type": "concept",
+  "concept": "0.42a",
+  "short": "Les adverbes עוד, עדיין et תמיד",
+  "details": "עוד et עדיין signifient « encore » ou « toujours » et indiquent qu’une action ou une situation se prolonge. אני עדיין לא יודע (Je ne sais toujours pas). אני צריך עוד להמשיך ולחשוב (Je dois encore continuer à réfléchir). עוד exprime aussi un ajout : « encore un » ou « une quantité de plus ». תמיד signifie « toujours » et exprime une habitude ou une vérité générale. כלב לא תמיד מאוד נקי (Un chien n’est pas toujours très propre).",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "עוד / עדיין",
+     "meaning": "encore, toujours",
+     "rule": "Ils indiquent qu’une action ou une situation se prolonge.",
+     "examples": [
+      {
+       "he": "אני עדיין לא יודע",
+       "fr": "Je ne sais toujours pas.",
+       "tokens": [
+        "אני",
+        "עדיין",
+        "לא",
+        "יודע"
+       ],
+       "roles": {
+        "mots": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "אני צריך עוד להמשיך ולחשוב",
+       "fr": "Je dois encore continuer à réfléchir.",
+       "tokens": [
+        "אני",
+        "צריך",
+        "עוד",
+        "להמשיך",
+        "ולחשוב"
+       ],
+       "roles": {
+        "mots": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "עוד",
+     "meaning": "encore un, une quantité de plus",
+     "rule": "Il exprime aussi un ajout.",
+     "examples": [
+      {
+       "he": "אני רוצה עוד כוס מים.",
+       "fr": "Je voudrais encore un verre d’eau.",
+       "genere": true,
+       "tokens": [
+        "אני",
+        "רוצה",
+        "עוד",
+        "כוס",
+        "מים"
+       ],
+       "roles": {
+        "mots": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "תמיד",
+     "meaning": "toujours",
+     "rule": "Il exprime une habitude ou une vérité générale.",
+     "examples": [
+      {
+       "he": "כלב לא תמיד מאוד נקי",
+       "fr": "Un chien n’est pas toujours très propre.",
+       "tokens": [
+        "כלב",
+        "לא",
+        "תמיד",
+        "מאוד",
+        "נקי"
+       ],
+       "roles": {
+        "mots": [
+         2
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.42b": {
+  "type": "concept",
+  "concept": "0.42b",
+  "short": "כדאי + infinitif : un conseil",
+  "details": "כדאי est invariable et, suivi d’un verbe à l’infinitif, conseille une action : « ça vaut la peine de » ou « il vaut mieux ». לא כדאי déconseille cette action. Exemple : כדאי לך לבוא איתנו (Tu ferais bien de venir avec nous). Autre exemple : כדאי לו להישאר בבית ולנוח (Il vaut mieux qu’il reste à la maison et se repose).",
+  "course": {
+   "intro": "Utilise כדאי suivi d’un infinitif pour conseiller une action.",
+   "points": [
+    {
+     "term": "כדאי + infinitif",
+     "meaning": "ça vaut la peine de ; il vaut mieux",
+     "rule": "",
+     "examples": [
+      {
+       "he": "כדאי לך לבוא איתנו",
+       "fr": "Tu ferais bien de venir avec nous.",
+       "tokens": [
+        "כדאי",
+        "לך",
+        "לבוא",
+        "איתנו"
+       ],
+       "roles": {
+        "marqueur": [
+         0
+        ],
+        "destinataire": [
+         1
+        ],
+        "conseil": [
+         2
+        ]
+       }
+      },
+      {
+       "he": "כדאי לו להישאר בבית ולנוח",
+       "fr": "Il vaut mieux qu’il reste à la maison et se repose.",
+       "tokens": [
+        "כדאי",
+        "לו",
+        "להישאר",
+        "בבית",
+        "ולנוח"
+       ],
+       "roles": {
+        "marqueur": [
+         0
+        ],
+        "destinataire": [
+         1
+        ],
+        "conseil": [
+         2,
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "לא כדאי",
+     "meaning": "",
+     "rule": "Sert à déconseiller l’action.",
+     "examples": [
+      {
+       "he": "לא כדאי לשתות קפה לפני השינה.",
+       "fr": "Il vaut mieux ne pas boire de café avant de dormir.",
+       "genere": true,
+       "tokens": [
+        "לא",
+        "כדאי",
+        "לשתות",
+        "קפה",
+        "לפני",
+        "השינה"
+       ],
+       "roles": {
+        "marqueur": [
+         0,
+         1
+        ],
+        "conseil": [
+         2
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "כדאי est invariable."
+  }
+ },
+ "concept:0.43": {
+  "type": "concept",
+  "concept": "0.43",
+  "short": "עם : avec un pronom personnel",
+  "details": "Pour dire « avec moi », « avec toi », etc., la préposition עם prend une forme adaptée au pronom, selon le genre et le nombre. On emploie notamment איתי (avec moi), איתך (avec toi), איתו (avec lui), איתה (avec elle), איתנו (avec nous) et איתם (avec eux). מי רוצה לבוא איתי לתיאטרון? (Qui veut venir avec moi au théâtre ?). אני מעדיף להישאר איתה בבית (Je préfère rester avec elle à la maison). כדאי לך לבוא איתנו (Tu ferais bien de venir avec nous).",
+  "course": {
+   "intro": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre.",
+   "points": [
+    {
+     "term": "איתי",
+     "meaning": "avec moi",
+     "rule": "",
+     "examples": [
+      {
+       "he": "מי רוצה לבוא איתי לתיאטרון?",
+       "fr": "Qui veut venir avec moi au théâtre ?"
+      }
+     ]
+    },
+    {
+     "term": "איתך",
+     "meaning": "avec toi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "איתו",
+     "meaning": "avec lui",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "איתה",
+     "meaning": "avec elle",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אני מעדיף להישאר איתה בבית",
+       "fr": "Je préfère rester avec elle à la maison."
+      }
+     ]
+    },
+    {
+     "term": "איתנו",
+     "meaning": "avec nous",
+     "rule": "",
+     "examples": [
+      {
+       "he": "כדאי לך לבוא איתנו",
+       "fr": "Tu ferais bien de venir avec nous."
+      }
+     ]
+    },
+    {
+     "term": "איתם",
+     "meaning": "avec eux",
+     "rule": "",
+     "examples": []
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.44": {
+  "type": "concept",
+  "concept": "0.44",
+  "short": "Le présent après un verbe de perception",
+  "details": "Après un verbe de perception comme לשמוע (entendre) ou לראות (voir), le verbe qui décrit l’action perçue se met au présent, et non à l’infinitif comme en français. Il s’accorde en genre et en nombre avec la personne ou la chose qui accomplit cette action. Cette construction présente l’action comme en cours au moment où elle est perçue. Exemples : הם שומעים אותה שרה (Ils l’entendent chanter) ; שומע אותם מדברים (Il les entend parler) ; אף פעם לא שמעתי אותה מדברת עברית (Je ne l’ai jamais entendue parler hébreu).",
+  "course": {
+   "intro": "Cette construction présente l’action comme en cours au moment où tu la perçois.",
+   "points": [
+    {
+     "term": "לשמוע / לראות",
+     "meaning": "entendre / voir",
+     "rule": "Après un verbe de perception, le verbe de l’action perçue se met au présent, et non à l’infinitif comme en français : הם שומעים אותה שרה — Ils l’entendent chanter.",
+     "examples": [
+      {
+       "he": "הם שומעים אותה שרה",
+       "fr": "Ils l’entendent chanter.",
+       "tokens": [
+        "הם",
+        "שומעים",
+        "אותה",
+        "שרה"
+       ],
+       "roles": {
+        "perception": [
+         1
+        ],
+        "sujet": [
+         2
+        ],
+        "action": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "Accord",
+     "meaning": "",
+     "rule": "Le verbe s’accorde en genre et en nombre avec la personne ou la chose qui accomplit l’action.",
+     "examples": [
+      {
+       "he": "שומע אותם מדברים",
+       "fr": "Il les entend parler.",
+       "tokens": [
+        "שומע",
+        "אותם",
+        "מדברים"
+       ],
+       "roles": {
+        "perception": [
+         0
+        ],
+        "sujet": [
+         1
+        ],
+        "action": [
+         2
+        ]
+       }
+      },
+      {
+       "he": "אף פעם לא שמעתי אותה מדברת עברית",
+       "fr": "Je ne l’ai jamais entendue parler hébreu.",
+       "tokens": [
+        "אף",
+        "פעם",
+        "לא",
+        "שמעתי",
+        "אותה",
+        "מדברת",
+        "עברית"
+       ],
+       "roles": {
+        "perception": [
+         3
+        ],
+        "sujet": [
+         4
+        ],
+        "action": [
+         5
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.48": {
+  "type": "concept",
+  "concept": "0.48",
+  "short": "La double négation : jamais, rien",
+  "details": "Pour dire « jamais » ou « rien », l’hébreu associe une négation, לא ou אין, à une autre expression négative. « Jamais » se dit אף פעם avec une négation : אף פעם לא שמעתי אותה מדברת עברית (Je ne l’ai jamais entendue parler hébreu). Pour « rien », on emploie כלום ou שום דבר avec une négation : דנית לא אמרה לי כלום (Danit ne m’a rien dit). On trouve aussi cette combinaison avec אין : אין שם שום דבר (Il n’y a rien là-bas).",
+  "course": {
+   "intro": "Pour dire « jamais » ou « rien », tu associes לא ou אין à une autre expression négative.",
+   "points": [
+    {
+     "term": "אף פעם",
+     "meaning": "jamais",
+     "rule": "S’emploie avec une négation : אף פעם לא שמעתי אותה מדברת עברית — Je ne l’ai jamais entendue parler hébreu.",
+     "examples": [
+      {
+       "he": "אף פעם לא שמעתי אותה מדברת עברית",
+       "fr": "Je ne l’ai jamais entendue parler hébreu.",
+       "tokens": [
+        "אף",
+        "פעם",
+        "לא",
+        "שמעתי",
+        "אותה",
+        "מדברת",
+        "עברית"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         1,
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "כלום / שום דבר",
+     "meaning": "rien",
+     "rule": "S’emploient avec une négation : דנית לא אמרה לי כלום — Danit ne m’a rien dit.",
+     "examples": [
+      {
+       "he": "דנית לא אמרה לי כלום",
+       "fr": "Danit ne m’a rien dit.",
+       "tokens": [
+        "דנית",
+        "לא",
+        "אמרה",
+        "לי",
+        "כלום"
+       ],
+       "roles": {
+        "mots": [
+         1,
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אין",
+     "meaning": "",
+     "rule": "Cette combinaison s’emploie aussi avec אין : אין שם שום דבר — Il n’y a rien là-bas.",
+     "examples": [
+      {
+       "he": "אין שם שום דבר",
+       "fr": "Il n’y a rien là-bas.",
+       "tokens": [
+        "אין",
+        "שם",
+        "שום",
+        "דבר"
+       ],
+       "roles": {
+        "mots": [
+         0,
+         2,
+         3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "conjugaison:hifil:ayin-vav:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "ayin-vav",
+  "temps": "present",
+  "verbes": [
+   "להבין"
+  ],
+  "short": "הפעיל ע״ו / ע״י au présent",
+  "details": "Au présent, la lettre faible du milieu ne forme pas une consonne distincte : on obtient la base courte מבין, à laquelle s’ajoutent les terminaisons de genre et de nombre. Les formes sont : זכר יחיד : מבין ; זכר רבים : מבינים ; נקבה יחידה : מבינה ; נקבה רבות : מבינות.",
+  "course": {
+   "intro": "Au présent, la lettre faible du milieu ne forme pas de consonne distincte : les terminaisons de genre et de nombre s’ajoutent à la base courte מבין.",
+   "points": [
+    {
+     "term": "מבין",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מֵבִין",
+     "phonetic": "mevin"
+    },
+    {
+     "term": "מבינה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מֵבִינָה",
+     "phonetic": "mevina"
+    },
+    {
+     "term": "מבינים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מֵבִינִים",
+     "phonetic": "mevinim"
+    },
+    {
+     "term": "מבינות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מֵבִינוֹת",
+     "phonetic": "mevinot"
+    }
+   ],
+   "note": ""
+  }
+ },
+ "conjugaison:hifil:ayin-vav+gutturale-1:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "ayin-vav+gutturale-1",
+  "temps": "present",
+  "verbes": [
+   "להעיר"
+  ],
+  "short": "הפעיל ע״ו, première gutturale, au présent",
+  "details": "Au présent, le ו central de la racine est remplacé par י ; le ע initial, guttural, reste après le préfixe מ. Les formes sont : זכר יחיד : מעיר ; זכר רבים : מעירים ; נקבה יחידה : מעירה ; נקבה רבות : מעירות. Même modèle pour : aucun autre verbe donné.",
+  "course": {
+   "intro": "Au présent, le ו central devient י ; le ע initial, guttural, reste après le préfixe מ.",
+   "points": [
+    {
+     "term": "מעיר",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מֵעִיר",
+     "phonetic": "meir"
+    },
+    {
+     "term": "מעירה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְעִירָה",
+     "phonetic": "meira"
+    },
+    {
+     "term": "מעירים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְעִירִים",
+     "phonetic": "meirim"
+    },
+    {
+     "term": "מעירות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְעִירוֹת",
+     "phonetic": "meirot"
+    }
+   ],
+   "note": "Aucun autre verbe n’est donné pour ce modèle."
+  }
+ },
+ "conjugaison:hifil:ayin-vav+lamed-alef:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "להביא"
+  ],
+  "short": "הפעיל ע״ו־ל״א au présent",
+  "details": "Au présent, le ו central disparaît : les formes commencent par מ et conservent le א final, précédé de י. Les formes sont : זכר יחיד : מביא ; זכר רבים : מביאים ; נקבה יחידה : מביאה ; נקבה רבות : מביאות. Même modèle pour aucun autre verbe de la liste.",
+  "course": {
+   "intro": "Au présent, le ו central disparaît : les formes commencent par מ et gardent le א final, précédé de י.",
+   "points": [
+    {
+     "term": "מביא",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מֵבִיא",
+     "phonetic": "mevi"
+    },
+    {
+     "term": "מביאה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבִיאָה",
+     "phonetic": "mevia"
+    },
+    {
+     "term": "מביאים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבִיאִים",
+     "phonetic": "meviim"
+    },
+    {
+     "term": "מביאות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבִיאוֹת",
+     "phonetic": "meviot"
+    }
+   ],
+   "note": "Aucun autre verbe de la liste ne suit ce modèle."
+  }
+ },
+ "conjugaison:hifil:gutturale-1:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "gutturale-1",
+  "temps": "present",
+  "verbes": [
+   "להעדיף",
+   "להחליט"
+  ],
+  "short": "הפעיל, première gutturale, au présent",
+  "details": "Au présent de הפעיל, la première consonne gutturale ne change pas les terminaisons habituelles : les formes commencent par מ et varient selon le genre et le nombre. Formes : הוא : מעדיף ; הם : מעדיפים ; היא : מעדיפה ; הן : מעדיפות. Même modèle pour להחליט.",
+  "course": {
+   "intro": "Au présent de הפעיל, les formes commencent par מ et gardent les terminaisons habituelles malgré la première gutturale.",
+   "points": [
+    {
+     "term": "מעדיף",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַעֲדִיף",
+     "phonetic": "maadif"
+    },
+    {
+     "term": "מעדיפה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַעֲדִיפָה",
+     "phonetic": "maadifa"
+    },
+    {
+     "term": "מעדיפים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַעֲדִיפִים",
+     "phonetic": "maadifim"
+    },
+    {
+     "term": "מעדיפות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַעֲדִיפוֹת",
+     "phonetic": "maadifot"
+    }
+   ],
+   "note": "Même modèle pour להחליט."
+  }
+ },
+ "conjugaison:hifil:pe-nun:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "pe-nun",
+  "temps": "present",
+  "verbes": [
+   "להכיר",
+   "להגיש"
+  ],
+  "short": "הפעיל פ״נ au présent",
+  "details": "Au présent, le נ initial de la racine n’apparaît pas, et les formes commencent par מ. Les formes sont : זכר יחיד : מכיר ; זכר רבים : מכירים ; נקבה יחידה : מכירה ; נקבה רבות : מכירות. Même modèle pour להגיש.",
+  "course": {
+   "intro": "Au présent, le נ initial de la racine disparaît et les formes commencent par מ.",
+   "points": [
+    {
+     "term": "מכיר",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַכִּיר",
+     "phonetic": "makir"
+    },
+    {
+     "term": "מכירה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַכִּירָה",
+     "phonetic": "makira"
+    },
+    {
+     "term": "מכירים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַכִּירִים",
+     "phonetic": "makirim"
+    },
+    {
+     "term": "מכירות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַכִּירוֹת",
+     "phonetic": "makirot"
+    }
+   ],
+   "note": "Même modèle pour להגיש."
+  }
+ },
+ "conjugaison:hifil:pe-nun+gutturale-3:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "pe-nun+gutturale-3",
+  "temps": "present",
+  "verbes": [
+   "להגיע"
+  ],
+  "short": "הפעיל פ״נ au présent",
+  "details": "Le נ initial de la racine disparaît : les formes commencent par מ et conservent la gutturale finale ע. Les formes sont : זכר יחיד : מגיע ; זכר רבים : מגיעים ; נקבה יחידה : מגיעה ; נקבה רבות : מגיעות. Même modèle pour aucun autre verbe du cours fourni.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "Formation",
+     "meaning": "",
+     "rule": "Le נ initial de la racine disparaît : les formes commencent par מ et conservent la gutturale finale ע.",
+     "examples": []
+    },
+    {
+     "term": "מגיע",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַגִּיעַ",
+     "phonetic": "magia"
+    },
+    {
+     "term": "מגיעה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַגִּיעָה",
+     "phonetic": "magia"
+    },
+    {
+     "term": "מגיעים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַגִּיעִים",
+     "phonetic": "magiim"
+    },
+    {
+     "term": "מגיעות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מַגִּיעוֹת",
+     "phonetic": "magiot"
+    }
+   ],
+   "note": "Aucun autre verbe du cours fourni ne suit ce modèle."
+  }
+ },
+ "conjugaison:hifil:pe-yod+lamed-alef:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "pe-yod+lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "להוציא"
+  ],
+  "short": "הפעיל פ״י–ל״א au présent",
+  "details": "Le י initial de la racine n’apparaît pas : les formes commencent par מו, et le א final reste écrit devant les éventuelles terminaisons. זכר יחיד : מוציא ; זכר רבים : מוציאים ; נקבה יחידה : מוציאה ; נקבה רבות : מוציאות. Même modèle pour aucun autre verbe du cours.",
+  "course": {
+   "intro": "Au présent, le י initial disparaît : les formes commencent par מו, et le א final reste écrit devant les éventuelles terminaisons.",
+   "points": [
+    {
+     "term": "מוציא",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מוֹצִיא",
+     "phonetic": "motsi"
+    },
+    {
+     "term": "מוציאה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מוֹצִיאָה",
+     "phonetic": "motsia"
+    },
+    {
+     "term": "מוציאים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מוֹצִיאִים",
+     "phonetic": "motsiim"
+    },
+    {
+     "term": "מוציאות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מוֹצִיאוֹת",
+     "phonetic": "motsiot"
+    }
+   ],
+   "note": "Aucun autre verbe du cours ne suit ce modèle."
+  }
+ },
+ "conjugaison:hifil:regulier:passe": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "regulier",
+  "temps": "passe",
+  "verbes": [
+   "להתאים"
+  ],
+  "short": "הפעיל au passé",
+  "details": "Au passé, les formes commencent par ה et prennent les terminaisons personnelles ; le י du modèle apparaît à la troisième personne. Voici les formes : אני : התאמתי ; אתה : התאמת ; את : התאמת ; הוא : התאים ; היא : התאימה ; אנחנו : התאמנו ; אתם : התאמתם ; אתן : התאמתן ; הם/הן : התאימו. Même modèle pour : aucun autre verbe indiqué.",
+  "course": {
+   "intro": "Au passé, les formes commencent par ה et prennent les terminaisons personnelles ; le י du modèle apparaît à la troisième personne.",
+   "points": [
+    {
+     "term": "התאמתי",
+     "meaning": "je",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאַמְתִּי",
+     "phonetic": "hitamti"
+    },
+    {
+     "term": "התאמת",
+     "meaning": "tu — masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאַמְתָּ",
+     "phonetic": "hitamta"
+    },
+    {
+     "term": "התאמת",
+     "meaning": "tu — féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאַמְתְּ",
+     "phonetic": "hitamt"
+    },
+    {
+     "term": "התאים",
+     "meaning": "il",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאִים",
+     "phonetic": "hitim"
+    },
+    {
+     "term": "התאימה",
+     "meaning": "elle",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאִימָה",
+     "phonetic": "hitima"
+    },
+    {
+     "term": "התאמנו",
+     "meaning": "nous",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאַמְנוּ",
+     "phonetic": "hitamnu"
+    },
+    {
+     "term": "התאמתם",
+     "meaning": "vous — masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאַמְתֶּם",
+     "phonetic": "hitamtem"
+    },
+    {
+     "term": "התאמתן",
+     "meaning": "vous — féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאַמְתֶּן",
+     "phonetic": "hitamten"
+    },
+    {
+     "term": "התאימו",
+     "meaning": "ils / elles",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִתְאִימוּ",
+     "phonetic": "hitimu"
+    }
+   ],
+   "note": "Aucun autre verbe indiqué pour ce modèle."
+  }
+ },
+ "conjugaison:hifil:regulier:present": {
+  "type": "conjugaison",
+  "binyan": "hifil",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "להזמין",
+   "להתחיל",
+   "להסכים",
+   "להמשיך"
+  ],
+  "short": "הפעיל régulier au présent",
+  "details": "Au présent, le modèle régulier de הפעיל commence par מ et comporte un י avant la dernière consonne de la racine. Les formes sont : הוא : מזמין ; הם : מזמינים ; היא : מזמינה ; הן : מזמינות. Même modèle pour להתחיל, להסכים, להמשיך.",
+  "course": {
+   "intro": "Au présent, le הפעיל régulier commence par מ et comporte un י avant la dernière consonne de la racine.",
+   "points": [
+    {
+     "term": "מזמין",
+     "meaning": "masculin singulier",
+     "rule": "Avec הוא.",
+     "examples": [],
+     "pointed": "מַזְמִין",
+     "phonetic": "mazmin"
+    },
+    {
+     "term": "מזמינה",
+     "meaning": "féminin singulier",
+     "rule": "Avec היא.",
+     "examples": [],
+     "pointed": "מַזְמִינָה",
+     "phonetic": "mazmina"
+    },
+    {
+     "term": "מזמינים",
+     "meaning": "masculin pluriel",
+     "rule": "Avec הם.",
+     "examples": [],
+     "pointed": "מַזְמִינִים",
+     "phonetic": "mazminim"
+    },
+    {
+     "term": "מזמינות",
+     "meaning": "féminin pluriel",
+     "rule": "Avec הן.",
+     "examples": [],
+     "pointed": "מַזְמִינוֹת",
+     "phonetic": "mazminot"
+    }
+   ],
+   "note": "Même modèle pour להתחיל, להסכים, להמשיך."
+  }
+ },
+ "conjugaison:hitpael:gutturale-2:present": {
+  "type": "conjugaison",
+  "binyan": "hitpael",
+  "famille": "gutturale-2",
+  "temps": "present",
+  "verbes": [
+   "להתרחץ"
+  ],
+  "short": "התפעל, gutturale ou ר, présent",
+  "details": "La consonne centrale, gutturale ou ר, ne se redouble pas ; les formes gardent le début מת et les terminaisons régulières du présent. זכר יחיד : מתרחץ ; זכר רבים : מתרחצים ; נקבה יחידה : מתרחצת ; נקבה רבות : מתרחצות. Même modèle pour : aucun autre verbe fourni.",
+  "course": {
+   "intro": "Au présent, la consonne centrale (gutturale ou ר) ne se redouble pas ; tu gardes le début מת et les terminaisons régulières.",
+   "points": [
+    {
+     "term": "מתרחץ",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִתְרַחֵץ",
+     "phonetic": "mitrakhets"
+    },
+    {
+     "term": "מתרחצת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִתְרַחֶצֶת",
+     "phonetic": "mitrakhetset"
+    },
+    {
+     "term": "מתרחצים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִתְרַחֲצִים",
+     "phonetic": "mitrakhatsim"
+    },
+    {
+     "term": "מתרחצות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִתְרַחֲצוֹת",
+     "phonetic": "mitrakhatsot"
+    }
+   ],
+   "note": "Aucun autre verbe fourni pour ce modèle."
+  }
+ },
+ "conjugaison:hitpael:regulier:present": {
+  "type": "conjugaison",
+  "binyan": "hitpael",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "להתקשר",
+   "להתעורר",
+   "להתרגל",
+   "להתרגש",
+   "להתכונן"
+  ],
+  "short": "התפעל régulier au présent",
+  "details": "Au présent, le modèle régulier de התפעל commence par מת, suivi des trois lettres de la racine, avec des terminaisons selon le genre et le nombre. Formes : הוא : מתקשר ; הם : מתקשרים ; היא : מתקשרת ; הן : מתקשרות. Même modèle pour להתעורר, להתרגל, להתרגש, להתכונן.",
+  "course": {
+   "intro": "Au présent, התפעל régulier commence par מת, suivi des trois lettres de la racine, avec des terminaisons selon le genre et le nombre.",
+   "points": [
+    {
+     "term": "מתקשר",
+     "meaning": "masculin singulier",
+     "rule": "Avec הוא.",
+     "examples": [],
+     "pointed": "מִתְקַשֵּׁר",
+     "phonetic": "mitkasher"
+    },
+    {
+     "term": "מתקשרת",
+     "meaning": "féminin singulier",
+     "rule": "Avec היא.",
+     "examples": [],
+     "pointed": "מִתְקַשֶּׁרֶת",
+     "phonetic": "mitkasheret"
+    },
+    {
+     "term": "מתקשרים",
+     "meaning": "masculin pluriel",
+     "rule": "Avec הם.",
+     "examples": [],
+     "pointed": "מִתְקַשְּׁרִים",
+     "phonetic": "mitkashrim"
+    },
+    {
+     "term": "מתקשרות",
+     "meaning": "féminin pluriel",
+     "rule": "Avec הן.",
+     "examples": [],
+     "pointed": "מִתְקַשְּׁרוֹת",
+     "phonetic": "mitkashrot"
+    }
+   ],
+   "note": "Même modèle pour להתעורר, להתרגל, להתרגש, להתכונן."
+  }
+ },
+ "conjugaison:hitpael:sifflante:present": {
+  "type": "conjugaison",
+  "binyan": "hitpael",
+  "famille": "sifflante",
+  "temps": "present",
+  "verbes": [
+   "להצטלם",
+   "להשתזף"
+  ],
+  "short": "התפעל, racine sifflante, au présent",
+  "details": "Au présent, les formes commencent par מ. La première lettre sifflante passe avant le ת du modèle ; avec צ, ce ת devient ט. Les formes sont : הוא — מצטלם ; הם — מצטלמים ; היא — מצטלמת ; הן — מצטלמות. Même modèle pour להשתזף.",
+  "course": {
+   "intro": "Au présent, les formes commencent par מ.",
+   "points": [
+    {
+     "term": "מצטלם",
+     "meaning": "masculin singulier",
+     "rule": "La première lettre sifflante passe avant le ת du modèle ; avec צ, ce ת devient ט.",
+     "examples": [],
+     "pointed": "מִצְטַלֵּם",
+     "phonetic": "mitstalem"
+    },
+    {
+     "term": "מצטלמת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטַלֶּמֶת",
+     "phonetic": "mitstalemet"
+    },
+    {
+     "term": "מצטלמים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטַלְּמִים",
+     "phonetic": "mitstalmim"
+    },
+    {
+     "term": "מצטלמות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטַלְּמוֹת",
+     "phonetic": "mitstalmot"
+    }
+   ],
+   "note": "Même modèle pour להשתזף."
+  }
+ },
+ "conjugaison:hitpael:sifflante+gutturale-2:present": {
+  "type": "conjugaison",
+  "binyan": "hitpael",
+  "famille": "sifflante+gutturale-2",
+  "temps": "present",
+  "verbes": [
+   "להצטרך",
+   "להצטער",
+   "להצטרף"
+  ],
+  "short": "התפעל, sifflante et gutturale, au présent",
+  "details": "Au présent, les formes commencent par מצט : le ת du modèle passe après צ et devient ט. La deuxième consonne de la racine ne se redouble pas, en raison de son caractère guttural. Les formes sont זכר יחיד : מצטרך ; זכר רבים : מצטרכים ; נקבה יחידה : מצטרכת ; נקבה רבות : מצטרכות. Même modèle pour להצטער, להצטרף.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "מצט",
+     "meaning": "",
+     "rule": "Au présent, les formes commencent par מצט : le ת du modèle passe après צ et devient ט.",
+     "examples": []
+    },
+    {
+     "term": "Deuxième consonne",
+     "meaning": "",
+     "rule": "Elle ne se redouble pas, car elle est gutturale.",
+     "examples": []
+    },
+    {
+     "term": "מצטרך",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטָרֵךְ",
+     "phonetic": "mitstarekh"
+    },
+    {
+     "term": "מצטרכת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטָרֶכֶת",
+     "phonetic": "mitstarekhet"
+    },
+    {
+     "term": "מצטרכים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטָרְכִים",
+     "phonetic": "mitstarkhim"
+    },
+    {
+     "term": "מצטרכות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מִצְטָרְכוֹת",
+     "phonetic": "mitstarkhot"
+    }
+   ],
+   "note": "Même modèle pour להצטער, להצטרף."
+  }
+ },
+ "conjugaison:nifal:lamed-alef:present": {
+  "type": "conjugaison",
+  "binyan": "nifal",
+  "famille": "lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "להימצא"
+  ],
+  "short": "נפעל ל״א au présent",
+  "details": "Au présent du נפעל, les formes commencent par נ ; le א final de la racine reste écrit devant les terminaisons, mais ne se prononce pas. Masculin singulier : נמצא ; masculin pluriel : נמצאים ; féminin singulier : נמצאת ; féminin pluriel : נמצאות. Même modèle pour : aucun autre verbe fourni.",
+  "course": {
+   "intro": "Au présent du נפעל, chaque forme commence par נ ; le א final reste écrit devant les terminaisons, mais ne se prononce pas.",
+   "points": [
+    {
+     "term": "נמצא",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִמְצָא",
+     "phonetic": "nimtsa"
+    },
+    {
+     "term": "נמצאת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִמְצֵאת",
+     "phonetic": "nimtset"
+    },
+    {
+     "term": "נמצאים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִמְצָאִים",
+     "phonetic": "nimtsaim"
+    },
+    {
+     "term": "נמצאות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִמְצָאוֹת",
+     "phonetic": "nimtsaot"
+    }
+   ],
+   "note": "Même modèle : aucun autre verbe fourni."
+  }
+ },
+ "conjugaison:nifal:regulier:present": {
+  "type": "conjugaison",
+  "binyan": "nifal",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "להיפגש",
+   "להיכנס",
+   "להישאר"
+  ],
+  "short": "נפעל régulier au présent",
+  "details": "Au présent, les formes commencent par נ et la racine régulière conserve ses trois consonnes ; les terminaisons varient selon le genre et le nombre. Les formes sont : זכר יחיד : נפגש ; זכר רבים : נפגשים ; נקבה יחידה : נפגשת ; נקבה רבות : נפגשות. Même modèle pour להיכנס et להישאר.",
+  "course": {
+   "intro": "Au présent, les formes commencent par נ, conservent les trois consonnes de la racine régulière et changent de terminaison selon le genre et le nombre.",
+   "points": [
+    {
+     "term": "נפגש",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִפְגָּשׁ",
+     "phonetic": "nifgash"
+    },
+    {
+     "term": "נפגשת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִפְגֶּשֶׁת",
+     "phonetic": "nifgeshet"
+    },
+    {
+     "term": "נפגשים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִפְגָּשִׁים",
+     "phonetic": "nifgashim"
+    },
+    {
+     "term": "נפגשות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נִפְגָּשׁוֹת",
+     "phonetic": "nifgashot"
+    }
+   ],
+   "note": "Même modèle pour להיכנס et להישאר."
+  }
+ },
+ "conjugaison:paal:ayin-vav:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "ayin-vav",
+  "temps": "present",
+  "verbes": [
+   "לגור",
+   "לטוס",
+   "לקום",
+   "לשיר"
+  ],
+  "short": "פעל ע״ו / ע״י au présent",
+  "details": "Au présent, la lettre médiane ו ou י disparaît : les formes se construisent sur les deux autres lettres de la racine. Les formes sont : הוא : גר ; הם : גרים ; היא : גרה ; הן : גרות. Même modèle pour לטוס, לקום et לשיר.",
+  "course": {
+   "intro": "Au présent, ו ou י disparaît : tu formes le verbe avec les deux autres lettres de la racine.",
+   "points": [
+    {
+     "term": "גר",
+     "meaning": "masculin singulier",
+     "rule": "Avec הוא.",
+     "examples": [],
+     "pointed": "גָּר",
+     "phonetic": "gar"
+    },
+    {
+     "term": "גרה",
+     "meaning": "féminin singulier",
+     "rule": "Avec היא.",
+     "examples": [],
+     "pointed": "גָּרָה",
+     "phonetic": "gara"
+    },
+    {
+     "term": "גרים",
+     "meaning": "masculin pluriel",
+     "rule": "Avec הם.",
+     "examples": [],
+     "pointed": "גָּרִים",
+     "phonetic": "garim"
+    },
+    {
+     "term": "גרות",
+     "meaning": "féminin pluriel",
+     "rule": "Avec הן.",
+     "examples": [],
+     "pointed": "גָּרוֹת",
+     "phonetic": "garot"
+    }
+   ],
+   "note": "Même modèle pour לטוס, לקום et לשיר."
+  }
+ },
+ "conjugaison:paal:ayin-vav+gutturale-3:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "ayin-vav+gutturale-3",
+  "temps": "present",
+  "verbes": [
+   "לנוח"
+  ],
+  "short": "פעל ע״ו, au présent",
+  "details": "Au présent, le ו du milieu de la racine disparaît ; la gutturale finale ח reste présente. Masculin singulier : נח ; masculin pluriel : נחים ; féminin singulier : נחה ; féminin pluriel : נחות.",
+  "course": {
+   "intro": "Au présent, le ו du milieu de la racine disparaît ; le ח final reste présent.",
+   "points": [
+    {
+     "term": "נח",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נָח",
+     "phonetic": "nakh"
+    },
+    {
+     "term": "נחה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נָחָה",
+     "phonetic": "nakha"
+    },
+    {
+     "term": "נחים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נָחִים",
+     "phonetic": "nakhim"
+    },
+    {
+     "term": "נחות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נָחוֹת",
+     "phonetic": "nakhot"
+    }
+   ],
+   "note": ""
+  }
+ },
+ "conjugaison:paal:ayin-vav+lamed-alef:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "לבוא"
+  ],
+  "short": "פעל ע״ו ול״א au présent",
+  "details": "Au présent, le ו central de la racine disparaît, tandis que le א final de la racine reste écrit. Les formes sont : זכר יחיד : בא ; זכר רבים : באים ; נקבה יחידה : באה ; נקבה רבות : באות. Même modèle pour : aucun autre verbe fourni.",
+  "course": {
+   "intro": "Au présent, le ו central de la racine disparaît, tandis que le א final reste écrit.",
+   "points": [
+    {
+     "term": "בא",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "בָּא",
+     "phonetic": "ba"
+    },
+    {
+     "term": "באה",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "בָּאָה",
+     "phonetic": "baa"
+    },
+    {
+     "term": "באים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "בָּאִים",
+     "phonetic": "baim"
+    },
+    {
+     "term": "באות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "בָּאוֹת",
+     "phonetic": "baot"
+    }
+   ],
+   "note": "Aucun autre verbe n’est fourni pour ce modèle."
+  }
+ },
+ "conjugaison:paal:gutturale-1:passe": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "gutturale-1",
+  "temps": "passe",
+  "verbes": [
+   "ללכת",
+   "לאכול",
+   "לאהוב",
+   "לומר",
+   "לאסוף",
+   "לחזור",
+   "לחגוג",
+   "לעזור",
+   "לעזוב",
+   "לעבוד",
+   "לחשוב"
+  ],
+  "short": "פעל, première gutturale, au passé",
+  "details": "Au passé, la gutturale initiale peut influer sur les voyelles, mais les terminaisons restent celles du modèle régulier. Formes : אני — הלכתי ; אתה — הלכת ; את — הלכת ; הוא — הלך ; היא — הלכה ; אנחנו — הלכנו ; אתם — הלכתם ; אתן — הלכתן ; הם/הן — הלכו. Même modèle pour לאכול, לאהוב, לומר, לאסוף, לחזור, לחגוג, לעזור, לעזוב, לעבוד, לחשוב.",
+  "course": {
+   "intro": "Au passé, la gutturale initiale peut modifier les voyelles, mais les terminaisons restent celles du modèle régulier.",
+   "points": [
+    {
+     "term": "אני — הלכתי",
+     "meaning": "je suis allé(e)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנִי — הָלַכְתִּי",
+     "phonetic": "ani halakhti"
+    },
+    {
+     "term": "אתה — הלכת",
+     "meaning": "tu es allé (masculin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתָּה — הָלַכְתָּ",
+     "phonetic": "ata halakhta"
+    },
+    {
+     "term": "את — הלכת",
+     "meaning": "tu es allée (féminin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתְּ — הָלַכְתְּ",
+     "phonetic": "at halakht"
+    },
+    {
+     "term": "הוא — הלך",
+     "meaning": "il est allé",
+     "rule": "",
+     "examples": [],
+     "pointed": "הוּא — הָלַךְ",
+     "phonetic": "hu halakh"
+    },
+    {
+     "term": "היא — הלכה",
+     "meaning": "elle est allée",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִיא — הָלְכָה",
+     "phonetic": "hi halkha"
+    },
+    {
+     "term": "אנחנו — הלכנו",
+     "meaning": "nous sommes allé(e)s",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנַחְנוּ — הָלַכְנוּ",
+     "phonetic": "anakhnu halakhnu"
+    },
+    {
+     "term": "אתם — הלכתם",
+     "meaning": "vous êtes allés (masculin pluriel)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּם — הֲלַכְתֶּם",
+     "phonetic": "atem halakhtem"
+    },
+    {
+     "term": "אתן — הלכתן",
+     "meaning": "vous êtes allées (féminin pluriel)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּן — הֲלַכְתֶּן",
+     "phonetic": "aten halakhten"
+    },
+    {
+     "term": "הם/הן — הלכו",
+     "meaning": "ils sont allés / elles sont allées",
+     "rule": "",
+     "examples": [],
+     "pointed": "הֵם/הֵן — הָלְכוּ",
+     "phonetic": "hem/hen halkhu"
+    }
+   ],
+   "note": "Même modèle pour לאכול, לאהוב, לומר, לאסוף, לחזור, לחגוג, לעזור, לעזוב, לעבוד, לחשוב."
+  }
+ },
+ "conjugaison:paal:gutturale-3:passe": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "gutturale-3",
+  "temps": "passe",
+  "verbes": [
+   "לנסוע",
+   "לשכוח",
+   "לקחת",
+   "לשמוע",
+   "לפתוח",
+   "לדעת",
+   "לשמוח",
+   "לשלוח"
+  ],
+  "short": "פעל, finale ח/ע, au passé",
+  "details": "Au passé, la dernière lettre ח ou ע reste dans toutes les formes et les terminaisons sont celles du modèle régulier de פעל. Formes : אני נסעתי ; אתה נסעת ; את נסעת ; הוא נסע ; היא נסעה ; אנחנו נסענו ; אתם נסעתם ; אתן נסעתן ; הם/הן נסעו. Même modèle pour לשכוח, לקחת, לשמוע, לפתוח, לדעת, לשמוח, לשלוח.",
+  "course": {
+   "intro": "Au passé, ח ou ע se conserve dans toutes les formes, avec les terminaisons régulières de פעל.",
+   "points": [
+    {
+     "term": "אני נסעתי",
+     "meaning": "1re personne du singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנִי נָסַעְתִּי",
+     "phonetic": "ani nasati"
+    },
+    {
+     "term": "אתה נסעת",
+     "meaning": "2e personne du singulier, masculin",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתָּה נָסַעְתָּ",
+     "phonetic": "ata nasata"
+    },
+    {
+     "term": "את נסעת",
+     "meaning": "2e personne du singulier, féminin",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתְּ נָסַעַתְּ",
+     "phonetic": "at nasaat"
+    },
+    {
+     "term": "הוא נסע",
+     "meaning": "3e personne du singulier, masculin",
+     "rule": "",
+     "examples": [],
+     "pointed": "הוּא נָסַע",
+     "phonetic": "hu nasa"
+    },
+    {
+     "term": "היא נסעה",
+     "meaning": "3e personne du singulier, féminin",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִיא נָסְעָה",
+     "phonetic": "hi nasa"
+    },
+    {
+     "term": "אנחנו נסענו",
+     "meaning": "1re personne du pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנַחְנוּ נָסַעְנוּ",
+     "phonetic": "anakhnu nasanu"
+    },
+    {
+     "term": "אתם נסעתם",
+     "meaning": "2e personne du pluriel, masculin",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּם נְסַעְתֶּם",
+     "phonetic": "atem nesatem",
+     "phonetic_oral": "atem nasatem"
+    },
+    {
+     "term": "אתן נסעתן",
+     "meaning": "2e personne du pluriel, féminin",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּן נְסַעְתֶּן",
+     "phonetic": "aten nesaten",
+     "phonetic_oral": "aten nasaten"
+    },
+    {
+     "term": "הם/הן נסעו",
+     "meaning": "3e personne du pluriel, masculin et féminin",
+     "rule": "",
+     "examples": [],
+     "pointed": "הֵם/הֵן נָסְעוּ",
+     "phonetic": "hem/hen nasu"
+    }
+   ],
+   "note": "Même modèle pour לשכוח, לקחת, לשמוע, לפתוח, לדעת, לשמוח, לשלוח."
+  }
+ },
+ "conjugaison:paal:gutturale-3:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "gutturale-3",
+  "temps": "present",
+  "verbes": [
+   "לנסוע",
+   "לדעת",
+   "לשמוע",
+   "לקחת",
+   "לפתוח",
+   "לשלוח",
+   "לשכוח"
+  ],
+  "short": "פעל, finale ח ou ע, au présent",
+  "details": "Au masculin singulier, la gutturale finale ח ou ע fait entendre une voyelle supplémentaire juste avant elle. Les formes sont : זכר יחיד : נוסע ; זכר רבים : נוסעים ; נקבה יחידה : נוסעת ; נקבה רבות : נוסעות. Même modèle pour לדעת, לשמוע, לקחת, לפתוח, לשלוח, לשכוח.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "נוסע",
+     "meaning": "masculin singulier",
+     "rule": "La gutturale finale ח ou ע fait entendre une voyelle supplémentaire juste avant elle.",
+     "examples": [],
+     "pointed": "נוֹסֵעַ",
+     "phonetic": "nosea"
+    },
+    {
+     "term": "נוסעת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "נוֹסַעַת",
+     "phonetic": "nosaat"
+    },
+    {
+     "term": "נוסעים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נוֹסְעִים",
+     "phonetic": "nosim"
+    },
+    {
+     "term": "נוסעות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "נוֹסְעוֹת",
+     "phonetic": "nosot"
+    }
+   ],
+   "note": "Même modèle pour לדעת, לשמוע, לקחת, לפתוח, לשלוח, לשכוח."
+  }
+ },
+ "conjugaison:paal:irregulier:passe": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "irregulier",
+  "temps": "passe",
+  "verbes": [
+   "לתת",
+   "להיות"
+  ],
+  "short": "פעל irrégulier au passé",
+  "details": "Au passé de לתת, le נ final de la racine disparaît devant les terminaisons commençant par ת ou נ, mais reste dans נתן et נתנה. Les formes sont : אני נתתי ; אתה נתת ; את נתת ; הוא נתן ; היא נתנה ; אנחנו נתנו ; אתם נתתם ; אתן נתתן ; הם/הן נתנו. Même modèle pour להיות, au sens de verbe irrégulier : ses formes sont toutefois différentes.",
+  "course": {
+   "intro": "Au passé de לתת, le נ final de la racine disparaît devant les terminaisons commençant par ת ou נ.",
+   "points": [
+    {
+     "term": "אני נתתי",
+     "meaning": "j’ai donné",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנִי נָתַתִּי",
+     "phonetic": "ani natati"
+    },
+    {
+     "term": "אתה נתת",
+     "meaning": "tu as donné (masculin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתָּה נָתַתָּ",
+     "phonetic": "ata natata"
+    },
+    {
+     "term": "את נתת",
+     "meaning": "tu as donné (féminin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתְּ נָתַתְּ",
+     "phonetic": "at natat"
+    },
+    {
+     "term": "הוא נתן",
+     "meaning": "il a donné",
+     "rule": "Le נ final de la racine reste.",
+     "examples": [],
+     "pointed": "הוּא נָתַן",
+     "phonetic": "hu natan"
+    },
+    {
+     "term": "היא נתנה",
+     "meaning": "elle a donné",
+     "rule": "Le נ final de la racine reste.",
+     "examples": [],
+     "pointed": "הִיא נָתְנָה",
+     "phonetic": "hi natna"
+    },
+    {
+     "term": "אנחנו נתנו",
+     "meaning": "nous avons donné",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנַחְנוּ נָתַנּוּ",
+     "phonetic": "anakhnu natanu"
+    },
+    {
+     "term": "אתם נתתם",
+     "meaning": "vous avez donné (masculin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּם נְתַתֶּם",
+     "phonetic": "atem netatem",
+     "phonetic_oral": "atem natatem"
+    },
+    {
+     "term": "אתן נתתן",
+     "meaning": "vous avez donné (féminin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּן נְתַתֶּן",
+     "phonetic": "aten netaten",
+     "phonetic_oral": "aten nataten"
+    },
+    {
+     "term": "הם/הן נתנו",
+     "meaning": "ils/elles ont donné",
+     "rule": "",
+     "examples": [],
+     "pointed": "הֵם/הֵן נָתְנוּ",
+     "phonetic": "hem/hen natnu"
+    }
+   ],
+   "note": "Même modèle pour להיות en tant que verbe irrégulier, mais ses formes sont différentes."
+  }
+ },
+ "conjugaison:paal:lamed-alef:passe": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "lamed-alef",
+  "temps": "passe",
+  "verbes": [
+   "לקרוא",
+   "לצאת"
+  ],
+  "short": "פעל ל״א au passé",
+  "details": "Au passé, le א final de la racine est conservé à l’écrit, mais ne se prononce pas. Les formes sont : אני קראתי ; אתה קראת ; את קראת ; הוא קרא ; היא קראה ; אנחנו קראנו ; אתם קראתם ; אתן קראתן ; הם/הן קראו. Même modèle pour לצאת.",
+  "course": {
+   "intro": "Au passé, tu conserves le א final de la racine à l’écrit, sans le prononcer.",
+   "points": [
+    {
+     "term": "אני קראתי",
+     "meaning": "j’ai lu",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנִי קָרָאתִי",
+     "phonetic": "ani karati"
+    },
+    {
+     "term": "אתה קראת",
+     "meaning": "tu as lu (masculin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתָּה קָרָאתָ",
+     "phonetic": "ata karata"
+    },
+    {
+     "term": "את קראת",
+     "meaning": "tu as lu (féminin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתְּ קָרָאתְ",
+     "phonetic": "at karat"
+    },
+    {
+     "term": "הוא קרא",
+     "meaning": "il a lu",
+     "rule": "",
+     "examples": [],
+     "pointed": "הוּא קָרָא",
+     "phonetic": "hu kara"
+    },
+    {
+     "term": "היא קראה",
+     "meaning": "elle a lu",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִיא קָרְאָה",
+     "phonetic": "hi kara"
+    },
+    {
+     "term": "אנחנו קראנו",
+     "meaning": "nous avons lu",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנַחְנוּ קָרָאנוּ",
+     "phonetic": "anakhnu karanu"
+    },
+    {
+     "term": "אתם קראתם",
+     "meaning": "vous avez lu (masculin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּם קְרָאתֶם",
+     "phonetic": "atem kratem",
+     "phonetic_oral": "atem karatem"
+    },
+    {
+     "term": "אתן קראתן",
+     "meaning": "vous avez lu (féminin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּן קְרָאתֶן",
+     "phonetic": "aten kraten",
+     "phonetic_oral": "aten karaten"
+    },
+    {
+     "term": "הם/הן קראו",
+     "meaning": "ils / elles ont lu",
+     "rule": "",
+     "examples": [],
+     "pointed": "הֵם/הֵן קָרְאוּ",
+     "phonetic": "hem/hen karu"
+    }
+   ],
+   "note": "Même modèle pour לצאת."
+  }
+ },
+ "conjugaison:paal:lamed-alef:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "lamed-alef",
+  "temps": "present",
+  "verbes": [
+   "לקרוא",
+   "לצאת"
+  ],
+  "short": "פעל ל״א au présent",
+  "details": "Au présent, le א final de la racine se conserve, avec les terminaisons habituelles du présent : aucune au masculin singulier, ים au masculin pluriel, ת au féminin singulier et ות au féminin pluriel. Les formes sont : זכר יחיד : קורא ; זכר רבים : קוראים ; נקבה יחידה : קוראת ; נקבה רבות : קוראות. Même modèle pour לצאת.",
+  "course": {
+   "intro": "Au présent, le א final de la racine se conserve, avec les terminaisons habituelles.",
+   "points": [
+    {
+     "term": "קורא",
+     "meaning": "masculin singulier",
+     "rule": "Aucune terminaison.",
+     "examples": [],
+     "pointed": "קוֹרֵא",
+     "phonetic": "kore"
+    },
+    {
+     "term": "קוראת",
+     "meaning": "féminin singulier",
+     "rule": "Ajoute la terminaison ת.",
+     "examples": [],
+     "pointed": "קוֹרֵאת",
+     "phonetic": "koret"
+    },
+    {
+     "term": "קוראים",
+     "meaning": "masculin pluriel",
+     "rule": "Ajoute la terminaison ים.",
+     "examples": [],
+     "pointed": "קוֹרְאִים",
+     "phonetic": "korim"
+    },
+    {
+     "term": "קוראות",
+     "meaning": "féminin pluriel",
+     "rule": "Ajoute la terminaison ות.",
+     "examples": [],
+     "pointed": "קוֹרְאוֹת",
+     "phonetic": "korot"
+    }
+   ],
+   "note": "Même modèle pour לצאת."
+  }
+ },
+ "conjugaison:paal:lamed-he:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "lamed-he",
+  "temps": "present",
+  "verbes": [
+   "לרצות",
+   "לראות",
+   "לעשות",
+   "לשתות",
+   "לקנות",
+   "לענות",
+   "לעלות",
+   "לקרות"
+  ],
+  "short": "פעל ל״ה au présent",
+  "details": "Au présent, le ה final reste au singulier, au masculin comme au féminin, mais laisse place aux terminaisons ים et ות au pluriel. זכר יחיד : רוצה ; זכר רבים : רוצים ; נקבה יחידה : רוצה ; נקבה רבות : רוצות. Même modèle pour לראות, לעשות, לשתות, לקנות, לענות, לעלות, לקרות.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "רוצה",
+     "meaning": "masculin singulier",
+     "rule": "Le ה final reste au singulier.",
+     "examples": [],
+     "pointed": "רוֹצֶה",
+     "phonetic": "rotse"
+    },
+    {
+     "term": "רוצה",
+     "meaning": "féminin singulier",
+     "rule": "Le ה final reste au singulier.",
+     "examples": [],
+     "pointed": "רוֹצָה",
+     "phonetic": "rotsa"
+    },
+    {
+     "term": "רוצים",
+     "meaning": "masculin pluriel",
+     "rule": "Le ה final laisse place à la terminaison ים.",
+     "examples": [],
+     "pointed": "רוֹצִים",
+     "phonetic": "rotsim"
+    },
+    {
+     "term": "רוצות",
+     "meaning": "féminin pluriel",
+     "rule": "Le ה final laisse place à la terminaison ות.",
+     "examples": [],
+     "pointed": "רוֹצוֹת",
+     "phonetic": "rotsot"
+    }
+   ],
+   "note": "Même modèle pour לראות, לעשות, לשתות, לקנות, לענות, לעלות, לקרות."
+  }
+ },
+ "conjugaison:paal:regulier:passe": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "regulier",
+  "temps": "passe",
+  "verbes": [
+   "ללמוד",
+   "לשבת",
+   "ללבוש",
+   "לפגוש",
+   "לשאול",
+   "לבחור",
+   "לכתוב",
+   "למכור"
+  ],
+  "short": "פעל régulier au passé",
+  "details": "Au passé, les trois consonnes de la racine restent présentes, avec des terminaisons selon la personne. Formes : אני למדתי ; אתה למדת ; את למדת ; הוא למד ; היא למדה ; אנחנו למדנו ; אתם למדתם ; אתן למדתן ; הם/הן למדו. Même modèle pour לשבת, ללבוש, לפגוש, לשאול, לבחור, לכתוב, למכור.",
+  "course": {
+   "intro": "Au passé, les trois consonnes de la racine restent présentes ; les terminaisons varient selon la personne.",
+   "points": [
+    {
+     "term": "אני למדתי",
+     "meaning": "j’ai étudié",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנִי לָמַדְתִּי",
+     "phonetic": "ani lamadti"
+    },
+    {
+     "term": "אתה למדת",
+     "meaning": "tu as étudié (masculin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתָּה לָמַדְתָּ",
+     "phonetic": "ata lamadta"
+    },
+    {
+     "term": "את למדת",
+     "meaning": "tu as étudié (féminin)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתְּ לָמַדְתְּ",
+     "phonetic": "at lamadt"
+    },
+    {
+     "term": "הוא למד",
+     "meaning": "il a étudié",
+     "rule": "",
+     "examples": [],
+     "pointed": "הוּא לָמַד",
+     "phonetic": "hu lamad"
+    },
+    {
+     "term": "היא למדה",
+     "meaning": "elle a étudié",
+     "rule": "",
+     "examples": [],
+     "pointed": "הִיא לָמְדָה",
+     "phonetic": "hi lamda"
+    },
+    {
+     "term": "אנחנו למדנו",
+     "meaning": "nous avons étudié",
+     "rule": "",
+     "examples": [],
+     "pointed": "אֲנַחְנוּ לָמַדְנוּ",
+     "phonetic": "anakhnu lamadnu"
+    },
+    {
+     "term": "אתם למדתם",
+     "meaning": "vous avez étudié (masculin pluriel)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּם לְמַדְתֶּם",
+     "phonetic": "atem lemadtem",
+     "phonetic_oral": "atem lamadtem"
+    },
+    {
+     "term": "אתן למדתן",
+     "meaning": "vous avez étudié (féminin pluriel)",
+     "rule": "",
+     "examples": [],
+     "pointed": "אַתֶּן לְמַדְתֶּן",
+     "phonetic": "aten lemadten",
+     "phonetic_oral": "aten lamadten"
+    },
+    {
+     "term": "הם/הן למדו",
+     "meaning": "ils/elles ont étudié",
+     "rule": "",
+     "examples": [],
+     "pointed": "הֵם/הֵן לָמְדוּ",
+     "phonetic": "hem/hen lamdu"
+    }
+   ],
+   "note": "Même modèle pour לשבת, ללבוש, לפגוש, לשאול, לבחור, לכתוב, למכור."
+  }
+ },
+ "conjugaison:paal:regulier:present": {
+  "type": "conjugaison",
+  "binyan": "paal",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "ללמוד",
+   "לאהוב",
+   "לאכול",
+   "ללכת",
+   "לשאול",
+   "לשבת",
+   "לעבוד",
+   "לכתוב",
+   "לפגוש",
+   "לחזור",
+   "ללבוש",
+   "לחשוב",
+   "לתת",
+   "לבחור",
+   "לומר",
+   "לחגוג",
+   "למכור",
+   "לעזור",
+   "לאסוף",
+   "לזכור"
+  ],
+  "short": "פעל régulier au présent",
+  "details": "Au présent, les trois consonnes de la racine sont conservées, avec ו après la première ; la terminaison varie selon le genre et le nombre. Les formes sont : זכר יחיד : לומד ; זכר רבים : לומדים ; נקבה יחידה : לומדת ; נקבה רבות : לומדות. Même modèle pour לאהוב, לאכול, ללכת, לשאול, לשבת, לעבוד, לכתוב, לפגוש, לחזור, ללבוש, לחשוב, לתת, לבחור, לומר, לחגוג, למכור, לעזור, לאסוף, לזכור.",
+  "course": {
+   "intro": "Au présent, garde les trois consonnes de la racine, ajoute ו après la première et adapte la terminaison au genre et au nombre.",
+   "points": [
+    {
+     "term": "לומד",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "לוֹמֵד",
+     "phonetic": "lomed"
+    },
+    {
+     "term": "לומדת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "לוֹמֶדֶת",
+     "phonetic": "lomedet"
+    },
+    {
+     "term": "לומדים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "לוֹמְדִים",
+     "phonetic": "lomdim"
+    },
+    {
+     "term": "לומדות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "לוֹמְדוֹת",
+     "phonetic": "lomdot"
+    }
+   ],
+   "note": "Même modèle pour לאהוב, לאכול, ללכת, לשאול, לשבת, לעבוד, לכתוב, לפגוש, לחזור, ללבוש, לחשוב, לתת, לבחור, לומר, לחגוג, למכור, לעזור, לאסוף, לזכור."
+  }
+ },
+ "conjugaison:piel:gutturale-2:present": {
+  "type": "conjugaison",
+  "binyan": "piel",
+  "famille": "gutturale-2",
+  "temps": "present",
+  "verbes": [
+   "למהר"
+  ],
+  "short": "פיעל, gutturale ou ר, au présent",
+  "details": "Au présent, la consonne centrale gutturale ou ר ne se redouble pas ; les formes commencent par מ et gardent les terminaisons habituelles. Formes : זכר יחיד : ממהר ; זכר רבים : ממהרים ; נקבה יחידה : ממהרת ; נקבה רבות : ממהרות.",
+  "course": {
+   "intro": "Au présent, la consonne centrale gutturale ou ר ne se redouble pas.",
+   "points": [
+    {
+     "term": "ממהר",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְמַהֵר",
+     "phonetic": "memaher"
+    },
+    {
+     "term": "ממהרת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְמַהֶרֶת",
+     "phonetic": "memaheret"
+    },
+    {
+     "term": "ממהרים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְמַהֲרִים",
+     "phonetic": "memaharim"
+    },
+    {
+     "term": "ממהרות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְמַהֲרוֹת",
+     "phonetic": "memaharot"
+    }
+   ],
+   "note": "Les formes commencent par מ et gardent les terminaisons habituelles."
+  }
+ },
+ "conjugaison:piel:lamed-he:present": {
+  "type": "conjugaison",
+  "binyan": "piel",
+  "famille": "lamed-he",
+  "temps": "present",
+  "verbes": [
+   "לחכות",
+   "לקוות",
+   "לבלות",
+   "לגלות"
+  ],
+  "short": "פיעל ל״ה au présent",
+  "details": "Les formes commencent par מ : le ה final reste au singulier et disparaît devant les terminaisons ים et ות au pluriel. Les formes sont : זכר יחיד : מחכה ; זכר רבים : מחכים ; נקבה יחידה : מחכה ; נקבה רבות : מחכות. Même modèle pour לקוות, לבלות, לגלות.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "מחכה",
+     "meaning": "masculin singulier",
+     "rule": "Toutes les formes commencent par מ ; au singulier, le ה final reste.",
+     "examples": [],
+     "pointed": "מְחַכֶּה",
+     "phonetic": "mekhake"
+    },
+    {
+     "term": "מחכה",
+     "meaning": "féminin singulier",
+     "rule": "Le ה final reste.",
+     "examples": [],
+     "pointed": "מְחַכָּה",
+     "phonetic": "mekhaka"
+    },
+    {
+     "term": "מחכים",
+     "meaning": "masculin pluriel",
+     "rule": "Le ה final disparaît devant la terminaison ים.",
+     "examples": [],
+     "pointed": "מְחַכִּים",
+     "phonetic": "mekhakim"
+    },
+    {
+     "term": "מחכות",
+     "meaning": "féminin pluriel",
+     "rule": "Le ה final disparaît devant la terminaison ות.",
+     "examples": [],
+     "pointed": "מְחַכּוֹת",
+     "phonetic": "mekhakot"
+    }
+   ],
+   "note": "Même modèle pour לקוות, לבלות, לגלות."
+  }
+ },
+ "conjugaison:piel:quadrilitere:present": {
+  "type": "conjugaison",
+  "binyan": "piel",
+  "famille": "quadrilitere",
+  "temps": "present",
+  "verbes": [
+   "ללכלך",
+   "לפטפט"
+  ],
+  "short": "פיעל quadrilitère au présent",
+  "details": "Au présent, ce modèle conserve les quatre lettres de la racine, au lieu des trois du modèle régulier, et ajoute le préfixe מ ainsi que les terminaisons du présent. Les formes sont : זכר יחיד : מלכלך ; זכר רבים : מלכלכים ; נקבה יחידה : מלכלכת ; נקבה רבות : מלכלכות. Même modèle pour לפטפט.",
+  "course": {
+   "intro": "Au présent, tu gardes les quatre lettres de la racine, au lieu de trois, et tu ajoutes le préfixe מ et les terminaisons du présent.",
+   "points": [
+    {
+     "term": "מלכלך",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְלַכְלֵךְ",
+     "phonetic": "melakhlekh"
+    },
+    {
+     "term": "מלכלכת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְלַכְלֶכֶת",
+     "phonetic": "melakhlekhet"
+    },
+    {
+     "term": "מלכלכים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְלַכְלְכִים",
+     "phonetic": "melakhlekhim"
+    },
+    {
+     "term": "מלכלכות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְלַכְלְכוֹת",
+     "phonetic": "melakhlekhot"
+    }
+   ],
+   "note": "Même modèle pour לפטפט."
+  }
+ },
+ "conjugaison:piel:regulier:present": {
+  "type": "conjugaison",
+  "binyan": "piel",
+  "famille": "regulier",
+  "temps": "present",
+  "verbes": [
+   "לבקש",
+   "לדבר",
+   "לטייל",
+   "לשלם",
+   "ללמד",
+   "לספר",
+   "לבקר",
+   "לסדר",
+   "לסיים",
+   "לצלם",
+   "לחמם",
+   "לבשל"
+  ],
+  "short": "פיעל régulier au présent",
+  "details": "Au présent, les trois consonnes de la racine sont conservées, avec le préfixe מ et des terminaisons selon le genre et le nombre. Les formes sont : זכר יחיד : מבקש ; זכר רבים : מבקשים ; נקבה יחידה : מבקשת ; נקבה רבות : מבקשות. Même modèle pour לדבר, לטייל, לשלם, ללמד, לספר, לבקר, לסדר, לסיים, לצלם, לחמם, לבשל.",
+  "course": {
+   "intro": "Au présent, tu conserves les trois consonnes de la racine et tu ajoutes le préfixe מ et une terminaison selon le genre et le nombre.",
+   "points": [
+    {
+     "term": "מבקש",
+     "meaning": "masculin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבַקֵּשׁ",
+     "phonetic": "mevakesh"
+    },
+    {
+     "term": "מבקשת",
+     "meaning": "féminin singulier",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבַקֶּשֶׁת",
+     "phonetic": "mevakeshet"
+    },
+    {
+     "term": "מבקשים",
+     "meaning": "masculin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבַקְּשִׁים",
+     "phonetic": "mevakshim"
+    },
+    {
+     "term": "מבקשות",
+     "meaning": "féminin pluriel",
+     "rule": "",
+     "examples": [],
+     "pointed": "מְבַקְּשׁוֹת",
+     "phonetic": "mevakshot"
+    }
+   ],
+   "note": "Même modèle pour לדבר, לטייל, לשלם, ללמד, לספר, לבקר, לסדר, לסיים, לצלם, לחמם, לבשל."
+  }
+ },
+ "declinaison:ל": {
+  "type": "declinaison",
+  "base": "ל",
+  "short": "ל décliné : לי, לך, לו…",
+  "elements": [
+   "preposition:ל",
+   "pronom_objet:ל"
+  ],
+  "details": "ל décliné dit « à qui » : sans verbe, pour la possession et les sensations ; après un verbe construit avec ל, pour son complément. sans verbe : יש / אין + ל décliné : avoir, ne pas avoir. sans verbe : sensation + ל décliné : La personne qui ressent s'exprime par ל décliné. complément du verbe : verbe + ל décliné : me, te, lui… : Après un verbe construit avec ל (לחכות ל, לעזור ל, לענות ל…). La déclinaison : moi לי ; toi (masc.) לְךָ ; toi (fém.) לָךְ ; lui לו ; elle לה ; nous לנו ; vous (masc.) לכם ; vous (fém.) לכן ; eux להם ; elles להן. Devant un nom, ל s'accole au nom : יש לדוד ספר. Le français dit souvent « me, te, lui » sans préposition : l'hébreu garde ל. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "ל décliné dit « à qui » : sans verbe, pour la possession et les sensations ; après un verbe construit avec ל, pour son complément.",
+   "points": [
+    {
+     "term": "sans verbe : יש / אין + ל décliné",
+     "meaning": "avoir, ne pas avoir",
+     "rule": "",
+     "examples": [
+      {
+       "he": "יש לי ספר",
+       "fr": "J'ai un livre"
+      },
+      {
+       "he": "אין לי ספר",
+       "fr": "Je n'ai pas de livre"
+      }
+     ],
+     "element": "preposition:ל"
+    },
+    {
+     "term": "sans verbe : sensation + ל décliné",
+     "meaning": "",
+     "rule": "La personne qui ressent s'exprime par ל décliné.",
+     "examples": [
+      {
+       "he": "קר לך?",
+       "fr": "Tu as froid ?"
+      },
+      {
+       "he": "כן, חם לנו.",
+       "fr": "Oui, nous avons chaud."
+      }
+     ],
+     "element": "preposition:ל"
+    },
+    {
+     "term": "complément du verbe : verbe + ל décliné",
+     "meaning": "me, te, lui…",
+     "rule": "Après un verbe construit avec ל (לחכות ל, לעזור ל, לענות ל…).",
+     "examples": [
+      {
+       "he": "אתה יכול לחכות לי?",
+       "fr": "Peux-tu m'attendre ?"
+      },
+      {
+       "he": "אני יכולה לעזור לך.",
+       "fr": "Je peux t'aider."
+      },
+      {
+       "he": "איך קוראים לך?",
+       "fr": "Comment t'appelles-tu ?"
+      }
+     ],
+     "element": "pronom_objet:ל"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "לי"
+      ],
+      [
+       "toi (masc.)",
+       "לְךָ"
+      ],
+      [
+       "toi (fém.)",
+       "לָךְ"
+      ],
+      [
+       "lui",
+       "לו"
+      ],
+      [
+       "elle",
+       "לה"
+      ],
+      [
+       "nous",
+       "לנו"
+      ],
+      [
+       "vous (masc.)",
+       "לכם"
+      ],
+      [
+       "vous (fém.)",
+       "לכן"
+      ],
+      [
+       "eux",
+       "להם"
+      ],
+      [
+       "elles",
+       "להן"
+      ]
+     ]
+    }
+   ],
+   "note": "Devant un nom, ל s'accole au nom : יש לדוד ספר. Le français dit souvent « me, te, lui » sans préposition : l'hébreu garde ל. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:של": {
+  "type": "declinaison",
+  "base": "של",
+  "short": "של décliné : mon, ton, son…",
+  "elements": [
+   "preposition:של"
+  ],
+  "details": "של décliné exprime la possession : il se place après le nom, qui prend en général l'article ה. nom + של décliné : mon, ton, son…. état construit + של décliné : Après un état construit, l'article va sur le second nom. La déclinaison : moi שלי ; toi (masc.) שֶׁלְּךָ ; toi (fém.) שֶׁלָּךְ ; lui שלו ; elle שלה ; nous שלנו ; vous (masc.) שלכם ; vous (fém.) שלכן ; eux שלהם ; elles שלהן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "של décliné exprime la possession : il se place après le nom, qui prend en général l'article ה.",
+   "points": [
+    {
+     "term": "nom + של décliné",
+     "meaning": "mon, ton, son…",
+     "rule": "",
+     "examples": [
+      {
+       "he": "הספר שלהם בבית.",
+       "fr": "Leur livre est à la maison."
+      },
+      {
+       "he": "הארוחה שלי חמה מדי!",
+       "fr": "Mon repas est trop chaud !"
+      }
+     ],
+     "element": "preposition:של"
+    },
+    {
+     "term": "état construit + של décliné",
+     "meaning": "",
+     "rule": "Après un état construit, l'article va sur le second nom.",
+     "examples": [
+      {
+       "he": "עוגת השוקולד שלהם",
+       "fr": "Leur gâteau au chocolat"
+      }
+     ],
+     "element": "preposition:של"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "שלי"
+      ],
+      [
+       "toi (masc.)",
+       "שֶׁלְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "שֶׁלָּךְ"
+      ],
+      [
+       "lui",
+       "שלו"
+      ],
+      [
+       "elle",
+       "שלה"
+      ],
+      [
+       "nous",
+       "שלנו"
+      ],
+      [
+       "vous (masc.)",
+       "שלכם"
+      ],
+      [
+       "vous (fém.)",
+       "שלכן"
+      ],
+      [
+       "eux",
+       "שלהם"
+      ],
+      [
+       "elles",
+       "שלהן"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:מ": {
+  "type": "declinaison",
+  "base": "מ",
+  "short": "La déclinaison de la préposition מ",
+  "elements": [
+   "preposition:מ",
+   "pronom_objet:מ"
+  ],
+  "details": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose. ממני : de moi. ממך : de toi. ממנו : de lui : תומר פחות גבוה ממנו : Tomer est moins grand que lui. ממנה : d’elle : הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre. מאיתנו : de nous : המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir. מכם : de vous. מהם : d’eux. מהן : d’elles. La déclinaison : moi ממני ; toi (masc.) מִמְּךָ ; toi (fém.) מִמֵּךְ ; lui ממנו ; elle ממנה ; nous מאיתנו ; vous (masc.) מכם ; vous (fém.) מכן ; eux מהם ; elles מהן. Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "מ (« de », « depuis », « que ») se décline avec les pronoms pour exprimer la provenance, la comparaison ou la personne à qui tu demandes quelque chose.",
+   "points": [
+    {
+     "term": "ממני",
+     "meaning": "de moi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "ממך",
+     "meaning": "de toi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "ממנו",
+     "meaning": "de lui",
+     "rule": "תומר פחות גבוה ממנו : Tomer est moins grand que lui.",
+     "examples": []
+    },
+    {
+     "term": "ממנה",
+     "meaning": "d’elle",
+     "rule": "הוא מבקש ממנה לקרוא לו ספר : Il lui demande de lui lire un livre.",
+     "examples": []
+    },
+    {
+     "term": "מאיתנו",
+     "meaning": "de nous",
+     "rule": "המורה מבקשת מאיתנו לשבת : L’enseignante nous demande de nous asseoir.",
+     "examples": []
+    },
+    {
+     "term": "מכם",
+     "meaning": "de vous",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "מהם",
+     "meaning": "d’eux",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "מהן",
+     "meaning": "d’elles",
+     "rule": "",
+     "examples": []
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "ממני"
+      ],
+      [
+       "toi (masc.)",
+       "מִמְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "מִמֵּךְ"
+      ],
+      [
+       "lui",
+       "ממנו"
+      ],
+      [
+       "elle",
+       "ממנה"
+      ],
+      [
+       "nous",
+       "מאיתנו"
+      ],
+      [
+       "vous (masc.)",
+       "מכם"
+      ],
+      [
+       "vous (fém.)",
+       "מכן"
+      ],
+      [
+       "eux",
+       "מהם"
+      ],
+      [
+       "elles",
+       "מהן"
+      ]
+     ]
+    }
+   ],
+   "note": "Devant un nom, comme dans מישראל (« d’Israël »), מ n’est pas une forme déclinée. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:עם": {
+  "type": "declinaison",
+  "base": "עם",
+  "short": "עם : avec un pronom personnel",
+  "elements": [
+   "preposition:עם",
+   "pronom_objet:עם"
+  ],
+  "details": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre. איתי : avec moi. איתך : avec toi. איתו : avec lui. איתה : avec elle. איתנו : avec nous. איתם : avec eux. La déclinaison : moi איתי ; toi (masc.) אִיתְּךָ ; toi (fém.) אִיתָּךְ ; lui איתו ; elle איתה ; nous איתנו ; vous (masc.) איתכם ; vous (fém.) איתכן ; eux איתם ; elles איתן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "Pour dire « avec moi », « avec toi », etc., tu adaptes עם au pronom, selon le genre et le nombre.",
+   "points": [
+    {
+     "term": "איתי",
+     "meaning": "avec moi",
+     "rule": "",
+     "examples": [
+      {
+       "he": "מי רוצה לבוא איתי לתיאטרון?",
+       "fr": "Qui veut venir avec moi au théâtre ?"
+      }
+     ]
+    },
+    {
+     "term": "איתך",
+     "meaning": "avec toi",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "איתו",
+     "meaning": "avec lui",
+     "rule": "",
+     "examples": []
+    },
+    {
+     "term": "איתה",
+     "meaning": "avec elle",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אני מעדיף להישאר איתה בבית",
+       "fr": "Je préfère rester avec elle à la maison."
+      }
+     ]
+    },
+    {
+     "term": "איתנו",
+     "meaning": "avec nous",
+     "rule": "",
+     "examples": [
+      {
+       "he": "כדאי לך לבוא איתנו",
+       "fr": "Tu ferais bien de venir avec nous."
+      }
+     ]
+    },
+    {
+     "term": "איתם",
+     "meaning": "avec eux",
+     "rule": "",
+     "examples": []
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "איתי"
+      ],
+      [
+       "toi (masc.)",
+       "אִיתְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "אִיתָּךְ"
+      ],
+      [
+       "lui",
+       "איתו"
+      ],
+      [
+       "elle",
+       "איתה"
+      ],
+      [
+       "nous",
+       "איתנו"
+      ],
+      [
+       "vous (masc.)",
+       "איתכם"
+      ],
+      [
+       "vous (fém.)",
+       "איתכן"
+      ],
+      [
+       "eux",
+       "איתם"
+      ],
+      [
+       "elles",
+       "איתן"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:את": {
+  "type": "declinaison",
+  "base": "את",
+  "short": "את déclinée : les pronoms COD",
+  "elements": [
+   "pronom_objet:את"
+  ],
+  "details": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom. אותו : le : צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu. אותה : la : אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ». אותם : les (masculin) : צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ». La déclinaison : moi אותי ; toi (masc.) אוֹתְךָ ; toi (fém.) אוֹתָךְ ; lui אותו ; elle אותה ; nous אותנו ; vous (masc.) אתכם ; vous (fém.) אתכן ; eux אותם ; elles אותן. La forme dépend de la personne, du genre et du nombre du complément remplacé. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "את se décline pour remplacer un COD défini et t’éviter de répéter un nom.",
+   "points": [
+    {
+     "term": "אותו",
+     "meaning": "le",
+     "rule": "צריך לפתוח אותו — « Il faut l’ouvrir » : אותו remplace « la fenêtre », un nom masculin en hébreu.",
+     "examples": [
+      {
+       "he": "צריך לפתוח אותו",
+       "fr": "Il faut l’ouvrir"
+      }
+     ]
+    },
+    {
+     "term": "אותה",
+     "meaning": "la",
+     "rule": "אני לובשת אותה כשאני הולכת לקולנוע — « Je la porte quand je vais au cinéma » : אותה remplace « la jupe ».",
+     "examples": [
+      {
+       "he": "אני לובשת אותה כשאני הולכת לקולנוע",
+       "fr": "Je la porte quand je vais au cinéma"
+      }
+     ]
+    },
+    {
+     "term": "אותם",
+     "meaning": "les (masculin)",
+     "rule": "צריך לשאול אותם — « Il faut leur demander » : אותם remplace « tes oncles » et reste un COD en hébreu, même si le français emploie « leur ».",
+     "examples": [
+      {
+       "he": "צריך לשאול אותם",
+       "fr": "Il faut leur demander"
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אותי"
+      ],
+      [
+       "toi (masc.)",
+       "אוֹתְךָ"
+      ],
+      [
+       "toi (fém.)",
+       "אוֹתָךְ"
+      ],
+      [
+       "lui",
+       "אותו"
+      ],
+      [
+       "elle",
+       "אותה"
+      ],
+      [
+       "nous",
+       "אותנו"
+      ],
+      [
+       "vous (masc.)",
+       "אתכם"
+      ],
+      [
+       "vous (fém.)",
+       "אתכן"
+      ],
+      [
+       "eux",
+       "אותם"
+      ],
+      [
+       "elles",
+       "אותן"
+      ]
+     ]
+    }
+   ],
+   "note": "La forme dépend de la personne, du genre et du nombre du complément remplacé. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:ב": {
+  "type": "declinaison",
+  "base": "ב",
+  "short": "ב décliné, complément du verbe",
+  "elements": [
+   "pronom_objet:ב"
+  ],
+  "details": "Après un verbe construit avec ב (לבחור ב…), le complément s'exprime par ב décliné. verbe + ב décliné. La déclinaison : moi בי ; toi (masc.) בְּךָ ; toi (fém.) בָּךְ ; lui בו ; elle בה ; nous בנו ; vous (masc.) בכם ; vous (fém.) בכן ; eux בהם ; elles בהן. Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment.",
+  "course": {
+   "intro": "Après un verbe construit avec ב (לבחור ב…), le complément s'exprime par ב décliné.",
+   "points": [
+    {
+     "term": "verbe + ב décliné",
+     "meaning": "",
+     "rule": "",
+     "examples": [
+      {
+       "he": "הוא בוחר בנעליים השחורות. הוא בוחר בהן.",
+       "fr": "Il choisit les chaussures noires. Il les choisit."
+      }
+     ],
+     "element": "pronom_objet:ב"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "בי"
+      ],
+      [
+       "toi (masc.)",
+       "בְּךָ"
+      ],
+      [
+       "toi (fém.)",
+       "בָּךְ"
+      ],
+      [
+       "lui",
+       "בו"
+      ],
+      [
+       "elle",
+       "בה"
+      ],
+      [
+       "nous",
+       "בנו"
+      ],
+      [
+       "vous (masc.)",
+       "בכם"
+      ],
+      [
+       "vous (fém.)",
+       "בכן"
+      ],
+      [
+       "eux",
+       "בהם"
+      ],
+      [
+       "elles",
+       "בהן"
+      ]
+     ]
+    }
+   ],
+   "note": "Sans nikkoud, « toi » s'écrit pareil au masculin et au féminin ; il se prononce différemment."
+  }
+ },
+ "declinaison:אל": {
+  "type": "declinaison",
+  "base": "אל",
+  "short": "אל décliné : à moi, vers moi…",
+  "elements": [
+   "pronom_objet:אל"
+  ],
+  "details": "Après un verbe construit avec אל (להתקשר אל, לבוא אל…), la personne s'exprime par אל décliné. verbe + אל décliné : à moi, vers moi…. La déclinaison : moi אליי ; toi (masc.) אליך ; toi (fém.) אלייך ; lui אליו ; elle אליה ; nous אלינו ; vous (masc.) אליכם ; vous (fém.) אליכן ; eux אליהם ; elles אליהן. « toi » : אליך pour un homme, אלייך pour une femme.",
+  "course": {
+   "intro": "Après un verbe construit avec אל (להתקשר אל, לבוא אל…), la personne s'exprime par אל décliné.",
+   "points": [
+    {
+     "term": "verbe + אל décliné",
+     "meaning": "à moi, vers moi…",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אני קורא ספר ואחר כך אני מתקשר אליו.",
+       "fr": "Je lis un livre et après je l'appelle."
+      }
+     ],
+     "element": "pronom_objet:אל"
+    }
+   ],
+   "tables": [
+    {
+     "title": "La déclinaison",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "moi",
+       "אליי"
+      ],
+      [
+       "toi (masc.)",
+       "אליך"
+      ],
+      [
+       "toi (fém.)",
+       "אלייך"
+      ],
+      [
+       "lui",
+       "אליו"
+      ],
+      [
+       "elle",
+       "אליה"
+      ],
+      [
+       "nous",
+       "אלינו"
+      ],
+      [
+       "vous (masc.)",
+       "אליכם"
+      ],
+      [
+       "vous (fém.)",
+       "אליכן"
+      ],
+      [
+       "eux",
+       "אליהם"
+      ],
+      [
+       "elles",
+       "אליהן"
+      ]
+     ]
+    }
+   ],
+   "note": "« toi » : אליך pour un homme, אלייך pour une femme."
+  }
+ },
+ "concept:0.19": {
+  "type": "concept",
+  "concept": "0.19",
+  "short": "Les nombres cardinaux : accord et place",
+  "details": "Le nombre s'accorde avec le genre du nom compté. Attention : de 3 à 10, c'est la forme en ה qui va avec un nom masculin. Pour compter (un, deux, trois…), on emploie le féminin. accord en genre : Le nombre prend la forme du genre du nom compté. אחד / אחת : un / une : Un se place après le nom. שני / שתי : deux, devant un nom : Les autres nombres se placent avant le nom ; deux prend alors la forme courte. dizaine + ו + unité : On relie l'unité à la dizaine par ו, au genre du nom. De 1 à 19 : 1 אחת אחד ; 2 שתיים שניים ; 3 שלוש שלושה ; 4 ארבע ארבעה ; 5 חמש חמישה ; 6 שש שישה ; 7 שבע שבעה ; 8 שמונה שמונה ; 9 תשע תשעה ; 10 עשר עשרה ; 11 אחת עשרה אחד עשר ; 12 שתים עשרה שנים עשר ; 13 שלוש עשרה שלושה עשר ; 14 ארבע עשרה ארבעה עשר ; 15 חמש עשרה חמישה עשר ; 16 שש עשרה שישה עשר ; 17 שבע עשרה שבעה עשר ; 18 שמונה עשרה שמונה עשר ; 19 תשע עשרה תשעה עשר. Dizaines et cent (même forme aux deux genres) : 20 עשרים ; 30 שלושים ; 40 ארבעים ; 50 חמישים ; 60 שישים ; 70 שבעים ; 80 שמונים ; 90 תשעים ; 100 מאה.",
+  "course": {
+   "intro": "Le nombre s'accorde avec le genre du nom compté. Attention : de 3 à 10, c'est la forme en ה qui va avec un nom masculin. Pour compter (un, deux, trois…), on emploie le féminin.",
+   "points": [
+    {
+     "term": "accord en genre",
+     "meaning": "",
+     "rule": "Le nombre prend la forme du genre du nom compté.",
+     "examples": [
+      {
+       "he": "שלושה ילדים",
+       "fr": "trois enfants",
+       "tokens": [
+        "שלושה",
+        "ילדים"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "ארבע מיטות",
+       "fr": "quatre lits",
+       "tokens": [
+        "ארבע",
+        "מיטות"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אחד / אחת",
+     "meaning": "un / une",
+     "rule": "Un se place après le nom.",
+     "examples": [
+      {
+       "he": "ספר אחד",
+       "fr": "un livre",
+       "tokens": [
+        "ספר",
+        "אחד"
+       ],
+       "roles": {
+        "nombre": [
+         1
+        ],
+        "nom": [
+         0
+        ]
+       }
+      },
+      {
+       "he": "עוגה אחת",
+       "fr": "un gâteau",
+       "tokens": [
+        "עוגה",
+        "אחת"
+       ],
+       "roles": {
+        "nombre": [
+         1
+        ],
+        "nom": [
+         0
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "שני / שתי",
+     "meaning": "deux, devant un nom",
+     "rule": "Les autres nombres se placent avant le nom ; deux prend alors la forme courte.",
+     "examples": [
+      {
+       "he": "שני ספרים",
+       "fr": "deux livres",
+       "tokens": [
+        "שני",
+        "ספרים"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "שתי עוגות",
+       "fr": "deux gâteaux",
+       "tokens": [
+        "שתי",
+        "עוגות"
+       ],
+       "roles": {
+        "nombre": [
+         0
+        ],
+        "nom": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "dizaine + ו + unité",
+     "meaning": "",
+     "rule": "On relie l'unité à la dizaine par ו, au genre du nom.",
+     "examples": [
+      {
+       "he": "עשרים ואחת",
+       "fr": "vingt et un (fém.)",
+       "tokens": [
+        "עשרים",
+        "ואחת"
+       ],
+       "roles": {
+        "nombre": [
+         0,
+         1
+        ]
+       }
+      },
+      {
+       "he": "עשרים ואחד",
+       "fr": "vingt et un (masc.)",
+       "tokens": [
+        "עשרים",
+        "ואחד"
+       ],
+       "roles": {
+        "nombre": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "De 1 à 19",
+     "columns": [
+      "",
+      "féminin",
+      "masculin"
+     ],
+     "rows": [
+      [
+       "1",
+       "אחת",
+       "אחד"
+      ],
+      [
+       "2",
+       "שתיים",
+       "שניים"
+      ],
+      [
+       "3",
+       "שלוש",
+       "שלושה"
+      ],
+      [
+       "4",
+       "ארבע",
+       "ארבעה"
+      ],
+      [
+       "5",
+       "חמש",
+       "חמישה"
+      ],
+      [
+       "6",
+       "שש",
+       "שישה"
+      ],
+      [
+       "7",
+       "שבע",
+       "שבעה"
+      ],
+      [
+       "8",
+       "שמונה",
+       "שמונה"
+      ],
+      [
+       "9",
+       "תשע",
+       "תשעה"
+      ],
+      [
+       "10",
+       "עשר",
+       "עשרה"
+      ],
+      [
+       "11",
+       "אחת עשרה",
+       "אחד עשר"
+      ],
+      [
+       "12",
+       "שתים עשרה",
+       "שנים עשר"
+      ],
+      [
+       "13",
+       "שלוש עשרה",
+       "שלושה עשר"
+      ],
+      [
+       "14",
+       "ארבע עשרה",
+       "ארבעה עשר"
+      ],
+      [
+       "15",
+       "חמש עשרה",
+       "חמישה עשר"
+      ],
+      [
+       "16",
+       "שש עשרה",
+       "שישה עשר"
+      ],
+      [
+       "17",
+       "שבע עשרה",
+       "שבעה עשר"
+      ],
+      [
+       "18",
+       "שמונה עשרה",
+       "שמונה עשר"
+      ],
+      [
+       "19",
+       "תשע עשרה",
+       "תשעה עשר"
+      ]
+     ]
+    },
+    {
+     "title": "Dizaines et cent (même forme aux deux genres)",
+     "columns": [
+      "",
+      "forme"
+     ],
+     "rows": [
+      [
+       "20",
+       "עשרים"
+      ],
+      [
+       "30",
+       "שלושים"
+      ],
+      [
+       "40",
+       "ארבעים"
+      ],
+      [
+       "50",
+       "חמישים"
+      ],
+      [
+       "60",
+       "שישים"
+      ],
+      [
+       "70",
+       "שבעים"
+      ],
+      [
+       "80",
+       "שמונים"
+      ],
+      [
+       "90",
+       "תשעים"
+      ],
+      [
+       "100",
+       "מאה"
+      ]
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.23": {
+  "type": "concept",
+  "concept": "0.23",
+  "short": "L'âge : בן / בת + nombre",
+  "details": "Pour dire l'âge : בן (garçon, homme), בת (fille, femme), בני (groupe masculin ou mixte) ou בנות (groupe féminin), suivi du nombre au féminin, car on compte des années (שנה est féminin). בן / בת / בני / בנות + nombre : Selon la personne dont on dit l'âge. בן כמה אתה? · בת כמה את? : quel âge as-tu ? : À un garçon, à une fille. L'âge : 1 an בן שנה בת שנה ; 2 ans בן שנתיים בת שנתיים ; 3 ans בן שלוש בת שלוש ; 4 ans בן ארבע בת ארבע ; 5 ans בן חמש בת חמש ; 6 ans בן שש בת שש ; 7 ans בן שבע בת שבע ; 8 ans בן שמונה בת שמונה ; 9 ans בן תשע בת תשע ; 10 ans בן עשר בת עשר ; 11 ans בן אחת עשרה בת אחת עשרה ; 12 ans בן שתים עשרה בת שתים עשרה ; 15 ans בן חמש עשרה בת חמש עשרה ; 20 ans בן עשרים בת עשרים ; 21 ans בן עשרים ואחת בת עשרים ואחת ; 30 ans בן שלושים בת שלושים. Un an et deux ans se disent avec שנה et שנתיים, pas avec un nombre.",
+  "course": {
+   "intro": "Pour dire l'âge : בן (garçon, homme), בת (fille, femme), בני (groupe masculin ou mixte) ou בנות (groupe féminin), suivi du nombre au féminin, car on compte des années (שנה est féminin).",
+   "points": [
+    {
+     "term": "בן / בת / בני / בנות + nombre",
+     "meaning": "",
+     "rule": "Selon la personne dont on dit l'âge.",
+     "examples": [
+      {
+       "he": "אני בן חמש עשרה",
+       "fr": "J'ai quinze ans.",
+       "tokens": [
+        "אני",
+        "בן",
+        "חמש",
+        "עשרה"
+       ],
+       "roles": {
+        "age": [
+         2,
+         3
+        ],
+        "ben": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "היא בת עשרים ואחת",
+       "fr": "Elle a vingt et un ans.",
+       "tokens": [
+        "היא",
+        "בת",
+        "עשרים",
+        "ואחת"
+       ],
+       "roles": {
+        "age": [
+         2,
+         3
+        ],
+        "ben": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "בן כמה אתה? · בת כמה את?",
+     "meaning": "quel âge as-tu ?",
+     "rule": "À un garçon, à une fille.",
+     "examples": [
+      {
+       "he": "בן כמה אתה ובת כמה את?",
+       "fr": "Quel âge as-tu, et toi, quel âge as-tu ?",
+       "genere": true,
+       "tokens": [
+        "בן",
+        "כמה",
+        "אתה",
+        "ובת",
+        "כמה",
+        "את"
+       ],
+       "roles": {
+        "age": [
+         1,
+         4
+        ],
+        "ben": [
+         0,
+         3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "L'âge",
+     "columns": [
+      "",
+      "garçon",
+      "fille"
+     ],
+     "rows": [
+      [
+       "1 an",
+       "בן שנה",
+       "בת שנה"
+      ],
+      [
+       "2 ans",
+       "בן שנתיים",
+       "בת שנתיים"
+      ],
+      [
+       "3 ans",
+       "בן שלוש",
+       "בת שלוש"
+      ],
+      [
+       "4 ans",
+       "בן ארבע",
+       "בת ארבע"
+      ],
+      [
+       "5 ans",
+       "בן חמש",
+       "בת חמש"
+      ],
+      [
+       "6 ans",
+       "בן שש",
+       "בת שש"
+      ],
+      [
+       "7 ans",
+       "בן שבע",
+       "בת שבע"
+      ],
+      [
+       "8 ans",
+       "בן שמונה",
+       "בת שמונה"
+      ],
+      [
+       "9 ans",
+       "בן תשע",
+       "בת תשע"
+      ],
+      [
+       "10 ans",
+       "בן עשר",
+       "בת עשר"
+      ],
+      [
+       "11 ans",
+       "בן אחת עשרה",
+       "בת אחת עשרה"
+      ],
+      [
+       "12 ans",
+       "בן שתים עשרה",
+       "בת שתים עשרה"
+      ],
+      [
+       "15 ans",
+       "בן חמש עשרה",
+       "בת חמש עשרה"
+      ],
+      [
+       "20 ans",
+       "בן עשרים",
+       "בת עשרים"
+      ],
+      [
+       "21 ans",
+       "בן עשרים ואחת",
+       "בת עשרים ואחת"
+      ],
+      [
+       "30 ans",
+       "בן שלושים",
+       "בת שלושים"
+      ]
+     ]
+    }
+   ],
+   "note": "Un an et deux ans se disent avec שנה et שנתיים, pas avec un nombre."
+  }
+ },
+ "interrogatifs": {
+  "type": "interrogatifs",
+  "short": "Les mots interrogatifs et leur préposition",
+  "elements": [
+   "interrogatif:איזה",
+   "interrogatif:איך",
+   "interrogatif:איפה",
+   "interrogatif:אל מי",
+   "interrogatif:את מי",
+   "interrogatif:באיזה",
+   "interrogatif:במה",
+   "interrogatif:בן כמה",
+   "interrogatif:כמה",
+   "interrogatif:לאיזה",
+   "interrogatif:לאן",
+   "interrogatif:למה",
+   "interrogatif:למי",
+   "interrogatif:מאיזה",
+   "interrogatif:מאיפה",
+   "interrogatif:מה",
+   "interrogatif:מי",
+   "interrogatif:ממה",
+   "interrogatif:ממי",
+   "interrogatif:מתי",
+   "interrogatif:עד לאן",
+   "interrogatif:על איזה",
+   "interrogatif:על יד איזה",
+   "interrogatif:על יד מי",
+   "interrogatif:על מה",
+   "interrogatif:עם איזה",
+   "interrogatif:עם מה",
+   "interrogatif:עם מי"
+  ],
+  "details": "Pour poser une question ouverte, on remplace l'information demandée par un mot interrogatif, placé en tête, et on garde le reste de la phrase. mot interrogatif + reste de la phrase : La question reprend le verbe et les autres mots de la phrase-réponse ; la personne change (je → tu). préposition + mot interrogatif : La préposition que demande le verbe se place devant le mot interrogatif, jamais en fin de question ; ב, ל et מ s'y collent. איפה · לאן · מאיפה : où, vers où, d'où : איפה pour le lieu où l'on est, לאן pour la destination (verbes de mouvement), מאיפה pour la provenance. את מי : qui ? (complément direct) : Quand on demande le complément direct d'un verbe et que c'est une personne, את reste devant מי. איזה / איזו / אילו + nom : quel, quelle, quels : S'accorde avec le nom qui suit : איזה (masculin singulier), איזו (féminin singulier), אילו (pluriel). בן כמה / בת כמה : quel âge ? : On demande l'âge avec בן (à un garçon), בת (à une fille), בני ou בנות (à un groupe). Les mots interrogatifs : מה quoi ? que ? מה אתה קורא? Que lis-tu ? ; מי qui ? מי חולה? Qui est malade ? ; איפה où ? (lieu où l'on est) איפה אתם? Où êtes-vous ? ; לאן où ? (destination) לאן שלמה טס? Où Shlomo part-il en avion ? ; מאיפה d'où ? מאיפה אתה? D'où es-tu ? ; מתי quand ? מתי אתה מגיע? Quand arrives-tu ? ; למה pourquoi ? למה דוד ממהר? Pourquoi David est-il pressé ? ; איך comment ? איך הם משלמים? Comment paient-ils ? ; כמה combien ? כמה עולה האבטיח? Combien coûte la pastèque ? ; איזה / איזו / אילו quel ? quelle ? quels ? איזה יום? Quel jour ?. Avec une préposition : למי à qui ? למי יש ספר? Qui a un livre ? (mot à mot : à qui y a-t-il un livre ?) ; את מי qui ? (complément direct) את מי אתה אוהב? Qui aimes-tu ? ; עם מי avec qui ? עם מי הוא מדבר? Avec qui parle-t-il ? ; ממי à qui ? de qui ? que qui ? ממי הם מבקשים ספר? À qui demandent-ils un livre ? ; אל מי à qui ? vers qui ? אל מי אתה מתקשר אחרי שאתה קורא ספר? Qui appelles-tu après avoir lu un livre ? ; על יד מי à côté de qui ? על יד מי רון ישב בכיתה? À côté de qui Ron était-il assis en classe ? ; על מה de quoi ? à quoi ? על מה הם מדברים? De quoi parlent-ils ? ; במה en quoi ? avec quoi ? במה אתה נוסע לפריז? En quoi vas-tu à Paris ? ; עם מה avec quoi ? עם מה את אוכלת פרוסת לחם אחר כך? Avec quoi manges-tu ensuite une tranche de pain ? ; ממה de quoi ? ממה הדירה שלהם רחוקה? De quoi leur appartement est-il loin ? ; באיזה / באיזו / באילו dans quel(le) ? à quel(le) ? באיזו קומה דוד עובד? À quel étage David travaille-t-il ? ; לאיזה / לאיזו à quel(le) ? dans quel(le) ? לאיזו מסעדה רון מחליט להזמין את דנה? Dans quel restaurant Ron décide-t-il d'inviter Dana ? ; מאיזה / מאיזו / מאילו de quel(le)(s) ? מאילו מדינות יש תלמידים בכיתה שלהם? De quels pays viennent les élèves de leur classe ? ; עם איזה / עם אילו avec quel(le)(s) ? עם אילו חברים הם מבלים? Avec quels amis sortent-ils ? ; על איזה / על איזו de quel(le) ? sur quel(le) ? על איזו פגישה היא מספרת לחברים שלה בארוחת הצהריים? De quelle réunion parle-t-elle à ses amis au déjeuner ? ; על יד איזה près de quel ? על יד איזה שוק תומר ועדן גרים בירושלים? Près de quel marché Tomer et Eden habitent-ils à Jérusalem ? ; בן כמה / בת כמה / בני כמה quel âge ? בן כמה אתה? Quel âge as-tu ? ; עד לאן jusqu'où ? עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך? Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?. Une question ouverte n'est jamais une question en oui / non.",
+  "course": {
+   "intro": "Pour poser une question ouverte, on remplace l'information demandée par un mot interrogatif, placé en tête, et on garde le reste de la phrase.",
+   "points": [
+    {
+     "term": "mot interrogatif + reste de la phrase",
+     "meaning": "",
+     "rule": "La question reprend le verbe et les autres mots de la phrase-réponse ; la personne change (je → tu).",
+     "examples": [
+      {
+       "he": "לאן שלמה טס? — שלמה טס לישראל.",
+       "fr": "Où Shlomo part-il en avion ? — Shlomo part pour Israël."
+      },
+      {
+       "he": "מתי אתה מגיע? — אני מגיע אחרי העבודה.",
+       "fr": "Quand arrives-tu ? — J'arrive après le travail."
+      }
+     ]
+    },
+    {
+     "term": "préposition + mot interrogatif",
+     "meaning": "",
+     "rule": "La préposition que demande le verbe se place devant le mot interrogatif, jamais en fin de question ; ב, ל et מ s'y collent.",
+     "examples": [
+      {
+       "he": "עם מי הוא מדבר? — הוא מדבר עם המנהל שלו.",
+       "fr": "Avec qui parle-t-il ? — Il parle avec son chef."
+      },
+      {
+       "he": "למי יש ספר? — לרוני יש ספר.",
+       "fr": "Qui a un livre ? — Roni a un livre."
+      }
+     ]
+    },
+    {
+     "term": "איפה · לאן · מאיפה",
+     "meaning": "où, vers où, d'où",
+     "rule": "איפה pour le lieu où l'on est, לאן pour la destination (verbes de mouvement), מאיפה pour la provenance.",
+     "examples": []
+    },
+    {
+     "term": "את מי",
+     "meaning": "qui ? (complément direct)",
+     "rule": "Quand on demande le complément direct d'un verbe et que c'est une personne, את reste devant מי.",
+     "examples": [
+      {
+       "he": "את מי אתה אוהב? — אני אוהב את חנה.",
+       "fr": "Qui aimes-tu ? — J'aime Hanna."
+      }
+     ]
+    },
+    {
+     "term": "איזה / איזו / אילו + nom",
+     "meaning": "quel, quelle, quels",
+     "rule": "S'accorde avec le nom qui suit : איזה (masculin singulier), איזו (féminin singulier), אילו (pluriel).",
+     "examples": [
+      {
+       "he": "באיזו קומה דוד עובד?",
+       "fr": "À quel étage David travaille-t-il ?"
+      },
+      {
+       "he": "עם אילו חברים הם מבלים?",
+       "fr": "Avec quels amis sortent-ils ?"
+      }
+     ]
+    },
+    {
+     "term": "בן כמה / בת כמה",
+     "meaning": "quel âge ?",
+     "rule": "On demande l'âge avec בן (à un garçon), בת (à une fille), בני ou בנות (à un groupe).",
+     "examples": [
+      {
+       "he": "בן כמה אתה? — אני בן עשרים.",
+       "fr": "Quel âge as-tu ? — J'ai vingt ans."
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Les mots interrogatifs",
+     "columns": [
+      "",
+      "sens",
+      "exemple",
+      "traduction"
+     ],
+     "rows": [
+      [
+       "מה",
+       "quoi ? que ?",
+       "מה אתה קורא?",
+       "Que lis-tu ?"
+      ],
+      [
+       "מי",
+       "qui ?",
+       "מי חולה?",
+       "Qui est malade ?"
+      ],
+      [
+       "איפה",
+       "où ? (lieu où l'on est)",
+       "איפה אתם?",
+       "Où êtes-vous ?"
+      ],
+      [
+       "לאן",
+       "où ? (destination)",
+       "לאן שלמה טס?",
+       "Où Shlomo part-il en avion ?"
+      ],
+      [
+       "מאיפה",
+       "d'où ?",
+       "מאיפה אתה?",
+       "D'où es-tu ?"
+      ],
+      [
+       "מתי",
+       "quand ?",
+       "מתי אתה מגיע?",
+       "Quand arrives-tu ?"
+      ],
+      [
+       "למה",
+       "pourquoi ?",
+       "למה דוד ממהר?",
+       "Pourquoi David est-il pressé ?"
+      ],
+      [
+       "איך",
+       "comment ?",
+       "איך הם משלמים?",
+       "Comment paient-ils ?"
+      ],
+      [
+       "כמה",
+       "combien ?",
+       "כמה עולה האבטיח?",
+       "Combien coûte la pastèque ?"
+      ],
+      [
+       "איזה / איזו / אילו",
+       "quel ? quelle ? quels ?",
+       "איזה יום?",
+       "Quel jour ?"
+      ]
+     ]
+    },
+    {
+     "title": "Avec une préposition",
+     "columns": [
+      "",
+      "sens",
+      "exemple",
+      "traduction"
+     ],
+     "rows": [
+      [
+       "למי",
+       "à qui ?",
+       "למי יש ספר?",
+       "Qui a un livre ? (mot à mot : à qui y a-t-il un livre ?)"
+      ],
+      [
+       "את מי",
+       "qui ? (complément direct)",
+       "את מי אתה אוהב?",
+       "Qui aimes-tu ?"
+      ],
+      [
+       "עם מי",
+       "avec qui ?",
+       "עם מי הוא מדבר?",
+       "Avec qui parle-t-il ?"
+      ],
+      [
+       "ממי",
+       "à qui ? de qui ? que qui ?",
+       "ממי הם מבקשים ספר?",
+       "À qui demandent-ils un livre ?"
+      ],
+      [
+       "אל מי",
+       "à qui ? vers qui ?",
+       "אל מי אתה מתקשר אחרי שאתה קורא ספר?",
+       "Qui appelles-tu après avoir lu un livre ?"
+      ],
+      [
+       "על יד מי",
+       "à côté de qui ?",
+       "על יד מי רון ישב בכיתה?",
+       "À côté de qui Ron était-il assis en classe ?"
+      ],
+      [
+       "על מה",
+       "de quoi ? à quoi ?",
+       "על מה הם מדברים?",
+       "De quoi parlent-ils ?"
+      ],
+      [
+       "במה",
+       "en quoi ? avec quoi ?",
+       "במה אתה נוסע לפריז?",
+       "En quoi vas-tu à Paris ?"
+      ],
+      [
+       "עם מה",
+       "avec quoi ?",
+       "עם מה את אוכלת פרוסת לחם אחר כך?",
+       "Avec quoi manges-tu ensuite une tranche de pain ?"
+      ],
+      [
+       "ממה",
+       "de quoi ?",
+       "ממה הדירה שלהם רחוקה?",
+       "De quoi leur appartement est-il loin ?"
+      ],
+      [
+       "באיזה / באיזו / באילו",
+       "dans quel(le) ? à quel(le) ?",
+       "באיזו קומה דוד עובד?",
+       "À quel étage David travaille-t-il ?"
+      ],
+      [
+       "לאיזה / לאיזו",
+       "à quel(le) ? dans quel(le) ?",
+       "לאיזו מסעדה רון מחליט להזמין את דנה?",
+       "Dans quel restaurant Ron décide-t-il d'inviter Dana ?"
+      ],
+      [
+       "מאיזה / מאיזו / מאילו",
+       "de quel(le)(s) ?",
+       "מאילו מדינות יש תלמידים בכיתה שלהם?",
+       "De quels pays viennent les élèves de leur classe ?"
+      ],
+      [
+       "עם איזה / עם אילו",
+       "avec quel(le)(s) ?",
+       "עם אילו חברים הם מבלים?",
+       "Avec quels amis sortent-ils ?"
+      ],
+      [
+       "על איזה / על איזו",
+       "de quel(le) ? sur quel(le) ?",
+       "על איזו פגישה היא מספרת לחברים שלה בארוחת הצהריים?",
+       "De quelle réunion parle-t-elle à ses amis au déjeuner ?"
+      ],
+      [
+       "על יד איזה",
+       "près de quel ?",
+       "על יד איזה שוק תומר ועדן גרים בירושלים?",
+       "Près de quel marché Tomer et Eden habitent-ils à Jérusalem ?"
+      ],
+      [
+       "בן כמה / בת כמה / בני כמה",
+       "quel âge ?",
+       "בן כמה אתה?",
+       "Quel âge as-tu ?"
+      ],
+      [
+       "עד לאן",
+       "jusqu'où ?",
+       "עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך?",
+       "Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?"
+      ]
+     ]
+    }
+   ],
+   "note": "Une question ouverte n'est jamais une question en oui / non."
+  }
+ },
+ "concept:0.16": {
+  "type": "concept",
+  "concept": "0.16",
+  "short": "Le superlatif avec הכי et הכי פחות",
+  "details": "Pour dire « le plus », « la plus », « les plus », on place הכי juste avant l'adjectif (ou le verbe) : היא הכי גדולה בכיתה (c'est la plus grande de la classe), הם הילדים הכי חמודים (ce sont les enfants les plus mignons), אני הכי אוהבת את ירושלים (c'est Jérusalem que j'aime le plus). Pour dire « le moins », « la moins », « les moins », on place הכי פחות avant l'adjectif ou le verbe : יום שני זה היום שאני הכי פחות אוהב בשבוע (le lundi est le jour que j'aime le moins de la semaine). הכי est invariable : il ne s'accorde ni en genre ni en nombre.",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "הכי",
+     "meaning": "le plus, la plus, les plus",
+     "rule": "Place הכי juste avant l’adjectif ou le verbe.",
+     "examples": [
+      {
+       "he": "היא הכי גדולה בכיתה",
+       "fr": "c’est la plus grande de la classe",
+       "tokens": [
+        "היא",
+        "הכי",
+        "גדולה",
+        "בכיתה"
+       ],
+       "roles": {
+        "marqueur": [
+         1
+        ],
+        "qualite": [
+         2
+        ]
+       }
+      },
+      {
+       "he": "הם הילדים הכי חמודים",
+       "fr": "ce sont les enfants les plus mignons",
+       "tokens": [
+        "הם",
+        "הילדים",
+        "הכי",
+        "חמודים"
+       ],
+       "roles": {
+        "marqueur": [
+         2
+        ],
+        "qualite": [
+         3
+        ]
+       }
+      },
+      {
+       "he": "אני הכי אוהבת את ירושלים",
+       "fr": "c’est Jérusalem que j’aime le plus",
+       "tokens": [
+        "אני",
+        "הכי",
+        "אוהבת",
+        "את",
+        "ירושלים"
+       ],
+       "roles": {
+        "marqueur": [
+         1
+        ],
+        "qualite": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "הכי פחות",
+     "meaning": "le moins, la moins, les moins",
+     "rule": "Place הכי פחות juste avant l’adjectif ou le verbe.",
+     "examples": [
+      {
+       "he": "יום שני זה היום שאני הכי פחות אוהב בשבוע",
+       "fr": "le lundi est le jour que j’aime le moins de la semaine",
+       "tokens": [
+        "יום",
+        "שני",
+        "זה",
+        "היום",
+        "שאני",
+        "הכי",
+        "פחות",
+        "אוהב",
+        "בשבוע"
+       ],
+       "roles": {
+        "marqueur": [
+         5
+        ],
+        "qualite": [
+         7
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "הכי et הכי פחות sont invariables : ils ne s’accordent ni en genre ni en nombre."
+  }
+ },
+ "concept:0.38a": {
+  "type": "concept",
+  "concept": "0.38a",
+  "short": "Le comparatif",
+  "details": "Pour comparer, on place יותר (plus) ou פחות (moins) avant l’adjectif : בפריז פחות חם (À Paris, il fait moins chaud). La préposition מ, souvent attachée au mot suivant, introduit l’élément comparé : אני יותר גדול מדן (Je suis plus âgé que Dan). Ces mots de comparaison sont invariables. Seul l’adjectif s’accorde en genre et en nombre.",
+  "course": {
+   "intro": "Pour comparer deux choses, tu utilises ces mots.",
+   "points": [
+    {
+     "term": "יותר",
+     "meaning": "plus",
+     "rule": "Place יותר avant l’adjectif.",
+     "examples": [
+      {
+       "he": "היום יש לי יותר זמן",
+       "fr": "Aujourd’hui, j’ai plus de temps.",
+       "tokens": [
+        "היום",
+        "יש",
+        "לי",
+        "יותר",
+        "זמן"
+       ],
+       "roles": {
+        "comparatif": [
+         3
+        ],
+        "qualite": [
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "פחות",
+     "meaning": "moins",
+     "rule": "Place פחות avant l’adjectif.",
+     "examples": [
+      {
+       "he": "בפריז פחות חם",
+       "fr": "À Paris, il fait moins chaud.",
+       "tokens": [
+        "בפריז",
+        "פחות",
+        "חם"
+       ],
+       "roles": {
+        "comparatif": [
+         1
+        ],
+        "qualite": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "מ",
+     "meaning": "que",
+     "rule": "מ introduit l’élément comparé et s’attache souvent au mot suivant.",
+     "examples": [
+      {
+       "he": "אני יותר גדול מדן",
+       "fr": "Je suis plus âgé que Dan.",
+       "tokens": [
+        "אני",
+        "יותר",
+        "גדול",
+        "מדן"
+       ],
+       "roles": {
+        "comparatif": [
+         1
+        ],
+        "qualite": [
+         2
+        ],
+        "objet1": [
+         0
+        ],
+        "objet2": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "Accord de l’adjectif",
+     "meaning": "",
+     "rule": "Seul l’adjectif s’accorde en genre et en nombre.",
+     "examples": [
+      {
+       "he": "הנעליים האלה יותר יקרות מהנעליים שלי.",
+       "fr": "Ces chaussures sont plus chères que les miennes.",
+       "genere": true,
+       "tokens": [
+        "הנעליים",
+        "האלה",
+        "יותר",
+        "יקרות",
+        "מהנעליים",
+        "שלי"
+       ],
+       "roles": {
+        "comparatif": [
+         2
+        ],
+        "qualite": [
+         3
+        ],
+        "objet1": [
+         0,
+         1
+        ],
+        "objet2": [
+         4,
+         5
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "Les mots de comparaison sont invariables. Pour l’excès (trop : מדי), voir la fiche de l’excès. Pour le superlatif (le plus, le moins : הכי, הכי פחות), voir la fiche du superlatif."
+  }
+ },
+ "concept:0.38b": {
+  "type": "concept",
+  "concept": "0.38b",
+  "short": "L’excès : trop",
+  "details": "Pour exprimer l’excès, on place מדי (trop) après l’adjectif : הארוחה שלי חמה מדי (Mon repas est trop chaud). Avec un verbe ou un nom, on dit יותר מדי (trop, trop de) : אתם אוכלים יותר מדי (Vous mangez trop). מדי est invariable.",
+  "course": {
+   "intro": "Pour dire « trop », tu utilises מדי.",
+   "points": [
+    {
+     "term": "מדי",
+     "meaning": "trop",
+     "rule": "Place מדי après l’adjectif ou le verbe pour exprimer l’excès.",
+     "examples": [
+      {
+       "he": "הארוחה שלי חמה מדי",
+       "fr": "Mon repas est trop chaud.",
+       "tokens": [
+        "הארוחה",
+        "שלי",
+        "חמה",
+        "מדי"
+       ],
+       "roles": {
+        "exces": [
+         3
+        ],
+        "qualite": [
+         2
+        ],
+        "sujet": [
+         0,
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "יותר מדי",
+     "meaning": "trop, trop de",
+     "rule": "Après un verbe, ou devant un nom, on dit יותר מדי.",
+     "examples": [
+      {
+       "he": "אתם אוכלים יותר מדי",
+       "fr": "Vous mangez trop !",
+       "tokens": [
+        "אתם",
+        "אוכלים",
+        "יותר",
+        "מדי"
+       ],
+       "roles": {
+        "exces": [
+         2,
+         3
+        ],
+        "qualite": [
+         1
+        ],
+        "sujet": [
+         0
+        ]
+       }
+      },
+      {
+       "he": "אני קונה יותר מדי ירקות",
+       "fr": "J’achète trop de légumes.",
+       "tokens": [
+        "אני",
+        "קונה",
+        "יותר",
+        "מדי",
+        "ירקות"
+       ],
+       "roles": {
+        "exces": [
+         2,
+         3
+        ],
+        "qualite": [
+         4
+        ],
+        "sujet": [
+         0
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "מדי est invariable. Pour comparer (plus, moins), voir la fiche du comparatif."
+  }
+ },
+ "concept:0.14": {
+  "type": "concept",
+  "concept": "0.14",
+  "short": "את devant l'objet défini",
+  "details": "Un complément d'objet direct indéfini suit directement le verbe : אני אוכל תפוח (je mange une pomme). Quand il est défini (article ה, nom propre, ou nom suivi d'un possessif), il doit être précédé de la particule את, qui ne se traduit pas : אני אוכל את התפוח (je mange la pomme), היא שומעת את דוד (elle entend David).",
+  "course": {
+   "intro": "Devant un complément d’objet direct, tout dépend s’il est défini ou non.",
+   "points": [
+    {
+     "term": "Objet indéfini",
+     "meaning": "",
+     "rule": "Il suit directement le verbe.",
+     "examples": [
+      {
+       "he": "אני אוכל תפוח",
+       "fr": "Je mange une pomme.",
+       "tokens": [
+        "אני",
+        "אוכל",
+        "תפוח"
+       ],
+       "roles": {
+        "verbe": [
+         1
+        ],
+        "cod": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "את",
+     "meaning": "particule non traduite",
+     "rule": "Place את devant un objet défini : avec l’article ה, un nom propre ou un nom suivi d’un possessif.",
+     "examples": [
+      {
+       "he": "אני אוכל את התפוח",
+       "fr": "Je mange la pomme.",
+       "tokens": [
+        "אני",
+        "אוכל",
+        "את",
+        "התפוח"
+       ],
+       "roles": {
+        "marqueur": [
+         2
+        ],
+        "verbe": [
+         1
+        ],
+        "cod": [
+         3
+        ]
+       }
+      },
+      {
+       "he": "היא שומעת את דוד",
+       "fr": "Elle entend David.",
+       "tokens": [
+        "היא",
+        "שומעת",
+        "את",
+        "דוד"
+       ],
+       "roles": {
+        "marqueur": [
+         2
+        ],
+        "verbe": [
+         1
+        ],
+        "cod": [
+         3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.07": {
+  "type": "concept",
+  "concept": "0.07",
+  "short": "La préposition de direction ל",
+  "details": "Après un verbe de mouvement (הולך, נוסע, טס, בא…), la destination est introduite par la préposition ל, accolée au nom : הולך לקולנוע (va au cinéma), טס לישראל (prend l'avion pour Israël). Devant un nom défini, ל et l'article ה fusionnent : on n'écrit pas ל + הים mais לים (à la mer), et la voyelle de l'article passe sous le ל.",
+  "course": {
+   "intro": "Tu utilises ל pour indiquer une destination.",
+   "points": [
+    {
+     "term": "ל",
+     "meaning": "à, pour",
+     "rule": "Après un verbe de mouvement (הולך, נוסע, טס, בא…), ל s’accole au nom de la destination.",
+     "examples": [
+      {
+       "he": "הולך לקולנוע",
+       "fr": "va au cinéma",
+       "tokens": [
+        "הולך",
+        "לקולנוע"
+       ],
+       "roles": {
+        "preposition": [
+         [
+          1,
+          0,
+          1
+         ]
+        ],
+        "verbe_mouvement": [
+         0
+        ],
+        "lieu": [
+         1
+        ]
+       }
+      },
+      {
+       "he": "טס לישראל",
+       "fr": "prend l’avion pour Israël",
+       "tokens": [
+        "טס",
+        "לישראל"
+       ],
+       "roles": {
+        "preposition": [
+         [
+          1,
+          0,
+          1
+         ]
+        ],
+        "verbe_mouvement": [
+         0
+        ],
+        "lieu": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "ל + ה",
+     "meaning": "préposition + article défini",
+     "rule": "Devant un nom défini, ל et ה fusionnent : tu n’écris pas ל + הים mais לים ; la voyelle de l’article passe sous le ל.",
+     "examples": [
+      {
+       "he": "לים",
+       "fr": "à la mer",
+       "tokens": [
+        "לים"
+       ],
+       "roles": {
+        "preposition": [
+         [
+          0,
+          0,
+          1
+         ]
+        ],
+        "lieu": [
+         0
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.11": {
+  "type": "concept",
+  "concept": "0.11",
+  "short": "אחרי, אחרי ש et אחר כך",
+  "details": "Trois façons d'exprimer ce qui vient après. אחרי (après) est suivi d'un nom : אחרי השיעור הוא נח (après le cours, il se repose). אחרי ש (après que) est suivi d'un sujet et d'un verbe conjugué, jamais d'un infinitif : אחרי שהם שותים קפה הם הולכים לטייל. אחר כך (ensuite) relie deux propositions indépendantes : הוא אוכל ארוחת בוקר, אחר כך הוא קורא עיתון.",
+  "course": {
+   "intro": "Trois façons d’exprimer ce qui vient après.",
+   "points": [
+    {
+     "term": "אחרי",
+     "meaning": "après",
+     "rule": "S’emploie devant un nom.",
+     "examples": [
+      {
+       "he": "אחרי השיעור הוא נח",
+       "fr": "Après le cours, il se repose.",
+       "tokens": [
+        "אחרי",
+        "השיעור",
+        "הוא",
+        "נח"
+       ],
+       "roles": {
+        "marqueur": [
+         0
+        ],
+        "suite": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אחרי ש",
+     "meaning": "après que",
+     "rule": "Est suivi d’un sujet et d’un verbe conjugué, jamais d’un infinitif.",
+     "examples": [
+      {
+       "he": "אחרי שהם שותים קפה הם הולכים לטייל",
+       "fr": "Après avoir bu du café, ils vont se promener.",
+       "tokens": [
+        "אחרי",
+        "שהם",
+        "שותים",
+        "קפה",
+        "הם",
+        "הולכים",
+        "לטייל"
+       ],
+       "roles": {
+        "marqueur": [
+         0,
+         [
+          1,
+          0,
+          1
+         ]
+        ],
+        "suite": [
+         [
+          1,
+          1,
+          3
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "אחר כך",
+     "meaning": "ensuite",
+     "rule": "Relie deux propositions indépendantes.",
+     "examples": [
+      {
+       "he": "הוא אוכל ארוחת בוקר, אחר כך הוא קורא עיתון",
+       "fr": "Il prend son petit-déjeuner, ensuite il lit un journal.",
+       "tokens": [
+        "הוא",
+        "אוכל",
+        "ארוחת",
+        "בוקר",
+        "אחר",
+        "כך",
+        "הוא",
+        "קורא",
+        "עיתון"
+       ],
+       "roles": {
+        "marqueur": [
+         4,
+         5
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.17": {
+  "type": "concept",
+  "concept": "0.17",
+  "short": "צריך et יכול",
+  "details": "צריך exprime l'obligation ou le besoin (devoir, avoir besoin, falloir) ; יכול exprime la capacité ou la possibilité (pouvoir). Tous deux s'accordent en genre et en nombre avec le sujet (צריך, צריכה, צריכים, צריכות ; יכול, יכולה, יכולים, יכולות) et sont le plus souvent suivis d'un infinitif : אתה צריך לנוח, אני לא יכול לבוא. צריך peut aussi être suivi d'un nom (אני צריך זמן) ou, employé seul sans sujet, signifier « il faut » : צריך לשתות.",
+  "course": {
+   "intro": "Deux mots pour dire ce qu’on doit faire et ce qu’on peut faire.",
+   "points": [
+    {
+     "term": "צריך",
+     "meaning": "devoir, avoir besoin, falloir",
+     "rule": "Exprime l’obligation ou le besoin, le plus souvent suivi d’un infinitif.",
+     "examples": [
+      {
+       "he": "אתה צריך לנוח",
+       "fr": "Tu dois te reposer.",
+       "tokens": [
+        "אתה",
+        "צריך",
+        "לנוח"
+       ],
+       "roles": {
+        "modal": [
+         1
+        ],
+        "infinitif": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "יכול",
+     "meaning": "pouvoir",
+     "rule": "Exprime la capacité ou la possibilité, généralement suivi d’un infinitif.",
+     "examples": [
+      {
+       "he": "אני לא יכול לבוא",
+       "fr": "Je ne peux pas venir.",
+       "tokens": [
+        "אני",
+        "לא",
+        "יכול",
+        "לבוא"
+       ],
+       "roles": {
+        "modal": [
+         2
+        ],
+        "infinitif": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "צריך + nom",
+     "meaning": "avoir besoin de",
+     "rule": "צריך peut aussi être suivi d’un nom.",
+     "examples": [
+      {
+       "he": "אני צריך זמן",
+       "fr": "J’ai besoin de temps.",
+       "tokens": [
+        "אני",
+        "צריך",
+        "זמן"
+       ],
+       "roles": {
+        "modal": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "צריך sans sujet",
+     "meaning": "il faut",
+     "rule": "Employé seul, sans sujet, צריך signifie « il faut ».",
+     "examples": [
+      {
+       "he": "צריך לשתות",
+       "fr": "Il faut boire.",
+       "tokens": [
+        "צריך",
+        "לשתות"
+       ],
+       "roles": {
+        "modal": [
+         0
+        ],
+        "infinitif": [
+         1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": "Tous deux s’accordent en genre et en nombre avec le sujet : צריך, צריכה, צריכים, צריכות ; יכול, יכולה, יכולים, יכולות."
+  }
+ },
+ "concept:0.28": {
+  "type": "concept",
+  "concept": "0.28",
+  "short": "כל : tous ou chaque",
+  "details": "Suivi d'un nom défini (avec l'article ה), כל signifie tout, toute, tous, toutes : כל התלמידים נחמדים (tous les élèves sont sympas). Suivi d'un nom au singulier sans article, il signifie chaque : כל פעם (chaque fois), בכל כיתה (dans chaque classe).",
+  "course": {
+   "intro": "",
+   "points": [
+    {
+     "term": "כל",
+     "meaning": "tout, toute, tous, toutes",
+     "rule": "Suivi d’un nom défini avec l’article ה : כל התלמידים נחמדים (« tous les élèves sont sympas »).",
+     "examples": [
+      {
+       "he": "כל הילדים בבית.",
+       "fr": "Tous les enfants sont à la maison.",
+       "genere": true,
+       "tokens": [
+        "כל",
+        "הילדים",
+        "בבית"
+       ],
+       "roles": {
+        "kol": [
+         0
+        ],
+        "defini": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "כל",
+     "meaning": "chaque",
+     "rule": "Suivi d’un nom au singulier sans article : כל פעם (« chaque fois »), בכל כיתה (« dans chaque classe »).",
+     "examples": [
+      {
+       "he": "כל ילד מקבל ספר.",
+       "fr": "Chaque enfant reçoit un livre.",
+       "genere": true,
+       "tokens": [
+        "כל",
+        "ילד",
+        "מקבל",
+        "ספר"
+       ],
+       "roles": {
+        "kol": [
+         0
+        ],
+        "indefini": [
+         1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.29": {
+  "type": "concept",
+  "concept": "0.29",
+  "short": "L'état construit (סמיכות)",
+  "details": "L'état construit accole deux noms : le second précise le premier. בית ספר (une école : maison + livre), ארוחת בוקר (un petit-déjeuner). Le premier nom peut changer de forme : au féminin singulier, ה devient ת (ארוחה → ארוחת) ; au masculin pluriel, ים devient י (ספרים → ספרי ילדים, des livres d'enfants). Pour rendre l'ensemble défini, l'article ה se met seulement sur le second nom : בית הספר (l'école). Le genre et le nombre de l'ensemble sont ceux du premier nom.",
+  "course": {
+   "intro": "L’état construit accole deux noms : le second précise le premier.",
+   "points": [
+    {
+     "term": "בית ספר",
+     "meaning": "une école",
+     "rule": "Littéralement : maison + livre.",
+     "examples": [
+      {
+       "he": "יש בית ספר ליד הבית.",
+       "fr": "Il y a une école près de la maison.",
+       "genere": true,
+       "tokens": [
+        "יש",
+        "בית",
+        "ספר",
+        "ליד",
+        "הבית"
+       ],
+       "roles": {
+        "premier": [
+         1
+        ],
+        "second": [
+         2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "ארוחת בוקר",
+     "meaning": "un petit-déjeuner",
+     "rule": "",
+     "examples": [
+      {
+       "he": "אני אוכל ארוחת בוקר בבית.",
+       "fr": "Je prends mon petit-déjeuner à la maison.",
+       "genere": true,
+       "tokens": [
+        "אני",
+        "אוכל",
+        "ארוחת",
+        "בוקר",
+        "בבית"
+       ],
+       "roles": {
+        "premier": [
+         2
+        ],
+        "second": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "ה → ת",
+     "meaning": "féminin singulier",
+     "rule": "Le premier nom peut changer de forme : ארוחה → ארוחת.",
+     "examples": [
+      {
+       "he": "ארוחת בוקר היא ארוחה חשובה.",
+       "fr": "Le petit-déjeuner est un repas important.",
+       "genere": true,
+       "tokens": [
+        "ארוחת",
+        "בוקר",
+        "היא",
+        "ארוחה",
+        "חשובה"
+       ],
+       "roles": {
+        "premier": [
+         0
+        ],
+        "second": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "ים → י",
+     "meaning": "masculin pluriel",
+     "rule": "Le premier nom change de terminaison : ספרים → ספרי ילדים (« des livres d’enfants »).",
+     "examples": [
+      {
+       "he": "אני קורא ספרי ילדים בבית.",
+       "fr": "Je lis des livres pour enfants à la maison.",
+       "genere": true,
+       "tokens": [
+        "אני",
+        "קורא",
+        "ספרי",
+        "ילדים",
+        "בבית"
+       ],
+       "roles": {
+        "premier": [
+         2
+        ],
+        "second": [
+         3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "בית הספר",
+     "meaning": "l’école",
+     "rule": "Pour rendre l’ensemble défini, place l’article ה seulement sur le second nom.",
+     "examples": [
+      {
+       "he": "בית הספר קרוב לבית שלי.",
+       "fr": "L’école est près de chez moi.",
+       "genere": true,
+       "tokens": [
+        "בית",
+        "הספר",
+        "קרוב",
+        "לבית",
+        "שלי"
+       ],
+       "roles": {
+        "premier": [
+         0
+        ],
+        "second": [
+         1
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "Genre et nombre",
+     "meaning": "",
+     "rule": "Le genre et le nombre de l’ensemble sont ceux du premier nom.",
+     "examples": [
+      {
+       "he": "ארוחות הבוקר טעימות.",
+       "fr": "Les petits-déjeuners sont délicieux.",
+       "genere": true,
+       "tokens": [
+        "ארוחות",
+        "הבוקר",
+        "טעימות"
+       ],
+       "roles": {
+        "premier": [
+         0
+        ],
+        "second": [
+         1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ },
+ "concept:0.30": {
+  "type": "concept",
+  "concept": "0.30",
+  "short": "כדי + infinitif : pour",
+  "details": "Pour dire le but d'une action, on emploie כדי (pour, afin de), toujours suivi d'un verbe à l'infinitif : הוא בא כדי לפגוש את שרה (il vient pour rencontrer Sarah), הוא נוסע באוטובוס כדי לחזור הביתה (il prend l'autobus pour rentrer à la maison). כדי ne s'emploie jamais devant un nom.",
+  "course": {
+   "intro": "Pour exprimer le but d’une action, tu emploies כדי.",
+   "points": [
+    {
+     "term": "כדי",
+     "meaning": "pour, afin de",
+     "rule": "כדי est toujours suivi d’un verbe à l’infinitif.",
+     "examples": [
+      {
+       "he": "הוא בא כדי לפגוש את שרה",
+       "fr": "Il vient pour rencontrer Sarah.",
+       "tokens": [
+        "הוא",
+        "בא",
+        "כדי",
+        "לפגוש",
+        "את",
+        "שרה"
+       ],
+       "roles": {
+        "kedei": [
+         2
+        ],
+        "infinitif": [
+         3
+        ]
+       }
+      },
+      {
+       "he": "הוא נוסע באוטובוס כדי לחזור הביתה",
+       "fr": "Il prend l’autobus pour rentrer à la maison.",
+       "tokens": [
+        "הוא",
+        "נוסע",
+        "באוטובוס",
+        "כדי",
+        "לחזור",
+        "הביתה"
+       ],
+       "roles": {
+        "kedei": [
+         3
+        ],
+        "infinitif": [
+         4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "term": "Devant un nom",
+     "meaning": "",
+     "rule": "כדי ne s’emploie jamais devant un nom.",
+     "examples": [
+      {
+       "he": "אני הולך לחנות כדי לקנות לחם.",
+       "fr": "Je vais au magasin pour acheter du pain.",
+       "genere": true,
+       "tokens": [
+        "אני",
+        "הולך",
+        "לחנות",
+        "כדי",
+        "לקנות",
+        "לחם"
+       ],
+       "roles": {
+        "kedei": [
+         3
+        ],
+        "infinitif": [
+         4
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "note": ""
+  }
+ }
+}

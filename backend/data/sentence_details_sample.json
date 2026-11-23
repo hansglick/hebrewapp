@@ -1,0 +1,649 @@
+{
+ "0.04:14": {
+  "verbes": [
+   {
+    "forme": "טס",
+    "sujet": "אתה",
+    "pronom": "tu",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.10:16": {
+  "verbes": [
+   {
+    "forme": "קורא",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.10:2": {
+  "verbes": [
+   {
+    "forme": "אוהב",
+    "sujet": "אתה",
+    "pronom": "tu",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.10:5": {
+  "verbes": [
+   {
+    "forme": "רואה",
+    "sujet": "דוד",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.13:10": {
+  "verbes": [
+   {
+    "forme": "עובד",
+    "sujet": "הוא",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "לו",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier",
+    "mot_associe": "אין"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.16:16": {
+  "verbes": [
+   {
+    "forme": "קוראים",
+    "sujet": "impersonnel",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "לי",
+    "pronom": "je",
+    "genre": "féminin",
+    "nombre": "singulier",
+    "verbe": "קוראים",
+    "infinitif_pronom": "לקרוא לי",
+    "traduction": "m'appeler"
+   },
+   {
+    "forme": "לך",
+    "pronom": "tu",
+    "genre": "non marqué",
+    "nombre": "singulier",
+    "verbe": "קוראים",
+    "infinitif_pronom": "לקרוא לך",
+    "traduction": "t'appeler"
+   }
+  ]
+ },
+ "0.24:16": {
+  "verbes": [
+   {
+    "forme": "גרים",
+    "sujet": "תומר ועדן",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.26:5": {
+  "verbes": [
+   {
+    "forme": "משלמים",
+    "sujet": "הם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   },
+   {
+    "forme": "משלם",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלהם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel",
+    "mot_associe": "השתייה"
+   },
+   {
+    "forme": "שלי",
+    "pronom": "je",
+    "genre": "masculin",
+    "nombre": "singulier",
+    "mot_associe": "השתייה"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.30:28": {
+  "verbes": [
+   {
+    "forme": "אוכלים",
+    "sujet": "הם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.30:7": {
+  "verbes": [],
+  "prepositions": [
+   {
+    "forme": "שלי",
+    "pronom": "je",
+    "genre": "non marqué",
+    "nombre": "singulier",
+    "mot_associe": "אמא"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.34:29": {
+  "verbes": [
+   {
+    "forme": "שואל",
+    "sujet": "המוכר",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלי",
+    "pronom": "je",
+    "genre": "non marqué",
+    "nombre": "singulier",
+    "mot_associe": "המידה"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.35:1": {
+  "verbes": [
+   {
+    "forme": "מחכה",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "non marqué",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "לך",
+    "pronom": "tu",
+    "genre": "non marqué",
+    "nombre": "singulier",
+    "verbe": "מחכה",
+    "infinitif_pronom": "לחכות לך",
+    "traduction": "t'attendre"
+   }
+  ]
+ },
+ "0.36:1": {
+  "verbes": [
+   {
+    "forme": "אוהבת",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "féminin",
+    "nombre": "singulier"
+   },
+   {
+    "forme": "לובשת",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "féminin",
+    "nombre": "singulier"
+   },
+   {
+    "forme": "הולכת",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "féminin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלי",
+    "pronom": "je",
+    "genre": "féminin",
+    "nombre": "singulier",
+    "mot_associe": "החצאית"
+   }
+  ],
+  "pronoms": [
+   {
+    "forme": "אותה",
+    "pronom": "elle",
+    "genre": "féminin",
+    "nombre": "singulier",
+    "verbe": "לובשת",
+    "infinitif_pronom": "ללבוש אותה",
+    "traduction": "la porter"
+   }
+  ]
+ },
+ "0.36:14": {
+  "verbes": [
+   {
+    "forme": "אוהבת",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "féminin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "אותך",
+    "pronom": "tu",
+    "genre": "masculin",
+    "nombre": "singulier",
+    "verbe": "אוהבת",
+    "infinitif_pronom": "לאהוב אותך",
+    "traduction": "t'aimer"
+   }
+  ]
+ },
+ "0.36:7": {
+  "verbes": [
+   {
+    "forme": "פוגש",
+    "sujet": "אתה",
+    "pronom": "tu",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלך",
+    "pronom": "tu",
+    "genre": "masculin",
+    "nombre": "singulier",
+    "mot_associe": "החברים"
+   }
+  ],
+  "pronoms": [
+   {
+    "forme": "אותם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel",
+    "verbe": "פוגש",
+    "infinitif_pronom": "לפגוש אותם",
+    "traduction": "les rencontrer"
+   }
+  ]
+ },
+ "0.37:13": {
+  "verbes": [
+   {
+    "forme": "קוראות",
+    "sujet": "המורות",
+    "pronom": "elles",
+    "genre": "féminin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "להם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel",
+    "verbe": "קוראות",
+    "infinitif_pronom": "לקרוא להם",
+    "traduction": "leur lire"
+   }
+  ]
+ },
+ "0.40:11": {
+  "verbes": [
+   {
+    "forme": "מכיר",
+    "sujet": "אתה",
+    "pronom": "tu",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "אותה",
+    "pronom": "elle",
+    "genre": "féminin",
+    "nombre": "singulier",
+    "verbe": "מכיר",
+    "infinitif_pronom": "להכיר אותה",
+    "traduction": "la connaître"
+   }
+  ]
+ },
+ "0.40:2": {
+  "verbes": [
+   {
+    "forme": "רוצה",
+    "sujet": "המנהל",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   },
+   {
+    "forme": "יודע",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "מהן",
+    "pronom": "elles",
+    "genre": "féminin",
+    "nombre": "pluriel",
+    "verbe": "רוצה",
+    "infinitif_pronom": "לרצות מהן",
+    "traduction": "vouloir d'elles"
+   }
+  ]
+ },
+ "0.41:18": {
+  "verbes": [
+   {
+    "forme": "עונה",
+    "sujet": "דנה",
+    "pronom": "elle",
+    "genre": "féminin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.41:2": {
+  "verbes": [
+   {
+    "forme": "עונה",
+    "sujet": "את",
+    "pronom": "tu",
+    "genre": "féminin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "לי",
+    "pronom": "je",
+    "genre": "non marqué",
+    "nombre": "singulier",
+    "verbe": "עונה",
+    "infinitif_pronom": "לענות לי",
+    "traduction": "me répondre"
+   }
+  ]
+ },
+ "0.41:8": {
+  "verbes": [
+   {
+    "forme": "מגיע",
+    "sujet": "רון",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלו",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier",
+    "mot_associe": "הרכב"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.43:5": {
+  "verbes": [
+   {
+    "forme": "הולכות",
+    "sujet": "אני ורונית",
+    "pronom": "nous",
+    "genre": "féminin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "איתנו",
+    "pronom": "nous",
+    "genre": "féminin",
+    "nombre": "pluriel",
+    "verbe": "לבוא",
+    "infinitif_pronom": "לבוא איתנו",
+    "traduction": "venir avec nous"
+   }
+  ]
+ },
+ "0.44:10": {
+  "verbes": [
+   {
+    "forme": "מצטרפים",
+    "sujet": "דוד ושרון",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.45:22": {
+  "verbes": [
+   {
+    "forme": "למד",
+    "sujet": "החבר שלך",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלך",
+    "pronom": "tu",
+    "genre": "non marqué",
+    "nombre": "singulier",
+    "mot_associe": "החבר"
+   }
+  ],
+  "pronoms": [
+   {
+    "forme": "איתכם",
+    "pronom": "vous",
+    "genre": "masculin",
+    "nombre": "pluriel",
+    "verbe": "למד",
+    "infinitif_pronom": "ללמוד איתכם",
+    "traduction": "apprendre avec vous"
+   }
+  ]
+ },
+ "0.45:7": {
+  "verbes": [
+   {
+    "forme": "הלכתם",
+    "sujet": "אתם",
+    "pronom": "vous",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.47:19": {
+  "verbes": [
+   {
+    "forme": "חשבו",
+    "sujet": "הם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלהם",
+    "pronom": "ils",
+    "genre": "masculin",
+    "nombre": "pluriel",
+    "mot_associe": "הכלבים"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.47:23": {
+  "verbes": [
+   {
+    "forme": "אספתי",
+    "sujet": "אני",
+    "pronom": "je",
+    "genre": "non marqué",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [
+   {
+    "forme": "שלה",
+    "pronom": "elle",
+    "genre": "féminin",
+    "nombre": "singulier",
+    "mot_associe": "מהעבודה"
+   }
+  ],
+  "pronoms": []
+ },
+ "0.48:19": {
+  "verbes": [
+   {
+    "forme": "שאלתי",
+    "sujet": "implicite",
+    "pronom": "je",
+    "genre": "non marqué",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ },
+ "0.48:23": {
+  "verbes": [
+   {
+    "forme": "שאלתי",
+    "sujet": "implicite",
+    "pronom": "je",
+    "genre": "masculin",
+    "nombre": "singulier"
+   },
+   {
+    "forme": "אמר",
+    "sujet": "הוא",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   },
+   {
+    "forme": "נוסע",
+    "sujet": "הוא",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": [
+   {
+    "forme": "אותו",
+    "pronom": "il",
+    "genre": "masculin",
+    "nombre": "singulier",
+    "verbe": "שאלתי",
+    "infinitif_pronom": "לשאול אותו",
+    "traduction": "lui demander"
+   }
+  ]
+ },
+ "0.48:7": {
+  "verbes": [
+   {
+    "forme": "לבשה",
+    "sujet": "שירה",
+    "pronom": "elle",
+    "genre": "féminin",
+    "nombre": "singulier"
+   },
+   {
+    "forme": "נתנה",
+    "sujet": "דנית",
+    "pronom": "elle",
+    "genre": "féminin",
+    "nombre": "singulier"
+   }
+  ],
+  "prepositions": [],
+  "pronoms": []
+ }
+}

@@ -1,0 +1,3724 @@
+{
+ "conjugaison:hifil:ayin-vav+gutturale-1:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "ayin-vav+gutturale-1",
+  "temps": "passe",
+  "modele": "להעיר",
+  "verbes": [
+   {
+    "infinitif": "להעיר",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.38"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:ayin-vav+lamed-alef:present": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "present",
+  "modele": "להביא",
+  "verbes": [
+   {
+    "infinitif": "להביא",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.12",
+     "1.30"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:ayin-vav:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "ayin-vav",
+  "temps": "passe",
+  "modele": "להבין",
+  "verbes": [
+   {
+    "infinitif": "להבין",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.38"
+    ]
+   },
+   {
+    "infinitif": "להכין",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:ayin-vav:present": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "ayin-vav",
+  "temps": "present",
+  "modele": "להבין",
+  "verbes": [
+   {
+    "infinitif": "להבין",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.35"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:gutturale-1:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "gutturale-1",
+  "temps": "passe",
+  "modele": "להחליט",
+  "verbes": [
+   {
+    "infinitif": "להחליט",
+    "occurrences": 9,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.38",
+     "1.39",
+     "1.41",
+     "1.43",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להחזיר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:gutturale-1:present": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "gutturale-1",
+  "temps": "present",
+  "modele": "להעדיף",
+  "verbes": [
+   {
+    "infinitif": "להחליט",
+    "occurrences": 12,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15",
+     "1.21",
+     "1.24",
+     "1.37",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להעדיף",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.28",
+     "1.29"
+    ]
+   },
+   {
+    "infinitif": "להחזיר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04"
+    ]
+   },
+   {
+    "infinitif": "להחליף",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.37"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:gutturale-3:present": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "gutturale-3",
+  "temps": "present",
+  "modele": "להצליח",
+  "verbes": [
+   {
+    "infinitif": "להצליח",
+    "occurrences": 11,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.10",
+     "1.27",
+     "1.28",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להבטיח",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.10",
+     "1.21"
+    ]
+   },
+   {
+    "infinitif": "להרגיע",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27",
+     "1.30"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:lamed-he:present": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "lamed-he",
+  "temps": "present",
+  "modele": "להראות",
+  "verbes": [
+   {
+    "infinitif": "להראות",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.36"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-nun+gutturale-3:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-nun+gutturale-3",
+  "temps": "passe",
+  "modele": "להגיע",
+  "verbes": [
+   {
+    "infinitif": "להגיע",
+    "occurrences": 7,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.19",
+     "1.38",
+     "1.43",
+     "1.44",
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-nun+gutturale-3:present": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "pe-nun+gutturale-3",
+  "temps": "present",
+  "modele": "להגיע",
+  "verbes": [
+   {
+    "infinitif": "להגיע",
+    "occurrences": 29,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.04",
+     "1.12",
+     "1.25",
+     "1.27",
+     "1.29",
+     "1.33",
+     "1.36",
+     "1.41",
+     "1.42",
+     "1.43"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-nun:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-nun",
+  "temps": "passe",
+  "modele": "להכיר",
+  "verbes": [
+   {
+    "infinitif": "להכיר",
+    "occurrences": 4,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.38",
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-nun:present": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "pe-nun",
+  "temps": "present",
+  "modele": "להכיר",
+  "verbes": [
+   {
+    "infinitif": "להכיר",
+    "occurrences": 8,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.17",
+     "1.36",
+     "1.39"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-yod+gutturale-3:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-yod+gutturale-3",
+  "temps": "passe",
+  "modele": "להודיע",
+  "verbes": [
+   {
+    "infinitif": "להודיע",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.41",
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-yod+gutturale-3:present": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-yod+gutturale-3",
+  "temps": "present",
+  "modele": "להציע",
+  "verbes": [
+   {
+    "infinitif": "להציע",
+    "occurrences": 4,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "להודיע",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-yod+lamed-alef:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-yod+lamed-alef",
+  "temps": "passe",
+  "modele": "להוציא",
+  "verbes": [
+   {
+    "infinitif": "להוציא",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.35"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-yod+lamed-he:present": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-yod+lamed-he",
+  "temps": "present",
+  "modele": "להודות",
+  "verbes": [
+   {
+    "infinitif": "להודות",
+    "occurrences": 3,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.31",
+     "1.33"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:pe-yod:passe": {
+  "existe": false,
+  "binyan": "hifil",
+  "famille": "pe-yod",
+  "temps": "passe",
+  "modele": "להציג",
+  "verbes": [
+   {
+    "infinitif": "להציג",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:regulier:passe": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "regulier",
+  "temps": "passe",
+  "modele": "להתאים",
+  "verbes": [
+   {
+    "infinitif": "להמליץ",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "להשמין",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להתחיל",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להדאיג",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.38",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להכעיס",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להגזים",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להפעיל",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להמשיך",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להפקיד",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.38"
+    ]
+   },
+   {
+    "infinitif": "להסביר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.38"
+    ]
+   },
+   {
+    "infinitif": "להזמין",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להרגיש",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להסכים",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hifil:regulier:present": {
+  "existe": true,
+  "binyan": "hifil",
+  "famille": "regulier",
+  "temps": "present",
+  "modele": "להזמין",
+  "verbes": [
+   {
+    "infinitif": "להתאים",
+    "occurrences": 15,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.23",
+     "1.24",
+     "1.36",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "להרגיש",
+    "occurrences": 9,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13",
+     "1.14",
+     "1.21",
+     "1.28",
+     "1.34",
+     "1.35"
+    ]
+   },
+   {
+    "infinitif": "להסכים",
+    "occurrences": 9,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15",
+     "1.30",
+     "1.36",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "להזמין",
+    "occurrences": 7,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.03",
+     "1.05",
+     "1.34"
+    ]
+   },
+   {
+    "infinitif": "להזכיר",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.21"
+    ]
+   },
+   {
+    "infinitif": "להמליץ",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.33",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להתחיל",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.17",
+     "1.34",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להסביר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.33"
+    ]
+   },
+   {
+    "infinitif": "להפעיל",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להמשיך",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "להפקיד",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.34"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:gutturale-2:present": {
+  "existe": true,
+  "binyan": "hitpael",
+  "famille": "gutturale-2",
+  "temps": "present",
+  "modele": "להתרחץ",
+  "verbes": [
+   {
+    "infinitif": "להתחרט",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.17"
+    ]
+   },
+   {
+    "infinitif": "להתרחץ",
+    "occurrences": 3,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.05",
+     "1.13",
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "להתלהב",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:gutturale-3:passe": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "gutturale-3",
+  "temps": "passe",
+  "modele": "להתקלח",
+  "verbes": [
+   {
+    "infinitif": "להתקלח",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להתגלח",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:lamed-he+gutturale-2:present": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "lamed-he+gutturale-2",
+  "temps": "present",
+  "modele": "להתראות",
+  "verbes": [
+   {
+    "infinitif": "להתראות",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.23"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:quadrilitere:passe": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "quadrilitere",
+  "temps": "passe",
+  "modele": "להתעניין",
+  "verbes": [
+   {
+    "infinitif": "להתעניין",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.44"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:quadrilitere:present": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "quadrilitere",
+  "temps": "present",
+  "modele": "להתעניין",
+  "verbes": [
+   {
+    "infinitif": "להתעניין",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:redouble:passe": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "redouble",
+  "temps": "passe",
+  "modele": "להתכונן",
+  "verbes": [
+   {
+    "infinitif": "להתכונן",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להתעורר",
+    "occurrences": 1,
+    "verification": "à revoir",
+    "ecarts": [
+     "התעוררתי (modèle התכוננתי)",
+     "התעוררת (modèle התכוננת)",
+     "התעוררת (modèle התכוננת)",
+     "התעורר (modèle התכונן)",
+     "התעוררה (modèle התכוננה)",
+     "התעוררנו (modèle התכוננו)",
+     "התעוררתם (modèle התכוננתם)",
+     "התעוררתן (modèle התכוננתן)",
+     "התעוררו (modèle התכוננו)"
+    ],
+    "lecons": [
+     "1.44"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:redouble:present": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "redouble",
+  "temps": "present",
+  "modele": "להתעורר",
+  "verbes": [
+   {
+    "infinitif": "להתעורר",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.04"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:regulier:passe": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "regulier",
+  "temps": "passe",
+  "modele": "להתרגש",
+  "verbes": [
+   {
+    "infinitif": "להתרגש",
+    "occurrences": 6,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.44",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להתחתן",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להתלבש",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.44",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להתנצל",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "להתקשר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "להתאפר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:regulier:present": {
+  "existe": true,
+  "binyan": "hitpael",
+  "famille": "regulier",
+  "temps": "present",
+  "modele": "להתקשר",
+  "verbes": [
+   {
+    "infinitif": "להתקשר",
+    "occurrences": 21,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.03",
+     "1.04",
+     "1.10",
+     "1.12",
+     "1.14",
+     "1.15",
+     "1.21",
+     "1.27",
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "להתרגש",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.33"
+    ]
+   },
+   {
+    "infinitif": "להתרגל",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.10"
+    ]
+   },
+   {
+    "infinitif": "להתנצל",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "להתלבש",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "להתחבר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.34"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:sifflante+gutturale-2:passe": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "sifflante+gutturale-2",
+  "temps": "passe",
+  "modele": "להצטרף",
+  "verbes": [
+   {
+    "infinitif": "להצטרף",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.44",
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:sifflante+gutturale-2:present": {
+  "existe": true,
+  "binyan": "hitpael",
+  "famille": "sifflante+gutturale-2",
+  "temps": "present",
+  "modele": "להצטרך",
+  "verbes": [
+   {
+    "infinitif": "להצטער",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25",
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "להצטרף",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.03",
+     "1.36"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:sifflante:passe": {
+  "existe": false,
+  "binyan": "hitpael",
+  "famille": "sifflante",
+  "temps": "passe",
+  "modele": "להשתדל",
+  "verbes": [
+   {
+    "infinitif": "להשתדל",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.44",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להסתובב",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24"
+    ]
+   }
+  ]
+ },
+ "conjugaison:hitpael:sifflante:present": {
+  "existe": true,
+  "binyan": "hitpael",
+  "famille": "sifflante",
+  "temps": "present",
+  "modele": "להצטלם",
+  "verbes": [
+   {
+    "infinitif": "להסתכל",
+    "occurrences": 8,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.10",
+     "1.14",
+     "1.24",
+     "1.37",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להשתדל",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13",
+     "1.14",
+     "1.17"
+    ]
+   },
+   {
+    "infinitif": "להסתדר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.30",
+     "1.33"
+    ]
+   },
+   {
+    "infinitif": "להשתמש",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "להסתובב",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:gutturale-1:present": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "gutturale-1",
+  "temps": "present",
+  "modele": "להיעזר",
+  "verbes": [
+   {
+    "infinitif": "להיעזר",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:gutturale-3:passe": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "gutturale-3",
+  "temps": "passe",
+  "modele": "להירגע",
+  "verbes": [
+   {
+    "infinitif": "להירגע",
+    "occurrences": 3,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.25",
+     "1.26",
+     "1.27"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:gutturale-3:present": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "gutturale-3",
+  "temps": "present",
+  "modele": "להירגע",
+  "verbes": [
+   {
+    "infinitif": "להירגע",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:lamed-alef:present": {
+  "existe": true,
+  "binyan": "nifal",
+  "famille": "lamed-alef",
+  "temps": "present",
+  "modele": "להימצא",
+  "verbes": [
+   {
+    "infinitif": "להימצא",
+    "occurrences": 7,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.28",
+     "1.33",
+     "1.37",
+     "1.40",
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:lamed-he:passe": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "lamed-he",
+  "temps": "passe",
+  "modele": "להיראות",
+  "verbes": [
+   {
+    "infinitif": "להיראות",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:lamed-he:present": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "lamed-he",
+  "temps": "present",
+  "modele": "להיראות",
+  "verbes": [
+   {
+    "infinitif": "להיראות",
+    "occurrences": 6,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.25",
+     "1.37",
+     "1.39"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:pe-nun:present": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "pe-nun",
+  "temps": "present",
+  "modele": "להינעל",
+  "verbes": [
+   {
+    "infinitif": "להינעל",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:regulier:passe": {
+  "existe": false,
+  "binyan": "nifal",
+  "famille": "regulier",
+  "temps": "passe",
+  "modele": "להיפגש",
+  "verbes": [
+   {
+    "infinitif": "להיפגש",
+    "occurrences": 6,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.26",
+     "1.36",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "להיכנס",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.26",
+     "1.41",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להיזכר",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.26",
+     "1.27",
+     "1.28"
+    ]
+   },
+   {
+    "infinitif": "להישבר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "להיבדק",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.26"
+    ]
+   },
+   {
+    "infinitif": "להישאר",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.26"
+    ]
+   },
+   {
+    "infinitif": "להילחץ",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "להיפרד",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "להיסגר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   }
+  ]
+ },
+ "conjugaison:nifal:regulier:present": {
+  "existe": true,
+  "binyan": "nifal",
+  "famille": "regulier",
+  "temps": "present",
+  "modele": "להיפגש",
+  "verbes": [
+   {
+    "infinitif": "להיכנס",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27",
+     "1.41",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "להישאר",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.12",
+     "1.14",
+     "1.17",
+     "1.34"
+    ]
+   },
+   {
+    "infinitif": "להיזכר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "להיסגר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "להיפגש",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.12"
+    ]
+   },
+   {
+    "infinitif": "להילחץ",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-ayin+gutturale-1:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "ayin-ayin+gutturale-1",
+  "temps": "passe",
+  "modele": "לחגוג",
+  "verbes": [
+   {
+    "infinitif": "לחגוג",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.22"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-ayin:present": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "ayin-ayin",
+  "temps": "present",
+  "modele": "למדוד",
+  "verbes": [
+   {
+    "infinitif": "למדוד",
+    "occurrences": 3,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.37"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-vav+lamed-alef:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "passe",
+  "modele": "לבוא",
+  "verbes": [
+   {
+    "infinitif": "לבוא",
+    "occurrences": 6,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.25",
+     "1.28",
+     "1.36"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-vav+lamed-alef:present": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "ayin-vav+lamed-alef",
+  "temps": "present",
+  "modele": "לבוא",
+  "verbes": [
+   {
+    "infinitif": "לבוא",
+    "occurrences": 19,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.03",
+     "1.04",
+     "1.10",
+     "1.12",
+     "1.23",
+     "1.24",
+     "1.25",
+     "1.29",
+     "1.34",
+     "1.36",
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-vav:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "ayin-vav",
+  "temps": "passe",
+  "modele": "לקום",
+  "verbes": [
+   {
+    "infinitif": "לקום",
+    "occurrences": 8,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.13",
+     "1.17",
+     "1.19",
+     "1.20",
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "לשים",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24",
+     "1.26",
+     "1.39",
+     "1.40"
+    ]
+   },
+   {
+    "infinitif": "לטוס",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   },
+   {
+    "infinitif": "לגור",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.17"
+    ]
+   },
+   {
+    "infinitif": "לרוץ",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:ayin-vav:present": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "ayin-vav",
+  "temps": "present",
+  "modele": "לגור",
+  "verbes": [
+   {
+    "infinitif": "לגור",
+    "occurrences": 33,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.03",
+     "1.07",
+     "1.09",
+     "1.12",
+     "1.13",
+     "1.17",
+     "1.27",
+     "1.28",
+     "1.30",
+     "1.31",
+     "1.35",
+     "1.40",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לרוץ",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   },
+   {
+    "infinitif": "למות",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   },
+   {
+    "infinitif": "לקום",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "לטוס",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.33"
+    ]
+   },
+   {
+    "infinitif": "לשים",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.40"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:etat:present": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "etat",
+  "temps": "present",
+  "modele": "לישון",
+  "verbes": [
+   {
+    "infinitif": "לישון",
+    "occurrences": 3,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.14",
+     "1.19",
+     "1.22"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:gutturale-1:passe": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "gutturale-1",
+  "temps": "passe",
+  "modele": "ללכת",
+  "verbes": [
+   {
+    "infinitif": "ללכת",
+    "occurrences": 26,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.02",
+     "1.05",
+     "1.07",
+     "1.09",
+     "1.11",
+     "1.12",
+     "1.18",
+     "1.19",
+     "1.20",
+     "1.25",
+     "1.31",
+     "1.38",
+     "1.41",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "לומר",
+    "occurrences": 14,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.04",
+     "1.09",
+     "1.10",
+     "1.14",
+     "1.26",
+     "1.27",
+     "1.31",
+     "1.39",
+     "1.44",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לאכול",
+    "occurrences": 13,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.07",
+     "1.09",
+     "1.13",
+     "1.18",
+     "1.19",
+     "1.20",
+     "1.25",
+     "1.35",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לאהוב",
+    "occurrences": 8,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.08",
+     "1.09",
+     "1.11",
+     "1.19",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "לחשוב",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.14",
+     "1.24",
+     "1.30",
+     "1.35",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לחזור",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19",
+     "1.22",
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לעזור",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.19",
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "לערוך",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.09"
+    ]
+   },
+   {
+    "infinitif": "לעמוד",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "לעצור",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לחסוך",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   },
+   {
+    "infinitif": "לעזוב",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24"
+    ]
+   },
+   {
+    "infinitif": "לאסוף",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:gutturale-3:passe": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "gutturale-3",
+  "temps": "passe",
+  "modele": "לנסוע",
+  "verbes": [
+   {
+    "infinitif": "לשמוע",
+    "occurrences": 7,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.14",
+     "1.23",
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "לנסוע",
+    "occurrences": 7,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.29",
+     "1.40",
+     "1.41",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "לשכוח",
+    "occurrences": 6,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.10",
+     "1.12",
+     "1.25",
+     "1.26",
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "לדעת",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.10",
+     "1.30",
+     "1.33"
+    ]
+   },
+   {
+    "infinitif": "לקחת",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.20",
+     "1.22",
+     "1.27",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "לפתוח",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.33",
+     "1.34",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לשמוח",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לקבוע",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.22",
+     "1.23"
+    ]
+   },
+   {
+    "infinitif": "לשלוח",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.36"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:gutturale-3:present": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "gutturale-3",
+  "temps": "present",
+  "modele": "לנסוע",
+  "verbes": [
+   {
+    "infinitif": "לדעת",
+    "occurrences": 14,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.03",
+     "1.10",
+     "1.12",
+     "1.14",
+     "1.24",
+     "1.31",
+     "1.33",
+     "1.43",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "לנסוע",
+    "occurrences": 12,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.03",
+     "1.23",
+     "1.24",
+     "1.27",
+     "1.40",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לקחת",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27",
+     "1.30",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "לשלוח",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.34"
+    ]
+   },
+   {
+    "infinitif": "לשמוע",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לפתוח",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.11",
+     "1.30"
+    ]
+   },
+   {
+    "infinitif": "לשכוח",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02"
+    ]
+   },
+   {
+    "infinitif": "לגעת",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.43"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:irregulier-latet:passe": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "irregulier-latet",
+  "temps": "passe",
+  "modele": "לתת",
+  "verbes": [
+   {
+    "infinitif": "לתת",
+    "occurrences": 5,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.05",
+     "1.10",
+     "1.21"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:irregulier-lichyot:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "irregulier-lichyot",
+  "temps": "passe",
+  "modele": "לחיות",
+  "verbes": [
+   {
+    "infinitif": "לחיות",
+    "occurrences": 2,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.17"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:irregulier-lichyot:present": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "irregulier-lichyot",
+  "temps": "present",
+  "modele": "לחיות",
+  "verbes": [
+   {
+    "infinitif": "לחיות",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.17"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:irregulier-lihyot:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "irregulier-lihyot",
+  "temps": "passe",
+  "modele": "להיות",
+  "verbes": [
+   {
+    "infinitif": "להיות",
+    "occurrences": 161,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.07",
+     "1.08",
+     "1.09",
+     "1.10",
+     "1.11",
+     "1.12",
+     "1.13",
+     "1.17",
+     "1.19",
+     "1.21",
+     "1.23",
+     "1.24",
+     "1.25",
+     "1.27",
+     "1.28",
+     "1.29",
+     "1.30",
+     "1.31",
+     "1.32",
+     "1.33",
+     "1.34",
+     "1.35",
+     "1.38",
+     "1.41",
+     "1.44",
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-alef:passe": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "lamed-alef",
+  "temps": "passe",
+  "modele": "לקרוא",
+  "verbes": [
+   {
+    "infinitif": "למצוא",
+    "occurrences": 8,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.09",
+     "1.11",
+     "1.21",
+     "1.25",
+     "1.29"
+    ]
+   },
+   {
+    "infinitif": "לצאת",
+    "occurrences": 6,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.10",
+     "1.13",
+     "1.27"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-alef:present": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "lamed-alef",
+  "temps": "present",
+  "modele": "לקרוא",
+  "verbes": [
+   {
+    "infinitif": "לקרוא",
+    "occurrences": 9,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.10",
+     "1.13",
+     "1.15",
+     "1.36",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לצאת",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27",
+     "1.39",
+     "1.41",
+     "1.43",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "למצוא",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-he+gutturale-1:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "lamed-he+gutturale-1",
+  "temps": "passe",
+  "modele": "לעלות",
+  "verbes": [
+   {
+    "infinitif": "לעלות",
+    "occurrences": 18,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.11",
+     "1.17",
+     "1.29",
+     "1.33",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לעשות",
+    "occurrences": 13,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.09",
+     "1.17",
+     "1.19",
+     "1.25",
+     "1.29",
+     "1.31",
+     "1.32"
+    ]
+   },
+   {
+    "infinitif": "לענות",
+    "occurrences": 9,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.07",
+     "1.19",
+     "1.25",
+     "1.38"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-he:passe": {
+  "existe": false,
+  "binyan": "paal",
+  "famille": "lamed-he",
+  "temps": "passe",
+  "modele": "לקנות",
+  "verbes": [
+   {
+    "infinitif": "לקנות",
+    "occurrences": 26,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.07",
+     "1.09",
+     "1.11",
+     "1.17",
+     "1.28",
+     "1.35",
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "לראות",
+    "occurrences": 20,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.07",
+     "1.09",
+     "1.11",
+     "1.14",
+     "1.15",
+     "1.21",
+     "1.25",
+     "1.26",
+     "1.27",
+     "1.34",
+     "1.35"
+    ]
+   },
+   {
+    "infinitif": "לרצות",
+    "occurrences": 19,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.07",
+     "1.08",
+     "1.09",
+     "1.11",
+     "1.13",
+     "1.21",
+     "1.23",
+     "1.30"
+    ]
+   },
+   {
+    "infinitif": "לשתות",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.06",
+     "1.07",
+     "1.09",
+     "1.13",
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "לקרות",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.10",
+     "1.29"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:lamed-he:present": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "lamed-he",
+  "temps": "present",
+  "modele": "לרצות",
+  "verbes": [
+   {
+    "infinitif": "לרצות",
+    "occurrences": 56,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.03",
+     "1.04",
+     "1.07",
+     "1.10",
+     "1.12",
+     "1.13",
+     "1.14",
+     "1.15",
+     "1.17",
+     "1.19",
+     "1.21",
+     "1.23",
+     "1.25",
+     "1.31",
+     "1.33",
+     "1.34",
+     "1.36",
+     "1.37",
+     "1.41",
+     "1.42",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לענות",
+    "occurrences": 10,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.04",
+     "1.12",
+     "1.14",
+     "1.21",
+     "1.22"
+    ]
+   },
+   {
+    "infinitif": "לראות",
+    "occurrences": 6,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.18",
+     "1.28",
+     "1.34",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לקנות",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.31",
+     "1.35"
+    ]
+   },
+   {
+    "infinitif": "לעשות",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.10",
+     "1.12",
+     "1.31",
+     "1.35",
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "לעלות",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24",
+     "1.34"
+    ]
+   },
+   {
+    "infinitif": "לקרות",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.29"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:regulier:passe": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "regulier",
+  "temps": "passe",
+  "modele": "ללמוד",
+  "verbes": [
+   {
+    "infinitif": "ללמוד",
+    "occurrences": 12,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.02",
+     "1.08",
+     "1.14",
+     "1.17",
+     "1.24",
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "לפגוש",
+    "occurrences": 10,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.05",
+     "1.07",
+     "1.15",
+     "1.17"
+    ]
+   },
+   {
+    "infinitif": "לשאול",
+    "occurrences": 8,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.14",
+     "1.19",
+     "1.27",
+     "1.29",
+     "1.30",
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "לדחוף",
+    "occurrences": 8,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "ליפול",
+    "occurrences": 7,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "לרדת",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "לישון",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13",
+     "1.22",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לבדוק",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.21",
+     "1.26"
+    ]
+   },
+   {
+    "infinitif": "לדאוג",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לכאוב",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.20",
+     "1.22"
+    ]
+   },
+   {
+    "infinitif": "לשכור",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.28"
+    ]
+   },
+   {
+    "infinitif": "לשבת",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.29"
+    ]
+   },
+   {
+    "infinitif": "למכור",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.09"
+    ]
+   },
+   {
+    "infinitif": "לרחוץ",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.11"
+    ]
+   },
+   {
+    "infinitif": "ללבוש",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.32",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לרקוד",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   },
+   {
+    "infinitif": "לנעול",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "לסמוך",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.30"
+    ]
+   },
+   {
+    "infinitif": "לסחוב",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.30"
+    ]
+   },
+   {
+    "infinitif": "לכעוס",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "למשוך",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.34"
+    ]
+   },
+   {
+    "infinitif": "לגשת",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "לשבור",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לרשום",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:paal:regulier:present": {
+  "existe": true,
+  "binyan": "paal",
+  "famille": "regulier",
+  "temps": "present",
+  "modele": "ללמוד",
+  "verbes": [
+   {
+    "infinitif": "לאהוב",
+    "occurrences": 23,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.03",
+     "1.07",
+     "1.09",
+     "1.13",
+     "1.14",
+     "1.17",
+     "1.28",
+     "1.32",
+     "1.34",
+     "1.35",
+     "1.36",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לומר",
+    "occurrences": 18,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.10",
+     "1.15",
+     "1.25",
+     "1.27",
+     "1.33",
+     "1.37",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "ללכת",
+    "occurrences": 13,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.03",
+     "1.10",
+     "1.12",
+     "1.21",
+     "1.33",
+     "1.36",
+     "1.37",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לכאוב",
+    "occurrences": 11,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.20",
+     "1.21"
+    ]
+   },
+   {
+    "infinitif": "לחזור",
+    "occurrences": 9,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.03",
+     "1.07",
+     "1.14",
+     "1.31",
+     "1.37",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "לגשת",
+    "occurrences": 8,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.33",
+     "1.36"
+    ]
+   },
+   {
+    "infinitif": "לשאול",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.10",
+     "1.33",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "לחשוב",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.14",
+     "1.15",
+     "1.21",
+     "1.29",
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לשבת",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.10",
+     "1.33",
+     "1.39",
+     "1.42"
+    ]
+   },
+   {
+    "infinitif": "לנהוג",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02",
+     "1.42"
+    ]
+   },
+   {
+    "infinitif": "לתת",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.10",
+     "1.21"
+    ]
+   },
+   {
+    "infinitif": "לנעול",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27",
+     "1.36",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "לשכור",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.02"
+    ]
+   },
+   {
+    "infinitif": "לרדת",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13",
+     "1.34"
+    ]
+   },
+   {
+    "infinitif": "לסבול",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.21"
+    ]
+   },
+   {
+    "infinitif": "לבדוק",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.21"
+    ]
+   },
+   {
+    "infinitif": "לעצור",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41",
+     "1.42"
+    ]
+   },
+   {
+    "infinitif": "לרחוץ",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.05"
+    ]
+   },
+   {
+    "infinitif": "לזכור",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07"
+    ]
+   },
+   {
+    "infinitif": "לאכול",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.12"
+    ]
+   },
+   {
+    "infinitif": "לחסוך",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   },
+   {
+    "infinitif": "לרקוד",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.14"
+    ]
+   },
+   {
+    "infinitif": "לצחוק",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   },
+   {
+    "infinitif": "למכור",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   },
+   {
+    "infinitif": "לכעוס",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   },
+   {
+    "infinitif": "לעבוד",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.17"
+    ]
+   },
+   {
+    "infinitif": "ללמוד",
+    "occurrences": 1,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.17"
+    ]
+   },
+   {
+    "infinitif": "לאסוף",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.23"
+    ]
+   },
+   {
+    "infinitif": "לכתוב",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.40"
+    ]
+   },
+   {
+    "infinitif": "לרשום",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לדאוג",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "לסמוך",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.43"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:gutturale-2:passe": {
+  "existe": false,
+  "binyan": "piel",
+  "famille": "gutturale-2",
+  "temps": "passe",
+  "modele": "לאחר",
+  "verbes": [
+   {
+    "infinitif": "לאחר",
+    "occurrences": 3,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "למהר",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "לרהט",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לתאר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.34"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:gutturale-2:present": {
+  "existe": true,
+  "binyan": "piel",
+  "famille": "gutturale-2",
+  "temps": "present",
+  "modele": "למהר",
+  "verbes": [
+   {
+    "infinitif": "לאחר",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04",
+     "1.05",
+     "1.28"
+    ]
+   },
+   {
+    "infinitif": "לרהט",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.09"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:lamed-he:passe": {
+  "existe": false,
+  "binyan": "piel",
+  "famille": "lamed-he",
+  "temps": "passe",
+  "modele": "לנסות",
+  "verbes": [
+   {
+    "infinitif": "לנסות",
+    "occurrences": 10,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.25",
+     "1.27",
+     "1.38"
+    ]
+   },
+   {
+    "infinitif": "לחכות",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25",
+     "1.26"
+    ]
+   },
+   {
+    "infinitif": "לפנות",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לבלות",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לגלות",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לכבות",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:lamed-he:present": {
+  "existe": true,
+  "binyan": "piel",
+  "famille": "lamed-he",
+  "temps": "present",
+  "modele": "לחכות",
+  "verbes": [
+   {
+    "infinitif": "לנסות",
+    "occurrences": 13,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.02",
+     "1.10",
+     "1.13",
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "לחכות",
+    "occurrences": 7,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.31",
+     "1.42",
+     "1.43"
+    ]
+   },
+   {
+    "infinitif": "לגלות",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24"
+    ]
+   },
+   {
+    "infinitif": "לקוות",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.13"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:quadrilitere:passe": {
+  "existe": false,
+  "binyan": "piel",
+  "famille": "quadrilitere",
+  "temps": "passe",
+  "modele": "לצלצל",
+  "verbes": [
+   {
+    "infinitif": "לצלצל",
+    "occurrences": 8,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.19",
+     "1.22",
+     "1.23",
+     "1.45"
+    ]
+   },
+   {
+    "infinitif": "לפספס",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27",
+     "1.38"
+    ]
+   },
+   {
+    "infinitif": "ללכלך",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לטלפן",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19",
+     "1.30"
+    ]
+   },
+   {
+    "infinitif": "לפטפט",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לעדכן",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לעניין",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לפרסם",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.21"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:quadrilitere:present": {
+  "existe": true,
+  "binyan": "piel",
+  "famille": "quadrilitere",
+  "temps": "present",
+  "modele": "ללכלך",
+  "verbes": [
+   {
+    "infinitif": "לפרסם",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   },
+   {
+    "infinitif": "לטלפן",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.04"
+    ]
+   },
+   {
+    "infinitif": "לצלצל",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.10"
+    ]
+   },
+   {
+    "infinitif": "לעניין",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   },
+   {
+    "infinitif": "לעדכן",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.15"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:regulier:passe": {
+  "existe": false,
+  "binyan": "piel",
+  "famille": "regulier",
+  "temps": "passe",
+  "modele": "לבקש",
+  "verbes": [
+   {
+    "infinitif": "לבקש",
+    "occurrences": 17,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19",
+     "1.21",
+     "1.28",
+     "1.30",
+     "1.33",
+     "1.34",
+     "1.42"
+    ]
+   },
+   {
+    "infinitif": "לספר",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19",
+     "1.35"
+    ]
+   },
+   {
+    "infinitif": "לטייל",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "לשלם",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19",
+     "1.25",
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "לסדר",
+    "occurrences": 5,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19",
+     "1.25",
+     "1.31"
+    ]
+   },
+   {
+    "infinitif": "לקבל",
+    "occurrences": 4,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19",
+     "1.28"
+    ]
+   },
+   {
+    "infinitif": "לבשל",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "לדבר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.28"
+    ]
+   },
+   {
+    "infinitif": "לבטל",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.23",
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לצלם",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לסיים",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18",
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "לטפל",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "לבקר",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "ללמד",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.18"
+    ]
+   },
+   {
+    "infinitif": "לחפש",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.25"
+    ]
+   },
+   {
+    "infinitif": "לתקן",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.27"
+    ]
+   },
+   {
+    "infinitif": "לחייך",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.45"
+    ]
+   }
+  ]
+ },
+ "conjugaison:piel:regulier:present": {
+  "existe": true,
+  "binyan": "piel",
+  "famille": "regulier",
+  "temps": "present",
+  "modele": "לבקש",
+  "verbes": [
+   {
+    "infinitif": "לבקש",
+    "occurrences": 15,
+    "verification": "modèle",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.04",
+     "1.24",
+     "1.27",
+     "1.33",
+     "1.34",
+     "1.37",
+     "1.44"
+    ]
+   },
+   {
+    "infinitif": "לדבר",
+    "occurrences": 14,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01",
+     "1.02",
+     "1.05",
+     "1.12",
+     "1.13",
+     "1.14",
+     "1.15",
+     "1.17",
+     "1.25",
+     "1.29"
+    ]
+   },
+   {
+    "infinitif": "לשלם",
+    "occurrences": 7,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.05",
+     "1.31",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "לחפש",
+    "occurrences": 7,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.24",
+     "1.36",
+     "1.37"
+    ]
+   },
+   {
+    "infinitif": "לספר",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.09",
+     "1.10",
+     "1.14"
+    ]
+   },
+   {
+    "infinitif": "לבשל",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19",
+     "1.39"
+    ]
+   },
+   {
+    "infinitif": "לכוון",
+    "occurrences": 3,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.41"
+    ]
+   },
+   {
+    "infinitif": "לבקר",
+    "occurrences": 2,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.07",
+     "1.10"
+    ]
+   },
+   {
+    "infinitif": "לעשן",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.01"
+    ]
+   },
+   {
+    "infinitif": "לצלם",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.14"
+    ]
+   },
+   {
+    "infinitif": "לסדר",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19"
+    ]
+   },
+   {
+    "infinitif": "לטפל",
+    "occurrences": 1,
+    "verification": "conforme",
+    "ecarts": [],
+    "lecons": [
+     "1.19"
+    ]
+   }
+  ]
+ }
+}

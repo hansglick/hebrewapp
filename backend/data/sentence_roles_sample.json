@@ -1,0 +1,457 @@
+{
+ "roles": {
+  "0.16:34-1": {
+   "concept:0.14#0": {
+    "marqueur": [
+     3
+    ],
+    "verbe": [
+     2
+    ],
+    "cod": [
+     4,
+     5
+    ]
+   },
+   "concept:0.16#0": {
+    "marqueur": [
+     1
+    ],
+    "qualite": [
+     2
+    ]
+   }
+  },
+  "0.20:15-2": {
+   "concept:0.17#0": {
+    "modal": [
+     4
+    ],
+    "infinitif": [
+     6
+    ]
+   }
+  },
+  "0.34:13": {
+   "concept:0.14#0": {
+    "marqueur": [
+     3
+    ],
+    "verbe": [
+     2
+    ],
+    "cod": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "concept:0.16#0": {
+    "marqueur": [
+     5
+    ],
+    "qualite": [
+     6
+    ]
+   }
+  },
+  "0.38:13": {
+   "concept:0.38#0": {
+    "comparatif": [
+     5,
+     6
+    ],
+    "qualite": [
+     7
+    ],
+    "objet1": [
+     3
+    ]
+   }
+  },
+  "0.38:14": {
+   "concept:0.16#0": {
+    "marqueur": [
+     2
+    ],
+    "qualite": [
+     3
+    ]
+   },
+   "concept:0.38#0": {
+    "comparatif": [
+     2
+    ],
+    "qualite": [
+     3
+    ],
+    "objet1": [
+     1
+    ]
+   }
+  },
+  "0.39:11": {
+   "concept:0.16#0": {
+    "marqueur": [
+     3
+    ],
+    "qualite": [
+     4
+    ]
+   },
+   "concept:0.29#0": {
+    "premier": [
+     10
+    ],
+    "second": [
+     11
+    ]
+   },
+   "concept:0.38#0": {
+    "comparatif": [
+     3
+    ],
+    "qualite": [
+     4
+    ],
+    "objet1": [
+     1
+    ]
+   }
+  },
+  "0.44:20": {
+   "concept:0.38#0": {
+    "comparatif": [
+     12
+    ],
+    "qualite": [
+     13
+    ],
+    "objet1": [
+     10
+    ]
+   },
+   "concept:0.16#0": {
+    "marqueur": [
+     12
+    ],
+    "qualite": [
+     13
+    ]
+   }
+  },
+  "0.44:22": {
+   "concept:0.44#0": {
+    "perception": [
+     3
+    ],
+    "sujet": [
+     4
+    ],
+    "action": [
+     5
+    ]
+   },
+   "concept:0.17#0": {
+    "modal": [
+     11
+    ],
+    "infinitif": [
+     12,
+     13
+    ]
+   }
+  },
+  "0.41:11": {
+   "concept:0.14#0": {
+    "marqueur": [
+     0
+    ],
+    "verbe": [
+     4
+    ],
+    "cod": [
+     1
+    ]
+   }
+  },
+  "0.32:10": {
+   "concept:0.14#0": {
+    "marqueur": [
+     2
+    ],
+    "verbe": [
+     1
+    ],
+    "cod": [
+     3
+    ]
+   }
+  },
+  "0.46:19": {
+   "concept:0.14#0": {
+    "marqueur": [
+     0
+    ],
+    "verbe": [
+     4
+    ],
+    "cod": [
+     1
+    ]
+   }
+  },
+  "0.38:15": {
+   "concept:0.16#0": {
+    "marqueur": [
+     2
+    ],
+    "qualite": [
+     3
+    ]
+   },
+   "concept:0.38#0": {
+    "comparatif": [
+     2
+    ],
+    "qualite": [
+     3
+    ],
+    "objet1": [
+     1
+    ]
+   }
+  },
+  "0.42:6": {
+   "concept:0.38#0": {
+    "comparatif": [
+     1
+    ],
+    "qualite": [
+     2
+    ],
+    "objet1": [
+     0,
+     3,
+     4
+    ]
+   },
+   "concept:0.16#0": {
+    "marqueur": [
+     1
+    ],
+    "qualite": [
+     2
+    ]
+   }
+  },
+  "0.16:2": {
+   "concept:0.16#0": {
+    "marqueur": [
+     2
+    ],
+    "qualite": [
+     3
+    ]
+   }
+  },
+  "0.22:5-1": {
+   "concept:0.17#0": {
+    "modal": [
+     0
+    ],
+    "infinitif": [
+     1
+    ]
+   }
+  },
+  "0.35:27": {
+   "concept:0.29#0": {
+    "premier": [
+     2
+    ],
+    "second": [
+     3
+    ]
+   }
+  },
+  "0.29:6": {
+   "concept:0.29#0": {
+    "premier": [
+     0
+    ],
+    "second": [
+     1
+    ]
+   }
+  },
+  "0.29:20": {
+   "concept:0.29#0": {
+    "premier": [
+     0
+    ],
+    "second": [
+     1
+    ]
+   }
+  },
+  "0.38:7-1": {
+   "concept:0.38#0": {
+    "comparatif": [
+     3
+    ],
+    "qualite": [
+     4
+    ],
+    "objet1": [
+     2
+    ]
+   }
+  },
+  "0.39:15": {
+   "concept:0.38#0": {
+    "comparatif": [
+     2,
+     7
+    ],
+    "qualite": [
+     3,
+     8
+    ],
+    "objet1": [
+     0,
+     6
+    ],
+    "objet2": [
+     4,
+     5,
+     9,
+     10
+    ]
+   }
+  },
+  "0.40:6": {
+   "concept:0.38#0": {
+    "comparatif": [
+     2,
+     6
+    ],
+    "qualite": [
+     3,
+     7
+    ],
+    "objet1": [
+     1
+    ],
+    "objet2": [
+     4
+    ]
+   }
+  },
+  "0.42:16": {
+   "concept:0.42b#0": {
+    "marqueur": [
+     9
+    ],
+    "destinataire": [
+     10
+    ],
+    "conseil": [
+     11,
+     13
+    ]
+   }
+  },
+  "0.43:5-2": {
+   "concept:0.42b#0": {
+    "marqueur": [
+     0
+    ],
+    "destinataire": [
+     1
+    ],
+    "conseil": [
+     2
+    ]
+   }
+  },
+  "0.48:40": {
+   "concept:0.44#0": {
+    "perception": [
+     3
+    ],
+    "sujet": [
+     4
+    ],
+    "action": [
+     5
+    ]
+   }
+  },
+  "0.44:0": {
+   "concept:0.44#0": {
+    "perception": [
+     1
+    ],
+    "sujet": [
+     2
+    ],
+    "action": [
+     3
+    ]
+   }
+  },
+  "0.31:6": {
+   "mot:יום#1": {
+    "forme": [
+     4
+    ]
+   }
+  }
+ },
+ "revue": {
+  "0.35:25": {
+   "he": "אני לא יכולה עכשיו.",
+   "refus": "l'élément e1 manque",
+   "premier_refus": "e1 : le rôle obligatoire infinitif est vide"
+  },
+  "0.48:21": {
+   "he": "אני לא יכולה גם היום, אני מצטערת.",
+   "refus": "e1 : le rôle obligatoire infinitif est vide",
+   "premier_refus": "e1 : le rôle obligatoire infinitif est vide"
+  },
+  "0.42:16": {
+   "he": "הוא חושב מה כדאי לו ואז הוא מבין ומחליט שכדאי לו להישאר בבית ולנוח כי הוא ממש עייף ואין לו כוח עכשיו לטיסות ארוכות.",
+   "désaccords": [
+    {
+     "element": "conjugaison:hifil:gutturale-1:present#0",
+     "code": {
+      "verbe": "ומחליט [8]",
+      "sujet": "הוא [15]"
+     },
+     "sol": {
+      "verbe": "ומחליט [8]",
+      "sujet": "הוא [6]"
+     }
+    }
+   ]
+  },
+  "0.31:6": {
+   "he": "היום יום חמישי, זה היום הראשון של הקיץ!",
+   "désaccords": [
+    {
+     "element": "concept:0.31#0",
+     "code": {
+      "ordinal": "חמישי הראשון [2, 5]",
+      "nom": "יום היום [1, 0]"
+     },
+     "sol": {
+      "ordinal": "חמישי הראשון [2, 5]",
+      "nom": "יום היום [1, 4]"
+     }
+    }
+   ]
+  }
+ }
+}

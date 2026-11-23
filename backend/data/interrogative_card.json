@@ -1,0 +1,789 @@
+{
+ "interrogatifs": {
+  "type": "interrogatifs",
+  "short": "Les mots interrogatifs et leur préposition",
+  "elements": [
+   "interrogatif:אחרי איזה",
+   "interrogatif:אחרי כמה",
+   "interrogatif:איזה",
+   "interrogatif:איך",
+   "interrogatif:איפה",
+   "interrogatif:אל מי",
+   "interrogatif:אצל מי",
+   "interrogatif:את מי",
+   "interrogatif:באיזה",
+   "interrogatif:בכמה",
+   "interrogatif:במה",
+   "interrogatif:במי",
+   "interrogatif:בן כמה",
+   "interrogatif:בעוד כמה",
+   "interrogatif:בתוך כמה",
+   "interrogatif:כמה",
+   "interrogatif:לאיזה",
+   "interrogatif:לאן",
+   "interrogatif:לכמה",
+   "interrogatif:למה",
+   "interrogatif:למי",
+   "interrogatif:למתי",
+   "interrogatif:לפני כמה",
+   "interrogatif:מאיזה",
+   "interrogatif:מאיפה",
+   "interrogatif:מה",
+   "interrogatif:מהו",
+   "interrogatif:מי",
+   "interrogatif:ממה",
+   "interrogatif:ממי",
+   "interrogatif:ממתי",
+   "interrogatif:מתי",
+   "interrogatif:עד איפה",
+   "interrogatif:עד כמה",
+   "interrogatif:עד לאן",
+   "interrogatif:עד מתי",
+   "interrogatif:על איזה",
+   "interrogatif:על יד איזה",
+   "interrogatif:על יד מי",
+   "interrogatif:על מה",
+   "interrogatif:על מי",
+   "interrogatif:על שם מי",
+   "interrogatif:עם איזה",
+   "interrogatif:עם מה",
+   "interrogatif:עם מי"
+  ],
+  "details": "Pour poser une question ouverte, on remplace l'information demandée par un mot interrogatif, placé en tête, et on garde le reste de la phrase. mot interrogatif + reste de la phrase : La question reprend le verbe et les autres mots de la phrase-réponse ; la personne change (je → tu). préposition + mot interrogatif : La préposition que demande le verbe se place devant le mot interrogatif, jamais en fin de question ; ב, ל et מ s'y collent. איפה · לאן · מאיפה : où, vers où, d'où : איפה pour le lieu où l'on est, לאן pour la destination (verbes de mouvement), מאיפה pour la provenance. את מי : qui ? (complément direct) : Quand on demande le complément direct d'un verbe et que c'est une personne, את reste devant מי. איזה / איזו / אילו + nom : quel, quelle, quels : S'accorde avec le nom qui suit : איזה (masculin singulier), איזו (féminin singulier), אילו (pluriel). בן כמה / בת כמה : quel âge ? : On demande l'âge avec בן (à un garçon), בת (à une fille), בני ou בנות (à un groupe). préposition + כמה (+ זמן) : il y a combien de temps, au bout de combien, dans combien, en combien : Pour une durée, la préposition de temps se place devant כמה, et le nom de durée suit (זמן, חודשים, שנים) : לפני pour le passé, אחרי pour « au bout de », בעוד pour le futur, בתוך pour un délai. La réponse reprend la même préposition. מהו / מהי / מהם / מהן : quel est ? quelle est ? quels sont ? quelles sont ? : מה soudé au pronom הוא, היא, הם ou הן, accordé avec le nom qui suit ; surtout à l'écrit, à la place de מה devant un nom défini. ממתי · עד מתי · למתי : depuis quand, jusqu'à quand, pour quand : La préposition se colle à מתי ou se place devant : ממתי pour le point de départ, עד מתי pour la limite, למתי pour une date visée (reporter, réserver à). La réponse reprend la préposition : מאתמול, עד הערב, לשבוע הבא. בכמה · לכמה · עד כמה : pour combien, pour combien de, à quel point : בכמה demande un prix (vendre, acheter בכמה) ou un écart (בכמה שנים) ; לכמה demande pour combien de personnes ou de temps ; עד כמה demande un degré. Les mots interrogatifs : מה quoi ? que ? מה אתה קורא? Que lis-tu ? ; מי qui ? מי חולה? Qui est malade ? ; איפה où ? (lieu où l'on est) איפה אתם? Où êtes-vous ? ; לאן où ? (destination) לאן שלמה טס? Où Shlomo part-il en avion ? ; מאיפה d'où ? מאיפה אתה? D'où es-tu ? ; מתי quand ? מתי אתה מגיע? Quand arrives-tu ? ; למה pourquoi ? למה דוד ממהר? Pourquoi David est-il pressé ? ; איך comment ? איך הם משלמים? Comment paient-ils ? ; כמה combien ? כמה עולה האבטיח? Combien coûte la pastèque ? ; איזה / איזו / אילו quel ? quelle ? quels ? איזה יום? Quel jour ? ; מהו / מהי / מהם / מהן quel est ? quels sont ? מהם ארבעת השלבים שעליהם צריך להקפיד לפני ששותים את המיץ? Quelles sont les quatre étapes à respecter avant de boire le jus ?. Avec une préposition : למי à qui ? למי יש ספר? Qui a un livre ? (mot à mot : à qui y a-t-il un livre ?) ; את מי qui ? (complément direct) את מי אתה אוהב? Qui aimes-tu ? ; עם מי avec qui ? עם מי הוא מדבר? Avec qui parle-t-il ? ; ממי à qui ? de qui ? que qui ? ממי הם מבקשים ספר? À qui demandent-ils un livre ? ; אל מי à qui ? vers qui ? אל מי אתה מתקשר אחרי שאתה קורא ספר? Qui appelles-tu après avoir lu un livre ? ; על יד מי à côté de qui ? על יד מי רון ישב בכיתה? À côté de qui Ron était-il assis en classe ? ; על מה de quoi ? à quoi ? על מה הם מדברים? De quoi parlent-ils ? ; במה en quoi ? avec quoi ? במה אתה נוסע לפריז? En quoi vas-tu à Paris ? ; עם מה avec quoi ? עם מה את אוכלת פרוסת לחם אחר כך? Avec quoi manges-tu ensuite une tranche de pain ? ; ממה de quoi ? ממה הדירה שלהם רחוקה? De quoi leur appartement est-il loin ? ; באיזה / באיזו / באילו dans quel(le) ? à quel(le) ? באיזו קומה דוד עובד? À quel étage David travaille-t-il ? ; לאיזה / לאיזו à quel(le) ? dans quel(le) ? לאיזו מסעדה רון מחליט להזמין את דנה? Dans quel restaurant Ron décide-t-il d'inviter Dana ? ; מאיזה / מאיזו / מאילו de quel(le)(s) ? מאילו מדינות יש תלמידים בכיתה שלהם? De quels pays viennent les élèves de leur classe ? ; עם איזה / עם אילו avec quel(le)(s) ? עם אילו חברים הם מבלים? Avec quels amis sortent-ils ? ; על איזה / על איזו de quel(le) ? sur quel(le) ? על איזו פגישה היא מספרת לחברים שלה בארוחת הצהריים? De quelle réunion parle-t-elle à ses amis au déjeuner ? ; על יד איזה près de quel ? על יד איזה שוק תומר ועדן גרים בירושלים? Près de quel marché Tomer et Eden habitent-ils à Jérusalem ? ; בן כמה / בת כמה / בני כמה quel âge ? בן כמה אתה? Quel âge as-tu ? ; עד לאן jusqu'où ? עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך? Jusqu'où dois-tu aller en bus pour arriver à ton bureau ? ; אצל מי chez qui ? אצל מי את אוכלת הערב? Chez qui manges-tu ce soir ? ; על שם מי au nom de qui ? על שם מי ההזמנה? Au nom de qui est la réservation ? ; לפני כמה il y a combien (de temps) ? לפני כמה זמן פגשת אותו? Il y a combien de temps que tu l'as rencontré ? ; אחרי כמה au bout de combien (de temps) ? אחרי כמה זמן הוא ראה אותה מגיעה? Après combien de temps l'a-t-il vue arriver ? ; בעוד כמה dans combien de temps ? בעוד כמה זמן יהיה למיטל יום הולדת? Dans combien de temps sera l'anniversaire de Meital ? ; בתוך כמה en combien de temps ? (délai) בתוך כמה זמן אני אקבל תשובה? Dans combien de temps recevrai-je une réponse ? ; על מי sur qui ? de qui ? על מי סמכתם? Sur qui avez-vous compté ? ; במי de qui ? contre qui ? en qui ? במי טיפלת אתמול? De qui t’es-tu occupé hier ? ; ממתי depuis quand ? ממתי כואב לה הגב? Depuis quand a-t-elle mal au dos ? ; עד מתי jusqu'à quand ? עד מתי תמשיכו ללמוד? Jusqu’à quand continuerez-vous à étudier ? ; למתי pour quand ? à quand ? למתי הם דחו בסוף את המסיבה? À quand ont-ils finalement reporté la fête ? ; בכמה pour combien ? (prix) de combien ? בכמה רן רוצה למכור את המכונית שלו? Pour combien Ran veut-il vendre sa voiture ? ; לכמה pour combien (de personnes, de temps) ? לכמה אנשים תזמין שולחן? Pour combien de personnes réserveras-tu une table ? ; עד כמה à quel point ? עד כמה הוא עסוק? À quel point est-il occupé ? ; עד איפה jusqu'où ? עד איפה המשכתם ישר? Jusqu’où avez-vous continué tout droit ? ; אחרי איזה après quel(le)(s) ? אחרי איזה צומת לפנות שמאלה ואז לפנות ימינה? Après quel carrefour faut-il tourner à gauche puis à droite ?. Une question ouverte n'est jamais une question en oui / non.",
+  "course": {
+   "intro": "Pour poser une question ouverte, on remplace l'information demandée par un mot interrogatif, placé en tête, et on garde le reste de la phrase.",
+   "points": [
+    {
+     "term": "mot interrogatif + reste de la phrase",
+     "meaning": "",
+     "rule": "La question reprend le verbe et les autres mots de la phrase-réponse ; la personne change (je → tu).",
+     "examples": [
+      {
+       "he": "לאן שלמה טס? — שלמה טס לישראל.",
+       "fr": "Où Shlomo part-il en avion ? — Shlomo part pour Israël."
+      },
+      {
+       "he": "מתי אתה מגיע? — אני מגיע אחרי העבודה.",
+       "fr": "Quand arrives-tu ? — J'arrive après le travail."
+      }
+     ]
+    },
+    {
+     "term": "préposition + mot interrogatif",
+     "meaning": "",
+     "rule": "La préposition que demande le verbe se place devant le mot interrogatif, jamais en fin de question ; ב, ל et מ s'y collent.",
+     "examples": [
+      {
+       "he": "עם מי הוא מדבר? — הוא מדבר עם המנהל שלו.",
+       "fr": "Avec qui parle-t-il ? — Il parle avec son chef."
+      },
+      {
+       "he": "למי יש ספר? — לרוני יש ספר.",
+       "fr": "Qui a un livre ? — Roni a un livre."
+      }
+     ]
+    },
+    {
+     "term": "איפה · לאן · מאיפה",
+     "meaning": "où, vers où, d'où",
+     "rule": "איפה pour le lieu où l'on est, לאן pour la destination (verbes de mouvement), מאיפה pour la provenance.",
+     "examples": []
+    },
+    {
+     "term": "את מי",
+     "meaning": "qui ? (complément direct)",
+     "rule": "Quand on demande le complément direct d'un verbe et que c'est une personne, את reste devant מי.",
+     "examples": [
+      {
+       "he": "את מי אתה אוהב? — אני אוהב את חנה.",
+       "fr": "Qui aimes-tu ? — J'aime Hanna."
+      }
+     ]
+    },
+    {
+     "term": "איזה / איזו / אילו + nom",
+     "meaning": "quel, quelle, quels",
+     "rule": "S'accorde avec le nom qui suit : איזה (masculin singulier), איזו (féminin singulier), אילו (pluriel).",
+     "examples": [
+      {
+       "he": "באיזו קומה דוד עובד?",
+       "fr": "À quel étage David travaille-t-il ?"
+      },
+      {
+       "he": "עם אילו חברים הם מבלים?",
+       "fr": "Avec quels amis sortent-ils ?"
+      }
+     ]
+    },
+    {
+     "term": "בן כמה / בת כמה",
+     "meaning": "quel âge ?",
+     "rule": "On demande l'âge avec בן (à un garçon), בת (à une fille), בני ou בנות (à un groupe).",
+     "examples": [
+      {
+       "he": "בן כמה אתה? — אני בן עשרים.",
+       "fr": "Quel âge as-tu ? — J'ai vingt ans."
+      }
+     ]
+    },
+    {
+     "term": "préposition + כמה (+ זמן)",
+     "meaning": "il y a combien de temps, au bout de combien, dans combien, en combien",
+     "rule": "Pour une durée, la préposition de temps se place devant כמה, et le nom de durée suit (זמן, חודשים, שנים) : לפני pour le passé, אחרי pour « au bout de », בעוד pour le futur, בתוך pour un délai. La réponse reprend la même préposition.",
+     "examples": [
+      {
+       "he": "לפני כמה זמן פגשת אותו?",
+       "fr": "Il y a combien de temps que tu l'as rencontré ?"
+      },
+      {
+       "he": "בעוד כמה זמן יהיה למיטל יום הולדת?",
+       "fr": "Dans combien de temps sera l'anniversaire de Meital ?"
+      }
+     ],
+     "ajout": "ch1-4"
+    },
+    {
+     "term": "מהו / מהי / מהם / מהן",
+     "meaning": "quel est ? quelle est ? quels sont ? quelles sont ?",
+     "rule": "מה soudé au pronom הוא, היא, הם ou הן, accordé avec le nom qui suit ; surtout à l'écrit, à la place de מה devant un nom défini.",
+     "examples": [
+      {
+       "he": "מהם ארבעת השלבים שעליהם צריך להקפיד לפני ששותים את המיץ?",
+       "fr": "Quelles sont les quatre étapes à respecter avant de boire le jus ?"
+      }
+     ],
+     "ajout": "ch1-4"
+    },
+    {
+     "term": "ממתי · עד מתי · למתי",
+     "meaning": "depuis quand, jusqu'à quand, pour quand",
+     "rule": "La préposition se colle à מתי ou se place devant : ממתי pour le point de départ, עד מתי pour la limite, למתי pour une date visée (reporter, réserver à). La réponse reprend la préposition : מאתמול, עד הערב, לשבוע הבא.",
+     "examples": [
+      {
+       "he": "ממתי כואב לה הגב?",
+       "fr": "Depuis quand a-t-elle mal au dos ?"
+      },
+      {
+       "he": "למתי הם דחו בסוף את המסיבה?",
+       "fr": "À quand ont-ils finalement reporté la fête ?"
+      }
+     ],
+     "ajout": "ch1-4"
+    },
+    {
+     "term": "בכמה · לכמה · עד כמה",
+     "meaning": "pour combien, pour combien de, à quel point",
+     "rule": "בכמה demande un prix (vendre, acheter בכמה) ou un écart (בכמה שנים) ; לכמה demande pour combien de personnes ou de temps ; עד כמה demande un degré.",
+     "examples": [
+      {
+       "he": "בכמה רן רוצה למכור את המכונית שלו?",
+       "fr": "Pour combien Ran veut-il vendre sa voiture ?"
+      },
+      {
+       "he": "עד כמה הוא עסוק?",
+       "fr": "À quel point est-il occupé ?"
+      }
+     ],
+     "ajout": "ch1-4"
+    }
+   ],
+   "tables": [
+    {
+     "title": "Les mots interrogatifs",
+     "columns": [
+      "",
+      "sens",
+      "exemple",
+      "traduction"
+     ],
+     "rows": [
+      [
+       "מה",
+       "quoi ? que ?",
+       "מה אתה קורא?",
+       "Que lis-tu ?"
+      ],
+      [
+       "מי",
+       "qui ?",
+       "מי חולה?",
+       "Qui est malade ?"
+      ],
+      [
+       "איפה",
+       "où ? (lieu où l'on est)",
+       "איפה אתם?",
+       "Où êtes-vous ?"
+      ],
+      [
+       "לאן",
+       "où ? (destination)",
+       "לאן שלמה טס?",
+       "Où Shlomo part-il en avion ?"
+      ],
+      [
+       "מאיפה",
+       "d'où ?",
+       "מאיפה אתה?",
+       "D'où es-tu ?"
+      ],
+      [
+       "מתי",
+       "quand ?",
+       "מתי אתה מגיע?",
+       "Quand arrives-tu ?"
+      ],
+      [
+       "למה",
+       "pourquoi ?",
+       "למה דוד ממהר?",
+       "Pourquoi David est-il pressé ?"
+      ],
+      [
+       "איך",
+       "comment ?",
+       "איך הם משלמים?",
+       "Comment paient-ils ?"
+      ],
+      [
+       "כמה",
+       "combien ?",
+       "כמה עולה האבטיח?",
+       "Combien coûte la pastèque ?"
+      ],
+      [
+       "איזה / איזו / אילו",
+       "quel ? quelle ? quels ?",
+       "איזה יום?",
+       "Quel jour ?"
+      ],
+      [
+       "מהו / מהי / מהם / מהן",
+       "quel est ? quels sont ?",
+       "מהם ארבעת השלבים שעליהם צריך להקפיד לפני ששותים את המיץ?",
+       "Quelles sont les quatre étapes à respecter avant de boire le jus ?"
+      ]
+     ]
+    },
+    {
+     "title": "Avec une préposition",
+     "columns": [
+      "",
+      "sens",
+      "exemple",
+      "traduction"
+     ],
+     "rows": [
+      [
+       "למי",
+       "à qui ?",
+       "למי יש ספר?",
+       "Qui a un livre ? (mot à mot : à qui y a-t-il un livre ?)"
+      ],
+      [
+       "את מי",
+       "qui ? (complément direct)",
+       "את מי אתה אוהב?",
+       "Qui aimes-tu ?"
+      ],
+      [
+       "עם מי",
+       "avec qui ?",
+       "עם מי הוא מדבר?",
+       "Avec qui parle-t-il ?"
+      ],
+      [
+       "ממי",
+       "à qui ? de qui ? que qui ?",
+       "ממי הם מבקשים ספר?",
+       "À qui demandent-ils un livre ?"
+      ],
+      [
+       "אל מי",
+       "à qui ? vers qui ?",
+       "אל מי אתה מתקשר אחרי שאתה קורא ספר?",
+       "Qui appelles-tu après avoir lu un livre ?"
+      ],
+      [
+       "על יד מי",
+       "à côté de qui ?",
+       "על יד מי רון ישב בכיתה?",
+       "À côté de qui Ron était-il assis en classe ?"
+      ],
+      [
+       "על מה",
+       "de quoi ? à quoi ?",
+       "על מה הם מדברים?",
+       "De quoi parlent-ils ?"
+      ],
+      [
+       "במה",
+       "en quoi ? avec quoi ?",
+       "במה אתה נוסע לפריז?",
+       "En quoi vas-tu à Paris ?"
+      ],
+      [
+       "עם מה",
+       "avec quoi ?",
+       "עם מה את אוכלת פרוסת לחם אחר כך?",
+       "Avec quoi manges-tu ensuite une tranche de pain ?"
+      ],
+      [
+       "ממה",
+       "de quoi ?",
+       "ממה הדירה שלהם רחוקה?",
+       "De quoi leur appartement est-il loin ?"
+      ],
+      [
+       "באיזה / באיזו / באילו",
+       "dans quel(le) ? à quel(le) ?",
+       "באיזו קומה דוד עובד?",
+       "À quel étage David travaille-t-il ?"
+      ],
+      [
+       "לאיזה / לאיזו",
+       "à quel(le) ? dans quel(le) ?",
+       "לאיזו מסעדה רון מחליט להזמין את דנה?",
+       "Dans quel restaurant Ron décide-t-il d'inviter Dana ?"
+      ],
+      [
+       "מאיזה / מאיזו / מאילו",
+       "de quel(le)(s) ?",
+       "מאילו מדינות יש תלמידים בכיתה שלהם?",
+       "De quels pays viennent les élèves de leur classe ?"
+      ],
+      [
+       "עם איזה / עם אילו",
+       "avec quel(le)(s) ?",
+       "עם אילו חברים הם מבלים?",
+       "Avec quels amis sortent-ils ?"
+      ],
+      [
+       "על איזה / על איזו",
+       "de quel(le) ? sur quel(le) ?",
+       "על איזו פגישה היא מספרת לחברים שלה בארוחת הצהריים?",
+       "De quelle réunion parle-t-elle à ses amis au déjeuner ?"
+      ],
+      [
+       "על יד איזה",
+       "près de quel ?",
+       "על יד איזה שוק תומר ועדן גרים בירושלים?",
+       "Près de quel marché Tomer et Eden habitent-ils à Jérusalem ?"
+      ],
+      [
+       "בן כמה / בת כמה / בני כמה",
+       "quel âge ?",
+       "בן כמה אתה?",
+       "Quel âge as-tu ?"
+      ],
+      [
+       "עד לאן",
+       "jusqu'où ?",
+       "עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך?",
+       "Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?"
+      ],
+      [
+       "אצל מי",
+       "chez qui ?",
+       "אצל מי את אוכלת הערב?",
+       "Chez qui manges-tu ce soir ?"
+      ],
+      [
+       "על שם מי",
+       "au nom de qui ?",
+       "על שם מי ההזמנה?",
+       "Au nom de qui est la réservation ?"
+      ],
+      [
+       "לפני כמה",
+       "il y a combien (de temps) ?",
+       "לפני כמה זמן פגשת אותו?",
+       "Il y a combien de temps que tu l'as rencontré ?"
+      ],
+      [
+       "אחרי כמה",
+       "au bout de combien (de temps) ?",
+       "אחרי כמה זמן הוא ראה אותה מגיעה?",
+       "Après combien de temps l'a-t-il vue arriver ?"
+      ],
+      [
+       "בעוד כמה",
+       "dans combien de temps ?",
+       "בעוד כמה זמן יהיה למיטל יום הולדת?",
+       "Dans combien de temps sera l'anniversaire de Meital ?"
+      ],
+      [
+       "בתוך כמה",
+       "en combien de temps ? (délai)",
+       "בתוך כמה זמן אני אקבל תשובה?",
+       "Dans combien de temps recevrai-je une réponse ?"
+      ],
+      [
+       "על מי",
+       "sur qui ? de qui ?",
+       "על מי סמכתם?",
+       "Sur qui avez-vous compté ?"
+      ],
+      [
+       "במי",
+       "de qui ? contre qui ? en qui ?",
+       "במי טיפלת אתמול?",
+       "De qui t’es-tu occupé hier ?"
+      ],
+      [
+       "ממתי",
+       "depuis quand ?",
+       "ממתי כואב לה הגב?",
+       "Depuis quand a-t-elle mal au dos ?"
+      ],
+      [
+       "עד מתי",
+       "jusqu'à quand ?",
+       "עד מתי תמשיכו ללמוד?",
+       "Jusqu’à quand continuerez-vous à étudier ?"
+      ],
+      [
+       "למתי",
+       "pour quand ? à quand ?",
+       "למתי הם דחו בסוף את המסיבה?",
+       "À quand ont-ils finalement reporté la fête ?"
+      ],
+      [
+       "בכמה",
+       "pour combien ? (prix) de combien ?",
+       "בכמה רן רוצה למכור את המכונית שלו?",
+       "Pour combien Ran veut-il vendre sa voiture ?"
+      ],
+      [
+       "לכמה",
+       "pour combien (de personnes, de temps) ?",
+       "לכמה אנשים תזמין שולחן?",
+       "Pour combien de personnes réserveras-tu une table ?"
+      ],
+      [
+       "עד כמה",
+       "à quel point ?",
+       "עד כמה הוא עסוק?",
+       "À quel point est-il occupé ?"
+      ],
+      [
+       "עד איפה",
+       "jusqu'où ?",
+       "עד איפה המשכתם ישר?",
+       "Jusqu’où avez-vous continué tout droit ?"
+      ],
+      [
+       "אחרי איזה",
+       "après quel(le)(s) ?",
+       "אחרי איזה צומת לפנות שמאלה ואז לפנות ימינה?",
+       "Après quel carrefour faut-il tourner à gauche puis à droite ?"
+      ]
+     ]
+    }
+   ],
+   "note": "Une question ouverte n'est jamais une question en oui / non."
+  },
+  "ajout": {
+   "statut": "enrichie",
+   "chapitres": "1-4",
+   "nouveaux": [
+    "interrogatif:על שם מי",
+    "interrogatif:אצל מי",
+    "interrogatif:לפני כמה",
+    "interrogatif:אחרי כמה",
+    "interrogatif:בעוד כמה",
+    "interrogatif:בתוך כמה",
+    "interrogatif:מהו",
+    "interrogatif:על מי",
+    "interrogatif:במי",
+    "interrogatif:ממתי",
+    "interrogatif:עד מתי",
+    "interrogatif:למתי",
+    "interrogatif:בכמה",
+    "interrogatif:לכמה",
+    "interrogatif:עד כמה",
+    "interrogatif:עד איפה",
+    "interrogatif:אחרי איזה"
+   ]
+  }
+ },
+ "elements": {
+  "interrogatif:על שם מי": {
+   "type": "interrogatif",
+   "level": "1.01",
+   "he": "על שם מי",
+   "fr": "au nom de qui ?",
+   "formes": [
+    "על שם מי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:אצל מי": {
+   "type": "interrogatif",
+   "level": "1.12",
+   "he": "אצל מי",
+   "fr": "chez qui ?",
+   "formes": [
+    "אצל מי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:לפני כמה": {
+   "type": "interrogatif",
+   "level": "1.17",
+   "he": "לפני כמה",
+   "fr": "il y a combien (de temps) ?",
+   "formes": [
+    "לפני כמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:אחרי כמה": {
+   "type": "interrogatif",
+   "level": "1.25",
+   "he": "אחרי כמה",
+   "fr": "au bout de combien (de temps) ?",
+   "formes": [
+    "אחרי כמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:בעוד כמה": {
+   "type": "interrogatif",
+   "level": "2.09",
+   "he": "בעוד כמה",
+   "fr": "dans combien de temps ?",
+   "formes": [
+    "בעוד כמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:בתוך כמה": {
+   "type": "interrogatif",
+   "level": "4.08",
+   "he": "בתוך כמה",
+   "fr": "en combien de temps ? (délai)",
+   "formes": [
+    "בתוך כמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:מהו": {
+   "type": "interrogatif",
+   "level": "4.06",
+   "he": "מהו",
+   "fr": "quel est ? quels sont ?",
+   "formes": [
+    "מהו",
+    "מהי",
+    "מהם",
+    "מהן"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:על מי": {
+   "type": "interrogatif",
+   "level": "1.13",
+   "he": "על מי",
+   "fr": "sur qui ? de qui ?",
+   "formes": [
+    "על מי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:במי": {
+   "type": "interrogatif",
+   "level": "1.19",
+   "he": "במי",
+   "fr": "de qui ? contre qui ? en qui ?",
+   "formes": [
+    "במי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:ממתי": {
+   "type": "interrogatif",
+   "level": "1.19",
+   "he": "ממתי",
+   "fr": "depuis quand ?",
+   "formes": [
+    "ממתי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:עד מתי": {
+   "type": "interrogatif",
+   "level": "1.22",
+   "he": "עד מתי",
+   "fr": "jusqu'à quand ?",
+   "formes": [
+    "עד מתי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:למתי": {
+   "type": "interrogatif",
+   "level": "2.23",
+   "he": "למתי",
+   "fr": "pour quand ? à quand ?",
+   "formes": [
+    "למתי"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:בכמה": {
+   "type": "interrogatif",
+   "level": "1.15",
+   "he": "בכמה",
+   "fr": "pour combien ? (prix) de combien ?",
+   "formes": [
+    "בכמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:לכמה": {
+   "type": "interrogatif",
+   "level": "2.30",
+   "he": "לכמה",
+   "fr": "pour combien (de personnes, de temps) ?",
+   "formes": [
+    "לכמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:עד כמה": {
+   "type": "interrogatif",
+   "level": "2.46",
+   "he": "עד כמה",
+   "fr": "à quel point ?",
+   "formes": [
+    "עד כמה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:עד איפה": {
+   "type": "interrogatif",
+   "level": "1.41",
+   "he": "עד איפה",
+   "fr": "jusqu'où ?",
+   "formes": [
+    "עד איפה"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  },
+  "interrogatif:אחרי איזה": {
+   "type": "interrogatif",
+   "level": "2.18",
+   "he": "אחרי איזה",
+   "fr": "après quel(le)(s) ?",
+   "formes": [
+    "אחרי איזה",
+    "אחרי איזו",
+    "אחרי אילו"
+   ],
+   "fiche": "interrogatifs",
+   "roles": [
+    {
+     "id": "cible",
+     "libelle": "cible de la question"
+    }
+   ]
+  }
+ }
+}
