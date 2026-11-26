@@ -1,0 +1,1873 @@
+{
+ "concept:0.33b": {
+  "אפשר": {
+   "traduction": "il est possible, on peut",
+   "redondante": true,
+   "raison": "Les exemples traduits donnent explicitement le sens « on peut »."
+  },
+  "אי אפשר": {
+   "traduction": "il est impossible, on ne peut pas",
+   "redondante": false,
+   "raison": "Aucune explication ne donne le sens « il est impossible, on ne peut pas »."
+  }
+ },
+ "concept:0.40b": {
+  "לשאול": {
+   "traduction": "demander une information",
+   "redondante": true,
+   "raison": "L’explication reprend exactement « demander une information »."
+  },
+  "לבקש": {
+   "traduction": "demander une faveur, une action ou un objet",
+   "redondante": false,
+   "raison": "L’explication indique comment introduire la personne sollicitée, sans préciser ce qui est demandé."
+  }
+ },
+ "concept:0.41": {
+  "לקבל": {
+   "traduction": "recevoir",
+   "redondante": false,
+   "raison": "L’explication indique comment traduire « avoir » dans cette demande, sans donner le sens « recevoir »."
+  },
+  "אפשר לקבל": {
+   "traduction": "est-il possible d’avoir",
+   "redondante": false,
+   "raison": "Aucune explication ne reprend le sens « est-il possible d’avoir »."
+  }
+ },
+ "concept:0.39": {
+  "קרוב ל": {
+   "traduction": "proche de",
+   "redondante": true,
+   "raison": "L’exemple traduit par « près de son travail » donne un équivalent clair de « proche de »."
+  },
+  "רחוק מ": {
+   "traduction": "loin de",
+   "redondante": true,
+   "raison": "L’exemple traduit par « loin du centre-ville » donne déjà le sens « loin de »."
+  }
+ },
+ "concept:0.33a": {
+  "משהו": {
+   "traduction": "quelque chose",
+   "redondante": false,
+   "raison": "L’explication décrit une chose indéterminée sans donner la traduction « quelque chose »."
+  },
+  "מישהו": {
+   "traduction": "quelqu’un (masculin)",
+   "redondante": false,
+   "raison": "L’explication précise le masculin, mais ne donne pas la traduction « quelqu’un »."
+  },
+  "מישהי": {
+   "traduction": "quelqu’un (féminin)",
+   "redondante": false,
+   "raison": "L’explication précise le féminin, mais ne donne pas la traduction « quelqu’un »."
+  }
+ },
+ "concept:0.32": {
+  "יים": {
+   "traduction": "terminaison du duel",
+   "redondante": false,
+   "raison": "L’explication parle d’une terminaison sans préciser qu’il s’agit de celle du duel."
+  },
+  "ה → ת": {
+   "traduction": "noms féminins en ה",
+   "redondante": false,
+   "raison": "L’explication décrit le changement du ה final sans préciser qu’il concerne les noms féminins en ה."
+  },
+  "ידיים, נעליים": {
+   "traduction": "les mains, les chaussures",
+   "redondante": false,
+   "raison": "L’explication évoque des éléments allant par paire sans donner le sens « les mains, les chaussures »."
+  },
+  "פעמיים ביום": {
+   "traduction": "deux fois par jour",
+   "redondante": false,
+   "raison": "L’explication mentionne le double sans donner le sens « deux fois par jour »."
+  }
+ },
+ "concept:0.37": {
+  "מה שלומך?": {
+   "traduction": "Comment vas-tu ?",
+   "redondante": false,
+   "raison": "L’explication précise à qui tu t’adresses, sans donner le sens « Comment vas-tu ? »."
+  },
+  "מה שלומו?": {
+   "traduction": "Comment va-t-il ?",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage général, sans donner un équivalent clair de « Comment va-t-il ? »."
+  },
+  "מה שלומכם?": {
+   "traduction": "Comment allez-vous ?",
+   "redondante": false,
+   "raison": "L’explication précise le nombre et le genre des destinataires, sans donner le sens « Comment allez-vous ? »."
+  }
+ },
+ "concept:0.42a": {
+  "עוד / עדיין": {
+   "traduction": "encore, toujours",
+   "redondante": false,
+   "raison": "L’explication décrit une prolongation sans donner clairement le sens « encore, toujours »."
+  },
+  "עוד": {
+   "traduction": "encore un, une quantité de plus",
+   "redondante": false,
+   "raison": "La notion d’ajout reste trop vague pour restituer « encore un, une quantité de plus »."
+  },
+  "תמיד": {
+   "traduction": "toujours",
+   "redondante": false,
+   "raison": "L’explication décrit un usage sans donner le sens « toujours »."
+  }
+ },
+ "concept:0.42b": {
+  "כדאי + infinitif": {
+   "traduction": "ça vaut la peine de ; il vaut mieux",
+   "redondante": false,
+   "raison": "Aucune explication ne reprend le sens de la traduction."
+  }
+ },
+ "concept:0.48": {
+  "אף פעם": {
+   "traduction": "jamais",
+   "redondante": true,
+   "raison": "La traduction « jamais » figure déjà dans l’exemple traduit de l’explication."
+  },
+  "כלום / שום דבר": {
+   "traduction": "rien",
+   "redondante": true,
+   "raison": "La traduction « rien » figure déjà dans l’exemple traduit de l’explication."
+  }
+ },
+ "concept:0.44": {
+  "לשמוע / לראות": {
+   "traduction": "entendre / voir",
+   "redondante": false,
+   "raison": "L’exemple illustre « entendre », mais l’explication ne donne pas le sens « voir »."
+  }
+ },
+ "concept:0.23": {
+  "בן כמה אתה? · בת כמה את?": {
+   "traduction": "quel âge as-tu ?",
+   "redondante": false,
+   "raison": "L’explication indique à qui s’adresser, mais ne donne pas le sens « quel âge as-tu ? »."
+  }
+ },
+ "concept:0.14": {
+  "את": {
+   "traduction": "particule non traduite",
+   "redondante": false,
+   "raison": "L’explication indique où placer את, sans préciser qu’il s’agit d’une particule non traduite."
+  }
+ },
+ "concept:0.38a": {
+  "יותר": {
+   "traduction": "plus",
+   "redondante": false,
+   "raison": "L’explication indique la place du terme sans donner le sens « plus »."
+  },
+  "פחות": {
+   "traduction": "moins",
+   "redondante": false,
+   "raison": "L’explication indique la place du terme sans donner le sens « moins »."
+  },
+  "מ": {
+   "traduction": "que",
+   "redondante": false,
+   "raison": "L’explication décrit le rôle et l’attachement du terme sans donner le sens « que »."
+  },
+  "כמו": {
+   "traduction": "comme, aussi… que",
+   "redondante": false,
+   "raison": "L’explication évoque l’égalité sans donner explicitement le sens « comme, aussi… que »."
+  },
+  "כמוני, כמוהו": {
+   "traduction": "comme moi, comme lui",
+   "redondante": false,
+   "raison": "L’explication décrit la formation avec une terminaison sans donner les sens « comme moi, comme lui »."
+  }
+ },
+ "concept:0.16": {
+  "הכי": {
+   "traduction": "le plus, la plus, les plus",
+   "redondante": false,
+   "raison": "L’explication indique le placement de הכי, sans donner le sens « le plus »."
+  },
+  "הכי פחות": {
+   "traduction": "le moins, la moins, les moins",
+   "redondante": false,
+   "raison": "L’explication indique le placement de הכי פחות, sans donner le sens « le moins »."
+  },
+  "הכי ... בעולם": {
+   "traduction": "le plus… au monde",
+   "redondante": false,
+   "raison": "L’explication donne « au monde », mais pas le sens « le plus » de l’expression complète."
+  }
+ },
+ "concept:0.11": {
+  "אחרי": {
+   "traduction": "après",
+   "redondante": false,
+   "raison": "L’explication précise l’emploi devant un nom, sans donner le sens « après »."
+  },
+  "אחרי ש": {
+   "traduction": "après que",
+   "redondante": false,
+   "raison": "L’explication décrit la construction grammaticale, sans donner le sens « après que »."
+  },
+  "אחר כך": {
+   "traduction": "ensuite",
+   "redondante": false,
+   "raison": "L’explication indique un rôle de liaison, sans donner le sens « ensuite »."
+  }
+ },
+ "concept:0.19": {
+  "אחד / אחת": {
+   "traduction": "un / une",
+   "redondante": true,
+   "raison": "L’explication donne déjà « un », dont « une » est la forme féminine."
+  },
+  "שני / שתי": {
+   "traduction": "deux, devant un nom",
+   "redondante": true,
+   "raison": "L’explication mentionne « deux » et précise sa forme lorsqu’il se place avant le nom."
+  },
+  "מאות": {
+   "traduction": "centaines",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « centaines »."
+  },
+  "אלפים": {
+   "traduction": "milliers",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « milliers »."
+  },
+  "מאתיים / אלפיים": {
+   "traduction": "deux cents / deux mille",
+   "redondante": true,
+   "raison": "L’explication donne « 200 et 2000 », équivalents exacts de « deux cents / deux mille »."
+  }
+ },
+ "concept:0.28": {
+  "כל": {
+   "traduction": "chaque",
+   "redondante": true,
+   "raison": "Les exemples traduits contiennent explicitement « chaque »."
+  }
+ },
+ "concept:0.30": {
+  "כדי": {
+   "traduction": "pour, afin de",
+   "redondante": false,
+   "raison": "L’explication indique la construction avec l’infinitif, sans donner le sens « pour, afin de »."
+  }
+ },
+ "concept:0.07": {
+  "ל": {
+   "traduction": "à, pour",
+   "redondante": false,
+   "raison": "L’explication indique son emploi avec une destination, sans donner le sens « à, pour »."
+  },
+  "ל + ה": {
+   "traduction": "préposition + article défini",
+   "redondante": false,
+   "raison": "L’explication décrit la fusion avec l’article, sans préciser que ל est une préposition."
+  }
+ },
+ "concept:0.38b": {
+  "מדי": {
+   "traduction": "trop",
+   "redondante": true,
+   "raison": "« Exprimer l’excès » donne clairement le sens de « trop »."
+  },
+  "יותר מדי": {
+   "traduction": "trop, trop de",
+   "redondante": false,
+   "raison": "L’explication indique où placer le terme, sans donner le sens « trop, trop de »."
+  }
+ },
+ "concept:0.17": {
+  "צריך": {
+   "traduction": "devoir, avoir besoin, falloir",
+   "redondante": true,
+   "raison": "L’obligation et le besoin expriment déjà le sens de « devoir, avoir besoin, falloir »."
+  },
+  "יכול": {
+   "traduction": "pouvoir",
+   "redondante": true,
+   "raison": "La capacité ou la possibilité donnent clairement le sens de « pouvoir »."
+  },
+  "צריך + nom": {
+   "traduction": "avoir besoin de",
+   "redondante": false,
+   "raison": "L’explication décrit la construction avec un nom sans donner le sens « avoir besoin de »."
+  },
+  "צריך sans sujet": {
+   "traduction": "il faut",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement la traduction « il faut »."
+  }
+ },
+ "concept:0.29": {
+  "בית ספר": {
+   "traduction": "une école",
+   "redondante": false,
+   "raison": "L’explication donne le sens littéral « maison + livre », pas « une école »."
+  },
+  "ארוחת בוקר": {
+   "traduction": "un petit-déjeuner",
+   "redondante": false,
+   "raison": "Aucune explication ne reprend le sens « un petit-déjeuner »."
+  },
+  "ה → ת": {
+   "traduction": "féminin singulier",
+   "redondante": false,
+   "raison": "L’explication décrit un changement de forme sans préciser « féminin singulier »."
+  },
+  "ים → י": {
+   "traduction": "masculin pluriel",
+   "redondante": false,
+   "raison": "L’explication décrit un changement de terminaison sans préciser « masculin pluriel »."
+  },
+  "בית הספר": {
+   "traduction": "l’école",
+   "redondante": false,
+   "raison": "L’explication indique où placer l’article, sans donner le sens « l’école »."
+  }
+ },
+ "concept:1.09": {
+  "היה צריך": {
+   "traduction": "Il fallait / il aurait fallu",
+   "redondante": false,
+   "raison": "L’explication décrit la construction d’une obligation impersonnelle sans donner le sens « il fallait / il aurait fallu »."
+  }
+ },
+ "concept:1.08": {
+  "היה": {
+   "traduction": "avais, avait…",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au masculin singulier, sans donner le sens « avais, avait… »."
+  },
+  "היתה": {
+   "traduction": "avais, avait…",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au féminin singulier, sans donner le sens « avais, avait… »."
+  },
+  "היו": {
+   "traduction": "avais, avait…",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au pluriel, sans donner le sens « avais, avait… »."
+  },
+  "יהיה": {
+   "traduction": "aurai, auras, aura…",
+   "redondante": false,
+   "raison": "L’explication décrit la construction de la possession au futur, sans donner le sens « aurai, auras, aura… »."
+  },
+  "תהיה": {
+   "traduction": "aurai, auras, aura…",
+   "redondante": false,
+   "raison": "L’explication décrit la construction de la possession au futur, sans donner le sens « aurai, auras, aura… »."
+  },
+  "יהיו": {
+   "traduction": "aurai, auras, aura…",
+   "redondante": false,
+   "raison": "L’explication décrit la construction de la possession au futur, sans donner le sens « aurai, auras, aura… »."
+  }
+ },
+ "concept:1.07": {
+  "לזכור": {
+   "traduction": "se souvenir, retenir",
+   "redondante": true,
+   "raison": "« Garder une information en mémoire » équivaut clairement à « se souvenir, retenir »."
+  },
+  "להיזכר": {
+   "traduction": "se rappeler, retrouver un souvenir",
+   "redondante": true,
+   "raison": "Un « souvenir [qui] revient à l'esprit » exprime clairement le fait de se rappeler, de retrouver un souvenir."
+  },
+  "להזכיר": {
+   "traduction": "rappeler quelque chose à quelqu'un",
+   "redondante": true,
+   "raison": "« Faire revenir une information dans la mémoire de quelqu'un » signifie lui rappeler quelque chose."
+  }
+ },
+ "concept:1.19": {
+  "מטופל / מטופלת": {
+   "traduction": "pris en charge / prise en charge",
+   "redondante": false,
+   "raison": "L’explication décrit l’accord en genre sans donner le sens « pris en charge / prise en charge »."
+  },
+  "מטופלים / מטופלות": {
+   "traduction": "pris en charge / prises en charge",
+   "redondante": false,
+   "raison": "L’explication décrit les terminaisons du pluriel sans donner le sens « pris en charge / prises en charge »."
+  },
+  "פועל": {
+   "traduction": "forme passive de פיעל",
+   "redondante": true,
+   "raison": "L’explication indique déjà que פועל correspond au passif de פיעל."
+  }
+ },
+ "concept:1.04": {
+  "עלול": {
+   "traduction": "risquer de",
+   "redondante": true,
+   "raison": "« Exprimer un risque » donne clairement le sens de « risquer de »."
+  }
+ },
+ "concept:1.02": {
+  "פעול": {
+   "traduction": "état résultant d’une action achevée",
+   "redondante": false,
+   "raison": "L’explication décrit le modèle de formation, sans évoquer l’état résultant d’une action achevée."
+  },
+  "ה": {
+   "traduction": "terminaison du féminin singulier",
+   "redondante": true,
+   "raison": "L’explication indique déjà que ה est ajouté pour former le féminin singulier."
+  },
+  "ים": {
+   "traduction": "terminaison du masculin pluriel",
+   "redondante": true,
+   "raison": "L’explication indique déjà que ים est ajouté pour former le masculin pluriel."
+  },
+  "ות": {
+   "traduction": "terminaison du féminin pluriel",
+   "redondante": true,
+   "raison": "L’explication indique déjà que ות est ajouté pour former le féminin pluriel."
+  }
+ },
+ "concept:1.11b": {
+  "במשך": {
+   "traduction": "pendant",
+   "redondante": false,
+   "raison": "L’explication précise l’emploi devant une durée sans donner d’équivalent clair de « pendant »."
+  },
+  "ב": {
+   "traduction": "pendant",
+   "redondante": false,
+   "raison": "L’explication indique un repérage temporel, sans exprimer précisément le sens de « pendant »."
+  },
+  "בזמן ש": {
+   "traduction": "pendant que",
+   "redondante": true,
+   "raison": "« Une action qui se déroule en même temps qu’une autre » exprime clairement le sens de « pendant que »."
+  }
+ },
+ "concept:1.21": {
+  "לסבול מ־": {
+   "traduction": "souffrir de",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « souffrir de » avec « ce dont une personne souffre »."
+  },
+  "לסבול את": {
+   "traduction": "supporter quelqu’un ou quelque chose",
+   "redondante": true,
+   "raison": "L’explication dit déjà « supporter quelqu’un ou quelque chose » avec « supporte une personne ou une chose précise »."
+  }
+ },
+ "concept:1.17": {
+  "לפני": {
+   "traduction": "il y a",
+   "redondante": false,
+   "raison": "L’explication décrit la construction au passé sans donner le sens « il y a »."
+  },
+  "כבר": {
+   "traduction": "depuis",
+   "redondante": false,
+   "raison": "La continuation d’une situation ne suffit pas à exprimer le sens « depuis »."
+  },
+  "מאז": {
+   "traduction": "depuis",
+   "redondante": false,
+   "raison": "L’explication décrit le repère temporel introduit, sans reformuler le sens « depuis »."
+  }
+ },
+ "concept:1.20": {
+  "לכאוב + ל": {
+   "traduction": "faire mal à",
+   "redondante": false,
+   "raison": "L’explication décrit la variation de ל sans donner le sens « faire mal à »."
+  },
+  "כואב": {
+   "traduction": "fait mal — masculin singulier",
+   "redondante": false,
+   "raison": "L’explication précise le présent et le masculin singulier, mais ne donne pas le sens « fait mal »."
+  },
+  "כואבת": {
+   "traduction": "fait mal — féminin singulier",
+   "redondante": false,
+   "raison": "L’explication précise le présent et le féminin singulier, mais ne donne pas le sens « fait mal »."
+  },
+  "כואבות": {
+   "traduction": "font mal — féminin pluriel",
+   "redondante": false,
+   "raison": "L’explication donne une règle d’accord au féminin pluriel, sans exprimer le sens « font mal »."
+  },
+  "כאב": {
+   "traduction": "a fait mal — masculin singulier",
+   "redondante": false,
+   "raison": "L’explication précise le passé et le masculin singulier, mais ne donne pas le sens « a fait mal »."
+  },
+  "כאבה": {
+   "traduction": "a fait mal — féminin singulier",
+   "redondante": false,
+   "raison": "L’explication précise le passé et le féminin singulier, mais ne donne pas le sens « a fait mal »."
+  },
+  "כאבו": {
+   "traduction": "ont fait mal — pluriel",
+   "redondante": false,
+   "raison": "L’explication précise le passé et l’accord au pluriel, mais ne donne pas le sens « ont fait mal »."
+  }
+ },
+ "concept:1.30": {
+  "אמור": {
+   "traduction": "être censé",
+   "redondante": false,
+   "raison": "L’explication indique la construction au masculin singulier sans donner le sens « être censé »."
+  },
+  "אמורה": {
+   "traduction": "être censée",
+   "redondante": false,
+   "raison": "L’explication indique la construction au féminin singulier sans donner le sens « être censée »."
+  },
+  "אמורים": {
+   "traduction": "être censés",
+   "redondante": false,
+   "raison": "L’explication indique la construction au masculin pluriel ou pour un groupe mixte sans donner le sens « être censés »."
+  },
+  "אמורות": {
+   "traduction": "être censées",
+   "redondante": false,
+   "raison": "L’explication indique la construction au féminin pluriel sans donner le sens « être censées »."
+  }
+ },
+ "concept:1.22": {
+  "השעה": {
+   "traduction": "Il est…",
+   "redondante": false,
+   "raison": "L’explication donne une règle de construction sans exprimer le sens « il est… »."
+  },
+  "בבוקר / בערב": {
+   "traduction": "du matin / du soir",
+   "redondante": false,
+   "raison": "L’explication évoque le moment de la journée sans préciser « du matin / du soir »."
+  },
+  "וחמישה / ועשרה": {
+   "traduction": "et cinq / et dix",
+   "redondante": true,
+   "raison": "« Ajouter cinq ou dix minutes » exprime clairement le sens de « et cinq / et dix »."
+  },
+  "חמישה ל־": {
+   "traduction": "moins cinq",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « moins cinq »."
+  }
+ },
+ "concept:1.27": {
+  "להצליח": {
+   "traduction": "réussir à, arriver à",
+   "redondante": true,
+   "raison": "« Parvenir à faire quelque chose » est un équivalent clair de « réussir à, arriver à »."
+  },
+  "לא מצליח / לא מצליחה": {
+   "traduction": "n’arrive pas à",
+   "redondante": false,
+   "raison": "L’explication décrit la construction au présent sans donner le sens « n’arrive pas à »."
+  },
+  "תוך": {
+   "traduction": "dans un délai de, d’ici",
+   "redondante": true,
+   "raison": "« Avant la fin de ce délai ou au plus tard à son terme » exprime clairement le sens « dans un délai de, d’ici »."
+  }
+ },
+ "concept:1.23": {
+  "יכולתי": {
+   "traduction": "j’ai pu",
+   "redondante": false,
+   "raison": "L’explication indique l’emploi avec אני et les genres, sans donner le sens « j’ai pu »."
+  },
+  "יכולת": {
+   "traduction": "tu as pu",
+   "redondante": false,
+   "raison": "L’explication porte sur l’écriture et la prononciation, sans donner le sens « tu as pu »."
+  },
+  "יכל / יכול": {
+   "traduction": "il a pu",
+   "redondante": false,
+   "raison": "L’explication présente deux graphies, sans donner le sens « il a pu »."
+  },
+  "יכלה": {
+   "traduction": "elle a pu",
+   "redondante": false,
+   "raison": "L’explication indique la forme employée avec היא, sans donner le sens « elle a pu »."
+  },
+  "יכולנו": {
+   "traduction": "nous avons pu",
+   "redondante": false,
+   "raison": "L’explication indique l’emploi avec אנחנו et les genres, sans donner le sens « nous avons pu »."
+  },
+  "יכולתם / יכולתן / יכלו": {
+   "traduction": "vous avez pu / ils ou elles ont pu",
+   "redondante": false,
+   "raison": "L’explication répartit les formes selon les pronoms, sans donner les sens « vous avez pu » et « ils ou elles ont pu »."
+  },
+  "היה יכול": {
+   "traduction": "il pouvait / il a pu",
+   "redondante": false,
+   "raison": "La mention d’une « capacité passée » reste générale et ne donne pas clairement le sens « il pouvait / il a pu »."
+  }
+ },
+ "concept:1.31": {
+  "הייתי רוצה": {
+   "traduction": "je voudrais",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage de la tournure sans donner le sens « je voudrais »."
+  },
+  "אם": {
+   "traduction": "si",
+   "redondante": false,
+   "raison": "L’explication décrit le rôle conditionnel de אם sans donner sa traduction « si »."
+  }
+ },
+ "concept:1.32": {
+  "שחור": {
+   "traduction": "noir",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au masculin singulier, sans donner le sens « noir »."
+  },
+  "שחורה": {
+   "traduction": "noire",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au féminin singulier, sans donner le sens « noire »."
+  },
+  "שחורים": {
+   "traduction": "noirs",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au masculin pluriel, sans donner le sens « noirs »."
+  },
+  "שחורות": {
+   "traduction": "noires",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au féminin pluriel, sans donner le sens « noires »."
+  }
+ },
+ "concept:1.35": {
+  "אותו": {
+   "traduction": "le même",
+   "redondante": false,
+   "raison": "L’explication précise le genre et le nombre du nom, sans donner le sens « le même »."
+  },
+  "אותה": {
+   "traduction": "la même",
+   "redondante": false,
+   "raison": "L’explication précise le genre et le nombre du nom, sans donner le sens « la même »."
+  },
+  "אותם": {
+   "traduction": "les mêmes, au masculin",
+   "redondante": false,
+   "raison": "L’explication indique le masculin pluriel, mais ne donne pas le sens « les mêmes »."
+  },
+  "אותן": {
+   "traduction": "les mêmes, au féminin",
+   "redondante": false,
+   "raison": "L’explication indique le féminin pluriel, mais ne donne pas le sens « les mêmes »."
+  }
+ },
+ "concept:1.40": {
+  "הביתה": {
+   "traduction": "vers la maison, à la maison",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « vers la maison »."
+  },
+  "ימינה / שמאלה": {
+   "traduction": "à droite / à gauche",
+   "redondante": false,
+   "raison": "L’explication indique une direction de mouvement sans préciser « à droite / à gauche »."
+  },
+  "צפונה / דרומה": {
+   "traduction": "vers le nord / vers le sud",
+   "redondante": false,
+   "raison": "L’explication parle de « ces directions » sans préciser « vers le nord / vers le sud »."
+  },
+  "שמה": {
+   "traduction": "vers là-bas",
+   "redondante": true,
+   "raison": "L’explication reprend exactement « vers là-bas »."
+  }
+ },
+ "concept:1.34a": {
+  "תלוי": {
+   "traduction": "Ça dépend",
+   "redondante": true,
+   "raison": "L’explication contient « cela dépend », équivalent clair de « ça dépend »."
+  },
+  "תלוי ב": {
+   "traduction": "dépendre de",
+   "redondante": true,
+   "raison": "L’explication dit « de quoi ou de qui cela dépend », ce qui reprend le sens de « dépendre de »."
+  },
+  "תלוי בי / תלוי בכם": {
+   "traduction": "dépendre de moi / dépendre de vous",
+   "redondante": false,
+   "raison": "L’explication évoque la personne dont cela dépend sans donner les sens précis « de moi » et « de vous »."
+  }
+ },
+ "concept:1.36b": {
+  "מתאים": {
+   "traduction": "va bien",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au masculin singulier, sans donner le sens « va bien »."
+  },
+  "מתאימה": {
+   "traduction": "va bien",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au féminin singulier, sans donner le sens « va bien »."
+  },
+  "מתאימים": {
+   "traduction": "vont bien",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au masculin pluriel, sans donner le sens « vont bien »."
+  },
+  "מתאימות": {
+   "traduction": "vont bien",
+   "redondante": false,
+   "raison": "L’explication indique l’accord au féminin pluriel, sans donner le sens « vont bien »."
+  }
+ },
+ "concept:1.34b": {
+  "ליום": {
+   "traduction": "par jour",
+   "redondante": true,
+   "raison": "Rapporter une fréquence, une quantité ou un prix à une journée exprime clairement le sens de « par jour »."
+  },
+  "לשנה": {
+   "traduction": "par an",
+   "redondante": true,
+   "raison": "Rapporter une fréquence, une quantité ou un prix à une année exprime clairement le sens de « par an »."
+  }
+ },
+ "concept:2.05a": {
+  "אל": {
+   "traduction": "ne… pas",
+   "redondante": false,
+   "raison": "L’explication indique comment exprimer une interdiction, sans donner le sens « ne… pas »."
+  }
+ },
+ "concept:1.43": {
+  "בפנים": {
+   "traduction": "dedans, à l'intérieur",
+   "redondante": true,
+   "raison": "L'explication donne déjà le sens « à l'intérieur »."
+  },
+  "בחוץ": {
+   "traduction": "dehors, à l'extérieur",
+   "redondante": true,
+   "raison": "L'explication donne déjà le sens « à l'extérieur »."
+  },
+  "פנימה": {
+   "traduction": "vers l'intérieur",
+   "redondante": true,
+   "raison": "L'explication reprend exactement « vers l'intérieur »."
+  },
+  "החוצה": {
+   "traduction": "vers l'extérieur",
+   "redondante": true,
+   "raison": "L'explication reprend exactement « vers l'extérieur »."
+  }
+ },
+ "concept:2.05b": {
+  "חסר": {
+   "traduction": "manquant, au masculin singulier",
+   "redondante": true,
+   "raison": "« Ce qui manque » reprend le sens de « manquant », et le masculin singulier est précisé."
+  },
+  "חסרה": {
+   "traduction": "manquante, au féminin singulier",
+   "redondante": true,
+   "raison": "« Ce qui manque » reprend le sens de « manquante », et le féminin singulier est précisé."
+  },
+  "חסרים": {
+   "traduction": "manquants, au masculin pluriel",
+   "redondante": true,
+   "raison": "« Ce qui manque » reprend le sens de « manquants », et le masculin pluriel est précisé."
+  },
+  "חסרות": {
+   "traduction": "manquantes, au féminin pluriel",
+   "redondante": true,
+   "raison": "« Ce qui manque » reprend le sens de « manquantes », et le féminin pluriel est précisé."
+  }
+ },
+ "concept:2.12": {
+  "בעלי / אשתי": {
+   "traduction": "mon mari / ma femme",
+   "redondante": false,
+   "raison": "L’explication décrit l’emploi des suffixes avec les membres de la famille, sans donner le sens « mon mari / ma femme »."
+  }
+ },
+ "concept:1.24": {
+  "נמאס": {
+   "traduction": "En avoir marre, être lassé",
+   "redondante": true,
+   "raison": "« Exprimer la lassitude » donne déjà le sens d’« être lassé »."
+  },
+  "נמאס ל...": {
+   "traduction": "Quelqu’un en a marre",
+   "redondante": true,
+   "raison": "La « personne qui ressent la lassitude » est clairement quelqu’un qui en a marre."
+  },
+  "נמאס ל... מ...": {
+   "traduction": "Quelqu’un en a marre de quelque chose ou de quelqu’un",
+   "redondante": false,
+   "raison": "L’explication décrit comment introduire la cause, sans donner le sens complet « en avoir marre de quelque chose ou de quelqu’un »."
+  }
+ },
+ "concept:3.06b": {
+  "רובנו": {
+   "traduction": "la plupart d’entre nous",
+   "redondante": false,
+   "raison": "L’explication décrit le suffixe נו sans donner le sens « la plupart d’entre nous »."
+  },
+  "רובם": {
+   "traduction": "la plupart d’entre eux",
+   "redondante": false,
+   "raison": "L’explication décrit le suffixe ם sans donner le sens « la plupart d’entre eux »."
+  },
+  "רובן": {
+   "traduction": "la plupart d’entre elles",
+   "redondante": false,
+   "raison": "L’explication décrit le suffixe ן sans donner le sens « la plupart d’entre elles »."
+  }
+ },
+ "concept:2.06a": {
+  "אני אהיה": {
+   "traduction": "Je serai",
+   "redondante": false,
+   "raison": "L’explication indique la personne et la forme hébraïque, sans donner le sens « je serai »."
+  },
+  "אתה תהיה / את תהיי": {
+   "traduction": "Tu seras (masculin / féminin)",
+   "redondante": false,
+   "raison": "L’explication précise les formes selon le genre, sans donner le sens « tu seras »."
+  },
+  "הוא יהיה / היא תהיה": {
+   "traduction": "Il sera / Elle sera",
+   "redondante": false,
+   "raison": "L’explication précise les formes selon le genre, sans donner le sens « il sera / elle sera »."
+  },
+  "אנחנו נהיה": {
+   "traduction": "Nous serons",
+   "redondante": false,
+   "raison": "L’explication indique la personne et la forme commune aux deux genres, sans donner le sens « nous serons »."
+  },
+  "אתם תהיו / אתן תהיו": {
+   "traduction": "Vous serez (masculin / féminin)",
+   "redondante": false,
+   "raison": "L’explication décrit la forme courante aux deux genres, sans donner le sens « vous serez »."
+  },
+  "הם יהיו / הן יהיו": {
+   "traduction": "Ils seront / Elles seront",
+   "redondante": false,
+   "raison": "L’explication décrit la forme courante aux deux genres, sans donner le sens « ils seront / elles seront »."
+  }
+ },
+ "concept:1.41": {
+  "כבר לא": {
+   "traduction": "ne plus",
+   "redondante": true,
+   "raison": "« Était vrai auparavant ne l'est plus maintenant » exprime clairement le sens de « ne plus »."
+  },
+  "לעצור": {
+   "traduction": "arrêter, s'arrêter",
+   "redondante": true,
+   "raison": "« L'arrêt physique d'un mouvement » donne le sens d'« arrêter, s'arrêter »."
+  },
+  "להפסיק": {
+   "traduction": "arrêter, cesser",
+   "redondante": true,
+   "raison": "« L'interruption ou la fin d'une activité » exprime clairement le sens d'« arrêter, cesser »."
+  }
+ },
+ "concept:2.11": {
+  "שנינו / שתינו": {
+   "traduction": "nous deux, au masculin / au féminin",
+   "redondante": true,
+   "raison": "L’explication reprend « nous deux » et précise la variation selon le genre."
+  },
+  "שניכם / שתיכן": {
+   "traduction": "vous deux, au masculin / au féminin",
+   "redondante": false,
+   "raison": "L’explication décrit comment s’adresser à deux personnes sans donner le sens « vous deux »."
+  },
+  "שניהם / שתיהן": {
+   "traduction": "eux deux / elles deux",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage et la distinction de genre sans donner le sens « eux deux / elles deux »."
+  },
+  "שלושתכם / שלושתכן": {
+   "traduction": "vous trois, au masculin / au féminin",
+   "redondante": false,
+   "raison": "L’explication décrit comment s’adresser à trois personnes sans donner le sens « vous trois »."
+  },
+  "ארבעתם / ארבעתן": {
+   "traduction": "eux quatre / elles quatre",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage et le rôle du suffixe sans donner le sens « eux quatre / elles quatre »."
+  }
+ },
+ "concept:2.29b": {
+  "בזכותי": {
+   "traduction": "grâce à moi",
+   "redondante": false,
+   "raison": "L’explication identifie la personne qui parle, mais ne donne pas le sens « grâce à moi »."
+  },
+  "בזכותך": {
+   "traduction": "grâce à toi",
+   "redondante": false,
+   "raison": "L’explication porte sur l’écriture et la prononciation, sans donner le sens « grâce à toi »."
+  },
+  "בזכותו / בזכותה": {
+   "traduction": "grâce à lui / grâce à elle",
+   "redondante": false,
+   "raison": "L’explication précise les référents des terminaisons, sans donner le sens « grâce à lui / grâce à elle »."
+  },
+  "בזכותנו": {
+   "traduction": "grâce à nous",
+   "redondante": false,
+   "raison": "L’explication précise le groupe désigné par la terminaison, sans donner le sens « grâce à nous »."
+  },
+  "בזכותכם / בזכותכן": {
+   "traduction": "grâce à vous",
+   "redondante": false,
+   "raison": "L’explication indique l’usage selon le genre du groupe, sans donner le sens « grâce à vous »."
+  },
+  "בזכותם / בזכותן": {
+   "traduction": "grâce à eux / grâce à elles",
+   "redondante": false,
+   "raison": "L’explication indique l’usage selon le genre du groupe, sans donner le sens « grâce à eux / grâce à elles »."
+  }
+ },
+ "concept:2.13b": {
+  "להגיד": {
+   "traduction": "dire",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage et les formes du verbe sans donner le sens « dire »."
+  },
+  "לומר": {
+   "traduction": "dire",
+   "redondante": false,
+   "raison": "L’explication indique quels temps emploient ses formes sans donner le sens « dire »."
+  }
+ },
+ "concept:2.21b": {
+  "אף אחד לא": {
+   "traduction": "personne ne",
+   "redondante": false,
+   "raison": "L’explication indique l’ordre des mots sans donner le sens « personne ne »."
+  },
+  "אף אחד": {
+   "traduction": "personne",
+   "redondante": false,
+   "raison": "L’explication décrit l’emploi en réponse courte sans donner le sens « personne »."
+  }
+ },
+ "concept:2.19": {
+  "להספיק": {
+   "traduction": "suffire, être assez",
+   "redondante": true,
+   "raison": "L’explication reprend le sens de « suffire, être assez » avec « une chose suffit à quelqu’un »."
+  },
+  "מספיק + adjectif": {
+   "traduction": "assez",
+   "redondante": true,
+   "raison": "« Atteint un degré suffisant » exprime clairement le sens d’« assez » devant un adjectif."
+  },
+  "להספיק + infinitif": {
+   "traduction": "avoir le temps de faire quelque chose",
+   "redondante": true,
+   "raison": "L’explication reprend la traduction avec « avoir le temps de faire une action »."
+  },
+  "לא + להספיק au passé": {
+   "traduction": "ne pas avoir eu le temps",
+   "redondante": true,
+   "raison": "L’explication reprend la traduction avec « on n’a pas eu le temps »."
+  }
+ },
+ "concept:2.22": {
+  "למצוא חן בעיני": {
+   "traduction": "plaire à",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « plaire à » dans « la personne à qui quelque chose plaît »."
+  },
+  "בעיניי, בעיניה, בעיניהם": {
+   "traduction": "à mes yeux, à ses yeux (à elle), à leurs yeux (à eux)",
+   "redondante": false,
+   "raison": "L’explication décrit le suffixe possessif sans donner le sens « à mes yeux, à ses yeux, à leurs yeux »."
+  }
+ },
+ "concept:2.21a": {
+  "חייב": {
+   "traduction": "devoir, être obligé de",
+   "redondante": true,
+   "raison": "« Exprime une obligation forte » donne déjà le sens de « devoir, être obligé de »."
+  }
+ },
+ "concept:2.17a": {
+  "בסוף": {
+   "traduction": "finalement, au bout du compte",
+   "redondante": false,
+   "raison": "L’explication décrit un résultat final, sans donner un équivalent clair de « finalement, au bout du compte »."
+  },
+  "סוף סוף": {
+   "traduction": "enfin",
+   "redondante": false,
+   "raison": "L’explication précise la notion de longue attente, sans donner le sens « enfin »."
+  }
+ },
+ "concept:2.17c": {
+  "תעשה לי טובה": {
+   "traduction": "Rends-moi service ; fais-moi une faveur",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage de la formule sans donner le sens « rends-moi service » ou « fais-moi une faveur »."
+  }
+ },
+ "concept:2.17b": {
+  "מדינה": {
+   "traduction": "État, pays au sens politique",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens de « pays comme entité politique ou institutionnelle »."
+  },
+  "ארץ": {
+   "traduction": "Pays, terre",
+   "redondante": true,
+   "raison": "L’explication reprend les deux sens : « pays » et « terre »."
+  },
+  "הארץ": {
+   "traduction": "Le pays ; souvent Israël",
+   "redondante": false,
+   "raison": "L’explication indique le renvoi fréquent à Israël, mais ne donne pas la traduction « le pays »."
+  }
+ },
+ "concept:2.25a": {
+  "עשוי": {
+   "traduction": "être susceptible de, pouvoir",
+   "redondante": true,
+   "raison": "Présenter une action comme possible exprime déjà le sens de « pouvoir » ou « être susceptible de »."
+  },
+  "אמור": {
+   "traduction": "être censé",
+   "redondante": true,
+   "raison": "Une action « prévue ou attendue » est une action qu’on est censé accomplir."
+  },
+  "עלול": {
+   "traduction": "risquer de",
+   "redondante": true,
+   "raison": "Une possibilité négative ou indésirable exprime déjà le sens de « risquer de »."
+  }
+ },
+ "concept:2.25c": {
+  "אחד + préposition + השני": {
+   "traduction": "l’un l’autre",
+   "redondante": false,
+   "raison": "L’explication précise le genre et le nombre des formes, sans donner le sens « l’un l’autre »."
+  },
+  "אחת + préposition + השנייה": {
+   "traduction": "l’une l’autre",
+   "redondante": false,
+   "raison": "L’explication précise le genre et le nombre des formes, sans donner le sens « l’une l’autre »."
+  }
+ },
+ "concept:2.33": {
+  "ככל ש... ככה": {
+   "traduction": "plus… plus…",
+   "redondante": false,
+   "raison": "L’explication décrit le rôle des deux parties sans donner le sens « plus… plus… »."
+  },
+  "ככל האפשר": {
+   "traduction": "autant que possible",
+   "redondante": true,
+   "raison": "« Dans la mesure du possible » est un équivalent clair de « autant que possible »."
+  }
+ },
+ "concept:2.26": {
+  "ש... עליו / עליה": {
+   "traduction": "dont ; sur lequel / sur laquelle",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens de « dont » dans « dont on parle »."
+  },
+  "שבו / שבה": {
+   "traduction": "dans lequel / dans laquelle",
+   "redondante": false,
+   "raison": "L’explication indique les formes pour reprendre un lieu, sans donner le sens « dans lequel / dans laquelle »."
+  },
+  "שאיתו / שאיתה": {
+   "traduction": "avec qui ; avec lequel / avec laquelle",
+   "redondante": false,
+   "raison": "L’explication indique les formes pour reprendre une personne, sans donner le sens « avec qui »."
+  },
+  "שאליו / שאליה": {
+   "traduction": "vers lequel / vers laquelle ; où",
+   "redondante": false,
+   "raison": "L’explication évoque une destination et les formes à employer, sans donner le sens « vers lequel / vers laquelle » ou « où »."
+  }
+ },
+ "concept:2.34": {
+  "נוח ל": {
+   "traduction": "confortable pour ; qui convient à",
+   "redondante": true,
+   "raison": "L’explication donne le sens « confortable ou pratique » et précise que ל introduit la personne concernée."
+  },
+  "לי, לך, לו, לה": {
+   "traduction": "pour moi, pour toi, pour lui, pour elle",
+   "redondante": false,
+   "raison": "L’explication décrit la variation de ל sans donner le sens de chaque forme."
+  },
+  "לא נוח ל": {
+   "traduction": "pas confortable pour ; qui ne convient pas à",
+   "redondante": true,
+   "raison": "L’explication reprend le sens négatif par « inconfortable » et « ne convient pas »."
+  }
+ },
+ "concept:2.32": {
+  "את עצמי": {
+   "traduction": "moi-même, me",
+   "redondante": false,
+   "raison": "L’explication donne une règle de construction sans exprimer le sens « moi-même, me »."
+  },
+  "לעצמי": {
+   "traduction": "pour moi-même, me",
+   "redondante": true,
+   "raison": "« Pour lui-même » exprime le même sens réflexif que « pour moi-même », adapté au sujet."
+  },
+  "על עצמי": {
+   "traduction": "sur moi-même, de moi-même",
+   "redondante": false,
+   "raison": "L’explication décrit le maintien de la préposition sans donner le sens « sur moi-même, de moi-même »."
+  },
+  "בעצמי": {
+   "traduction": "moi-même, par moi-même",
+   "redondante": true,
+   "raison": "« Lui-même, notamment sans aide » reprend clairement le sens « moi-même, par moi-même »."
+  },
+  "בטוח בעצמו": {
+   "traduction": "sûr de lui",
+   "redondante": true,
+   "raison": "« La confiance en soi » exprime clairement le sens « sûr de lui »."
+  }
+ },
+ "concept:2.45": {
+  "יש לי חשק": {
+   "traduction": "J’ai envie",
+   "redondante": false,
+   "raison": "L’explication décrit la construction, sans donner le sens « j’ai envie »."
+  },
+  "בא לי": {
+   "traduction": "Ça me dit / j’ai envie",
+   "redondante": false,
+   "raison": "L’explication décrit la construction, sans donner le sens « ça me dit » ou « j’ai envie »."
+  },
+  "מתחשק לי": {
+   "traduction": "Il me prend l’envie / j’ai envie",
+   "redondante": false,
+   "raison": "L’explication décrit la construction, sans donner le sens « il me prend l’envie » ou « j’ai envie »."
+  },
+  "ל + pronom": {
+   "traduction": "À moi, à toi…",
+   "redondante": false,
+   "raison": "L’explication précise qui ressent l’envie, sans donner les équivalents « à moi, à toi… »."
+  }
+ },
+ "concept:2.41": {
+  "ב + nom d'action": {
+   "traduction": "en faisant quelque chose",
+   "redondante": false,
+   "raison": "L'explication décrit une action accompagnatrice sans donner le sens « en faisant quelque chose »."
+  },
+  "תוך כדי": {
+   "traduction": "tout en, pendant",
+   "redondante": true,
+   "raison": "L'explication donne déjà le sens « pendant une autre action »."
+  },
+  "בזמן ש": {
+   "traduction": "pendant que",
+   "redondante": true,
+   "raison": "Une proposition indiquant ce qui se passe pendant une autre action exprime clairement « pendant que »."
+  },
+  "באותו זמן": {
+   "traduction": "en même temps",
+   "redondante": true,
+   "raison": "« Au même moment » est un équivalent clair de « en même temps »."
+  },
+  "כש": {
+   "traduction": "quand, lorsque",
+   "redondante": false,
+   "raison": "L'explication décrit l'emploi de כש sans donner sa traduction ; le « Quand » initial porte sur le gérondif français."
+  }
+ },
+ "concept:2.43": {
+  "לגרום ל": {
+   "traduction": "causer, provoquer",
+   "redondante": false,
+   "raison": "L’explication décrit la construction du verbe sans donner le sens « causer, provoquer »."
+  },
+  "באשמתי": {
+   "traduction": "de ma faute",
+   "redondante": true,
+   "raison": "« Attribuer la faute à soi-même » exprime déjà le sens « de ma faute »."
+  },
+  "באשמתך": {
+   "traduction": "de ta faute",
+   "redondante": false,
+   "raison": "L’explication évoque le changement de personne sans préciser le sens « de ta faute »."
+  },
+  "זה לא באשמתי": {
+   "traduction": "ce n’est pas de ma faute",
+   "redondante": false,
+   "raison": "L’explication indique comment nier la responsabilité sans donner le sens précis « ce n’est pas de ma faute »."
+  }
+ },
+ "concept:2.42": {
+  "נהיה": {
+   "traduction": "devenir",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage et évoque un changement d’état sans donner explicitement le sens « devenir »."
+  },
+  "להפוך ל": {
+   "traduction": "devenir, se transformer en",
+   "redondante": false,
+   "raison": "L’explication précise la construction grammaticale sans donner le sens « devenir, se transformer en »."
+  },
+  "להפוך להיות": {
+   "traduction": "devenir",
+   "redondante": false,
+   "raison": "L’explication décrit la construction et évoque un changement de statut ou de qualité sans donner clairement le sens « devenir »."
+  }
+ },
+ "concept:2.47a": {
+  "ללכת לאיבוד": {
+   "traduction": "se perdre",
+   "redondante": true,
+   "raison": "« Ne retrouve plus son chemin » est un équivalent clair de « se perdre »."
+  }
+ },
+ "concept:3.03a": {
+  "לחלק": {
+   "traduction": "diviser, distribuer",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement les deux sens : « diviser » et « distribuer »."
+  },
+  "לחלוק": {
+   "traduction": "partager quelque chose avec quelqu’un",
+   "redondante": true,
+   "raison": "L’explication indique déjà qu’il s’agit de partager une chose avec une personne."
+  },
+  "לשתף": {
+   "traduction": "faire participer, partager une expérience ou des sentiments",
+   "redondante": true,
+   "raison": "L’explication reprend « faire participer » et exprime le partage d’une expérience ou de sentiments."
+  }
+ },
+ "concept:4.02": {
+  "ה": {
+   "traduction": "qui, que",
+   "redondante": false,
+   "raison": "L’explication décrit une fonction de précision sans donner le sens « qui, que »."
+  },
+  "ה / ש": {
+   "traduction": "qui, que",
+   "redondante": false,
+   "raison": "L’explication rapproche les deux préfixes sans donner leur sens « qui, que »."
+  }
+ },
+ "concept:3.07": {
+  "לפרנס → להתפרנס": {
+   "traduction": "subvenir aux besoins de quelqu’un → gagner sa vie",
+   "redondante": true,
+   "raison": "L’explication reprend les deux sens par « faire vivre quelqu’un » et « gagner sa propre vie »."
+  },
+  "לפתח → להתפתח": {
+   "traduction": "développer → se développer",
+   "redondante": true,
+   "raison": "L’explication donne déjà les sens « développe quelque chose » et « se développe »."
+  },
+  "למלא → להתמלא": {
+   "traduction": "remplir → se remplir",
+   "redondante": true,
+   "raison": "L’explication reprend les deux sens avec « remplit » et « se remplit »."
+  },
+  "להתיש → מותש": {
+   "traduction": "épuiser → épuisé",
+   "redondante": false,
+   "raison": "L’explication décrit le rapport entre actif et passif sans donner les sens « épuiser » et « épuisé »."
+  }
+ },
+ "concept:2.47b": {
+  "לנשום לרווחה": {
+   "traduction": "Se sentir soulagé, pousser un soupir de soulagement",
+   "redondante": false,
+   "raison": "L’explication évoque le soulagement sans préciser « se sentir soulagé » ni « pousser un soupir de soulagement »."
+  }
+ },
+ "concept:4.05": {
+  "אי נוחות": {
+   "traduction": "inconfort, gêne",
+   "redondante": true,
+   "raison": "« L'absence de confort » exprime clairement le sens d’« inconfort, gêne »."
+  },
+  "אי הסכמה": {
+   "traduction": "désaccord",
+   "redondante": true,
+   "raison": "« L'absence d'accord » est un équivalent clair de « désaccord »."
+  },
+  "אי הבנה": {
+   "traduction": "malentendu, incompréhension",
+   "redondante": true,
+   "raison": "« Un manque de compréhension » donne déjà le sens d’« incompréhension »."
+  },
+  "אי צדק": {
+   "traduction": "injustice",
+   "redondante": true,
+   "raison": "« L'absence de justice » est un équivalent clair d’« injustice »."
+  }
+ },
+ "concept:4.08": {
+  "להתחייב": {
+   "traduction": "s’engager",
+   "redondante": true,
+   "raison": "« Prendre un engagement » est un équivalent clair de « s’engager »."
+  },
+  "התחייבות": {
+   "traduction": "engagement",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « engagement »."
+  },
+  "לחייב": {
+   "traduction": "obliger ; débiter, facturer",
+   "redondante": true,
+   "raison": "« Imposer une obligation » et « porter une somme à payer sur un compte ou une carte » explicitent les sens d’obliger et de débiter ou facturer."
+  },
+  "חיוב": {
+   "traduction": "débit, facturation",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « débit » et « facturation »."
+  }
+ },
+ "concept:4.03a": {
+  "בול": {
+   "traduction": "exactement, pile",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement le sens « exactement »."
+  },
+  "כולה": {
+   "traduction": "juste, seulement",
+   "redondante": false,
+   "raison": "L’explication décrit un usage de minimisation sans donner le sens « juste, seulement »."
+  },
+  "קטע": {
+   "traduction": "un truc, une situation, une ambiance",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement les sens « une situation » et « une ambiance »."
+  }
+ },
+ "concept:4.04": {
+  "מחזור / למחזר / מיחזור": {
+   "traduction": "cycle / recycler / recyclage",
+   "redondante": false,
+   "raison": "L’explication décrit la formation de la racine sans donner les sens « cycle », « recycler » et « recyclage »."
+  },
+  "לכתוב / לשכתב": {
+   "traduction": "écrire / réécrire",
+   "redondante": false,
+   "raison": "L’explication décrit l’ajout de ש sans donner les sens « écrire » et « réécrire »."
+  },
+  "לרכז / למרכז": {
+   "traduction": "concentrer, regrouper / centraliser, centrer",
+   "redondante": false,
+   "raison": "L’explication décrit l’ajout de מ sans donner les sens « concentrer, regrouper » et « centraliser, centrer »."
+  },
+  "להגביר / לתגבר": {
+   "traduction": "augmenter / renforcer",
+   "redondante": false,
+   "raison": "L’explication décrit l’ajout de ת sans donner les sens « augmenter » et « renforcer »."
+  },
+  "עברית / לעברת": {
+   "traduction": "hébreu / hébraïser, adapter à l’hébreu",
+   "redondante": false,
+   "raison": "L’explication décrit la formation de la racine sans donner les sens « hébreu » et « hébraïser, adapter à l’hébreu »."
+  }
+ },
+ "declinaison:של": {
+  "nom + של décliné": {
+   "traduction": "mon, ton, son…",
+   "redondante": false,
+   "raison": "L’explication indique la possession et les règles d’emploi, sans donner le sens « mon, ton, son… »."
+  },
+  "état construit + של décliné": {
+   "traduction": "mon, ton, son… avec un groupe de noms",
+   "redondante": false,
+   "raison": "L’explication décrit la place de של et de l’article dans le groupe, sans donner le sens « mon, ton, son… »."
+  }
+ },
+ "concept:4.09": {
+  "תת-מודע": {
+   "traduction": "subconscient",
+   "redondante": true,
+   "raison": "« Sous le niveau conscient » exprime déjà le sens de « subconscient »."
+  },
+  "תת-תזונה": {
+   "traduction": "sous-alimentation",
+   "redondante": true,
+   "raison": "« Une alimentation insuffisante par rapport aux besoins » donne déjà le sens de « sous-alimentation »."
+  },
+  "תת-ימי": {
+   "traduction": "sous-marin",
+   "redondante": true,
+   "raison": "« Sous la mer » donne déjà le sens de « sous-marin »."
+  },
+  "תת-קרקעי": {
+   "traduction": "souterrain",
+   "redondante": true,
+   "raison": "« Sous la terre » donne déjà le sens de « souterrain »."
+  }
+ },
+ "declinaison:אצל": {
+  "אצל": {
+   "traduction": "chez",
+   "redondante": true,
+   "raison": "L’explication reprend « chez » dans « chez quelqu’un »."
+  },
+  "לגור, לאכול, להיות, להימצא, להיפגש, להישאר": {
+   "traduction": "habiter, manger, être, se trouver, se rencontrer, rester",
+   "redondante": false,
+   "raison": "L’explication ne donne pas le sens de tous les verbes, notamment « manger », « se rencontrer » et « rester »."
+  },
+  "Pas de mouvement vers quelqu’un": {
+   "traduction": "distinguer le lieu et la destination",
+   "redondante": true,
+   "raison": "L’explication distingue explicitement le lieu de présence de la direction d’un déplacement."
+  },
+  "אצלנו בבית": {
+   "traduction": "chez nous, à la maison",
+   "redondante": false,
+   "raison": "L’explication évoque le domicile, mais ne donne pas le sens « chez nous »."
+  }
+ },
+ "declinaison:את": {
+  "אותו": {
+   "traduction": "le",
+   "redondante": false,
+   "raison": "L’explication décrit la fonction et le genre du pronom sans donner son équivalent français « le »."
+  },
+  "אותה": {
+   "traduction": "la",
+   "redondante": false,
+   "raison": "L’explication décrit l’emploi du pronom sans donner son équivalent français « la »."
+  },
+  "אותם": {
+   "traduction": "les (masculin)",
+   "redondante": false,
+   "raison": "L’explication précise le genre et le nombre, mais donne « leur » dans un cas particulier, pas « les »."
+  },
+  "לראות": {
+   "traduction": "voir",
+   "redondante": true,
+   "raison": "Le mot « vue », dans « la personne ou la chose vue », exprime déjà le sens de « voir »."
+  },
+  "לפגוש": {
+   "traduction": "rencontrer",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens de « rencontrer » avec « rencontrée » et « ceux que tu rencontres »."
+  }
+ },
+ "declinaison:מול": {
+  "מול": {
+   "traduction": "en face de",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « en face de » dans « la personne en face de laquelle »."
+  }
+ },
+ "declinaison:אל": {
+  "Verbes de mouvement": {
+   "traduction": "vers moi, chez toi, chez nous…",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens de direction vers une personne et l’équivalent français « chez »."
+  },
+  "קרוב אל": {
+   "traduction": "proche de, près de",
+   "redondante": true,
+   "raison": "L’explication dit déjà « la personne dont tu es proche », équivalent de « proche de »."
+  },
+  "verbe + אל décliné": {
+   "traduction": "à moi, à toi, à lui… selon le verbe",
+   "redondante": false,
+   "raison": "L’explication décrit la construction et la déclinaison sans donner les équivalents « à moi, à toi, à lui »."
+  },
+  "להצטרף אל": {
+   "traduction": "se joindre à",
+   "redondante": true,
+   "raison": "« La personne ou le groupe que tu rejoins » exprime déjà le sens de « se joindre à »."
+  },
+  "Déclinaison de forme 2": {
+   "traduction": "des suffixes qui rappellent ceux des noms au pluriel",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement que les terminaisons rappellent celles des noms au pluriel."
+  }
+ },
+ "declinaison:עם": {
+  "איתי": {
+   "traduction": "avec moi",
+   "redondante": false,
+   "raison": "L'explication parle de quelqu'un qui t'accompagne, sans donner le sens « avec moi »."
+  },
+  "איתך": {
+   "traduction": "avec toi",
+   "redondante": false,
+   "raison": "L'explication donne « et toi ? », mais pas le sens « avec toi »."
+  },
+  "איתו": {
+   "traduction": "avec lui",
+   "redondante": false,
+   "raison": "L'explication précise le genre et l'usage, sans donner le sens « avec lui »."
+  },
+  "איתה": {
+   "traduction": "avec elle",
+   "redondante": false,
+   "raison": "L'explication décrit le féminin singulier et l'emploi avec « rester », sans donner directement le sens « avec elle »."
+  },
+  "איתנו": {
+   "traduction": "avec nous",
+   "redondante": false,
+   "raison": "L'explication décrit le groupe correspondant à « nous », mais ne donne pas le sens « avec nous »."
+  },
+  "איתם": {
+   "traduction": "avec eux",
+   "redondante": false,
+   "raison": "L'explication décrit le groupe et une relation possible, sans donner le sens « avec eux »."
+  },
+  "לדבר עם": {
+   "traduction": "parler avec, parler à",
+   "redondante": true,
+   "raison": "L'explication donne déjà le sens « parler avec » dans « avec qui tu parles »."
+  },
+  "להסכים עם": {
+   "traduction": "être d'accord avec",
+   "redondante": true,
+   "raison": "L'explication donne déjà le sens « être d'accord avec » dans « avec qui tu es d'accord »."
+  },
+  "איתכם / איתכן / איתן": {
+   "traduction": "avec vous / avec vous / avec elles",
+   "redondante": true,
+   "raison": "L'explication donne explicitement « avec vous » pour les deux premières formes et « avec elles » pour la troisième."
+  }
+ },
+ "declinaison:על": {
+  "על": {
+   "traduction": "sur, dessus",
+   "redondante": false,
+   "raison": "L’explication évoque un support ou une surface sans donner le sens « sur, dessus »."
+  },
+  "יש עליך / אין עליך": {
+   "traduction": "tu as sur toi / tu n’as pas sur toi",
+   "redondante": true,
+   "raison": "Porter quelque chose sur soi, ou non, exprime déjà le sens d’avoir ou de ne pas avoir sur soi."
+  },
+  "לחשוב על": {
+   "traduction": "penser à",
+   "redondante": true,
+   "raison": "L’expression « la personne ou la chose à laquelle tu penses » donne déjà le sens « penser à »."
+  },
+  "לדבר על": {
+   "traduction": "parler de",
+   "redondante": true,
+   "raison": "L’expression « la personne ou la chose dont on parle » donne déjà le sens « parler de »."
+  },
+  "לשמוע על": {
+   "traduction": "entendre parler de",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement le sens dans « de qui ou de quoi tu as entendu parler »."
+  },
+  "לסמוך על": {
+   "traduction": "compter sur, faire confiance à",
+   "redondante": true,
+   "raison": "L’expression « sur laquelle tu comptes » donne déjà le sens « compter sur », équivalent ici de « faire confiance à »."
+  },
+  "לצחוק על": {
+   "traduction": "se moquer de",
+   "redondante": true,
+   "raison": "L’explication donne explicitement la traduction « se moquer de »."
+  }
+ },
+ "declinaison:מ": {
+  "ממני": {
+   "traduction": "de moi ; que moi",
+   "redondante": false,
+   "raison": "L’explication donne « que moi », mais pas « de moi »."
+  },
+  "ממנו": {
+   "traduction": "de lui ; que lui",
+   "redondante": false,
+   "raison": "L’explication décrit la comparaison sans donner les sens « de lui » et « que lui »."
+  },
+  "מהם": {
+   "traduction": "d’eux ; d’entre eux",
+   "redondante": false,
+   "raison": "L’explication donne « d’entre eux », mais pas le sens plus général « d’eux »."
+  },
+  "ממנה": {
+   "traduction": "d’elle ; lui, à elle",
+   "redondante": false,
+   "raison": "L’explication décrit la personne à qui l’on demande, mais ne donne pas le sens « d’elle »."
+  },
+  "מאיתנו": {
+   "traduction": "de nous ; nous",
+   "redondante": false,
+   "raison": "L’explication donne « nous », mais pas « de nous »."
+  },
+  "מהן": {
+   "traduction": "d’elles",
+   "redondante": true,
+   "raison": "« Celles dont on se sépare », avec « se séparer de », restitue clairement le sens « d’elles »."
+  },
+  "להתחמק מ": {
+   "traduction": "éviter quelqu’un ; se dérober à",
+   "redondante": true,
+   "raison": "« La personne que l’on évite » donne clairement le sens « éviter quelqu’un », équivalent ici de « se dérober à »."
+  },
+  "ממך": {
+   "traduction": "de toi",
+   "redondante": false,
+   "raison": "L’explication donne « te » ou « à toi », mais pas « de toi »."
+  },
+  "מכם": {
+   "traduction": "de vous",
+   "redondante": false,
+   "raison": "L’explication précise à qui s’adresser avec cette forme, sans donner le sens « de vous »."
+  }
+ },
+ "declinaison:ל": {
+  "sans verbe : יש / אין + ל décliné": {
+   "traduction": "avoir, ne pas avoir",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « avoir » et « ne pas avoir »."
+  },
+  "sans verbe : sensation + ל décliné": {
+   "traduction": "avoir froid, avoir chaud, s’ennuyer…",
+   "redondante": false,
+   "raison": "L’explication décrit la construction sans donner les sens « avoir froid », « avoir chaud » ou « s’ennuyer »."
+  },
+  "בא לי / נמאס לי": {
+   "traduction": "j’ai envie / j’en ai assez",
+   "redondante": false,
+   "raison": "L’explication évoque l’envie et la lassitude sans traduire précisément chacune des deux expressions."
+  },
+  "complément du verbe : verbe + ל décliné": {
+   "traduction": "me, te, lui, nous, vous, leur…",
+   "redondante": false,
+   "raison": "L’explication donne une règle de construction sans reprendre les équivalents « me, te, lui, nous, vous, leur »."
+  },
+  "לומר ל / לתת ל": {
+   "traduction": "dire à / donner à",
+   "redondante": true,
+   "raison": "L’explication restitue les sens par « à qui tu parles » et « à qui tu donnes quelque chose »."
+  },
+  "לי, לך, לו, לה, לנו, לכם, לכן, להם, להן": {
+   "traduction": "à moi, à toi, à lui, à elle, à nous, à vous, à eux, à elles",
+   "redondante": false,
+   "raison": "L’explication donne les pronoms personnels, mais pas le sens « à moi, à toi… » avec la préposition « à »."
+  }
+ },
+ "declinaison:ב": {
+  "בו / בה / בהם / בהן": {
+   "traduction": "Dedans, dans lequel, dans laquelle, dans lesquels, dans lesquelles",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « dans lequel » et son emploi pour un lieu."
+  },
+  "verbe + ב décliné": {
+   "traduction": "Complément d’un verbe construit avec ב",
+   "redondante": true,
+   "raison": "L’explication décrit déjà le remplacement du complément d’un verbe construit avec ב."
+  },
+  "להשתמש ב": {
+   "traduction": "Utiliser, se servir de",
+   "redondante": true,
+   "raison": "L’explication donne explicitement le sens « utiliser »."
+  },
+  "להאמין ב": {
+   "traduction": "Croire en, avoir confiance en",
+   "redondante": true,
+   "raison": "L’explication exprime déjà la confiance en quelqu’un et le fait de croire en lui."
+  },
+  "להיתקל ב": {
+   "traduction": "Rencontrer, se heurter à, être confronté à",
+   "redondante": true,
+   "raison": "L’explication donne le sens « rencontrer » en parlant d’une personne, d’une chose ou d’une difficulté rencontrée."
+  },
+  "ב : forme 1": {
+   "traduction": "Les formes de ב avec un suffixe personnel",
+   "redondante": false,
+   "raison": "L’explication énumère les formes et compare leurs terminaisons sans préciser qu’elles comportent un suffixe personnel."
+  }
+ },
+ "declinaison:נגד": {
+  "נגד": {
+   "traduction": "contre",
+   "redondante": true,
+   "raison": "L’explication reprend « contre » dans « contre qui une guerre est menée »."
+  }
+ },
+ "declinaison:בגלל": {
+  "בגלל": {
+   "traduction": "à cause de",
+   "redondante": false,
+   "raison": "L’explication décrit le rôle causal de la forme, sans donner explicitement le sens « à cause de »."
+  }
+ },
+ "declinaison:מאחורי": {
+  "מאחורי": {
+   "traduction": "derrière",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « derrière » dans « une position derrière la personne »."
+  }
+ },
+ "declinaison:בשביל": {
+  "בשביל": {
+   "traduction": "pour, destiné à",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « pour, destiné à » avec « à qui quelque chose est destiné »."
+  },
+  "לעשות בשביל": {
+   "traduction": "faire pour",
+   "redondante": true,
+   "raison": "L’explication reprend le sens « faire pour » avec « pour qui tu fais quelque chose »."
+  }
+ },
+ "declinaison:כמו": {
+  "כמו": {
+   "traduction": "comme, aussi… que",
+   "redondante": false,
+   "raison": "L’explication reprend « aussi… que », mais ne donne pas explicitement le sens « comme »."
+  },
+  "אין כמוך": {
+   "traduction": "il n’y a personne comme toi",
+   "redondante": true,
+   "raison": "Présenter la personne comme « unique ou sans égale » exprime déjà qu’il n’y a personne comme elle."
+  },
+  "כמוהם / כמוהן": {
+   "traduction": "comme eux / comme elles",
+   "redondante": false,
+   "raison": "L’explication décrit les terminaisons et leur emploi sans donner le sens « comme eux / comme elles »."
+  }
+ },
+ "declinaison:אחרי": {
+  "אחרי": {
+   "traduction": "après, derrière",
+   "redondante": false,
+   "raison": "L’explication donne le sens « après », mais pas le sens « derrière »."
+  },
+  "ללכת אחרי": {
+   "traduction": "suivre, marcher derrière",
+   "redondante": true,
+   "raison": "« Tu suis quelqu’un en marchant » reprend le sens « suivre, marcher derrière »."
+  },
+  "לבוא אחרי": {
+   "traduction": "suivre, venir derrière",
+   "redondante": true,
+   "raison": "« Vient derrière une autre personne ou la suit » reprend les deux sens de la traduction."
+  }
+ },
+ "declinaison:לפני": {
+  "לפני": {
+   "traduction": "avant moi, avant toi…",
+   "redondante": false,
+   "raison": "L’explication décrit l’usage temporel de la forme déclinée sans donner les sens « avant moi, avant toi… »."
+  },
+  "יש מישהו לפניה": {
+   "traduction": "il y a quelqu’un avant elle / devant elle",
+   "redondante": true,
+   "raison": "L’explication indique déjà que quelqu’un se trouve devant une autre personne, donc avant elle dans la file."
+  }
+ },
+ "declinaison:בלי": {
+  "בלי / בלעדי־": {
+   "traduction": "sans",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « sans » dans « sans qui une action se déroule »."
+  },
+  "להסתדר בלעדי־": {
+   "traduction": "se débrouiller sans",
+   "redondante": true,
+   "raison": "L’explication reprend explicitement « se débrouiller sans quelqu’un »."
+  }
+ },
+ "declinaison:על יד": {
+  "על יד": {
+   "traduction": "à côté de",
+   "redondante": true,
+   "raison": "L’explication donne déjà le sens « à côté de », notamment avec « juste à côté »."
+  },
+  "לגור על יד": {
+   "traduction": "habiter à côté de",
+   "redondante": true,
+   "raison": "L’explication associe explicitement לגור (« habiter ») à « à côté de », donnant ainsi le sens complet."
+  }
+ },
+ "declinaison:בין": {
+  "בין": {
+   "traduction": "entre",
+   "redondante": true,
+   "raison": "L’explication donne explicitement le sens « entre » dans « entre plusieurs personnes »."
+  },
+  "ביני לבינה": {
+   "traduction": "entre elle et moi",
+   "redondante": false,
+   "raison": "L’explication décrit la construction sans préciser le sens « entre elle et moi »."
+  },
+  "Déclinaison hybride": {
+   "traduction": "des suffixes différents au singulier et au pluriel",
+   "redondante": true,
+   "raison": "L’explication indique deux modèles de déclinaison distincts au singulier et au pluriel, ce qui reprend le sens de la traduction."
+  }
+ },
+ "interrogatifs": {
+  "איפה · לאן · מאיפה": {
+   "traduction": "où, vers où, d'où",
+   "redondante": true,
+   "raison": "Le lieu où l'on est, la destination et la provenance donnent déjà les sens de « où », « vers où » et « d'où »."
+  },
+  "את מי": {
+   "traduction": "qui ? (complément direct)",
+   "redondante": false,
+   "raison": "L'explication décrit la construction du complément direct de personne sans donner la traduction « qui ? »."
+  },
+  "איזה / איזו / אילו + nom": {
+   "traduction": "quel, quelle, quels",
+   "redondante": false,
+   "raison": "L'explication donne les règles d'accord, mais pas le sens « quel, quelle, quels »."
+  },
+  "בן כמה / בת כמה": {
+   "traduction": "quel âge ?",
+   "redondante": true,
+   "raison": "« On demande l'âge » exprime clairement le sens de la question « quel âge ? »."
+  },
+  "préposition + כמה (+ זמן)": {
+   "traduction": "il y a combien de temps, au bout de combien, dans combien, en combien",
+   "redondante": false,
+   "raison": "Seul « au bout de » est explicité ; les indications de passé, de futur et de délai ne restituent pas toutes les traductions."
+  },
+  "מהו / מהי / מהם / מהן": {
+   "traduction": "quel est ? quelle est ? quels sont ? quelles sont ?",
+   "redondante": false,
+   "raison": "L'explication décrit la formation et l'emploi de ces formes sans donner leur traduction."
+  },
+  "ממתי · עד מתי · למתי": {
+   "traduction": "depuis quand, jusqu'à quand, pour quand",
+   "redondante": false,
+   "raison": "Les notions de départ, de limite et de date visée indiquent les usages sans expliciter les trois questions temporelles."
+  },
+  "בכמה · לכמה · עד כמה": {
+   "traduction": "pour combien, pour combien de, à quel point",
+   "redondante": false,
+   "raison": "« Pour combien de » est repris, mais les mentions d'un prix, d'un écart et d'un degré ne donnent pas les autres traductions."
+  }
+ }
+}

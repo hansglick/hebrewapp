@@ -100,7 +100,7 @@
    "לקפוץ",
    "לשמור"
   ],
-  "fiche": "recap:paal:present",
+  "fiche": "conjugaison:paal:present",
   "roles": [
    {
     "id": "verbe",
@@ -120,7 +120,7 @@
   "formes": [
    "איפה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -136,7 +136,7 @@
   "formes": [
    "מה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -152,7 +152,7 @@
   "formes": [
    "מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -213,7 +213,7 @@
   "formes": [
    "למי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -302,7 +302,7 @@
   "formes": [
    "מאיפה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -374,7 +374,7 @@
    "לוודא",
    "לנער"
   ],
-  "fiche": "recap:piel:present",
+  "fiche": "conjugaison:piel:present",
   "roles": [
    {
     "id": "verbe",
@@ -394,7 +394,7 @@
   "formes": [
    "לאן"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -850,7 +850,7 @@
    "להתייחס",
    "להתחייב"
   ],
-  "fiche": "recap:hitpael:present",
+  "fiche": "conjugaison:hitpael:present",
   "roles": [
    {
     "id": "verbe",
@@ -870,7 +870,7 @@
   "formes": [
    "עם מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1077,8 +1077,8 @@
    }
   ]
  },
- "preposition:ל": {
-  "type": "preposition",
+ "declinaison:ל": {
+  "type": "declinaison",
   "level": "0.08",
   "base": "ל",
   "fr": "à, pour",
@@ -1089,8 +1089,8 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
@@ -1248,7 +1248,7 @@
   "formes": [
    "את מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1282,7 +1282,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "אחרי, אחרי ש, אחר כך"
+    "libelle": "mot clé"
    },
    {
     "id": "suite",
@@ -1396,7 +1396,7 @@
   "formes": [
    "במה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1430,7 +1430,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "את"
+    "libelle": "mot clé"
    },
    {
     "id": "verbe",
@@ -1465,7 +1465,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "הכי"
+    "libelle": "mot clé"
    },
    {
     "id": "qualite",
@@ -1483,7 +1483,7 @@
    "איזה",
    "אילו"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1499,7 +1499,7 @@
   "formes": [
    "איך"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1515,7 +1515,7 @@
   "formes": [
    "כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1531,7 +1531,7 @@
   "formes": [
    "מתי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1735,23 +1735,6 @@
    }
   ]
  },
- "pronom_objet:ל": {
-  "type": "pronom_objet",
-  "level": "0.16",
-  "base": "ל",
-  "fr": "à, pour",
-  "fiche": "declinaison:ל",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
-   }
-  ]
- },
  "verbe:לבקר ב": {
   "type": "verbe",
   "level": "0.16",
@@ -1812,7 +1795,7 @@
   "roles": [
    {
     "id": "modal",
-    "libelle": "צריך, יכול"
+    "libelle": "mot clé"
    },
    {
     "id": "infinitif",
@@ -1828,7 +1811,7 @@
   "formes": [
    "למה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -1911,7 +1894,7 @@
    "להחזיק",
    "להקפיד"
   ],
-  "fiche": "recap:hifil:present",
+  "fiche": "conjugaison:hifil:present",
   "roles": [
    {
     "id": "verbe",
@@ -2162,6 +2145,40 @@
    }
   ]
  },
+ "declinaison:אל": {
+  "type": "declinaison",
+  "level": "0.22",
+  "base": "אל",
+  "fr": "vers, à",
+  "fiche": "declinaison:אל",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
+   }
+  ]
+ },
+ "declinaison:של": {
+  "type": "declinaison",
+  "level": "0.22",
+  "base": "של",
+  "fr": "de (appartenance)",
+  "fiche": "declinaison:של",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
+   }
+  ]
+ },
  "interrogatif:אל מי": {
   "type": "interrogatif",
   "level": "0.22",
@@ -2170,7 +2187,7 @@
   "formes": [
    "אל מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2188,45 +2205,11 @@
    "באיזה",
    "באילו"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
     "libelle": "cible de la question"
-   }
-  ]
- },
- "preposition:של": {
-  "type": "preposition",
-  "level": "0.22",
-  "base": "של",
-  "fr": "de (appartenance)",
-  "fiche": "declinaison:של",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
- "pronom_objet:אל": {
-  "type": "pronom_objet",
-  "level": "0.22",
-  "base": "אל",
-  "fr": "vers, à",
-  "fiche": "declinaison:אל",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -2260,7 +2243,7 @@
    },
    {
     "id": "ben",
-    "libelle": "בן, בת, בני, בנות"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -2273,7 +2256,7 @@
    "בן כמה",
    "בני כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2289,7 +2272,7 @@
   "formes": [
    "על יד איזה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2524,7 +2507,7 @@
   "formes": [
    "על מה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2572,7 +2555,7 @@
    "לאיזה",
    "לאיזו"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2589,7 +2572,7 @@
    "מאילו",
    "מאיזה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2605,7 +2588,7 @@
   "formes": [
    "ממי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -2667,7 +2650,7 @@
   "roles": [
    {
     "id": "kol",
-    "libelle": "כל"
+    "libelle": "mot clé"
    },
    {
     "id": "defini",
@@ -2705,7 +2688,7 @@
    "להיפרד",
    "להימנע"
   ],
-  "fiche": "recap:nifal:present",
+  "fiche": "conjugaison:nifal:present",
   "roles": [
    {
     "id": "verbe",
@@ -2725,7 +2708,7 @@
   "formes": [
    "עם אילו"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -3200,7 +3183,7 @@
   "roles": [
    {
     "id": "kedei",
-    "libelle": "כדי"
+    "libelle": "mot clé"
    },
    {
     "id": "infinitif",
@@ -3216,7 +3199,7 @@
   "formes": [
    "על איזו"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -3655,7 +3638,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "אפשר, אי אפשר"
+    "libelle": "mot clé"
    },
    {
     "id": "demande",
@@ -3977,7 +3960,7 @@
   "formes": [
    "עד לאן"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -3993,7 +3976,7 @@
   "formes": [
    "עם מה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -4335,6 +4318,23 @@
    }
   ]
  },
+ "declinaison:את": {
+  "type": "declinaison",
+  "level": "0.36",
+  "base": "את",
+  "fr": "marque du complément direct",
+  "fiche": "declinaison:את",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
+   }
+  ]
+ },
  "mot:אדום": {
   "type": "mot",
   "level": "0.36",
@@ -4363,23 +4363,6 @@
    }
   ]
  },
- "pronom_objet:את": {
-  "type": "pronom_objet",
-  "level": "0.36",
-  "base": "את",
-  "fr": "marque du complément direct",
-  "fiche": "declinaison:את",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
-   }
-  ]
- },
  "concept:0.37": {
   "type": "concept",
   "level": "0.37",
@@ -4390,6 +4373,23 @@
    {
     "id": "mots",
     "libelle": "mots du concept"
+   }
+  ]
+ },
+ "declinaison:ב": {
+  "type": "declinaison",
+  "level": "0.37",
+  "base": "ב",
+  "fr": "dans, en, à",
+  "fiche": "declinaison:ב",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
@@ -4446,23 +4446,6 @@
    {
     "id": "forme",
     "libelle": "mot"
-   }
-  ]
- },
- "pronom_objet:ב": {
-  "type": "pronom_objet",
-  "level": "0.37",
-  "base": "ב",
-  "fr": "dans, en, à",
-  "fiche": "declinaison:ב",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -4543,7 +4526,7 @@
   "roles": [
    {
     "id": "comparatif",
-    "libelle": "יותר, פחות"
+    "libelle": "mot clé"
    },
    {
     "id": "qualite",
@@ -4568,7 +4551,7 @@
   "roles": [
    {
     "id": "exces",
-    "libelle": "מדי, יותר מדי"
+    "libelle": "mot clé"
    },
    {
     "id": "qualite",
@@ -4603,7 +4586,7 @@
   "roles": [
    {
     "id": "karov",
-    "libelle": "קרוב, רחוק"
+    "libelle": "mot clé"
    },
    {
     "id": "lieu",
@@ -4619,7 +4602,7 @@
   "formes": [
    "ממה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -4695,11 +4678,28 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "לבקש, לשאול"
+    "libelle": "mot clé"
    },
    {
     "id": "complement",
     "libelle": "à qui l'on demande"
+   }
+  ]
+ },
+ "declinaison:מ": {
+  "type": "declinaison",
+  "level": "0.40",
+  "base": "מ",
+  "fr": "de, depuis, que",
+  "fiche": "declinaison:מ",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
@@ -4714,40 +4714,6 @@
    {
     "id": "forme",
     "libelle": "mot"
-   }
-  ]
- },
- "preposition:מ": {
-  "type": "preposition",
-  "level": "0.40",
-  "base": "מ",
-  "fr": "de, depuis, que",
-  "fiche": "declinaison:מ",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
- "pronom_objet:מ": {
-  "type": "pronom_objet",
-  "level": "0.40",
-  "base": "מ",
-  "fr": "de, depuis, que",
-  "fiche": "declinaison:מ",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -5016,7 +4982,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "כדאי, לא כדאי"
+    "libelle": "mot clé"
    },
    {
     "id": "destinataire",
@@ -5025,6 +4991,23 @@
    {
     "id": "conseil",
     "libelle": "le conseil (infinitif)"
+   }
+  ]
+ },
+ "declinaison:עם": {
+  "type": "declinaison",
+  "level": "0.42",
+  "base": "עם",
+  "fr": "avec",
+  "fiche": "declinaison:עם",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
@@ -5224,23 +5207,6 @@
    }
   ]
  },
- "preposition:עם": {
-  "type": "preposition",
-  "level": "0.42",
-  "base": "עם",
-  "fr": "avec",
-  "fiche": "declinaison:עם",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
  "verbe:לחשוב על": {
   "type": "verbe",
   "level": "0.42",
@@ -5255,23 +5221,6 @@
    {
     "id": "verbe",
     "libelle": "verbe"
-   }
-  ]
- },
- "pronom_objet:עם": {
-  "type": "pronom_objet",
-  "level": "0.43",
-  "base": "עם",
-  "fr": "avec",
-  "fiche": "declinaison:עם",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -5601,7 +5550,7 @@
    "לחדול",
    "לבלוע"
   ],
-  "fiche": "recap:paal:passe",
+  "fiche": "conjugaison:paal:passe",
   "roles": [
    {
     "id": "verbe",
@@ -5621,7 +5570,7 @@
   "formes": [
    "על יד מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -5744,7 +5693,7 @@
    "להשקיע",
    "להפנות"
   ],
-  "fiche": "recap:hifil:passe",
+  "fiche": "conjugaison:hifil:passe",
   "roles": [
    {
     "id": "verbe",
@@ -5905,7 +5854,7 @@
   "roles": [
    {
     "id": "etat",
-    "libelle": "פנוי, תפוס, עסוק"
+    "libelle": "mot clé"
    },
    {
     "id": "sujet",
@@ -5921,7 +5870,7 @@
   "formes": [
    "על שם מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -6263,23 +6212,6 @@
    }
   ]
  },
- "preposition:אל": {
-  "type": "preposition",
-  "level": "1.03",
-  "base": "אל",
-  "fr": "vers, à",
-  "fiche": "declinaison:אל",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
  "verbe:לבוא אל": {
   "type": "verbe",
   "level": "1.03",
@@ -6408,7 +6340,7 @@
   "roles": [
    {
     "id": "modal",
-    "libelle": "עלול"
+    "libelle": "mot clé"
    },
    {
     "id": "infinitif",
@@ -6580,7 +6512,7 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "לזכור, להיזכר, להזכיר"
+    "libelle": "mot clé"
    },
    {
     "id": "complement",
@@ -6769,7 +6701,7 @@
   "roles": [
    {
     "id": "etre",
-    "libelle": "היה, הייתה, היו, יהיה…"
+    "libelle": "mot clé"
    },
    {
     "id": "possesseur",
@@ -6794,7 +6726,7 @@
    },
    {
     "id": "modal",
-    "libelle": "צריך"
+    "libelle": "verbe modal"
    },
    {
     "id": "infinitif",
@@ -6870,7 +6802,7 @@
    "לנער",
    "לוודא"
   ],
-  "fiche": "recap:piel:passe",
+  "fiche": "conjugaison:piel:passe",
   "roles": [
    {
     "id": "verbe",
@@ -7177,7 +7109,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "במשך, ב, בזמן ש"
+    "libelle": "mot clé"
    },
    {
     "id": "duree",
@@ -7241,24 +7173,8 @@
    }
   ]
  },
- "interrogatif:אצל מי": {
-  "type": "interrogatif",
-  "level": "1.12",
-  "he": "אצל מי",
-  "fr": "chez qui ?",
-  "formes": [
-   "אצל מי"
-  ],
-  "fiche": "interrogatifs",
-  "roles": [
-   {
-    "id": "cible",
-    "libelle": "cible de la question"
-   }
-  ]
- },
- "preposition:אצל": {
-  "type": "preposition",
+ "declinaison:אצל": {
+  "type": "declinaison",
   "level": "1.12",
   "base": "אצל",
   "fr": "chez",
@@ -7269,8 +7185,24 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
+   }
+  ]
+ },
+ "interrogatif:אצל מי": {
+  "type": "interrogatif",
+  "level": "1.12",
+  "he": "אצל מי",
+  "fr": "chez qui ?",
+  "formes": [
+   "אצל מי"
+  ],
+  "fiche": "interrogatif",
+  "roles": [
+   {
+    "id": "cible",
+    "libelle": "cible de la question"
    }
   ]
  },
@@ -7350,7 +7282,7 @@
   "formes": [
    "על מי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -7541,6 +7473,23 @@
    }
   ]
  },
+ "declinaison:על": {
+  "type": "declinaison",
+  "level": "1.14",
+  "base": "על",
+  "fr": "sur, au sujet de",
+  "fiche": "declinaison:על",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
+   }
+  ]
+ },
  "mot:אישה": {
   "type": "mot",
   "level": "1.14",
@@ -7552,40 +7501,6 @@
    {
     "id": "forme",
     "libelle": "mot"
-   }
-  ]
- },
- "preposition:על": {
-  "type": "preposition",
-  "level": "1.14",
-  "base": "על",
-  "fr": "sur, au sujet de",
-  "fiche": "declinaison:על",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
- "pronom_objet:על": {
-  "type": "pronom_objet",
-  "level": "1.14",
-  "base": "על",
-  "fr": "sur, au sujet de",
-  "fiche": "declinaison:על",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -7716,7 +7631,7 @@
   "formes": [
    "בכמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -7936,7 +7851,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "לפני, כבר, מאז"
+    "libelle": "mot clé"
    },
    {
     "id": "duree",
@@ -7952,7 +7867,7 @@
   "formes": [
    "לפני כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -8171,7 +8086,7 @@
   "formes": [
    "במי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -8187,7 +8102,7 @@
   "formes": [
    "ממתי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -8322,7 +8237,7 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "כואב, כאב…"
+    "libelle": "mot clé"
    },
    {
     "id": "personne",
@@ -8391,11 +8306,11 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "לסבול"
+    "libelle": "mot clé"
    },
    {
     "id": "preposition",
-    "libelle": "מ ou את"
+    "libelle": "préposition"
    },
    {
     "id": "complement",
@@ -8442,7 +8357,7 @@
    "להבין",
    "להוריד"
   ],
-  "fiche": "recap:hifil:futur",
+  "fiche": "conjugaison:hifil:futur",
   "roles": [
    {
     "id": "verbe",
@@ -8556,7 +8471,7 @@
    "לנשוך",
    "לקרות"
   ],
-  "fiche": "recap:paal:futur",
+  "fiche": "conjugaison:paal:futur",
   "roles": [
    {
     "id": "verbe",
@@ -8726,7 +8641,7 @@
   "roles": [
    {
     "id": "shaa",
-    "libelle": "השעה"
+    "libelle": "mot clé"
    },
    {
     "id": "heure",
@@ -8750,7 +8665,7 @@
   "formes": [
    "עד מתי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -8806,7 +8721,7 @@
    "להישבע",
    "להיעלם"
   ],
-  "fiche": "recap:nifal:futur",
+  "fiche": "conjugaison:nifal:futur",
   "roles": [
    {
     "id": "verbe",
@@ -8858,7 +8773,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "נמאס"
+    "libelle": "mot clé"
    },
    {
     "id": "personne",
@@ -8918,7 +8833,7 @@
    "להתרסק",
    "להשתגע"
   ],
-  "fiche": "recap:hitpael:passe",
+  "fiche": "conjugaison:hitpael:passe",
   "roles": [
    {
     "id": "verbe",
@@ -9099,7 +9014,7 @@
    "להישבע",
    "להינעל"
   ],
-  "fiche": "recap:nifal:passe",
+  "fiche": "conjugaison:nifal:passe",
   "roles": [
    {
     "id": "verbe",
@@ -9119,7 +9034,7 @@
   "formes": [
    "אחרי כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -9254,7 +9169,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "להצליח, תוך"
+    "libelle": "mot clé"
    },
    {
     "id": "suite",
@@ -9270,7 +9185,7 @@
   "formes": [
    "בתוך כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -9514,25 +9429,8 @@
    }
   ]
  },
- "preposition:ב": {
-  "type": "preposition",
-  "level": "1.28",
-  "base": "ב",
-  "fr": "dans, en, à",
-  "fiche": "declinaison:ב",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
- "preposition:בגלל": {
-  "type": "preposition",
+ "declinaison:בגלל": {
+  "type": "declinaison",
   "level": "1.28",
   "base": "בגלל",
   "fr": "à cause de",
@@ -9543,13 +9441,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:בשביל": {
-  "type": "preposition",
+ "declinaison:בשביל": {
+  "type": "declinaison",
   "level": "1.28",
   "base": "בשביל",
   "fr": "pour",
@@ -9560,13 +9458,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:כמו": {
-  "type": "preposition",
+ "declinaison:כמו": {
+  "type": "declinaison",
   "level": "1.28",
   "base": "כמו",
   "fr": "comme",
@@ -9577,13 +9475,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:מול": {
-  "type": "preposition",
+ "declinaison:מול": {
+  "type": "declinaison",
   "level": "1.28",
   "base": "מול",
   "fr": "en face de",
@@ -9594,13 +9492,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:על יד": {
-  "type": "preposition",
+ "declinaison:על יד": {
+  "type": "declinaison",
   "level": "1.28",
   "base": "על יד",
   "fr": "à côté de",
@@ -9611,8 +9509,8 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
@@ -9684,8 +9582,8 @@
    }
   ]
  },
- "preposition:אחרי": {
-  "type": "preposition",
+ "declinaison:אחרי": {
+  "type": "declinaison",
   "level": "1.29",
   "base": "אחרי",
   "fr": "après",
@@ -9696,13 +9594,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:בין": {
-  "type": "preposition",
+ "declinaison:בין": {
+  "type": "declinaison",
   "level": "1.29",
   "base": "בין",
   "fr": "entre",
@@ -9713,13 +9611,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:בלי": {
-  "type": "preposition",
+ "declinaison:בלי": {
+  "type": "declinaison",
   "level": "1.29",
   "base": "בלי",
   "fr": "sans",
@@ -9730,13 +9628,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:לפני": {
-  "type": "preposition",
+ "declinaison:לפני": {
+  "type": "declinaison",
   "level": "1.29",
   "base": "לפני",
   "fr": "avant, devant",
@@ -9747,13 +9645,13 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
- "preposition:מאחורי": {
-  "type": "preposition",
+ "declinaison:מאחורי": {
+  "type": "declinaison",
   "level": "1.29",
   "base": "מאחורי",
   "fr": "derrière",
@@ -9764,25 +9662,8 @@
     "libelle": "forme déclinée"
    },
    {
-    "id": "mot_associe",
-    "libelle": "mot associé"
-   }
-  ]
- },
- "pronom_objet:אחרי": {
-  "type": "pronom_objet",
-  "level": "1.29",
-  "base": "אחרי",
-  "fr": "après",
-  "fiche": "declinaison:אחרי",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
+    "id": "mot_lie",
+    "libelle": "mot lié"
    }
   ]
  },
@@ -9829,7 +9710,7 @@
   "roles": [
    {
     "id": "modal",
-    "libelle": "אמור"
+    "libelle": "mot clé"
    },
    {
     "id": "infinitif",
@@ -9890,23 +9771,6 @@
    {
     "id": "forme",
     "libelle": "mot"
-   }
-  ]
- },
- "pronom_objet:בלי": {
-  "type": "pronom_objet",
-  "level": "1.30",
-  "base": "בלי",
-  "fr": "sans",
-  "fiche": "declinaison:בלי",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -10117,7 +9981,7 @@
    "מהם",
    "מהן"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -10320,7 +10184,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "תלוי"
+    "libelle": "mot clé"
    },
    {
     "id": "dependance",
@@ -10649,7 +10513,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "אותו, אותה, אותם, אותן"
+    "libelle": "mot clé"
    },
    {
     "id": "nom",
@@ -10683,7 +10547,7 @@
   "roles": [
    {
     "id": "adjectif",
-    "libelle": "מתאים"
+    "libelle": "mot clé"
    },
    {
     "id": "sujet",
@@ -11148,7 +11012,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "כבר לא, לעצור, להפסיק"
+    "libelle": "mot clé"
    },
    {
     "id": "action",
@@ -11164,7 +11028,7 @@
   "formes": [
    "עד איפה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -11521,7 +11385,7 @@
   "roles": [
    {
     "id": "mot",
-    "libelle": "בפנים, בחוץ, פנימה, החוצה"
+    "libelle": "mot clé"
    },
    {
     "id": "verbe",
@@ -11931,7 +11795,7 @@
   "formes": [
    "בעוד כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -12076,7 +11940,7 @@
    "לתאר",
    "לקבל"
   ],
-  "fiche": "recap:imperatif",
+  "fiche": "conjugaison:imperatif",
   "roles": [
    {
     "id": "verbe",
@@ -12131,7 +11995,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "אל"
+    "libelle": "mot clé"
    },
    {
     "id": "verbe",
@@ -12148,7 +12012,7 @@
   "roles": [
    {
     "id": "adjectif",
-    "libelle": "חסר"
+    "libelle": "mot clé"
    },
    {
     "id": "manque",
@@ -12325,7 +12189,7 @@
    "לקרר",
    "לנער"
   ],
-  "fiche": "recap:piel:futur",
+  "fiche": "conjugaison:piel:futur",
   "roles": [
    {
     "id": "verbe",
@@ -12694,7 +12558,7 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "להגיד, לומר"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -12946,7 +12810,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "בסוף, סוף סוף"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -12959,7 +12823,7 @@
   "roles": [
    {
     "id": "mot",
-    "libelle": "מדינה, ארץ"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -12972,7 +12836,7 @@
   "roles": [
    {
     "id": "formule",
-    "libelle": "תעשה לי טובה"
+    "libelle": "mot clé"
    },
    {
     "id": "service",
@@ -13052,7 +12916,7 @@
    "אחרי איזו",
    "אחרי אילו"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -13069,7 +12933,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "להספיק, מספיק"
+    "libelle": "mot clé"
    },
    {
     "id": "suite",
@@ -13165,7 +13029,7 @@
   "roles": [
    {
     "id": "modal",
-    "libelle": "חייב"
+    "libelle": "mot clé"
    },
    {
     "id": "infinitif",
@@ -13173,7 +13037,7 @@
    },
    {
     "id": "etre",
-    "libelle": "להיות"
+    "libelle": "verbe להיות"
    }
   ]
  },
@@ -13186,11 +13050,11 @@
   "roles": [
    {
     "id": "af_ehad",
-    "libelle": "אף אחד"
+    "libelle": "mot clé"
    },
    {
     "id": "negation",
-    "libelle": "לא"
+    "libelle": "négation"
    }
   ]
  },
@@ -13238,7 +13102,7 @@
    "להתפנק",
    "להסתובב"
   ],
-  "fiche": "recap:hitpael:futur",
+  "fiche": "conjugaison:hitpael:futur",
   "roles": [
    {
     "id": "verbe",
@@ -13324,7 +13188,7 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "למצוא חן"
+    "libelle": "mot clé"
    },
    {
     "id": "beeinei",
@@ -13361,7 +13225,7 @@
   "formes": [
    "למתי"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -13443,7 +13307,7 @@
   "roles": [
    {
     "id": "modal",
-    "libelle": "עשוי, אמור, עלול"
+    "libelle": "mot clé"
    },
    {
     "id": "infinitif",
@@ -13460,7 +13324,7 @@
   "roles": [
    {
     "id": "un",
-    "libelle": "אחד, אחת"
+    "libelle": "mot clé"
    },
    {
     "id": "preposition",
@@ -13468,7 +13332,7 @@
    },
    {
     "id": "autre",
-    "libelle": "השני, השנייה"
+    "libelle": "l'autre"
    }
   ]
  },
@@ -13630,7 +13494,7 @@
   "roles": [
    {
     "id": "relatif",
-    "libelle": "ש"
+    "libelle": "mot clé"
    },
    {
     "id": "rappel",
@@ -13963,7 +13827,7 @@
   "formes": [
    "לכמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -14206,11 +14070,11 @@
   "roles": [
    {
     "id": "kekhol",
-    "libelle": "ככל ש, ככל האפשר"
+    "libelle": "mot clé"
    },
    {
     "id": "kakha",
-    "libelle": "ככה"
+    "libelle": "second mot clé"
    }
   ]
  },
@@ -14397,7 +14261,7 @@
   "roles": [
    {
     "id": "adjectif",
-    "libelle": "נוח"
+    "libelle": "mot clé"
    },
    {
     "id": "personne",
@@ -14533,7 +14397,7 @@
    "לתקן",
    "לצמצם"
   ],
-  "fiche": "recap:pual:futur",
+  "fiche": "conjugaison:pual:futur",
   "roles": [
    {
     "id": "verbe",
@@ -14567,7 +14431,7 @@
    "לחשמל",
    "לטשטש"
   ],
-  "fiche": "recap:pual:passe",
+  "fiche": "conjugaison:pual:passe",
   "roles": [
    {
     "id": "verbe",
@@ -14587,7 +14451,7 @@
   "verbes": [
    "לצלם"
   ],
-  "fiche": "recap:pual:present",
+  "fiche": "conjugaison:pual:present",
   "roles": [
    {
     "id": "verbe",
@@ -15095,7 +14959,7 @@
    "להפתיע",
    "להרשות"
   ],
-  "fiche": "recap:houfal:futur",
+  "fiche": "conjugaison:houfal:futur",
   "roles": [
    {
     "id": "verbe",
@@ -15130,7 +14994,7 @@
    "להשמיד",
    "להכריז"
   ],
-  "fiche": "recap:houfal:passe",
+  "fiche": "conjugaison:houfal:passe",
   "roles": [
    {
     "id": "verbe",
@@ -15153,7 +15017,7 @@
    "להזכיר",
    "להציג"
   ],
-  "fiche": "recap:houfal:present",
+  "fiche": "conjugaison:houfal:present",
   "roles": [
    {
     "id": "verbe",
@@ -15326,7 +15190,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "ב + nom d'action, תוך כדי, בזמן ש, כש"
+    "libelle": "mot clé"
    },
    {
     "id": "action",
@@ -15343,7 +15207,7 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "נהיה, להפוך ל"
+    "libelle": "mot clé"
    },
    {
     "id": "attribut",
@@ -15498,7 +15362,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "לגרום, באשמת"
+    "libelle": "mot clé"
    },
    {
     "id": "personne",
@@ -15653,7 +15517,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "יש חשק, בא, מתחשק"
+    "libelle": "mot clé"
    },
    {
     "id": "personne",
@@ -15760,7 +15624,7 @@
   "formes": [
    "עד כמה"
   ],
-  "fiche": "interrogatifs",
+  "fiche": "interrogatif",
   "roles": [
    {
     "id": "cible",
@@ -15777,7 +15641,7 @@
   "roles": [
    {
     "id": "expression",
-    "libelle": "ללכת לאיבוד"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -15790,7 +15654,7 @@
   "roles": [
    {
     "id": "expression",
-    "libelle": "לנשום לרווחה"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -16002,23 +15866,6 @@
    {
     "id": "forme",
     "libelle": "mot"
-   }
-  ]
- },
- "pronom_objet:בשביל": {
-  "type": "pronom_objet",
-  "level": "2.48",
-  "base": "בשביל",
-  "fr": "pour",
-  "fiche": "declinaison:בשביל",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "pronom objet"
-   },
-   {
-    "id": "verbe",
-    "libelle": "verbe complété"
    }
   ]
  },
@@ -16542,7 +16389,7 @@
   "roles": [
    {
     "id": "verbe",
-    "libelle": "לחלק, לחלוק, לשתף"
+    "libelle": "mot clé"
    },
    {
     "id": "complement",
@@ -17051,6 +16898,23 @@
    }
   ]
  },
+ "declinaison:נגד": {
+  "type": "declinaison",
+  "level": "3.05",
+  "base": "נגד",
+  "fr": "contre",
+  "fiche": "declinaison:נגד",
+  "roles": [
+   {
+    "id": "forme",
+    "libelle": "forme déclinée"
+   },
+   {
+    "id": "mot_lie",
+    "libelle": "mot lié"
+   }
+  ]
+ },
  "mot:אויב": {
   "type": "mot",
   "level": "3.05",
@@ -17216,23 +17080,6 @@
    {
     "id": "forme",
     "libelle": "mot"
-   }
-  ]
- },
- "preposition:נגד": {
-  "type": "preposition",
-  "level": "3.05",
-  "base": "נגד",
-  "fr": "contre",
-  "fiche": "declinaison:נגד",
-  "roles": [
-   {
-    "id": "forme",
-    "libelle": "forme déclinée"
-   },
-   {
-    "id": "mot_associe",
-    "libelle": "mot associé"
    }
   ]
  },
@@ -17993,7 +17840,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "ה"
+    "libelle": "mot clé"
    },
    {
     "id": "participe",
@@ -18188,7 +18035,7 @@
   "roles": [
    {
     "id": "mot",
-    "libelle": "בול, כולה, קטע"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -18402,7 +18249,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "אי"
+    "libelle": "mot clé"
    },
    {
     "id": "nom",
@@ -18787,7 +18634,7 @@
   "roles": [
    {
     "id": "mot",
-    "libelle": "להתחייב, התחייבות, לחייב, חיוב"
+    "libelle": "mot clé"
    }
   ]
  },
@@ -18890,7 +18737,7 @@
   "roles": [
    {
     "id": "marqueur",
-    "libelle": "תת"
+    "libelle": "mot clé"
    },
    {
     "id": "nom",

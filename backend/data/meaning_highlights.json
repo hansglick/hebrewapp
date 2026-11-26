@@ -1,0 +1,578 @@
+{
+ "concept:0.48": {
+  "אף פעם": [
+   "jamais"
+  ],
+  "כלום / שום דבר": [
+   "rien"
+  ]
+ },
+ "declinaison:עם": {
+  "לדבר עם": [
+   "avec qui tu parles"
+  ],
+  "להסכים עם": [
+   "avec qui tu es d'accord"
+  ],
+  "איתכם / איתכן / איתן": [
+   "avec vous",
+   "avec elles"
+  ]
+ },
+ "concept:0.39": {
+  "קרוב ל": [
+   "près de"
+  ],
+  "רחוק מ": [
+   "loin du"
+  ]
+ },
+ "concept:0.33b": {
+  "אפשר": [
+   "On peut",
+   "Peut-on",
+   "on peut"
+  ]
+ },
+ "concept:0.40b": {
+  "לשאול": [
+   "poser une question",
+   "demander une information"
+  ]
+ },
+ "declinaison:ל": {
+  "sans verbe : יש / אין + ל décliné": [
+   "avoir",
+   "ne pas avoir"
+  ],
+  "לומר ל / לתת ל": [
+   "à qui tu parles",
+   "à qui tu donnes"
+  ]
+ },
+ "declinaison:את": {
+  "לראות": [
+   "vue"
+  ],
+  "לפגוש": [
+   "rencontrée",
+   "rencontres"
+  ]
+ },
+ "declinaison:מ": {
+  "מהן": [
+   "celles dont on se sépare"
+  ],
+  "להתחמק מ": [
+   "la personne que l’on évite"
+  ]
+ },
+ "concept:0.19": {
+  "אחד / אחת": [
+   "Un"
+  ],
+  "שני / שתי": [
+   "deux"
+  ],
+  "מאות": [
+   "centaines"
+  ],
+  "אלפים": [
+   "milliers"
+  ],
+  "מאתיים / אלפיים": [
+   "200",
+   "2000"
+  ]
+ },
+ "concept:0.38b": {
+  "מדי": [
+   "l’excès"
+  ]
+ },
+ "concept:0.17": {
+  "צריך": [
+   "obligation",
+   "besoin"
+  ],
+  "יכול": [
+   "capacité",
+   "possibilité"
+  ],
+  "צריך sans sujet": [
+   "il faut"
+  ]
+ },
+ "interrogatifs": {
+  "איפה · לאן · מאיפה": [
+   "lieu où l'on est",
+   "destination",
+   "provenance"
+  ],
+  "בן כמה / בת כמה": [
+   "demande l'âge"
+  ]
+ },
+ "concept:0.28": {
+  "כל": [
+   "chaque"
+  ]
+ },
+ "concept:1.02": {
+  "ה": [
+   "féminin singulier"
+  ],
+  "ים": [
+   "masculin pluriel"
+  ],
+  "ות": [
+   "féminin pluriel"
+  ]
+ },
+ "declinaison:אל": {
+  "Verbes de mouvement": [
+   "vers qui tu te diriges",
+   "chez"
+  ],
+  "קרוב אל": [
+   "dont tu es proche"
+  ],
+  "להצטרף אל": [
+   "tu rejoins"
+  ],
+  "Déclinaison de forme 2": [
+   "les terminaisons rappellent celles des noms au pluriel"
+  ]
+ },
+ "concept:1.04": {
+  "עלול": [
+   "un risque"
+  ]
+ },
+ "concept:1.07": {
+  "לזכור": [
+   "garder une information en mémoire"
+  ],
+  "להיזכר": [
+   "un souvenir revient à l'esprit"
+  ],
+  "להזכיר": [
+   "faire revenir une information dans la mémoire de quelqu'un"
+  ]
+ },
+ "concept:1.11b": {
+  "בזמן ש": [
+   "en même temps qu’une autre"
+  ]
+ },
+ "concept:1.19": {
+  "פועל": [
+   "passif"
+  ]
+ },
+ "concept:1.01": {
+  "עסוק": [
+   "occupée par une tâche"
+  ],
+  "תפוס": [
+   "déjà occupés",
+   "le temps est déjà réservé"
+  ],
+  "פנוי": [
+   "a du temps",
+   "n'est pas occupé"
+  ]
+ },
+ "declinaison:ב": {
+  "בו / בה / בהם / בהן": [
+   "où",
+   "dans lequel"
+  ],
+  "verbe + ב décliné": [
+   "son complément"
+  ],
+  "להשתמש ב": [
+   "utiliser"
+  ],
+  "להאמין ב": [
+   "confiance en quelqu’un",
+   "en qui tu crois"
+  ],
+  "להיתקל ב": [
+   "rencontrée"
+  ]
+ },
+ "concept:1.21": {
+  "לסבול מ־": [
+   "ce dont une personne souffre"
+  ],
+  "לסבול את": [
+   "supporte une personne ou une chose"
+  ]
+ },
+ "concept:1.40": {
+  "הביתה": [
+   "vers la maison"
+  ],
+  "שמה": [
+   "vers là-bas"
+  ]
+ },
+ "concept:1.34b": {
+  "ליום": [
+   "à une journée"
+  ],
+  "לשנה": [
+   "à une année"
+  ]
+ },
+ "concept:1.27": {
+  "להצליח": [
+   "parvenir à"
+  ],
+  "תוך": [
+   "avant la fin de ce délai",
+   "au plus tard à son terme"
+  ]
+ },
+ "concept:1.43": {
+  "בפנים": [
+   "à l'intérieur"
+  ],
+  "בחוץ": [
+   "à l'extérieur"
+  ],
+  "פנימה": [
+   "vers l'intérieur"
+  ],
+  "החוצה": [
+   "vers l'extérieur"
+  ]
+ },
+ "concept:1.34a": {
+  "תלוי": [
+   "cela dépend"
+  ],
+  "תלוי ב": [
+   "de quoi ou de qui cela dépend"
+  ]
+ },
+ "concept:1.24": {
+  "נמאס": [
+   "lassitude"
+  ],
+  "נמאס ל...": [
+   "ressent la lassitude"
+  ]
+ },
+ "concept:1.22": {
+  "וחמישה / ועשרה": [
+   "ajouter cinq ou dix"
+  ],
+  "חמישה ל־": [
+   "moins cinq"
+  ]
+ },
+ "concept:1.41": {
+  "כבר לא": [
+   "ne l'est plus"
+  ],
+  "לעצור": [
+   "l'arrêt"
+  ],
+  "להפסיק": [
+   "l'interruption",
+   "la fin"
+  ]
+ },
+ "declinaison:מול": {
+  "מול": [
+   "en face de"
+  ]
+ },
+ "declinaison:נגד": {
+  "נגד": [
+   "contre"
+  ]
+ },
+ "declinaison:כמו": {
+  "אין כמוך": [
+   "unique",
+   "sans égale"
+  ]
+ },
+ "declinaison:בשביל": {
+  "בשביל": [
+   "destinataire d’une chose",
+   "à qui quelque chose est destiné"
+  ],
+  "לעשות בשביל": [
+   "pour qui tu fais quelque chose"
+  ]
+ },
+ "declinaison:אצל": {
+  "אצל": [
+   "chez quelqu’un"
+  ],
+  "Pas de mouvement vers quelqu’un": [
+   "chez cette personne",
+   "la direction du déplacement"
+  ]
+ },
+ "declinaison:לפני": {
+  "יש מישהו לפניה": [
+   "devant une autre personne",
+   "avant elle"
+  ]
+ },
+ "declinaison:מאחורי": {
+  "מאחורי": [
+   "derrière"
+  ]
+ },
+ "declinaison:על": {
+  "יש עליך / אין עליך": [
+   "porte quelque chose sur elle, ou non"
+  ],
+  "לחשוב על": [
+   "à laquelle tu penses"
+  ],
+  "לדבר על": [
+   "dont on parle"
+  ],
+  "לשמוע על": [
+   "de quoi tu as entendu parler"
+  ],
+  "לסמוך על": [
+   "sur laquelle tu comptes"
+  ],
+  "לצחוק על": [
+   "se moquer de"
+  ]
+ },
+ "declinaison:בלי": {
+  "בלי / בלעדי־": [
+   "sans"
+  ],
+  "להסתדר בלעדי־": [
+   "se débrouiller sans"
+  ]
+ },
+ "declinaison:אחרי": {
+  "ללכת אחרי": [
+   "suis quelqu’un en marchant"
+  ],
+  "לבוא אחרי": [
+   "vient derrière",
+   "suit"
+  ]
+ },
+ "concept:2.17b": {
+  "ארץ": [
+   "pays",
+   "terre"
+  ]
+ },
+ "concept:2.11": {
+  "שנינו / שתינו": [
+   "nous deux"
+  ]
+ },
+ "declinaison:בין": {
+  "בין": [
+   "entre"
+  ],
+  "Déclinaison hybride": [
+   "« forme 1 » au singulier et « forme 2 » au pluriel"
+  ]
+ },
+ "concept:2.25a": {
+  "עשוי": [
+   "possible"
+  ],
+  "אמור": [
+   "prévue ou attendue"
+  ],
+  "עלול": [
+   "possibilité généralement négative ou indésirable"
+  ]
+ },
+ "concept:2.26": {
+  "ש... עליו / עליה": [
+   "dont"
+  ]
+ },
+ "concept:2.32": {
+  "לעצמי": [
+   "pour lui-même"
+  ],
+  "בעצמי": [
+   "lui-même",
+   "sans aide"
+  ],
+  "בטוח בעצמו": [
+   "confiance en soi"
+  ]
+ },
+ "concept:2.21a": {
+  "חייב": [
+   "obligation"
+  ]
+ },
+ "concept:2.33": {
+  "ככל האפשר": [
+   "dans la mesure du possible"
+  ]
+ },
+ "concept:2.05b": {
+  "חסר": [
+   "manque",
+   "masculin singulier"
+  ],
+  "חסרה": [
+   "manque",
+   "féminin singulier"
+  ],
+  "חסרים": [
+   "manque",
+   "masculin pluriel"
+  ],
+  "חסרות": [
+   "manque",
+   "féminin pluriel"
+  ]
+ },
+ "concept:2.22": {
+  "למצוא חן בעיני": [
+   "plaît"
+  ]
+ },
+ "concept:2.19": {
+  "להספיק": [
+   "suffit"
+  ],
+  "מספיק + adjectif": [
+   "suffisant"
+  ],
+  "להספיק + infinitif": [
+   "avoir le temps de faire une action"
+  ],
+  "לא + להספיק au passé": [
+   "n’a pas eu le temps"
+  ]
+ },
+ "concept:2.41": {
+  "תוך כדי": [
+   "pendant une autre"
+  ],
+  "בזמן ש": [
+   "pendant une autre action"
+  ],
+  "באותו זמן": [
+   "au même moment"
+  ]
+ },
+ "concept:2.47a": {
+  "ללכת לאיבוד": [
+   "ne retrouve plus son chemin"
+  ]
+ },
+ "concept:2.34": {
+  "נוח ל": [
+   "confortable",
+   "pratique"
+  ],
+  "לא נוח ל": [
+   "inconfortable",
+   "ne convient pas"
+  ]
+ },
+ "concept:4.03a": {
+  "בול": [
+   "exactement"
+  ]
+ },
+ "concept:4.08": {
+  "להתחייב": [
+   "prendre un engagement"
+  ],
+  "התחייבות": [
+   "engagement"
+  ],
+  "חיוב": [
+   "débit",
+   "facturation"
+  ]
+ },
+ "concept:2.43": {
+  "באשמתי": [
+   "la faute à soi-même"
+  ]
+ },
+ "concept:4.05": {
+  "אי נוחות": [
+   "absence de confort"
+  ],
+  "אי הסכמה": [
+   "absence d'accord"
+  ],
+  "אי הבנה": [
+   "manque de compréhension"
+  ],
+  "אי צדק": [
+   "absence de justice"
+  ]
+ },
+ "concept:4.09": {
+  "תת-מודע": [
+   "sous le niveau conscient"
+  ],
+  "תת-תזונה": [
+   "alimentation insuffisante"
+  ],
+  "תת-ימי": [
+   "sous la mer"
+  ],
+  "תת-קרקעי": [
+   "sous la terre"
+  ]
+ },
+ "concept:3.07": {
+  "לפרנס → להתפרנס": [
+   "faire vivre quelqu’un",
+   "gagner sa propre vie"
+  ],
+  "לפתח → להתפתח": [
+   "développe",
+   "se développe"
+  ],
+  "למלא → להתמלא": [
+   "remplit",
+   "se remplit"
+  ]
+ },
+ "concept:3.03a": {
+  "לחלק": [
+   "diviser",
+   "distribuer"
+  ],
+  "לחלוק": [
+   "partager un objet, un repas ou un espace"
+  ],
+  "לשתף": [
+   "faire participer quelqu’un à une expérience",
+   "faire part de sentiments"
+  ]
+ },
+ "declinaison:על יד": {
+  "על יד": [
+   "près de",
+   "à côté"
+  ],
+  "לגור על יד": [
+   "habiter",
+   "à côté de",
+   "à côté de chez"
+  ]
+ }
+}

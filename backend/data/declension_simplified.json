@@ -1,0 +1,654 @@
+{
+ "declinaison:עם": {
+  "intro": "עם signifie « avec » et indique notamment l'accompagnement ou une relation avec quelqu'un. Après un nom ou un verbe, quand tu fais suivre cette préposition d'un pronom, elle se décline : elle se colle à un suffixe de personne.",
+  "verbes": [
+   {
+    "he": "לדבר איתה",
+    "fr": "parler avec elle"
+   },
+   {
+    "he": "לבוא איתנו",
+    "fr": "venir avec nous"
+   },
+   {
+    "he": "ללמוד איתו",
+    "fr": "étudier avec lui"
+   },
+   {
+    "he": "להסכים איתו",
+    "fr": "être d'accord avec lui"
+   }
+  ],
+  "a_retenir": [
+   "Sans signes de voyelles, איתך s'écrit de la même façon au masculin et au féminin, mais se prononce différemment.",
+   "Ne confonds pas איתי, « avec moi », avec אותי, « me / moi », complément d'objet direct.",
+   "Pour un groupe mixte, utilise les formes du masculin pluriel."
+  ],
+  "exemples": [
+   {
+    "he": "חנה למדה איתי",
+    "fr": "Hana a appris avec moi."
+   },
+   {
+    "he": "באה איתנו מחר",
+    "fr": "Tu viens avec nous demain."
+   },
+   {
+    "he": "החוזה איתם",
+    "fr": "Le contrat avec eux."
+   },
+   {
+    "he": "לדבר איתה",
+    "fr": "Parler avec elle."
+   }
+  ]
+ },
+ "declinaison:אצל": {
+  "intro": "אצל signifie « chez » et situe une personne, un objet ou une activité chez quelqu’un. Après un nom ou un verbe, si tu l’emploies avec un pronom, tu lui ajoutes un suffixe de personne.",
+  "verbes": [],
+  "a_retenir": [
+   "אצל indique où l’on est ; pour un déplacement vers quelqu’un, utilise אל.",
+   "Choisis le suffixe selon la personne chez qui l’on se trouve, pas selon le sujet du verbe.",
+   "אצלך s’écrit pareil au masculin et au féminin, mais se prononce différemment."
+  ],
+  "exemples": [
+   {
+    "he": "שכחתי משהו אצלם",
+    "fr": "J’ai oublié quelque chose chez eux."
+   },
+   {
+    "he": "הספר שלי אצלך",
+    "fr": "Mon livre est chez toi ?"
+   },
+   {
+    "he": "מאוד נקי אצלכם",
+    "fr": "C’est très propre chez vous."
+   },
+   {
+    "he": "להיות אצלה בשמונה בערב",
+    "fr": "Être chez elle à huit heures du soir."
+   }
+  ]
+ },
+ "declinaison:ב": {
+  "intro": "ב signifie souvent « dans » ou « en », mais sa traduction dépend du contexte. Quand tu la fais suivre d’un pronom, après un nom ou après un verbe, elle se décline : tu lui ajoutes un suffixe de personne.",
+  "verbes": [
+   {
+    "he": "לבקר בהן",
+    "fr": "les visiter"
+   },
+   {
+    "he": "להשתמש בו",
+    "fr": "l'utiliser"
+   },
+   {
+    "he": "לנזוף בי",
+    "fr": "me gronder"
+   },
+   {
+    "he": "להיתקל בו",
+    "fr": "être confronté à lui"
+   },
+   {
+    "he": "לפגוע בו",
+    "fr": "le blesser"
+   }
+  ],
+  "a_retenir": [
+   "Sans nikkoud, בך s’écrit de la même façon au masculin et au féminin, mais se prononce différemment.",
+   "Avec un verbe construit avec ב, garde cette préposition même si le français n’en utilise pas.",
+   "Pour reprendre une chose ou un lieu, choisis le suffixe selon le genre et le nombre du nom hébreu."
+  ],
+  "exemples": [
+   {
+    "he": "אני מרגיש בה טוב",
+    "fr": "Je m’y sens bien."
+   },
+   {
+    "he": "אני מאמין בה",
+    "fr": "Je crois en elle."
+   },
+   {
+    "he": "זה לא תלוי בי",
+    "fr": "Ça ne dépend pas de moi."
+   },
+   {
+    "he": "נזכרתי בהן היום",
+    "fr": "Je me suis souvenu d’elles aujourd’hui."
+   }
+  ]
+ },
+ "declinaison:ל": {
+  "intro": "La préposition ל signifie souvent « à » ou « pour ». Tu peux la rencontrer après un nom ou après un verbe : quand elle est suivie d’un pronom, elle se décline en se collant à un suffixe de personne.",
+  "verbes": [
+   {
+    "he": "לומר לי",
+    "fr": "me dire"
+   },
+   {
+    "he": "לעזור לי",
+    "fr": "m'aider"
+   },
+   {
+    "he": "לתת לי",
+    "fr": "me donner"
+   },
+   {
+    "he": "לקרוא לי",
+    "fr": "m'appeler"
+   },
+   {
+    "he": "לחכות לך",
+    "fr": "t'attendre"
+   }
+  ],
+  "a_retenir": [
+   "Devant un nom, ל s’attache directement à ce nom ; avec un pronom, utilise la forme déclinée.",
+   "Garde ל avec les verbes qui la demandent, même si la traduction française n’emploie pas « à ».",
+   "Sans nikkoud, לך s’écrit pareil au masculin et au féminin, mais se prononce différemment."
+  ],
+  "exemples": [
+   {
+    "he": "יש לי ספר",
+    "fr": "J’ai un livre"
+   },
+   {
+    "he": "הוא החמיא לי",
+    "fr": "Il m’a fait un compliment"
+   },
+   {
+    "he": "חם לכם",
+    "fr": "Vous avez chaud"
+   },
+   {
+    "he": "קשה לו להפסיק",
+    "fr": "Il lui est difficile d’arrêter"
+   }
+  ]
+ },
+ "declinaison:מ": {
+  "intro": "מ signifie notamment « de », « depuis » ou « que » dans une comparaison. Quand tu la fais suivre d’un pronom, elle se décline en se collant à un suffixe de personne : tu utilises ces formes après un nom ou un verbe, mais aussi dans une comparaison.",
+  "verbes": [
+   {
+    "he": "לבקש ממנו",
+    "fr": "lui demander"
+   },
+   {
+    "he": "למנוע ממני",
+    "fr": "m'empêcher"
+   },
+   {
+    "he": "להתחמק ממני",
+    "fr": "m'échapper"
+   }
+  ],
+  "a_retenir": [
+   "Devant un nom, מ ne se décline pas : elle se colle directement au nom.",
+   "Sans voyelles écrites, ממך s’écrit pareil au masculin et au féminin, mais se prononce différemment.",
+   "Apprends chaque verbe avec sa préposition : לבקש מ signifie « demander à », même si מ signifie souvent « de »."
+  ],
+  "exemples": [
+   {
+    "he": "מה אתה רוצה ממני",
+    "fr": "Que veux-tu de moi ?"
+   },
+   {
+    "he": "דוד יותר גדול ממנו",
+    "fr": "David est plus grand que lui."
+   },
+   {
+    "he": "כל אחד מהם",
+    "fr": "Chacun d’entre eux"
+   },
+   {
+    "he": "להיפרד מהם",
+    "fr": "Se séparer d’eux"
+   }
+  ]
+ },
+ "declinaison:של": {
+  "intro": "של signifie « de » et sert notamment à exprimer la possession. Avec un pronom, elle se colle à un suffixe de personne pour dire « mon, ton, son… » ou « à moi, à toi, à lui… ». Pour indiquer à qui appartient quelque chose, tu places cette forme après le nom.",
+  "verbes": [],
+  "a_retenir": [
+   "La forme dépend du possesseur, pas du genre ni du nombre de l’objet possédé.",
+   "Le nom prend généralement l’article ה ; avec un groupe à l’état construit, place של décliné après tout le groupe et l’article sur le dernier nom.",
+   "Sans nikkoud, שלך s’écrit pareil pour « à toi » au masculin et au féminin, mais se prononce différemment."
+  ],
+  "exemples": [
+   {
+    "he": "מה המידה שלך",
+    "fr": "Quelle est ta taille ?"
+   },
+   {
+    "he": "הארנק שלי נעלם",
+    "fr": "Mon portefeuille a disparu."
+   },
+   {
+    "he": "דוד פונה לרופא שלו",
+    "fr": "David s’adresse à son médecin."
+   },
+   {
+    "he": "עוגת השוקולד שלהם",
+    "fr": "Leur gâteau au chocolat"
+   }
+  ]
+ },
+ "declinaison:אל": {
+  "intro": "אל signifie « vers » ou « à », et parfois « chez » quand il y a un déplacement. Après un nom ou un verbe, si tu la fais suivre d’un pronom, tu la déclines en lui ajoutant un suffixe de personne.",
+  "verbes": [
+   {
+    "he": "להתקשר אליה",
+    "fr": "l'appeler"
+   },
+   {
+    "he": "להצטרף אלינו",
+    "fr": "se joindre à nous"
+   },
+   {
+    "he": "לבוא אליי",
+    "fr": "venir chez moi"
+   },
+   {
+    "he": "להגיע אליה",
+    "fr": "arriver chez elle"
+   },
+   {
+    "he": "לגשת אליה",
+    "fr": "s'approcher d'elle"
+   }
+  ],
+  "a_retenir": [
+   "אל suit la déclinaison dite « de forme 2 » : ses suffixes rappellent ceux des noms au pluriel.",
+   "Ne confonds pas אליי (« vers moi ») avec לי (« à moi ») : le choix dépend de la construction hébraïque, pas seulement de la traduction.",
+   "Avec קרוב אל (« proche de »), l’adjectif s’accorde avec la personne qui est proche ; le suffixe de אל désigne l’autre personne."
+  ],
+  "exemples": [
+   {
+    "he": "דוד פונה אליו",
+    "fr": "David s'adresse à lui."
+   },
+   {
+    "he": "הוא קרוב אליה",
+    "fr": "Il est proche d'elle."
+   },
+   {
+    "he": "אני נוסעת אליהם",
+    "fr": "Je vais chez eux."
+   },
+   {
+    "he": "אתה מצטרף אלינו",
+    "fr": "Tu te joins à nous ?"
+   }
+  ]
+ },
+ "declinaison:את": {
+  "intro": "את marque un complément d’objet direct défini et ne se traduit généralement pas en français. Quand tu remplaces ce nom par un pronom après le verbe, את se colle à un suffixe de personne pour exprimer « me », « te », « le », etc.",
+  "verbes": [
+   {
+    "he": "לראות אותך",
+    "fr": "te voir"
+   },
+   {
+    "he": "לשאול אותו",
+    "fr": "lui demander"
+   },
+   {
+    "he": "לעדכן אותי",
+    "fr": "me tenir au courant"
+   },
+   {
+    "he": "לפגוש אותו",
+    "fr": "le rencontrer"
+   },
+   {
+    "he": "להכיר אותו",
+    "fr": "le connaître"
+   }
+  ],
+  "a_retenir": [
+   "Fie-toi au genre hébreu du nom ; avec לשאול, la personne interrogée est un complément direct, même si tu dis « lui demander » en français.",
+   "Sans les signes de voyelles, les formes masculine et féminine de אותך s’écrivent pareil, mais se prononcent différemment.",
+   "Ne confonds pas אותי, « me », avec איתי, « avec moi »."
+  ],
+  "exemples": [
+   {
+    "he": "הבהלת אותי",
+    "fr": "Tu m’as fait peur"
+   },
+   {
+    "he": "אתה מכיר אותה",
+    "fr": "Tu la connais"
+   },
+   {
+    "he": "אני מביא אותם",
+    "fr": "Je les amène"
+   },
+   {
+    "he": "חיפשנו אתכם שעות",
+    "fr": "On vous a cherchés pendant des heures"
+   }
+  ]
+ },
+ "declinaison:בגלל": {
+  "intro": "בגלל signifie « à cause de » et indique la cause d’une situation. Après un nom ou un verbe, quand tu l’emploies avec un pronom, tu lui ajoutes un suffixe de personne : c’est une préposition déclinée.",
+  "verbes": [],
+  "a_retenir": [
+   "Pour « à cause de toi », בגללך se prononce différemment au masculin et au féminin, même si l’écriture est identique.",
+   "בגלל exprime une cause, souvent présentée comme négative : ce n’est pas un complément imposé par le verbe."
+  ],
+  "exemples": [
+   {
+    "he": "אנחנו מאחרים בגללך",
+    "fr": "Nous sommes en retard à cause de toi."
+   },
+   {
+    "he": "הוא לא מרגיש בנוח בגללם",
+    "fr": "Il ne se sent pas à l’aise à cause d’eux."
+   },
+   {
+    "he": "זה לא בגללי",
+    "fr": "Ce n’est pas à cause de moi."
+   },
+   {
+    "he": "מקולקל בגללי",
+    "fr": "Cassé à cause de moi."
+   }
+  ]
+ },
+ "declinaison:על": {
+  "intro": "על signifie « sur » ou « à propos de » ; selon le verbe, il peut aussi correspondre à « à », « de » ou « contre » en français. Après un nom ou un verbe, quand tu fais suivre על d’un pronom, tu lui ajoutes un suffixe de personne : c’est sa déclinaison.",
+  "verbes": [
+   {
+    "he": "לסמוך עליהם",
+    "fr": "compter sur eux"
+   },
+   {
+    "he": "לדבר עליו",
+    "fr": "en parler"
+   },
+   {
+    "he": "לחשוב עליה",
+    "fr": "penser à elle"
+   },
+   {
+    "he": "להעמיס עליי",
+    "fr": "me surcharger"
+   },
+   {
+    "he": "לשמוע עליו",
+    "fr": "entendre parler de lui"
+   }
+  ],
+  "a_retenir": [
+   "עליך s’écrit pareil au masculin et au féminin, mais se prononce différemment.",
+   "עליי peut aussi s’écrire עלי.",
+   "Avec לדבר על, tu désignes le sujet de la conversation, pas ton interlocuteur ; avec לשמוע על, tu entends parler de quelqu’un ou de quelque chose, tu ne l’entends pas directement."
+  ],
+  "exemples": [
+   {
+    "he": "גם הספר שלי עליו",
+    "fr": "Mon livre est aussi dessus."
+   },
+   {
+    "he": "אני חושב עליה",
+    "fr": "Je pense à elle."
+   },
+   {
+    "he": "אתה צוחק עליי",
+    "fr": "Tu te moques de moi ?"
+   },
+   {
+    "he": "הם מדברים עלינו כל הזמן",
+    "fr": "Ils parlent tout le temps de nous."
+   }
+  ]
+ },
+ "declinaison:נגד": {
+  "intro": "נגד signifie « contre » et exprime une opposition. Quand tu l’emploies avec un pronom, après un nom ou un verbe, elle se décline : tu lui ajoutes un suffixe de personne pour former un seul mot.",
+  "verbes": [],
+  "a_retenir": [
+   "Sans nikkoud, נגדך s’écrit de la même façon au masculin et au féminin, mais se prononce différemment."
+  ],
+  "exemples": [
+   {
+    "he": "המלחמות נגדה",
+    "fr": "les guerres contre elle (Israël)"
+   }
+  ]
+ },
+ "declinaison:אחרי": {
+  "intro": "אחרי signifie « après » ou « derrière », selon le contexte. Quand tu l’emploies avec un pronom, après un nom ou un verbe, tu lui ajoutes un suffixe de personne.",
+  "verbes": [
+   {
+    "he": "ללכת אחריי",
+    "fr": "me suivre"
+   },
+   {
+    "he": "לבוא אחריו",
+    "fr": "le suivre"
+   }
+  ],
+  "a_retenir": [
+   "Les formes de « après toi » au masculin et au féminin se prononcent différemment.",
+   "Le suffixe peut renvoyer à une personne, mais aussi à une chose ou à une activité déjà mentionnée."
+  ],
+  "exemples": [
+   {
+    "he": "מיכל הולכת אחריו",
+    "fr": "Michal marche derrière lui."
+   },
+   {
+    "he": "היית אחריי בתור",
+    "fr": "Vous étiez derrière moi dans la queue."
+   },
+   {
+    "he": "מיד אחריה תהיה נסיעה",
+    "fr": "Juste après, il y aura un voyage."
+   }
+  ]
+ },
+ "declinaison:מול": {
+  "intro": "מול signifie « en face de » et indique une position. Quand son complément est un pronom, tu lui ajoutes un suffixe de personne, qu’elle soit employée après un nom ou après un verbe.",
+  "verbes": [],
+  "a_retenir": [
+   "Attention : מולך se prononce différemment au masculin et au féminin, même si l’écriture sans signes de voyelles est identique."
+  ],
+  "exemples": [
+   {
+    "he": "לשבת מולה",
+    "fr": "s’asseoir en face d’elle"
+   },
+   {
+    "he": "החנות נמצאת מולי",
+    "fr": "le magasin se trouve en face de moi"
+   },
+   {
+    "he": "האישה שעמדה מולי",
+    "fr": "la femme qui se tenait en face de moi"
+   }
+  ]
+ },
+ "declinaison:בשביל": {
+  "intro": "בשביל signifie « pour » : elle indique à qui une chose est destinée ou pour qui une action est faite. Après un nom ou un verbe, quand tu l’emploies avec un pronom, tu lui colles un suffixe de personne : elle se décline.",
+  "verbes": [
+   {
+    "he": "לעשות בשבילי",
+    "fr": "faire pour moi"
+   }
+  ],
+  "a_retenir": [
+   "Attention : בשבילך s’écrit de la même façon pour « toi » au masculin et au féminin, mais se prononce différemment."
+  ],
+  "exemples": [
+   {
+    "he": "מה שאתם עושים בשבילי",
+    "fr": "ce que vous faites pour moi"
+   },
+   {
+    "he": "יש לי עצה בשבילך",
+    "fr": "j’ai un conseil pour toi"
+   },
+   {
+    "he": "קניתי מתנה בשבילך",
+    "fr": "j’ai acheté un cadeau pour toi"
+   },
+   {
+    "he": "העוגה שיש על השולחן בשבילכם",
+    "fr": "le gâteau sur la table est pour vous"
+   }
+  ]
+ },
+ "declinaison:לפני": {
+  "intro": "לפני signifie « avant » et peut aussi vouloir dire « devant ». Après un nom ou un verbe, quand tu l’utilises avec un pronom, cette préposition se décline : tu lui ajoutes un suffixe de personne.",
+  "verbes": [],
+  "a_retenir": [
+   "Dans une file d’attente, « devant » signifie aussi « avant » dans l’ordre de passage."
+  ],
+  "exemples": [
+   {
+    "he": "נסעתי לפניו",
+    "fr": "J’ai voyagé avant lui."
+   },
+   {
+    "he": "הוא תמיד מגיע לפניי לעבודה",
+    "fr": "Il arrive toujours avant moi au travail."
+   },
+   {
+    "he": "יש מישהו לפניה",
+    "fr": "Il y a quelqu’un avant elle."
+   }
+  ]
+ },
+ "declinaison:כמו": {
+  "intro": "כמו signifie « comme » et te sert à comparer des personnes, des choses ou des façons de faire. Quand tu le fais suivre d’un pronom, après un nom ou après un verbe, il se décline : le pronom est remplacé par un suffixe de personne.",
+  "verbes": [],
+  "a_retenir": [
+   "Sans nikkoud, כמוך s’écrit de la même façon au masculin et au féminin, mais se prononce différemment.",
+   "Après un adjectif, כמו se traduit souvent par « aussi… que »."
+  ],
+  "exemples": [
+   {
+    "he": "שכרתם רכב כמונו",
+    "fr": "Vous avez loué une voiture comme nous."
+   },
+   {
+    "he": "חבר כמוך",
+    "fr": "Un ami comme toi."
+   },
+   {
+    "he": "משלמת כמוהו",
+    "fr": "Elle paie comme lui."
+   }
+  ]
+ },
+ "declinaison:מאחורי": {
+  "intro": "מאחורי signifie « derrière » et sert à situer une personne ou une chose. Après un nom ou un verbe, si tu veux dire « derrière » suivi d’un pronom, tu ajoutes à la préposition un suffixe de personne : elle se décline.",
+  "verbes": [],
+  "a_retenir": [
+   "Ne confonds pas מאחורי (« derrière », devant un nom) et מאחוריי (« derrière moi »), qui s’écrit avec deux י à la fin."
+  ],
+  "exemples": [
+   {
+    "he": "ישבנו מאחוריהם",
+    "fr": "Nous étions assis derrière eux."
+   },
+   {
+    "he": "יש כלב חמוד מאחוריכם",
+    "fr": "Il y a un chien mignon derrière vous."
+   },
+   {
+    "he": "מצאתי חניה ממש מאחוריך",
+    "fr": "J’ai trouvé une place de parking juste derrière toi."
+   },
+   {
+    "he": "האיש שעמד מאחוריה",
+    "fr": "L’homme qui se tenait derrière elle."
+   }
+  ]
+ },
+ "declinaison:בלי": {
+  "intro": "בלי signifie « sans » et indique l’absence d’une personne ou d’une chose. Quand tu l’emploies avec un pronom, après un nom ou un verbe, tu lui ajoutes un suffixe de personne : elle se décline.",
+  "verbes": [
+   {
+    "he": "להסתדר בלעדיכם",
+    "fr": "se débrouiller sans vous"
+   }
+  ],
+  "a_retenir": [
+   "Devant un nom, tu emploies בלי ; avec un pronom, tu utilises la base בלעד־.",
+   "La forme déclinée peut simplement indiquer sans qui l’action se déroule, même si le verbe ne l’exige pas.",
+   "Pour « sans vous », le masculin sert aussi si tu t’adresses à un groupe mixte."
+  ],
+  "exemples": [
+   {
+    "he": "להסתדר בלעדיכם",
+    "fr": "se débrouiller sans vous"
+   },
+   {
+    "he": "לנסוע בלעדיהם",
+    "fr": "voyager sans eux"
+   },
+   {
+    "he": "עשה את הקניות בלעדיה",
+    "fr": "il a fait les courses sans elle"
+   },
+   {
+    "he": "עשתה טיול בהרים בלעדיי",
+    "fr": "elle s’est promenée en montagne sans moi"
+   }
+  ]
+ },
+ "declinaison:בין": {
+  "intro": "בין signifie « entre » et sert à exprimer une position ou une relation. Après un nom comme après un verbe, quand tu l’emploies avec un pronom, tu le déclines en lui ajoutant un suffixe de personne.",
+  "verbes": [],
+  "a_retenir": [
+   "Pour « toi », בינך s’écrit de la même façon au masculin et au féminin, mais se prononce différemment.",
+   "Pour désigner séparément les deux personnes, tu peux associer deux formes déclinées de בין en ajoutant ל devant la seconde."
+  ],
+  "exemples": [
+   {
+    "he": "מה קורה ביניכם",
+    "fr": "Que se passe-t-il entre vous ?"
+   },
+   {
+    "he": "יש בינינו הרבה אהבה",
+    "fr": "Il y a beaucoup d’amour entre nous."
+   },
+   {
+    "he": "מה קרה בינו לבינה",
+    "fr": "Ce qui s’est passé entre lui et elle."
+   },
+   {
+    "he": "והיחסים בינינו",
+    "fr": "Et les relations entre nous."
+   }
+  ]
+ },
+ "declinaison:על יד": {
+  "intro": "על יד signifie « à côté de » et indique une proximité dans l’espace. Après un nom ou un verbe, quand tu l’utilises avec un pronom, cette préposition se décline : tu ajoutes un suffixe de personne à sa base.",
+  "verbes": [],
+  "a_retenir": [
+   "À l’oral, tu entendras aussi ליד, qui signifie également « à côté de ».",
+   "Sans nikkoud, על ידך s’écrit pareil pour « toi » au masculin et au féminin, mais se prononce différemment.",
+   "Avec לגור (« habiter »), tu peux traduire על יד par « à côté de » ou « à côté de chez »."
+  ],
+  "exemples": [
+   {
+    "he": "אחותי גרה על ידינו",
+    "fr": "Ma sœur habite à côté de nous."
+   },
+   {
+    "he": "לשבת מולה או על ידה",
+    "fr": "S’asseoir en face d’elle ou à côté d’elle."
+   },
+   {
+    "he": "בנק ממש על ידה",
+    "fr": "Une banque juste à côté de chez elle."
+   },
+   {
+    "he": "אני גר ממש על ידך",
+    "fr": "J’habite juste à côté de chez toi."
+   }
+  ]
+ }
+}
