@@ -8,7 +8,7 @@ const PERS = [
   {k: "ils", fr: "ils", he: "הם", p: "ils"}, {k: "elles", fr: "elles", he: "הן", p: "elles"}];
 const persKey = o => ["tu", "vous"].includes(o.pronom) ? `${o.pronom}-${o.genre === "féminin" ? "f" : "m"}` : o.pronom;
 const pick = a => a[Math.floor(Math.random() * a.length)];
-const CATS = [["conjugaison", "Conjugaison"], ["vocabulaire", "Vocabulaire"], ["declinaison", "Déclinaison"]];
+const CATS = [["conjugaison", "Conjugaison"], ["vocabulaire", "Vocabulaire"]];  // pas de contrainte de déclinaison (user)
 const catOf = t => (t === "mot" || t === "verbe") ? "vocabulaire" : t;
 const EX = {sid: null, draws: {}, open: {}, qtile: -1};
 const draw = (key, make) => (key in EX.draws ? EX.draws[key] : (EX.draws[key] = make()));
