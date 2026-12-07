@@ -4,7 +4,8 @@ build_ch1_4_concepts, avec leurs prompts et leurs contrôles), mais avec TOUTES 
 pour son niveau. Puis les rôles sont placés comme pour les phrases (build_ch1_4_positions.positioned), les déclinaisons
 fusionnées, les conjugaisons rattachées à leur moule (conjugation_moules) et aux fiches vidéo découpées.
 
-Usage : tag_questions.py [--essai | --tout]. --essai : 10 questions par chapitre (graine 7).
+Usage : tag_questions.py [--essai | --tout | --nouvelles]. --essai : 10 questions par chapitre (graine 7) ;
+--nouvelles : seulement les questions absentes de questions_tags.json, fusionnées avec les autres.
 Résultat : questions_tags.json (scratchpad) : {id de la phrase: {"lesson", "he", "fr", "tokens", "occurrences",
 "reponse", "reponse_fr"}} ; « niveau » de chaque occurrence = niveau de l'élément (elements_ch0_4.json)."""
 import asyncio
@@ -37,6 +38,9 @@ OUT = "questions_tags.json"
 def items(mode):
     random.seed(7)
     chosen = {ch: random.sample(ps, 10) for ch, ps in Q.items()} if mode == "--essai" else Q
+    if mode == "--nouvelles":
+        deja = json.load(open(OUT, encoding="utf-8"))
+        chosen = {ch: [p for p in ps if p["id"] not in deja] for ch, ps in Q.items()}
     # identifiant « Q… » : les corrections du cours rangées par identifiant de phrase ne touchent pas les questions
     return [("Q" + p["id"], {"he": p["question"], "fr": p["traduction"], "lesson": p["lesson"], "reponse": p["he"],
                        "reponse_fr": p["fr"]}) for ps in chosen.values() for p in ps]
@@ -106,6 +110,8 @@ async def main(mode):
             o["niveau"] = level(o["element"])
         s["occurrences"] = occ
     out = {pid[1:]: s for pid, s in out.items()}
+    if mode == "--nouvelles":
+        out = {**json.load(open(OUT, encoding="utf-8")), **out}
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     n = sum(len(s["occurrences"]) for s in out.values())
     print(f"{len(out)} questions, {n} occurrences ; refus : {refused + [f'{k} : {v}' for k, v in refus_concepts.items()] or 'aucun'}")
@@ -114,4 +120,4 @@ async def main(mode):
 
 
 if __name__ == "__main__":
-    asyncio.run(main("--tout" if "--tout" in sys.argv else "--essai"))
+    asyncio.run(main(next((m for m in ("--tout", "--nouvelles") if m in sys.argv), "--essai")))

@@ -8137,8 +8137,8 @@
   "he": "אייל מספר להורים שלו שגרים בצרפת: \"ראיתי כמה דירות.",
   "fr": "Eyal raconte à ses parents qui habitent en France : \"J'ai vu plusieurs appartements.",
   "lesson": "1.09",
-  "naturelle": true,
-  "raison": ""
+  "naturelle": false,
+  "raison": "phrase coupée, guillemet non refermé"
  },
  "1.09:24": {
   "he": "זה לא היה קל אבל בסוף מצאתי את דירת החלומות שלי.",
@@ -14857,8 +14857,8 @@
   "he": "היא משאירה לו הודעה במזכירה :",
   "fr": "Elle lui laisse un message sur le répondeur :",
   "lesson": "2.03",
-  "naturelle": true,
-  "raison": ""
+  "naturelle": false,
+  "raison": "phrase en suspens (deux-points final)"
  },
  "2.03:8": {
   "he": "\"שלום עמנואל תשמע, מחר כשתגמור לנקות את הבית תסגור בבקשה את הדלת ותנעל אותה.",
@@ -18693,8 +18693,8 @@
   "he": "הוא עשה את עצמו",
   "fr": "Il a fait semblant",
   "lesson": "2.32",
-  "naturelle": true,
-  "raison": ""
+  "naturelle": false,
+  "raison": "phrase elliptique"
  },
  "2.32:19": {
   "he": "לקח את עצמו בידיים",
@@ -24545,8 +24545,8 @@
   "he": "אתה חתול...",
   "fr": "Tu es un chat...",
   "lesson": "4.04",
-  "naturelle": true,
-  "raison": ""
+  "naturelle": false,
+  "raison": "phrase en suspens (points de suspension)"
  },
  "4.04:32-1": {
   "he": "יום המיחזור של ישראל יוצא לדרך.",

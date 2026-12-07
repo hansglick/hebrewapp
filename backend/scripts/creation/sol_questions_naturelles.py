@@ -84,7 +84,9 @@ if __name__ == "__main__":
         P = {ch: [p for p in ps if p["id"] not in deja] for ch, ps in P.items()}
     smp = dict(enumerate(lots())) if tout else sample()
     if "--dry" in sys.argv:
-        print(PROMPT + "\n\n--- message chapitre 1 ---\n" + message(smp["1"]))
+        first = next(iter(smp.values()))
+        print(PROMPT + "\n\n--- premier lot ---\n" + message(first[1] if tout else first)
+              + (f"\n\n{sum(len(ps) for _, ps in smp.values())} phrases, {len(smp)} appels" if tout else ""))
         sys.exit()
     items = list(smp.values()) if tout else list(smp.items())
     with ThreadPoolExecutor(8) as ex:

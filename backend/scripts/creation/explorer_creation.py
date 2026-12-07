@@ -90,6 +90,13 @@ rep("  renderCard(o, s);\n  save();\n}",
     "  renderExercises(s);\n  if (state.attrib) renderCrea(s); else $(\"crea\").hidden = true;\n  if (state.detail) renderCard(o, s); else { $(\"card\").hidden = true; $(\"fiche\").hidden = true; }\n"
     "  save();\n}\n" + r"""
 // Contraintes attribuées à une phrase de création : une rubrique par élément qui a des contraintes.
+// Verbe + préposition du vocabulaire (« לגור ב ») écrit « לגור + ב־ » : maqaf après une préposition d'une lettre ;
+// את (complément d'objet direct) n'est pas indiqué (user, 2026-12-07).
+function withPrep(he) {
+  const [inf, ...rest] = he.trim().split(/\s+/), p = rest.join(" ");
+  if (!p || p === "את") return inf;
+  return `${inf} + ${p}${/(^|\s)[בלמכ]$/.test(p) ? "־" : ""}`;
+}
 function constraintsOf(s) {
   const out = [], seen = new Set(), at = (CR[s.id] || {}).attribution || {};
   for (const o of s.occurrences) {
@@ -97,15 +104,18 @@ function constraintsOf(s) {
     if (seen.has(o.element)) continue;
     seen.add(o.element);
     if (e.type === "mot") { out.push({o, src: "vocabulaire (code)", items: [{c: `Utilise le mot « ${e.fr} »`, v: `Utilise le mot ${e.he}`, ok: true}]}); continue; }
-    if (e.type === "verbe") { out.push({o, src: "vocabulaire (code)", items: [{c: `Utilise le verbe « ${e.fr} »`, v: `Utilise le verbe ${e.he}`, ok: true}]}); continue; }
+    if (e.type === "verbe") { out.push({o, src: "vocabulaire (code)", items: [{c: `Utilise le verbe « ${e.fr} »`, v: `Utilise le verbe ${withPrep(e.he)}`, ok: true}]}); continue; }
     const list = CT[e.fiche] || [];
     if (!list.length) continue;
     if (e.type === "conjugaison") {  // variante : le ou les verbes de la phrase, à l'infinitif (user, 2026-12-07)
       // et le verbe en français à l'infinitif dans la contrainte du temps (user, 2026-12-07)
       const verbs = new Map(s.occurrences.filter(x => x.element === o.element && x.infinitif)
         .map(x => [x.infinitif, ((CR[s.id] || {}).verbes || {})[x.infinitif] || (x.traduction || "").split(/[,;]/)[0].trim()]));
+      // le verbe + préposition du vocabulaire de la phrase, s'il y en a un pour ce verbe, donne la préposition
+      const prep = new Map(s.occurrences.filter(x => (E[x.element] || {}).type === "verbe")
+        .map(x => [E[x.element].he.trim().split(/\s+/)[0], withPrep(E[x.element].he)]));
       const items = [];
-      for (const c of list) for (const [he, fr] of verbs) items.push({ok: true, v: `Utilise le verbe ${he}`,
+      for (const c of list) for (const [he, fr] of verbs) items.push({ok: true, v: `Utilise le verbe ${prep.get(he) || he}`,
         c: c.consigne.startsWith("Utilise le temps") && fr ? `${c.consigne} avec le verbe « ${fr} »` : c.consigne});
       out.push({o, src: "conjugaison (code)", items});
       continue;

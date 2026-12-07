@@ -73,13 +73,17 @@ def run(lot):
 
 if __name__ == "__main__":
     items = pairs()
+    nouvelles = "--nouvelles" in sys.argv  # seulement les phrases absentes du résultat, fusionnées (user, 2026-12-07)
+    if nouvelles:
+        deja = json.load(open(OUT, encoding="utf-8"))
+        items = [x for x in items if x[0] not in deja]
     lots = [items[k:k + LOT] for k in range(0, len(items), LOT)]
     if "--dry" in sys.argv:
         print(PROMPT + "\n\n--- premier lot ---\n" + message(lots[0]) + f"\n\n{len(items)} verbes, {len(lots)} appels")
         sys.exit()
     with ThreadPoolExecutor(8) as ex:
         done = list(ex.map(run, lots))
-    res = {}
+    res = json.load(open(OUT, encoding="utf-8")) if nouvelles else {}
     for out, _ in done:
         for sid, inf, fr in out:
             if fr:

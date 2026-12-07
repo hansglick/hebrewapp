@@ -106,6 +106,10 @@ def run(sids):
 if __name__ == "__main__":
     sids = [p["id"] for ps in P.values() for p in ps if concepts(p["id"])]
     seul = sys.argv[sys.argv.index("--concept") + 1] if "--concept" in sys.argv else ""
+    nouvelles = "--nouvelles" in sys.argv  # seulement les phrases absentes du résultat, fusionnées (user, 2026-12-07)
+    if nouvelles:
+        deja = json.load(open(OUT, encoding="utf-8"))
+        sids = [sid for sid in sids if sid not in deja]
     if seul:  # seulement les phrases de ce concept ; les autres concepts de ces phrases gardent leur attribution
         sids = [sid for sid in sids if seul in concepts(sid)]
     if "--essai" in sys.argv:
@@ -119,7 +123,7 @@ if __name__ == "__main__":
         sys.exit()
     with ThreadPoolExecutor(8) as ex:
         done = list(ex.map(run, lots))
-    res = json.load(open(OUT, encoding="utf-8")) if seul else {}
+    res = json.load(open(OUT, encoding="utf-8")) if seul or nouvelles else {}
     for out, _ in done:
         for sid, d in out.items():
             if seul:

@@ -351,17 +351,17 @@
   "contraintes": [
    {
     "consigne": "Utilise « partager » au sens d’utiliser en commun",
-    "variante": "Utilise le mot לחלוק",
+    "variante": "Utilise le mot לחלוק + עם",
     "schema": 1
    },
    {
     "consigne": "Utilise « partager » au sens de diviser en parts",
-    "variante": "Utilise le mot לחלק",
+    "variante": "Utilise le mot לחלק + ל־",
     "schema": 2
    },
    {
     "consigne": "Utilise « partager » au sens de communiquer quelque chose à quelqu’un",
-    "variante": "Utilise le mot לשתף",
+    "variante": "Utilise le mot לשתף + ב־",
     "schema": 3
    }
   ]
@@ -676,7 +676,7 @@
    },
    {
     "consigne": "Utilise « demander » au sens de solliciter un objet, une faveur ou un service",
-    "variante": "Utilise le mot לבקש",
+    "variante": "Utilise le mot לבקש + מ־",
     "schema": 2
    }
   ]
@@ -721,7 +721,7 @@
   "contraintes": [
    {
     "consigne": "Utilise l'expression idiomatique pour donner un conseil à quelqu'un",
-    "variante": "Utilise le mot כדאי",
+    "variante": "Utilise le mot כדאי + ל־",
     "schema": null
    }
   ],
@@ -767,7 +767,7 @@
    },
    {
     "consigne": "Utilise « occupé » au sens d'absorbé par une activité",
-    "variante": "Utilise le mot עסוק",
+    "variante": "Utilise le mot עסוק + ב־",
     "schema": 3
    }
   ],
@@ -789,7 +789,7 @@
   "contraintes": [
    {
     "consigne": "Exprime le risque d'un événement indésirable",
-    "variante": "Utilise le mot עלול",
+    "variante": "Utilise le mot עלול + infinitif",
     "schema": 1
    }
   ]
@@ -804,12 +804,12 @@
    },
    {
     "consigne": "Utilise « rappeler » au sens d’un rappel à autrui",
-    "variante": "Utilise le mot להזכיר",
+    "variante": "Utilise le mot להזכיר + ל־",
     "schema": 2
    },
    {
     "consigne": "Utilise « se souvenir » au sens d’un souvenir qui revient",
-    "variante": "Utilise le mot להיזכר",
+    "variante": "Utilise le mot להיזכר + ב־",
     "schema": 3
    }
   ]
@@ -834,12 +834,12 @@
   "contraintes": [
    {
     "consigne": "Exprime une obligation passée",
-    "variante": "Utilise la combinaison להיות (au passé) + צריך",
+    "variante": "Utilise la combinaison להיות (au passé) + צריך + infinitif",
     "schema": 2
    },
    {
     "consigne": "Exprime le regret de ne pas avoir fait quelque chose",
-    "variante": "Utilise la combinaison להיות (au passé) + צריך",
+    "variante": "Utilise la combinaison להיות (au passé) + צריך + infinitif",
     "schema": 2
    }
   ],
@@ -934,12 +934,12 @@
   "contraintes": [
    {
     "consigne": "Exprime la lassitude à l'égard de quelqu'un ou de quelque chose",
-    "variante": "Utilise le mot נמאס",
+    "variante": "Utilise le mot נמאס + ל־",
     "schema": 1
    },
    {
     "consigne": "Exprime la lassitude liée à une action",
-    "variante": "Utilise le mot נמאס",
+    "variante": "Utilise le mot נמאס + ל־",
     "schema": 2
    }
   ]
@@ -949,7 +949,7 @@
   "contraintes": [
    {
     "consigne": "Exprime le fait de ne pas réussir à faire quelque chose",
-    "variante": "Utilise le mot להצליח",
+    "variante": "Utilise le mot להצליח + infinitif",
     "schema": 1
    }
   ]
@@ -1013,7 +1013,7 @@
   "contraintes": [
    {
     "consigne": "Utilise la tournure « être censé faire quelque chose »",
-    "variante": "Utilise le mot אמור",
+    "variante": "Utilise le mot אמור + infinitif",
     "schema": 1
    }
   ]
@@ -1044,7 +1044,7 @@
   "contraintes": [
    {
     "consigne": "Exprime de qui ou de quoi dépend une situation",
-    "variante": "Utilise le mot תלוי",
+    "variante": "Utilise le mot תלוי + ב־",
     "schema": 1
    }
   ]
@@ -1079,7 +1079,7 @@
   "contraintes": [
    {
     "consigne": "Utilise l'expression commune qui permet de dire que « quelque chose va bien à quelqu'un »",
-    "variante": "Utilise le mot מתאים",
+    "variante": "Utilise le mot מתאים + ל־",
     "schema": null
    }
   ],
@@ -1161,7 +1161,7 @@
   "contraintes": [
    {
     "consigne": "Exprime le manque de quelque chose à quelqu'un",
-    "variante": "Utilise le mot חסר",
+    "variante": "Utilise le mot חסר + ל־",
     "schema": null
    }
   ],
@@ -1246,7 +1246,7 @@
   "contraintes": [
    {
     "consigne": "Utilise l'expression « rendre un service à quelqu'un »",
-    "variante": "Utilise l'expression israélienne לעשות טובה",
+    "variante": "Utilise l'expression israélienne לעשות טובה + ל־",
     "schema": 1
    }
   ]
@@ -1256,7 +1256,7 @@
   "contraintes": [
    {
     "consigne": "Exprime qu’une quantité suffit",
-    "variante": "Utilise le mot להספיק",
+    "variante": "Utilise le mot להספיק + ל־",
     "schema": null
    },
    {
@@ -1430,7 +1430,7 @@
   "contraintes": [
    {
     "consigne": "Exprime le fait qu'une action est causée par quelqu'un",
-    "variante": "Utilise le mot לגרום",
+    "variante": "Utilise le mot לגרום + ל־",
     "schema": null
    },
    {
@@ -1451,7 +1451,7 @@
    },
    {
     "consigne": "Exprime une envie naissante",
-    "variante": "Utilise l'expression israélienne להתחשק",
+    "variante": "Utilise l'expression israélienne להתחשק + ל־",
     "schema": 3
    },
    {
@@ -1585,7 +1585,7 @@
   "contraintes": [
    {
     "consigne": "Exprime un engagement volontaire",
-    "variante": "Utilise le mot להתחייב",
+    "variante": "Utilise le mot להתחייב + ל־",
     "schema": 1
    },
    {
@@ -1600,7 +1600,7 @@
    },
    {
     "consigne": "Exprime un état d'obligation",
-    "variante": "Utilise le mot מחויב",
+    "variante": "Utilise le mot מחויב + ל־",
     "schema": 4
    }
   ]
