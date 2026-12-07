@@ -186,8 +186,8 @@ MINUTES = [
 ]
 
 # 0.31 : la table ORDINALS a été retirée de la fiche (redondante avec celle de l'application, demande du user).
-CONCEPT_EXTRA = {"concept:1.22": {"tables": [fixed_table("les heures, avec השעה", ["heure"], HOURS),
-                                             fixed_table("les minutes", ["après l'heure", "avant l'heure"], MINUTES)]},
+# 1.22 : la table HOURS a été retirée (redondante avec les nombres cardinaux au féminin, demande du user).
+CONCEPT_EXTRA = {"concept:1.22": {"tables": [fixed_table("les minutes", ["après l'heure", "avant l'heure"], MINUTES)]},
                  "concept:0.19": {
     "tables": [fixed_table("les nombres de 0 à 10", ["masculin", "féminin"], UNITS),
                fixed_table("les nombres de 11 à 29", ["masculin", "féminin"], TEENS),

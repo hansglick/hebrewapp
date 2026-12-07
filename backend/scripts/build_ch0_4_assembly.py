@@ -5,7 +5,7 @@ Conjugaison (user, 2026-11-23) : une seule fiche par binyan × temps, avec à l'
 (data/conjugation_summaries_ch2_4.json, qui contient aussi les fiches des chapitres 0 et 1 enrichies) ; l'élément est
 la fiche : conjugaison:<binyan>:<temps> (fiche de même identifiant), conjugaison:imperatif pour tous les binyans. Les
 éléments binyan × famille × temps du chapitre 0 et leurs fiches (element_cards.json, element_cards_ch1.json) sont
-ramenés à ce modèle.
+ramenés à ce modèle. Depuis le 2026-12-03, l'élément est binyan × temps × moule (scripts/conjugation_moules.py).
 
 Sources : data/elements.json + data/sentence_data.json (chapitre 0, inchangés), data/ch1_4_positions.json (chapitres 1
 à 4), data/ch1_4_vocab_elements.json (mots, verbes + préposition), data/interrogative_card.json (interrogatifs),
@@ -23,6 +23,8 @@ from collections import Counter
 from app.config import DATA_DIR
 from scripts.build_ch1_4_concepts import FORMS, catalog
 from scripts.build_element_data import PREPOSITIONS
+from scripts.conjugation_moules import describe, split_occurrences
+from scripts.video_fiches_link import OUT_VIDEO, link
 from scripts.element_positions import role_list
 from scripts.revision_scope import base_lesson, position
 
@@ -198,6 +200,7 @@ def main() -> None:
     hand_fixes(sentences, verbs)
     double_negation(sentences)
     merge_declensions(sentences)
+    split_occurrences(sentences)  # conjugaison binyan × temps × moule (user, 2026-12-03)
 
     # Éléments : première apparition et verbes de chaque élément de conjugaison.
     first, seen_verbs = {}, {}
@@ -210,9 +213,10 @@ def main() -> None:
     for key in sorted(first, key=lambda k: (position(first[k]), k)):
         kind, name = key.split(":", 1)
         if kind == "conjugaison":
-            binyan, tense = ("", "imperatif") if name == "imperatif" else name.split(":")
-            e = {"type": kind, "level": first[key], "binyan": binyan, "temps": tense,
-                 "verbes": list(seen_verbs[key]), "fiche": key.replace("conjugaison:", "recap:")}
+            d = describe(key)
+            e = {"type": kind, "level": first[key], "binyan": d["binyan"], "temps": d["temps"], "moule": d["moule"],
+                 "reference": d["reference"], "verbes": list(seen_verbs[key]),
+                 "fiche": d["fiche"].replace("conjugaison:", "recap:")}
         elif key in elements0:
             e = dict(elements0[key])
         elif kind in ("mot", "verbe"):
@@ -291,6 +295,8 @@ def main() -> None:
     for e in elements.values():
         e["fiche"] = fiche_id(e["fiche"]) if e["fiche"] else ""
 
+    video = link(elements, sentences)  # fiches vidéo (user, 2026-12-03)
+    OUT_VIDEO.write_text(json.dumps(video, ensure_ascii=False, indent=1), encoding="utf-8")
     OUT_ELEMENTS.write_text(json.dumps(elements, ensure_ascii=False, indent=1), encoding="utf-8")
     OUT_SENTENCES.write_text(json.dumps(sentences, ensure_ascii=False, indent=1), encoding="utf-8")
     OUT_FICHES.write_text(json.dumps(fiches, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -1,97 +1,64 @@
 {
- "conjugaison:paal:present": {
+ "conjugaison:paal:present:0": {
   "type": "conjugaison",
   "level": "0.01",
   "binyan": "paal",
   "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
-   "לגור",
    "ללמוד",
-   "לקרוא",
    "לכתוב",
    "לשבת",
-   "לטוס",
-   "לנסוע",
-   "לעשות",
-   "לשמוע",
-   "לראות",
    "לעבוד",
-   "לנוח",
-   "לקום",
    "לאכול",
-   "לשתות",
-   "לבוא",
    "ללכת",
-   "לרצות",
    "לאהוב",
-   "לפתוח",
    "לחזור",
    "לפגוש",
    "לתת",
    "לקחת",
-   "לקנות",
    "לשאול",
-   "לעלות",
    "למכור",
-   "לענות",
-   "לשיר",
    "ללבוש",
-   "לדעת",
    "לומר",
-   "לשלוח",
    "לעזור",
-   "לצאת",
    "לבחור",
    "לחגוג",
    "לאסוף",
    "לחשוב",
-   "לקרות",
    "לזכור",
-   "לשכוח",
    "לנהוג",
    "לשכור",
    "לרחוץ",
    "לחסוך",
-   "לרוץ",
-   "למות",
    "לרדת",
    "לרקוד",
-   "לישון",
    "לצחוק",
    "לכעוס",
-   "לחיות",
    "לכאוב",
    "לסבול",
    "לבדוק",
-   "למצוא",
    "לנעול",
-   "לגשת",
    "למדוד",
-   "לשים",
    "לרשום",
    "לעצור",
-   "לגעת",
    "לדאוג",
    "לסמוך",
    "ללחוש",
    "לסגור",
    "לנחות",
    "לחשוש",
-   "לשנוא",
-   "למנוע",
    "לעמוד",
    "לקרוס",
    "לטעום",
    "לשבור",
-   "לאפות",
    "לקלוט",
-   "להיות",
    "לגרום",
    "לרמוז",
    "לדחוף",
    "לחלוק",
    "לחשוף",
-   "לפרוח",
    "לפעול",
    "ליפול",
    "לצדוק",
@@ -99,6 +66,36 @@
    "לנשוך",
    "לקפוץ",
    "לשמור"
+  ],
+  "fiche": "conjugaison:paal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:present:1": {
+  "type": "conjugaison",
+  "level": "0.01",
+  "binyan": "paal",
+  "temps": "present",
+  "moule": "Les verbes courts comme לגור",
+  "reference": false,
+  "verbes": [
+   "לגור",
+   "לטוס",
+   "לנוח",
+   "לקום",
+   "לבוא",
+   "לשיר",
+   "לרוץ",
+   "לחיות",
+   "לשים"
   ],
   "fiche": "conjugaison:paal:present",
   "roles": [
@@ -202,6 +199,33 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "conjugaison:paal:present:hors": {
+  "type": "conjugaison",
+  "level": "0.02",
+  "binyan": "paal",
+  "temps": "present",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "לקרוא",
+   "לצאת",
+   "למות",
+   "לישון",
+   "למצוא",
+   "לשנוא"
+  ],
+  "fiche": "conjugaison:paal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -310,11 +334,74 @@
    }
   ]
  },
- "conjugaison:piel:present": {
+ "conjugaison:paal:present:2": {
+  "type": "conjugaison",
+  "level": "0.04",
+  "binyan": "paal",
+  "temps": "present",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "לעשות",
+   "לראות",
+   "לשתות",
+   "לרצות",
+   "לקנות",
+   "לעלות",
+   "לענות",
+   "לקרות",
+   "לפנות",
+   "לאפות"
+  ],
+  "fiche": "conjugaison:paal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:present:3": {
+  "type": "conjugaison",
+  "level": "0.04",
+  "binyan": "paal",
+  "temps": "present",
+  "moule": "Les finales gutturales ח et ע",
+  "reference": false,
+  "verbes": [
+   "לנסוע",
+   "לשמוע",
+   "לפתוח",
+   "לדעת",
+   "לשלוח",
+   "לשכוח",
+   "לגעת",
+   "למנוע",
+   "לפרוח"
+  ],
+  "fiche": "conjugaison:paal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:present:0": {
   "type": "conjugaison",
   "level": "0.04",
   "binyan": "piel",
   "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "לטייל",
    "לדבר",
@@ -325,50 +412,30 @@
    "למהר",
    "לשלם",
    "לבקש",
-   "לגלות",
-   "לקוות",
-   "לבלות",
    "לסיים",
    "לצלם",
-   "לחכות",
-   "לפטפט",
    "לחמם",
-   "ללכלך",
    "לבשל",
    "לעשן",
-   "לנסות",
-   "לפנות",
    "לאחר",
-   "לטלפן",
    "לרהט",
-   "לצלצל",
-   "לעניין",
-   "לפרסם",
-   "לעדכן",
    "לטפל",
    "לחפש",
    "לכוון",
    "לצייר",
    "לשחק",
-   "לכבות",
    "לנגן",
    "לשגע",
-   "לארגן",
    "לתקן",
    "להסס",
-   "לצפות",
    "לנצל",
    "לפחד",
    "לקבל",
    "לאחל",
    "לתאר",
-   "לפספס",
-   "לשעמם",
    "לחייך",
    "לאלץ",
    "לוותר",
-   "לאפשר",
-   "לשגשג",
    "לספק",
    "לחבר",
    "לוודא",
@@ -805,48 +872,30 @@
    }
   ]
  },
- "conjugaison:hitpael:present": {
+ "conjugaison:hitpael:present:0": {
   "type": "conjugaison",
   "level": "0.07",
   "binyan": "hitpael",
   "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "להתרחץ",
-   "להצטרך",
    "להתקשר",
    "להתרגל",
    "להתרגש",
-   "להצטלם",
-   "להתעורר",
-   "להשתזף",
-   "להצטער",
-   "להתכונן",
-   "להצטרף",
-   "להסתכל",
-   "להשתדל",
-   "להתעניין",
    "להתחרט",
    "להתנצל",
-   "להתראות",
    "להתלהב",
-   "להסתובב",
    "להתלבש",
-   "להסתדר",
    "להתחבר",
-   "להשתמש",
    "להתקלח",
    "להתכוון",
    "להתעקש",
-   "להשתולל",
    "להתלבט",
-   "להתלונן",
-   "להתגעגע",
    "להתפלא",
    "להתקדם",
-   "להשתעמם",
    "להתחמק",
-   "להזדרז",
-   "להתרוצץ",
    "להתייחס",
    "להתחייב"
   ],
@@ -1836,23 +1885,18 @@
    }
   ]
  },
- "conjugaison:hifil:present": {
+ "conjugaison:hifil:present:0": {
   "type": "conjugaison",
   "level": "0.18",
   "binyan": "hifil",
   "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "להזמין",
-   "להגיע",
-   "להעיר",
    "להתחיל",
-   "להביא",
    "להעדיף",
-   "להבין",
-   "להכיר",
    "להחליט",
-   "להגיש",
-   "להוציא",
    "להמשיך",
    "להסכים",
    "להחזיר",
@@ -1862,24 +1906,17 @@
    "להרגיש",
    "להתאים",
    "להרגיע",
-   "להודות",
    "להסביר",
    "להמליץ",
    "להפקיד",
-   "להציע",
-   "להראות",
    "להחליף",
    "להפעיל",
-   "להודיע",
    "להשאיר",
-   "להציל",
-   "להציג",
    "להקשיב",
    "להספיק",
    "להמתין",
    "להבריא",
    "להעמיס",
-   "להכין",
    "להגזים",
    "להמציא",
    "להפסיק",
@@ -1888,9 +1925,6 @@
    "להאשים",
    "להעריך",
    "להאמין",
-   "להרשות",
-   "להקל",
-   "להגן",
    "להחזיק",
    "להקפיד"
   ],
@@ -2662,33 +2696,53 @@
    }
   ]
  },
- "conjugaison:nifal:present": {
+ "conjugaison:nifal:present:hors": {
   "type": "conjugaison",
   "level": "0.28",
   "binyan": "nifal",
   "temps": "present",
+  "moule": "hors moule",
+  "reference": false,
   "verbes": [
    "להימצא",
-   "להיפגש",
-   "להיכנס",
-   "להישאר",
-   "להיזכר",
-   "להיראות",
-   "להינעל",
-   "להיסגר",
-   "להילחץ",
    "להיעזר",
    "להירגע",
-   "להירדם",
    "להיאלץ",
-   "להיתקל",
    "ליהנות",
+   "להיות",
    "להיאשם",
    "להיחשף",
-   "להיפרד",
    "להימנע"
   ],
   "fiche": "conjugaison:nifal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:present:1": {
+  "type": "conjugaison",
+  "level": "0.28",
+  "binyan": "piel",
+  "temps": "present",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "לגלות",
+   "לקוות",
+   "לבלות",
+   "לחכות",
+   "לנסות",
+   "לכבות",
+   "לצפות"
+  ],
+  "fiche": "conjugaison:piel:present",
   "roles": [
    {
     "id": "verbe",
@@ -3191,6 +3245,76 @@
    }
   ]
  },
+ "conjugaison:hifil:present:hors": {
+  "type": "conjugaison",
+  "level": "0.30",
+  "binyan": "hifil",
+  "temps": "present",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "להגיע",
+   "להעיר",
+   "להביא",
+   "להבין",
+   "להכיר",
+   "להגיש",
+   "להוציא",
+   "להודות",
+   "להציע",
+   "להראות",
+   "להודיע",
+   "להציל",
+   "להציג",
+   "להכין",
+   "להרשות",
+   "להקל",
+   "להגן"
+  ],
+  "fiche": "conjugaison:hifil:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:nifal:present:0": {
+  "type": "conjugaison",
+  "level": "0.30",
+  "binyan": "nifal",
+  "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "להיפגש",
+   "להיכנס",
+   "להישאר",
+   "להיזכר",
+   "להינעל",
+   "להיסגר",
+   "להילחץ",
+   "לגשת",
+   "להירדם",
+   "להיתקל",
+   "להיפרד"
+  ],
+  "fiche": "conjugaison:nifal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "interrogatif:על איזה": {
   "type": "interrogatif",
   "level": "0.30",
@@ -3471,6 +3595,66 @@
    {
     "id": "forme",
     "libelle": "mot"
+   }
+  ]
+ },
+ "conjugaison:hitpael:present:1": {
+  "type": "conjugaison",
+  "level": "0.32",
+  "binyan": "hitpael",
+  "temps": "present",
+  "moule": "L'inversion du ת après ס, ש, צ ou ז",
+  "reference": false,
+  "verbes": [
+   "להצטלם",
+   "להשתזף",
+   "להצטער",
+   "להצטרף",
+   "להסתכל",
+   "להשתדל",
+   "להסתובב",
+   "להסתדר",
+   "להשתמש",
+   "להשתולל",
+   "להשתעמם",
+   "להזדרז"
+  ],
+  "fiche": "conjugaison:hitpael:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:present:3": {
+  "type": "conjugaison",
+  "level": "0.32",
+  "binyan": "hitpael",
+  "temps": "present",
+  "moule": "La base en ו avec consonne finale répétée",
+  "reference": false,
+  "verbes": [
+   "להתעורר",
+   "להתכונן",
+   "להסתובב",
+   "להשתולל",
+   "להתלונן",
+   "להתרוצץ"
+  ],
+  "fiche": "conjugaison:hitpael:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -4594,6 +4778,38 @@
    }
   ]
  },
+ "conjugaison:piel:present:2": {
+  "type": "conjugaison",
+  "level": "0.39",
+  "binyan": "piel",
+  "temps": "present",
+  "moule": "Les racines à quatre lettres",
+  "reference": false,
+  "verbes": [
+   "לפטפט",
+   "ללכלך",
+   "לטלפן",
+   "לצלצל",
+   "לעניין",
+   "לפרסם",
+   "לעדכן",
+   "לארגן",
+   "לפספס",
+   "לאפשר",
+   "לשגשג"
+  ],
+  "fiche": "conjugaison:piel:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "interrogatif:ממה": {
   "type": "interrogatif",
   "level": "0.39",
@@ -5443,16 +5659,17 @@
    }
   ]
  },
- "conjugaison:paal:passe": {
+ "conjugaison:paal:passe:0": {
   "type": "conjugaison",
   "level": "0.45",
   "binyan": "paal",
   "temps": "passe",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "לשבת",
    "לנסוע",
    "ללמוד",
-   "לקרוא",
    "ללכת",
    "ללבוש",
    "לאכול",
@@ -5462,7 +5679,6 @@
    "לומר",
    "לבחור",
    "לדעת",
-   "לצאת",
    "לאהוב",
    "לפתוח",
    "לפגוש",
@@ -5478,35 +5694,17 @@
    "לעזור",
    "לשכוח",
    "לעזוב",
-   "להיות",
-   "לתת",
    "לשכור",
-   "לקרות",
-   "לראות",
-   "לרצות",
-   "לעשות",
-   "לשתות",
-   "לענות",
-   "לקנות",
-   "לגור",
-   "למצוא",
    "לערוך",
    "לרחוץ",
-   "לעלות",
    "לרדת",
-   "לרוץ",
-   "לטוס",
    "לישון",
-   "לקום",
    "לרקוד",
    "לחסוך",
-   "לחיות",
    "לכאוב",
    "לבדוק",
    "לקבוע",
-   "לשים",
    "לדאוג",
-   "לבוא",
    "לנעול",
    "לסמוך",
    "לסחוב",
@@ -5515,16 +5713,13 @@
    "לכעוס",
    "לעמוד",
    "למשוך",
-   "לגשת",
    "לשבור",
    "לרשום",
    "לעצור",
-   "לשיר",
    "לזכור",
    "לסגור",
    "לצדוק",
    "למסור",
-   "לדחות",
    "למנוע",
    "ללחוץ",
    "להפוך",
@@ -5533,7 +5728,6 @@
    "לפצוע",
    "לחשוש",
    "לנשום",
-   "לשנוא",
    "לעצום",
    "לקרוס",
    "לרמוז",
@@ -5543,12 +5737,38 @@
    "לכבוש",
    "לצלול",
    "לשמור",
-   "לחלות",
    "לנזוף",
    "לצלוח",
    "לזרוק",
    "לחדול",
    "לבלוע"
+  ],
+  "fiche": "conjugaison:paal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:passe:hors": {
+  "type": "conjugaison",
+  "level": "0.45",
+  "binyan": "paal",
+  "temps": "passe",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "לקרוא",
+   "לצאת",
+   "לתת",
+   "למצוא",
+   "לחיות",
+   "לשנוא"
   ],
   "fiche": "conjugaison:paal:passe",
   "roles": [
@@ -5634,26 +5854,20 @@
    }
   ]
  },
- "conjugaison:hifil:passe": {
+ "conjugaison:hifil:passe:0": {
   "type": "conjugaison",
   "level": "0.47",
   "binyan": "hifil",
   "temps": "passe",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "להתאים",
-   "להחזיר",
-   "להגיע",
-   "להוציא",
-   "להעיר",
    "להדאיג",
-   "להבין",
-   "להכיר",
    "להפקיד",
-   "להחליט",
    "להסביר",
    "להשמין",
    "להכעיס",
-   "להכין",
    "להגזים",
    "להמליץ",
    "להזמין",
@@ -5662,36 +5876,18 @@
    "להתחיל",
    "להפעיל",
    "להמשיך",
-   "להודיע",
-   "להציג",
    "להרדים",
-   "להגיש",
-   "להציל",
    "להצליח",
-   "להראות",
    "להבטיח",
    "להספיק",
    "להמתין",
-   "להודות",
-   "להציע",
-   "להחליף",
    "להגשים",
-   "להאשים",
-   "להעמיס",
    "להפחיד",
-   "להופיע",
-   "להעניש",
    "להבהיל",
    "להזהיר",
    "להסמיק",
-   "להחמיא",
-   "להבריא",
-   "להעליב",
-   "להביך",
-   "להקים",
    "להקריב",
-   "להשקיע",
-   "להפנות"
+   "להשקיע"
   ],
   "fiche": "conjugaison:hifil:passe",
   "roles": [
@@ -5766,6 +5962,28 @@
    {
     "id": "mots",
     "libelle": "mots du concept"
+   }
+  ]
+ },
+ "conjugaison:lihyot:passe:0": {
+  "type": "conjugaison",
+  "level": "0.48",
+  "binyan": "paal",
+  "temps": "passe",
+  "moule": "להיות",
+  "reference": true,
+  "verbes": [
+   "להיות"
+  ],
+  "fiche": "conjugaison:lihyot:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -6348,6 +6566,38 @@
    }
   ]
  },
+ "conjugaison:paal:passe:1": {
+  "type": "conjugaison",
+  "level": "1.04",
+  "binyan": "paal",
+  "temps": "passe",
+  "moule": "Les verbes en ות à racine terminée par ה",
+  "reference": false,
+  "verbes": [
+   "לקרות",
+   "לראות",
+   "לרצות",
+   "לעשות",
+   "לשתות",
+   "לענות",
+   "לקנות",
+   "לפנות",
+   "לעלות",
+   "לדחות",
+   "לחלות"
+  ],
+  "fiche": "conjugaison:paal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "mot:בייביסיטר": {
   "type": "mot",
   "level": "1.04",
@@ -6469,6 +6719,34 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "conjugaison:paal:passe:2": {
+  "type": "conjugaison",
+  "level": "1.06",
+  "binyan": "paal",
+  "temps": "passe",
+  "moule": "Les verbes creux : une base courte",
+  "reference": false,
+  "verbes": [
+   "לגור",
+   "לרוץ",
+   "לטוס",
+   "לקום",
+   "לשים",
+   "לבוא",
+   "לשיר"
+  ],
+  "fiche": "conjugaison:paal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -6731,86 +7009,6 @@
    {
     "id": "infinitif",
     "libelle": "infinitif"
-   }
-  ]
- },
- "conjugaison:piel:passe": {
-  "type": "conjugaison",
-  "level": "1.09",
-  "binyan": "piel",
-  "temps": "passe",
-  "verbes": [
-   "לפנות",
-   "לספר",
-   "ללמד",
-   "לצלם",
-   "לקבל",
-   "לבקש",
-   "לטייל",
-   "לבשל",
-   "לשלם",
-   "לפטפט",
-   "לסיים",
-   "לסדר",
-   "ללכלך",
-   "למהר",
-   "לדבר",
-   "לאחר",
-   "לרהט",
-   "לעדכן",
-   "לעניין",
-   "לטפל",
-   "לצלצל",
-   "לטלפן",
-   "לפרסם",
-   "לבטל",
-   "לחפש",
-   "לגלות",
-   "לבלות",
-   "לנסות",
-   "לחכות",
-   "לפספס",
-   "לתקן",
-   "לתאר",
-   "לכבות",
-   "לבקר",
-   "לחייך",
-   "לנצל",
-   "לשחק",
-   "לצייר",
-   "למלא",
-   "לקלח",
-   "לחמם",
-   "להסס",
-   "לסכם",
-   "לפטר",
-   "לצפות",
-   "לעצבן",
-   "לפחד",
-   "לוותר",
-   "לייעץ",
-   "לארגן",
-   "לאבד",
-   "לפנק",
-   "לטפס",
-   "לאפשר",
-   "לשגשג",
-   "לנצח",
-   "לחלץ",
-   "לציין",
-   "לחשמל",
-   "לנער",
-   "לוודא"
-  ],
-  "fiche": "conjugaison:piel:passe",
-  "roles": [
-   {
-    "id": "verbe",
-    "libelle": "verbe conjugué"
-   },
-   {
-    "id": "sujet",
-    "libelle": "sujet"
    }
   ]
  },
@@ -7623,6 +7821,30 @@
    }
   ]
  },
+ "conjugaison:hitpael:present:2": {
+  "type": "conjugaison",
+  "level": "1.15",
+  "binyan": "hitpael",
+  "temps": "present",
+  "moule": "Les racines à quatre lettres",
+  "reference": false,
+  "verbes": [
+   "להתעניין",
+   "להתגעגע",
+   "להשתעמם"
+  ],
+  "fiche": "conjugaison:hitpael:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "interrogatif:בכמה": {
   "type": "interrogatif",
   "level": "1.15",
@@ -7976,6 +8198,123 @@
    }
   ]
  },
+ "conjugaison:piel:passe:0": {
+  "type": "conjugaison",
+  "level": "1.18",
+  "binyan": "piel",
+  "temps": "passe",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "לספר",
+   "ללמד",
+   "לצלם",
+   "לקבל",
+   "לבקש",
+   "לטייל",
+   "לבשל",
+   "לשלם",
+   "לסיים",
+   "לסדר",
+   "למהר",
+   "לדבר",
+   "לרהט",
+   "לטפל",
+   "לבטל",
+   "לחפש",
+   "לתקן",
+   "לבקר",
+   "לחייך",
+   "לנצל",
+   "לשחק",
+   "לצייר",
+   "לקלח",
+   "לחמם",
+   "להסס",
+   "לסכם",
+   "לפטר",
+   "לפחד",
+   "לוותר",
+   "לייעץ",
+   "לאבד",
+   "לפנק",
+   "לטפס",
+   "לנצח",
+   "לחלץ",
+   "לציין",
+   "לנער"
+  ],
+  "fiche": "conjugaison:piel:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:passe:1": {
+  "type": "conjugaison",
+  "level": "1.18",
+  "binyan": "piel",
+  "temps": "passe",
+  "moule": "Les racines à quatre lettres",
+  "reference": false,
+  "verbes": [
+   "לפטפט",
+   "ללכלך",
+   "לעדכן",
+   "לעניין",
+   "לצלצל",
+   "לטלפן",
+   "לפרסם",
+   "לפספס",
+   "לעצבן",
+   "לארגן",
+   "לאפשר",
+   "לשגשג",
+   "לחשמל"
+  ],
+  "fiche": "conjugaison:piel:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:passe:hors": {
+  "type": "conjugaison",
+  "level": "1.18",
+  "binyan": "piel",
+  "temps": "passe",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "לאחר",
+   "לתאר",
+   "למלא",
+   "לוודא"
+  ],
+  "fiche": "conjugaison:piel:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "verbe:לאחר ל": {
   "type": "verbe",
   "level": "1.18",
@@ -8075,6 +8414,63 @@
    {
     "id": "nom",
     "libelle": "nom qualifié"
+   }
+  ]
+ },
+ "conjugaison:hifil:passe:1": {
+  "type": "conjugaison",
+  "level": "1.19",
+  "binyan": "hifil",
+  "temps": "passe",
+  "moule": "Les racines à première lettre effacée",
+  "reference": false,
+  "verbes": [
+   "להגיע",
+   "להכיר",
+   "להציג",
+   "להגיש",
+   "להציל",
+   "להציע"
+  ],
+  "fiche": "conjugaison:hifil:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:passe:hors": {
+  "type": "conjugaison",
+  "level": "1.19",
+  "binyan": "hifil",
+  "temps": "passe",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "להחזיר",
+   "להחליט",
+   "להחליף",
+   "להאשים",
+   "להעמיס",
+   "להעניש",
+   "להחמיא",
+   "להבריא",
+   "להעליב"
+  ],
+  "fiche": "conjugaison:hifil:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -8297,65 +8693,35 @@
    }
   ]
  },
- "concept:1.21": {
-  "type": "concept",
-  "level": "1.21",
-  "concept": "1.21",
-  "libelle": "Actif, passif et constructions de לסבול",
-  "fiche": "concept:1.21",
-  "roles": [
-   {
-    "id": "verbe",
-    "libelle": "mot clé"
-   },
-   {
-    "id": "preposition",
-    "libelle": "préposition"
-   },
-   {
-    "id": "complement",
-    "libelle": "ce dont on souffre"
-   }
-  ]
- },
- "conjugaison:hifil:futur": {
+ "conjugaison:hifil:futur:0": {
   "type": "conjugaison",
   "level": "1.21",
   "binyan": "hifil",
   "temps": "futur",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "להרגיש",
-   "להוציא",
-   "להגיד",
    "להזמין",
    "להמשיך",
    "להתחיל",
-   "להגיש",
-   "להציל",
    "להפסיק",
    "להחליט",
    "להפקיד",
    "להזכיר",
    "להצליח",
    "להעמיס",
-   "להגיע",
    "להלחיץ",
    "להאמין",
    "להבטיח",
    "להקשיב",
-   "להופיע",
-   "להביא",
    "להפעיל",
    "להמציא",
    "להגשים",
    "להעסיק",
    "להחזיק",
-   "להשיג",
    "להרוויח",
-   "להספיק",
-   "להפנות",
-   "להבין",
-   "להוריד"
+   "להספיק"
   ],
   "fiche": "conjugaison:hifil:futur",
   "roles": [
@@ -8369,107 +8735,39 @@
    }
   ]
  },
- "conjugaison:paal:futur": {
+ "conjugaison:paal:futur:1": {
   "type": "conjugaison",
   "level": "1.21",
   "binyan": "paal",
   "temps": "futur",
+  "moule": "Le moule en a",
+  "reference": false,
   "verbes": [
    "לדאוג",
-   "לרקוד",
    "לשמוע",
    "לצחוק",
-   "למכור",
    "לשכוח",
-   "לכתוב",
-   "לפגוש",
-   "לסמוך",
-   "למשוך",
    "לשלוח",
-   "למדוד",
    "לכעוס",
-   "לגמור",
    "לנעול",
-   "לשמור",
    "ללמוד",
    "לנהוג",
    "לרכוב",
-   "לרשום",
-   "לסגור",
    "לשמוח",
-   "לזכור",
-   "לגור",
-   "לנוח",
-   "לטוס",
-   "לשיר",
-   "לקום",
-   "לבוא",
-   "לשים",
    "לכאוב",
    "לשאול",
    "למצוא",
    "לטעום",
    "לבחור",
-   "להיות",
-   "לראות",
-   "לשתות",
-   "לרצות",
-   "לקנות",
    "לקרוא",
-   "לבדוק",
-   "לעשות",
-   "לרדת",
-   "לעלות",
-   "לחזור",
-   "לענות",
-   "לעבוד",
-   "לאהוב",
-   "לשבת",
-   "לחשוב",
-   "לומר",
-   "לצאת",
-   "לעזור",
-   "לדחות",
-   "לארוז",
-   "למסור",
    "לנחות",
-   "ללכת",
    "לפתוח",
-   "לנסוע",
-   "לשכור",
-   "לרוץ",
-   "לתת",
    "ללחוש",
-   "ליפול",
    "לדעת",
-   "לעצום",
-   "לישון",
-   "לפתור",
    "למנוע",
-   "לאכול",
-   "לקחת",
-   "לאפות",
-   "לשבור",
    "לקבוע",
-   "לחטוף",
-   "לחגוג",
-   "לגרום",
-   "לחתוך",
-   "לפלוט",
-   "לרמוז",
-   "להפוך",
-   "לחלוק",
    "לפרוח",
-   "לזכות",
-   "לצלול",
-   "לקרוס",
-   "לחלות",
-   "לנזוף",
-   "לריב",
-   "לדפוק",
-   "לבלוע",
-   "לנשוך",
-   "לקרות"
+   "לבלוע"
   ],
   "fiche": "conjugaison:paal:futur",
   "roles": [
@@ -8690,31 +8988,46 @@
    }
   ]
  },
- "conjugaison:nifal:futur": {
+ "conjugaison:hitpael:present:4": {
+  "type": "conjugaison",
+  "level": "1.23",
+  "binyan": "hitpael",
+  "temps": "present",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "להתראות"
+  ],
+  "fiche": "conjugaison:hitpael:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:nifal:futur:hors": {
   "type": "conjugaison",
   "level": "1.23",
   "binyan": "nifal",
   "temps": "futur",
+  "moule": "hors moule",
+  "reference": false,
   "verbes": [
    "ליהנות",
-   "להיפגש",
-   "להיפרד",
-   "להיסגר",
    "להירגע",
-   "להיכנס",
    "להישאר",
    "להילחץ",
    "להירשם",
-   "להישבר",
-   "להיבדק",
    "להיאלץ",
    "להיזהר",
-   "להישקל",
-   "להיתקל",
    "להירדם",
    "להימנע",
    "להיערך",
-   "להיכשל",
    "להיפצע",
    "להיקלע",
    "להיתקע",
@@ -8785,53 +9098,51 @@
    }
   ]
  },
- "conjugaison:hitpael:passe": {
+ "conjugaison:hitpael:passe:1": {
   "type": "conjugaison",
   "level": "1.24",
   "binyan": "hitpael",
   "temps": "passe",
+  "moule": "L'inversion du ת après ס, ש, צ ou ז",
+  "reference": false,
+  "verbes": [
+   "להסתובב",
+   "להצטרף",
+   "להשתדל",
+   "להסתכל",
+   "להשתולל",
+   "להסתדר",
+   "להשתכנע",
+   "להסתפר",
+   "להשתעמם",
+   "להשתמש",
+   "להשתנות",
+   "להשתגע"
+  ],
+  "fiche": "conjugaison:hitpael:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:passe:2": {
+  "type": "conjugaison",
+  "level": "1.24",
+  "binyan": "hitpael",
+  "temps": "passe",
+  "moule": "La base en ו avec consonne finale répétée",
+  "reference": false,
   "verbes": [
    "להסתובב",
    "להתעורר",
-   "להתלבש",
-   "להתקשר",
-   "להתנצל",
-   "להתרגש",
-   "להצטרף",
-   "להתעניין",
-   "להשתדל",
    "להתכונן",
-   "להתחתן",
-   "להתקלח",
-   "להתגלח",
-   "להתאפר",
-   "להסתכל",
-   "להשתולל",
-   "להתכוון",
-   "להתעקש",
-   "להתעכב",
-   "להסתדר",
-   "להתלבט",
-   "להתארח",
-   "להתאמץ",
-   "להשתכנע",
-   "להתפלא",
-   "להתחמק",
-   "להתפנק",
-   "להתקבל",
-   "להתאכזב",
-   "להסתפר",
-   "להשתעמם",
-   "להתקלקל",
-   "להשתמש",
-   "להתייאש",
-   "להתייעץ",
-   "להתקדם",
-   "להשתנות",
-   "להתלהב",
-   "להתגבר",
-   "להתרסק",
-   "להשתגע"
+   "להשתולל"
   ],
   "fiche": "conjugaison:hitpael:passe",
   "roles": [
@@ -8974,11 +9285,13 @@
    }
   ]
  },
- "conjugaison:nifal:passe": {
+ "conjugaison:nifal:passe:0": {
   "type": "conjugaison",
   "level": "1.25",
   "binyan": "nifal",
   "temps": "passe",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "להירגע",
    "להיכנס",
@@ -8989,32 +9302,73 @@
    "להילחץ",
    "להיסגר",
    "להישבר",
+   "לגשת",
    "להיפרד",
-   "להיראות",
    "להירדם",
    "להישקל",
-   "ליהנות",
    "להירשם",
    "להיתקל",
-   "להידחות",
    "להיכשל",
-   "להיעלם",
-   "להיאשם",
-   "להיאלץ",
-   "להיחתך",
    "להיפצע",
    "להיבהל",
-   "להיענש",
    "להיזהר",
    "להיקלע",
-   "להיווצר",
-   "להיחשף",
    "להיכבש",
    "להיתקע",
    "להישבע",
    "להינעל"
   ],
   "fiche": "conjugaison:nifal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:nifal:present:1": {
+  "type": "conjugaison",
+  "level": "1.25",
+  "binyan": "nifal",
+  "temps": "present",
+  "moule": "Le moule de להיראות",
+  "reference": false,
+  "verbes": [
+   "להיראות"
+  ],
+  "fiche": "conjugaison:nifal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:passe:2": {
+  "type": "conjugaison",
+  "level": "1.25",
+  "binyan": "piel",
+  "temps": "passe",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "לפנות",
+   "לגלות",
+   "לבלות",
+   "לנסות",
+   "לחכות",
+   "לכבות",
+   "לצפות"
+  ],
+  "fiche": "conjugaison:piel:passe",
   "roles": [
    {
     "id": "verbe",
@@ -9157,23 +9511,6 @@
    {
     "id": "verbe",
     "libelle": "verbe"
-   }
-  ]
- },
- "concept:1.27": {
-  "type": "concept",
-  "level": "1.27",
-  "concept": "1.27",
-  "libelle": "Réussir à faire et exprimer un délai",
-  "fiche": "concept:1.27",
-  "roles": [
-   {
-    "id": "marqueur",
-    "libelle": "mot clé"
-   },
-   {
-    "id": "suite",
-    "libelle": "infinitif ou délai"
    }
   ]
  },
@@ -10521,6 +10858,31 @@
    }
   ]
  },
+ "conjugaison:hifil:passe:3": {
+  "type": "conjugaison",
+  "level": "1.35",
+  "binyan": "hifil",
+  "temps": "passe",
+  "moule": "Les verbes en להו",
+  "reference": false,
+  "verbes": [
+   "להוציא",
+   "להודיע",
+   "להודות",
+   "להופיע"
+  ],
+  "fiche": "conjugaison:hifil:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "verbe:להוציא מ": {
   "type": "verbe",
   "level": "1.35",
@@ -10744,6 +11106,32 @@
    {
     "id": "forme",
     "libelle": "mot"
+   }
+  ]
+ },
+ "conjugaison:hifil:passe:2": {
+  "type": "conjugaison",
+  "level": "1.38",
+  "binyan": "hifil",
+  "temps": "passe",
+  "moule": "Les racines raccourcies au milieu",
+  "reference": false,
+  "verbes": [
+   "להעיר",
+   "להבין",
+   "להכין",
+   "להביך",
+   "להקים"
+  ],
+  "fiche": "conjugaison:hifil:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -11506,6 +11894,76 @@
    }
   ]
  },
+ "conjugaison:hitpael:passe:0": {
+  "type": "conjugaison",
+  "level": "1.44",
+  "binyan": "hitpael",
+  "temps": "passe",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "להתלבש",
+   "להתקשר",
+   "להתנצל",
+   "להתרגש",
+   "להתעניין",
+   "להתחתן",
+   "להתקלח",
+   "להתגלח",
+   "להתאפר",
+   "להתכוון",
+   "להתעקש",
+   "להתעכב",
+   "להתלבט",
+   "להתארח",
+   "להתאמץ",
+   "להתחמק",
+   "להתפנק",
+   "להתקבל",
+   "להתאכזב",
+   "להתקלקל",
+   "להתייאש",
+   "להתייעץ",
+   "להתקדם",
+   "להתלהב",
+   "להתגבר",
+   "להתרסק"
+  ],
+  "fiche": "conjugaison:hitpael:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:nifal:passe:2": {
+  "type": "conjugaison",
+  "level": "1.45",
+  "binyan": "nifal",
+  "temps": "passe",
+  "moule": "Le moule de להיראות",
+  "reference": false,
+  "verbes": [
+   "להיראות",
+   "להידחות"
+  ],
+  "fiche": "conjugaison:nifal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "mot:אחיין": {
   "type": "mot",
   "level": "1.45",
@@ -11787,6 +12245,51 @@
    }
   ]
  },
+ "conjugaison:paal:futur:0": {
+  "type": "conjugaison",
+  "level": "2.02",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "Le moule régulier en o",
+  "reference": true,
+  "verbes": [
+   "לרקוד",
+   "למכור",
+   "לכתוב",
+   "לפגוש",
+   "לסמוך",
+   "למשוך",
+   "למדוד",
+   "לגמור",
+   "לשמור",
+   "לרשום",
+   "לסגור",
+   "לזכור",
+   "לבדוק",
+   "למסור",
+   "לשכור",
+   "לפתור",
+   "לשבור",
+   "לגרום",
+   "לפלוט",
+   "לרמוז",
+   "לצלול",
+   "לקרוס",
+   "לנזוף",
+   "לדפוק"
+  ],
+  "fiche": "conjugaison:paal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "interrogatif:בעוד כמה": {
   "type": "interrogatif",
   "level": "2.09",
@@ -11916,31 +12419,100 @@
    }
   ]
  },
- "conjugaison:imperatif": {
+ "conjugaison:hifil:futur:3": {
+  "type": "conjugaison",
+  "level": "2.04",
+  "binyan": "hifil",
+  "temps": "futur",
+  "moule": "Les infinitifs en להו",
+  "reference": false,
+  "verbes": [
+   "להוציא",
+   "להופיע",
+   "להוריד"
+  ],
+  "fiche": "conjugaison:hifil:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:imperatif:0": {
   "type": "conjugaison",
   "level": "2.04",
   "binyan": "",
   "temps": "imperatif",
+  "moule": "Base stable à l’écrit",
+  "reference": true,
   "verbes": [
-   "לסמוך",
    "לבוא",
    "לשמוע",
    "לשים",
-   "לתת",
-   "לחכות",
-   "לקחת",
-   "לשבת",
-   "לפנות",
    "לספר",
    "לדבר",
-   "ללכת",
-   "לרדת",
-   "להקפיד",
    "לחדול",
    "לתאר",
    "לקבל"
   ],
   "fiche": "conjugaison:imperatif",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:imperatif:2": {
+  "type": "conjugaison",
+  "level": "2.04",
+  "binyan": "",
+  "temps": "imperatif",
+  "moule": "Le ו disparaît devant la terminaison",
+  "reference": false,
+  "verbes": [
+   "לסמוך"
+  ],
+  "fiche": "conjugaison:imperatif",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:futur:3": {
+  "type": "conjugaison",
+  "level": "2.04",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "La voyelle centrale conservée",
+  "reference": false,
+  "verbes": [
+   "לגור",
+   "לנוח",
+   "לטוס",
+   "לשיר",
+   "לקום",
+   "לבוא",
+   "לשים",
+   "לרוץ",
+   "לריב"
+  ],
+  "fiche": "conjugaison:paal:futur",
   "roles": [
    {
     "id": "verbe",
@@ -12128,68 +12700,51 @@
    }
   ]
  },
- "conjugaison:piel:futur": {
+ "conjugaison:lihyot:futur:0": {
   "type": "conjugaison",
   "level": "2.06",
-  "binyan": "piel",
+  "binyan": "paal",
   "temps": "futur",
+  "moule": "להיות",
+  "reference": true,
   "verbes": [
-   "לפנות",
-   "לבקש",
-   "לטייל",
-   "לצלם",
-   "לבטל",
-   "ללמד",
-   "לסיים",
-   "לחמם",
-   "לטפל",
-   "למהר",
-   "לתקן",
-   "לחפש",
-   "לשלם",
-   "לכבס",
-   "לגהץ",
-   "לקפל",
-   "לאחר",
-   "לסדר",
-   "לעכב",
-   "לכבות",
-   "לחכות",
-   "לבלות",
-   "לגלות",
-   "לספר",
-   "לצפות",
-   "לבקר",
-   "לנסות",
-   "לנקות",
-   "לבשל",
-   "לפספס",
-   "לפטפט",
-   "ללכלך",
-   "לטלפן",
-   "לדבר",
-   "לפרסם",
-   "לעדכן",
-   "לאכזב",
-   "לארגן",
-   "לעניין",
-   "לשכנע",
-   "לצלצל",
-   "לבזבז",
-   "לקבל",
-   "לפחד",
-   "לארח",
-   "לנצח",
-   "לקשקש",
-   "לשעמם",
-   "לשחק",
-   "לקיים",
-   "לשגשג",
-   "למחזר",
-   "לקרר",
-   "לנער"
+   "להיות"
   ],
-  "fiche": "conjugaison:piel:futur",
+  "fiche": "conjugaison:lihyot:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:futur:2": {
+  "type": "conjugaison",
+  "level": "2.06",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "Les verbes à finale ה",
+  "reference": false,
+  "verbes": [
+   "לראות",
+   "לשתות",
+   "לרצות",
+   "לקנות",
+   "לפנות",
+   "לעשות",
+   "לעלות",
+   "לענות",
+   "לדחות",
+   "לאפות",
+   "לזכות",
+   "לחלות",
+   "לקרות"
+  ],
+  "fiche": "conjugaison:paal:futur",
   "roles": [
    {
     "id": "verbe",
@@ -12215,6 +12770,68 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "conjugaison:paal:futur:4": {
+  "type": "conjugaison",
+  "level": "2.08",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "Une gutturale au début",
+  "reference": false,
+  "verbes": [
+   "לעשות",
+   "לעלות",
+   "לחזור",
+   "לענות",
+   "לעבוד",
+   "לחשוב",
+   "לעזור",
+   "לארוז",
+   "לעצום",
+   "לחטוף",
+   "לחגוג",
+   "לחתוך",
+   "להפוך",
+   "לחלוק",
+   "לחלות"
+  ],
+  "fiche": "conjugaison:paal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:futur:5": {
+  "type": "conjugaison",
+  "level": "2.08",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "La première lettre disparaît",
+  "reference": false,
+  "verbes": [
+   "לרדת",
+   "לשבת",
+   "לצאת",
+   "ללכת",
+   "לדעת"
+  ],
+  "fiche": "conjugaison:paal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -12308,6 +12925,84 @@
    {
     "id": "verbe",
     "libelle": "verbe accordé"
+   }
+  ]
+ },
+ "conjugaison:imperatif:1": {
+  "type": "conjugaison",
+  "level": "2.11",
+  "binyan": "",
+  "temps": "imperatif",
+  "moule": "Petites formes fréquentes",
+  "reference": false,
+  "verbes": [
+   "לתת",
+   "לקחת",
+   "לשבת",
+   "ללכת",
+   "לרדת"
+  ],
+  "fiche": "conjugaison:imperatif",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:futur:6": {
+  "type": "conjugaison",
+  "level": "2.11",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "Les trois verbes à א muet",
+  "reference": false,
+  "verbes": [
+   "לומר",
+   "לאכול",
+   "לאפות"
+  ],
+  "fiche": "conjugaison:paal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:paal:futur:hors": {
+  "type": "conjugaison",
+  "level": "2.11",
+  "binyan": "paal",
+  "temps": "futur",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "לאהוב",
+   "לנסוע",
+   "לתת",
+   "ליפול",
+   "לישון",
+   "לקחת",
+   "לנשוך"
+  ],
+  "fiche": "conjugaison:paal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -12549,6 +13244,32 @@
    }
   ]
  },
+ "conjugaison:hifil:futur:1": {
+  "type": "conjugaison",
+  "level": "2.12",
+  "binyan": "hifil",
+  "temps": "futur",
+  "moule": "Les verbes dont le נ initial tombe",
+  "reference": false,
+  "verbes": [
+   "להגיד",
+   "להגיש",
+   "להציל",
+   "להגיע",
+   "להשיג"
+  ],
+  "fiche": "conjugaison:hifil:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "concept:2.13b": {
   "type": "concept",
   "level": "2.13",
@@ -12652,6 +13373,104 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "conjugaison:piel:futur:0": {
+  "type": "conjugaison",
+  "level": "2.14",
+  "binyan": "piel",
+  "temps": "futur",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "לבקש",
+   "לטייל",
+   "לצלם",
+   "לבטל",
+   "ללמד",
+   "לסיים",
+   "לחמם",
+   "לטפל",
+   "לתקן",
+   "לחפש",
+   "לשלם",
+   "לכבס",
+   "לקפל",
+   "לסדר",
+   "לעכב",
+   "לספר",
+   "לבקר",
+   "לבשל",
+   "לדבר",
+   "לקבל",
+   "לקיים"
+  ],
+  "fiche": "conjugaison:piel:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:piel:futur:hors": {
+  "type": "conjugaison",
+  "level": "2.14",
+  "binyan": "piel",
+  "temps": "futur",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "למהר",
+   "לגהץ",
+   "לאחר",
+   "לשכנע",
+   "לפחד",
+   "לארח",
+   "לנצח",
+   "לשעמם",
+   "לשחק",
+   "לקרר",
+   "לנער"
+  ],
+  "fiche": "conjugaison:piel:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:passe:4": {
+  "type": "conjugaison",
+  "level": "2.15",
+  "binyan": "hifil",
+  "temps": "passe",
+  "moule": "Les racines à finale ה",
+  "reference": false,
+  "verbes": [
+   "להראות",
+   "להודות",
+   "להפנות"
+  ],
+  "fiche": "conjugaison:hifil:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -12801,6 +13620,35 @@
    }
   ]
  },
+ "conjugaison:piel:futur:2": {
+  "type": "conjugaison",
+  "level": "2.16",
+  "binyan": "piel",
+  "temps": "futur",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "לכבות",
+   "לחכות",
+   "לבלות",
+   "לגלות",
+   "לפנות",
+   "לצפות",
+   "לנסות",
+   "לנקות"
+  ],
+  "fiche": "conjugaison:piel:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "concept:2.17a": {
   "type": "concept",
   "level": "2.17",
@@ -12906,6 +13754,29 @@
    }
   ]
  },
+ "conjugaison:imperatif:3": {
+  "type": "conjugaison",
+  "level": "2.18",
+  "binyan": "",
+  "temps": "imperatif",
+  "moule": "Finale en ה",
+  "reference": false,
+  "verbes": [
+   "לחכות",
+   "לפנות"
+  ],
+  "fiche": "conjugaison:imperatif",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "interrogatif:אחרי איזה": {
   "type": "interrogatif",
   "level": "2.18",
@@ -12938,6 +13809,35 @@
    {
     "id": "suite",
     "libelle": "infinitif, adjectif ou ce qui suffit"
+   }
+  ]
+ },
+ "conjugaison:nifal:passe:hors": {
+  "type": "conjugaison",
+  "level": "2.19",
+  "binyan": "nifal",
+  "temps": "passe",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "ליהנות",
+   "להיות",
+   "להיעלם",
+   "להיאשם",
+   "להיאלץ",
+   "להיחתך",
+   "להיענש",
+   "להיחשף"
+  ],
+  "fiche": "conjugaison:nifal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -13003,6 +13903,41 @@
    }
   ]
  },
+ "conjugaison:piel:futur:1": {
+  "type": "conjugaison",
+  "level": "2.20",
+  "binyan": "piel",
+  "temps": "futur",
+  "moule": "Les racines à quatre lettres",
+  "reference": false,
+  "verbes": [
+   "לפספס",
+   "לפטפט",
+   "ללכלך",
+   "לטלפן",
+   "לפרסם",
+   "לעדכן",
+   "לאכזב",
+   "לארגן",
+   "לעניין",
+   "לצלצל",
+   "לבזבז",
+   "לקשקש",
+   "לשגשג",
+   "למחזר"
+  ],
+  "fiche": "conjugaison:piel:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "verbe:לטלפן אל": {
   "type": "verbe",
   "level": "2.20",
@@ -13058,48 +13993,23 @@
    }
   ]
  },
- "conjugaison:hitpael:futur": {
+ "conjugaison:hitpael:futur:1": {
   "type": "conjugaison",
   "level": "2.21",
   "binyan": "hitpael",
   "temps": "futur",
+  "moule": "L'inversion du ת après ס, ש, צ ou ז",
+  "reference": false,
   "verbes": [
    "להזדרז",
-   "להתעורר",
    "להשתדל",
-   "להתעניין",
    "להשתמש",
-   "להתרגש",
-   "להתקשר",
    "להצטרף",
-   "להתנצל",
-   "להתלבש",
-   "להתאמץ",
    "להסתדר",
-   "להתחבר",
-   "להתפלא",
-   "להתקלח",
-   "להתגלח",
-   "להתכונן",
-   "להתקדם",
    "להשתנות",
    "להשתפר",
-   "להתגעגע",
-   "להתקבל",
    "להשתגע",
-   "להתייחס",
-   "להתעלם",
-   "להתאכזב",
-   "להתייעץ",
-   "להתייאש",
-   "להתגבר",
-   "להתפתח",
    "להסתפק",
-   "להתרסק",
-   "להתרוצץ",
-   "להתמוטט",
-   "להתבגר",
-   "להתפנק",
    "להסתובב"
   ],
   "fiche": "conjugaison:hitpael:futur",
@@ -13264,6 +14174,36 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "conjugaison:nifal:futur:0": {
+  "type": "conjugaison",
+  "level": "2.24",
+  "binyan": "nifal",
+  "temps": "futur",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "להיפגש",
+   "להיפרד",
+   "להיסגר",
+   "להיכנס",
+   "להישבר",
+   "להיבדק",
+   "להישקל",
+   "להיתקל",
+   "להיכשל"
+  ],
+  "fiche": "conjugaison:nifal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -13636,6 +14576,97 @@
    }
   ]
  },
+ "conjugaison:hitpael:futur:0": {
+  "type": "conjugaison",
+  "level": "2.28",
+  "binyan": "hitpael",
+  "temps": "futur",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "להתרגש",
+   "להתקשר",
+   "להתנצל",
+   "להתלבש",
+   "להתאמץ",
+   "להתחבר",
+   "להתפלא",
+   "להתקלח",
+   "להתגלח",
+   "להתקדם",
+   "להתקבל",
+   "להתייחס",
+   "להתעלם",
+   "להתייעץ",
+   "להתייאש",
+   "להתגבר",
+   "להתפתח",
+   "להתרסק",
+   "להתבגר",
+   "להתפנק"
+  ],
+  "fiche": "conjugaison:hitpael:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:futur:2": {
+  "type": "conjugaison",
+  "level": "2.28",
+  "binyan": "hitpael",
+  "temps": "futur",
+  "moule": "Les racines à quatre lettres",
+  "reference": false,
+  "verbes": [
+   "להתעניין",
+   "להתגעגע",
+   "להתאכזב"
+  ],
+  "fiche": "conjugaison:hitpael:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hitpael:futur:3": {
+  "type": "conjugaison",
+  "level": "2.28",
+  "binyan": "hitpael",
+  "temps": "futur",
+  "moule": "La base en ו avec consonne finale répétée",
+  "reference": false,
+  "verbes": [
+   "להתעורר",
+   "להתכונן",
+   "להתרוצץ",
+   "להתמוטט",
+   "להסתובב"
+  ],
+  "fiche": "conjugaison:hitpael:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "concept:2.29b": {
   "type": "concept",
   "level": "2.29",
@@ -13832,6 +14863,28 @@
    {
     "id": "cible",
     "libelle": "cible de la question"
+   }
+  ]
+ },
+ "conjugaison:hitpael:futur:4": {
+  "type": "conjugaison",
+  "level": "2.31",
+  "binyan": "hitpael",
+  "temps": "futur",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "להשתנות"
+  ],
+  "fiche": "conjugaison:hitpael:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -14075,6 +15128,28 @@
    {
     "id": "kakha",
     "libelle": "second mot clé"
+   }
+  ]
+ },
+ "conjugaison:hitpael:passe:hors": {
+  "type": "conjugaison",
+  "level": "2.33",
+  "binyan": "hitpael",
+  "temps": "passe",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "להתפלא"
+  ],
+  "fiche": "conjugaison:hitpael:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -14380,21 +15455,43 @@
    }
   ]
  },
- "conjugaison:pual:futur": {
+ "conjugaison:pual:futur:0": {
   "type": "conjugaison",
   "level": "2.35",
   "binyan": "pual",
   "temps": "futur",
+  "moule": "Radical à trois consonnes",
+  "reference": true,
   "verbes": [
    "לשלם",
    "לבשל",
-   "לפרסם",
    "לשדר",
-   "לצרף",
    "לחדש",
    "לפטר",
    "לסדר",
-   "לתקן",
+   "לתקן"
+  ],
+  "fiche": "conjugaison:pual:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:pual:futur:1": {
+  "type": "conjugaison",
+  "level": "2.35",
+  "binyan": "pual",
+  "temps": "futur",
+  "moule": "Radical à quatre consonnes",
+  "reference": false,
+  "verbes": [
+   "לפרסם",
    "לצמצם"
   ],
   "fiche": "conjugaison:pual:futur",
@@ -14409,11 +15506,13 @@
    }
   ]
  },
- "conjugaison:pual:passe": {
+ "conjugaison:pual:passe:0": {
   "type": "conjugaison",
   "level": "2.35",
   "binyan": "pual",
   "temps": "passe",
+  "moule": "Racines à trois consonnes",
+  "reference": true,
   "verbes": [
    "לבטל",
    "לסדר",
@@ -14423,13 +15522,9 @@
    "לסכם",
    "לטפל",
    "לפטר",
-   "לשכנע",
    "לתקן",
-   "לצמצם",
    "לשפר",
-   "לציין",
-   "לחשמל",
-   "לטשטש"
+   "לציין"
   ],
   "fiche": "conjugaison:pual:passe",
   "roles": [
@@ -14443,15 +15538,62 @@
    }
   ]
  },
- "conjugaison:pual:present": {
+ "conjugaison:pual:present:0": {
   "type": "conjugaison",
   "level": "2.35",
   "binyan": "pual",
   "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
   "verbes": [
    "לצלם"
   ],
   "fiche": "conjugaison:pual:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:hifil:futur:2": {
+  "type": "conjugaison",
+  "level": "2.36",
+  "binyan": "hifil",
+  "temps": "futur",
+  "moule": "Les racines à lettre médiane faible",
+  "reference": false,
+  "verbes": [
+   "להביא",
+   "להבין"
+  ],
+  "fiche": "conjugaison:hifil:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:pual:futur:hors": {
+  "type": "conjugaison",
+  "level": "2.36",
+  "binyan": "pual",
+  "temps": "futur",
+  "moule": "hors moule",
+  "reference": false,
+  "verbes": [
+   "לצרף"
+  ],
+  "fiche": "conjugaison:pual:futur",
   "roles": [
    {
     "id": "verbe",
@@ -14746,6 +15888,31 @@
    }
   ]
  },
+ "conjugaison:pual:passe:1": {
+  "type": "conjugaison",
+  "level": "2.38",
+  "binyan": "pual",
+  "temps": "passe",
+  "moule": "Racines à quatre consonnes",
+  "reference": false,
+  "verbes": [
+   "לשכנע",
+   "לצמצם",
+   "לחשמל",
+   "לטשטש"
+  ],
+  "fiche": "conjugaison:pual:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "mot:הבטחה": {
   "type": "mot",
   "level": "2.38",
@@ -14945,19 +16112,19 @@
    }
   ]
  },
- "conjugaison:houfal:futur": {
+ "conjugaison:houfal:futur:0": {
   "type": "conjugaison",
   "level": "2.39",
   "binyan": "houfal",
   "temps": "futur",
+  "moule": "Trois consonnes conservées",
+  "reference": true,
   "verbes": [
-   "להציע",
    "להדביק",
    "להפסיק",
    "להחליט",
    "להגשים",
-   "להפתיע",
-   "להרשות"
+   "להפתיע"
   ],
   "fiche": "conjugaison:houfal:futur",
   "roles": [
@@ -14971,26 +16138,45 @@
    }
   ]
  },
- "conjugaison:houfal:passe": {
+ "conjugaison:houfal:futur:1": {
+  "type": "conjugaison",
+  "level": "2.39",
+  "binyan": "houfal",
+  "temps": "futur",
+  "moule": "Base raccourcie",
+  "reference": false,
+  "verbes": [
+   "להציע"
+  ],
+  "fiche": "conjugaison:houfal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:houfal:passe:0": {
   "type": "conjugaison",
   "level": "2.39",
   "binyan": "houfal",
   "temps": "passe",
+  "moule": "Base à trois consonnes",
+  "reference": true,
   "verbes": [
    "להפתיע",
-   "להגיש",
    "להזמין",
-   "להציע",
    "להמציא",
    "להבטיח",
    "להעסיק",
    "להחליט",
-   "להביך",
    "להעליב",
-   "להקים",
    "להשקיע",
    "להקריב",
-   "להקיף",
    "להשמיד",
    "להכריז"
   ],
@@ -15006,15 +16192,41 @@
    }
   ]
  },
- "conjugaison:houfal:present": {
+ "conjugaison:houfal:passe:1": {
+  "type": "conjugaison",
+  "level": "2.39",
+  "binyan": "houfal",
+  "temps": "passe",
+  "moule": "Base courte à deux consonnes",
+  "reference": false,
+  "verbes": [
+   "להגיש",
+   "להציע",
+   "להביך",
+   "להקים",
+   "להקיף"
+  ],
+  "fiche": "conjugaison:houfal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
+ "conjugaison:houfal:present:hors": {
   "type": "conjugaison",
   "level": "2.39",
   "binyan": "houfal",
   "temps": "present",
+  "moule": "hors moule",
+  "reference": false,
   "verbes": [
-   "להמליץ",
    "להגיש",
-   "להזכיר",
    "להציג"
   ],
   "fiche": "conjugaison:houfal:present",
@@ -15903,6 +17115,28 @@
    }
   ]
  },
+ "conjugaison:hitpael:passe:3": {
+  "type": "conjugaison",
+  "level": "2.50",
+  "binyan": "hitpael",
+  "temps": "passe",
+  "moule": "Les racines terminées par ה",
+  "reference": false,
+  "verbes": [
+   "להשתנות"
+  ],
+  "fiche": "conjugaison:hitpael:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "mot:טעם": {
   "type": "mot",
   "level": "2.50",
@@ -16250,6 +17484,28 @@
    }
   ]
  },
+ "conjugaison:nifal:passe:1": {
+  "type": "conjugaison",
+  "level": "3.02",
+  "binyan": "nifal",
+  "temps": "passe",
+  "moule": "Les racines commençant par י",
+  "reference": false,
+  "verbes": [
+   "להיווצר"
+  ],
+  "fiche": "conjugaison:nifal:passe",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "mot:דו פרצופי": {
   "type": "mot",
   "level": "3.02",
@@ -16394,6 +17650,28 @@
    {
     "id": "complement",
     "libelle": "complément"
+   }
+  ]
+ },
+ "conjugaison:houfal:present:0": {
+  "type": "conjugaison",
+  "level": "3.03",
+  "binyan": "houfal",
+  "temps": "present",
+  "moule": "Le moule régulier",
+  "reference": true,
+  "verbes": [
+   "להזכיר"
+  ],
+  "fiche": "conjugaison:houfal:present",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -16895,6 +18173,28 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "conjugaison:houfal:futur:2": {
+  "type": "conjugaison",
+  "level": "3.05",
+  "binyan": "houfal",
+  "temps": "futur",
+  "moule": "Finale ה",
+  "reference": false,
+  "verbes": [
+   "להרשות"
+  ],
+  "fiche": "conjugaison:houfal:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -17648,6 +18948,28 @@
    }
   ]
  },
+ "conjugaison:hifil:futur:4": {
+  "type": "conjugaison",
+  "level": "3.09",
+  "binyan": "hifil",
+  "temps": "futur",
+  "moule": "La racine à ה final",
+  "reference": false,
+  "verbes": [
+   "להפנות"
+  ],
+  "fiche": "conjugaison:hifil:futur",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
+   }
+  ]
+ },
  "mot:מומחה": {
   "type": "mot",
   "level": "3.09",
@@ -18254,6 +19576,28 @@
    {
     "id": "nom",
     "libelle": "nom"
+   }
+  ]
+ },
+ "conjugaison:imperatif:4": {
+  "type": "conjugaison",
+  "level": "4.05",
+  "binyan": "",
+  "temps": "imperatif",
+  "moule": "הפעיל : début en ה",
+  "reference": false,
+  "verbes": [
+   "להקפיד"
+  ],
+  "fiche": "conjugaison:imperatif",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "verbe conjugué"
+   },
+   {
+    "id": "sujet",
+    "libelle": "sujet"
    }
   ]
  },
@@ -18948,6 +20292,61 @@
    {
     "id": "verbe",
     "libelle": "verbe"
+   }
+  ]
+ },
+ "concept:1.21b": {
+  "type": "concept",
+  "level": "1.21",
+  "concept": "1.21b",
+  "libelle": "Les sens de לסבול : supporter ou souffrir",
+  "fiche": "concept:1.21b",
+  "roles": [
+   {
+    "id": "verbe",
+    "libelle": "mot clé"
+   },
+   {
+    "id": "preposition",
+    "libelle": "préposition"
+   },
+   {
+    "id": "complement",
+    "libelle": "ce dont on souffre"
+   }
+  ]
+ },
+ "concept:1.27a": {
+  "type": "concept",
+  "level": "1.27",
+  "concept": "1.27a",
+  "libelle": "Réussir et pouvoir",
+  "fiche": "concept:1.27a",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "mot clé"
+   },
+   {
+    "id": "suite",
+    "libelle": "infinitif ou délai"
+   }
+  ]
+ },
+ "concept:1.27b": {
+  "type": "concept",
+  "level": "1.27",
+  "concept": "1.27b",
+  "libelle": "Annoncer un délai avec תוך",
+  "fiche": "concept:1.27b",
+  "roles": [
+   {
+    "id": "marqueur",
+    "libelle": "mot clé"
+   },
+   {
+    "id": "suite",
+    "libelle": "infinitif ou délai"
    }
   ]
  }

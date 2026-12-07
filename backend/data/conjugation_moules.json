@@ -1,0 +1,5368 @@
+{
+ "conjugaison:hifil:futur": {
+  "moules": [
+   "Le moule régulier",
+   "Les verbes dont le נ initial tombe",
+   "Les racines à lettre médiane faible",
+   "Les infinitifs en להו",
+   "La racine à ה final"
+  ],
+  "verbes": {
+   "להרגיש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base רגִיש conservée."
+   },
+   "להוציא": {
+    "moules": [
+     "Les infinitifs en להו"
+    ],
+    "note": "ו et son « o » conservés."
+   },
+   "להגיד": {
+    "moules": [
+     "Les verbes dont le נ initial tombe"
+    ],
+    "note": "נ de נגד absent."
+   },
+   "להזמין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להמשיך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להתחיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base תחיל conservée au futur."
+   },
+   "להגיש": {
+    "moules": [
+     "Les verbes dont le נ initial tombe"
+    ],
+    "note": "נ de נגש absent."
+   },
+   "להציל": {
+    "moules": [
+     "Les verbes dont le נ initial tombe"
+    ],
+    "note": "נ de נצל absent."
+   },
+   "להפסיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להחליט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להפקיד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להזכיר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להצליח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להעמיס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ע radical conservé."
+   },
+   "להגיע": {
+    "moules": [
+     "Les verbes dont le נ initial tombe"
+    ],
+    "note": "נ de נגע absent."
+   },
+   "להלחיץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להאמין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "א radical conservé."
+   },
+   "להבטיח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להקשיב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להופיע": {
+    "moules": [
+     "Les infinitifs en להו"
+    ],
+    "note": "ו et son « o » conservés."
+   },
+   "להביא": {
+    "moules": [
+     "Les racines à lettre médiane faible"
+    ],
+    "note": "Racine בוא, ו médian faible."
+   },
+   "להפעיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להמציא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "א final conservé."
+   },
+   "להגשים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להעסיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ע radical conservé."
+   },
+   "להחזיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base conservée au futur."
+   },
+   "להשיג": {
+    "moules": [
+     "Les verbes dont le נ initial tombe"
+    ],
+    "note": "נ de נשׂג absent."
+   },
+   "להרוויח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ו consonantique conservé."
+   },
+   "להספיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine ספק, sans נ initial."
+   },
+   "להפנות": {
+    "moules": [
+     "La racine à ה final"
+    ],
+    "note": "Racine פנה ; futur יפנה."
+   },
+   "להבין": {
+    "moules": [
+     "Les racines à lettre médiane faible"
+    ],
+    "note": "Racine בין, י médian faible."
+   },
+   "להוריד": {
+    "moules": [
+     "Les infinitifs en להו"
+    ],
+    "note": "ו et son « o » conservés."
+   }
+  }
+ },
+ "conjugaison:hifil:passe": {
+  "moules": [
+   "Le moule régulier",
+   "Les racines à première lettre effacée",
+   "Les racines raccourcies au milieu",
+   "Les verbes en להו",
+   "Les racines à finale ה"
+  ],
+  "verbes": {
+   "להתאים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להחזיר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelles liées à ח initial, non décrites."
+   },
+   "להגיע": {
+    "moules": [
+     "Les racines à première lettre effacée"
+    ],
+    "note": "נ initial de la racine effacé."
+   },
+   "להוציא": {
+    "moules": [
+     "Les verbes en להו"
+    ],
+    "note": "ו après ה conservé."
+   },
+   "להעיר": {
+    "moules": [
+     "Les racines raccourcies au milieu"
+    ],
+    "note": "Racine à consonne médiane faible."
+   },
+   "להדאיג": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להבין": {
+    "moules": [
+     "Les racines raccourcies au milieu"
+    ],
+    "note": "Modèle de référence de ce moule."
+   },
+   "להכיר": {
+    "moules": [
+     "Les racines à première lettre effacée"
+    ],
+    "note": "נ initial de la racine effacé."
+   },
+   "להפקיד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להחליט": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelle initiale é devant ח, non décrite."
+   },
+   "להסביר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להשמין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להכעיס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להכין": {
+    "moules": [
+     "Les racines raccourcies au milieu"
+    ],
+    "note": "Racine à consonne médiane faible."
+   },
+   "להגזים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להמליץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להזמין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להרגיש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להסכים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להתחיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base התחיל, passé régulier."
+   },
+   "להפעיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להמשיך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להודיע": {
+    "moules": [
+     "Les verbes en להו"
+    ],
+    "note": "ו après ה conservé."
+   },
+   "להציג": {
+    "moules": [
+     "Les racines à première lettre effacée"
+    ],
+    "note": "י initial de la racine effacé."
+   },
+   "להרדים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להגיש": {
+    "moules": [
+     "Les racines à première lettre effacée"
+    ],
+    "note": "נ initial de la racine effacé."
+   },
+   "להציל": {
+    "moules": [
+     "Les racines à première lettre effacée"
+    ],
+    "note": "נ initial de la racine effacé."
+   },
+   "להצליח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להראות": {
+    "moules": [
+     "Les racines à finale ה"
+    ],
+    "note": "Finales ה, תה, ו ; י devant suffixe."
+   },
+   "להבטיח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להספיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Même conjugaison que להפסיק."
+   },
+   "להמתין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להודות": {
+    "moules": [
+     "Les verbes en להו",
+     "Les racines à finale ה"
+    ],
+    "note": "ו conservé et finale ה variable."
+   },
+   "להציע": {
+    "moules": [
+     "Les racines à première lettre effacée"
+    ],
+    "note": "י initial de la racine effacé."
+   },
+   "להחליף": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelle initiale é devant ח, non décrite."
+   },
+   "להגשים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להאשים": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelles liées à א initial, non décrites."
+   },
+   "להעמיס": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelles liées à ע initial, non décrites."
+   },
+   "להפחיד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להופיע": {
+    "moules": [
+     "Les verbes en להו"
+    ],
+    "note": "ו après ה conservé."
+   },
+   "להעניש": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelles liées à ע initial, non décrites."
+   },
+   "להבהיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להזהיר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להסמיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "להחמיא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Gutturale initiale et finale א non décrites."
+   },
+   "להבריא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : הִבְרֵאתִי, non décrit."
+   },
+   "להעליב": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Voyelles liées à ע initial, non décrites."
+   },
+   "להביך": {
+    "moules": [
+     "Les racines raccourcies au milieu"
+    ],
+    "note": "Racine à consonne médiane faible."
+   },
+   "להקים": {
+    "moules": [
+     "Les racines raccourcies au milieu"
+    ],
+    "note": "ו médian faible ; הקים, הקמתי."
+   },
+   "להקריב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להשקיע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière du י."
+   },
+   "להפנות": {
+    "moules": [
+     "Les racines à finale ה"
+    ],
+    "note": "ה final remplacé par י devant suffixe."
+   }
+  }
+ },
+ "conjugaison:hifil:present": {
+  "moules": [
+   "Le moule régulier"
+  ],
+  "verbes": {
+   "להזמין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להגיע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ initial assimilé : מַגִּיעַ."
+   },
+   "להעיר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Racine creuse : מֵעִיר."
+   },
+   "להתחיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : מַתְחִיל."
+   },
+   "להביא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Racine creuse : מֵבִיא."
+   },
+   "להעדיף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier, avec gutturale."
+   },
+   "להבין": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Racine creuse : מֵבִין."
+   },
+   "להכיר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ initial assimilé : מַכִּיר."
+   },
+   "להחליט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להגיש": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ initial assimilé : מַגִּישׁ."
+   },
+   "להוציא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "י initial devenu וֹ : מוֹצִיא."
+   },
+   "להמשיך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להסכים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להחזיר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להצליח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; pataḥ furtif."
+   },
+   "להבטיח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; pataḥ furtif."
+   },
+   "להזכיר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להרגיש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להתאים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להרגיע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; pataḥ furtif."
+   },
+   "להודות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "מוֹ־ et finale variable : מוֹדֶה."
+   },
+   "להסביר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להמליץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להפקיד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להציע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "י initial assimilé : מַצִּיעַ."
+   },
+   "להראות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale ה : מַרְאֶה, מַרְאָה."
+   },
+   "להחליף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להפעיל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להודיע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "י initial devenu וֹ : מוֹדִיעַ."
+   },
+   "להשאיר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להציל": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ initial assimilé : מַצִּיל."
+   },
+   "להציג": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "י initial assimilé : מַצִּיג."
+   },
+   "להקשיב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להספיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להמתין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להבריא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Terminaisons régulières malgré א final."
+   },
+   "להעמיס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier, avec gutturale."
+   },
+   "להכין": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Racine creuse : מֵכִין."
+   },
+   "להגזים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להמציא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Terminaisons régulières malgré א final."
+   },
+   "להפסיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להחמיא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Terminaisons régulières malgré א final."
+   },
+   "להעניש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier, avec gutturale."
+   },
+   "להאשים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier, avec gutturale."
+   },
+   "להעריך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier, avec gutturale."
+   },
+   "להאמין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier, avec gutturale."
+   },
+   "להרשות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale ה : מַרְשֶׁה, מַרְשָׁה."
+   },
+   "להקל": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Racine géminée contractée : מֵקֵל."
+   },
+   "להגן": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Racine géminée contractée : מֵגֵן."
+   },
+   "להחזיק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להקפיד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   }
+  }
+ },
+ "conjugaison:hitpael:futur": {
+  "moules": [
+   "Le moule régulier",
+   "L'inversion du ת après ס, ש, צ ou ז",
+   "Les racines à quatre lettres",
+   "La base en ו avec consonne finale répétée",
+   "Les racines terminées par ה"
+  ],
+  "verbes": {
+   "להזדרז": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Après ז, le ת devient ד."
+   },
+   "להתעורר": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base עורר conservée."
+   },
+   "להשתדל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Le ת suit le ש."
+   },
+   "להתעניין": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine עניין à quatre consonnes."
+   },
+   "להשתמש": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Le ת suit le ש."
+   },
+   "להתרגש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתקשר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להצטרף": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Après צ, le ת devient ט."
+   },
+   "להתנצל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתלבש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להתאמץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Le א initial reste radical."
+   },
+   "להסתדר": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Le ת suit le ס."
+   },
+   "להתחבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתפלא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Le א final est conservé."
+   },
+   "להתקלח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Structure régulière ; ח final."
+   },
+   "להתגלח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Structure régulière ; ח final."
+   },
+   "להתכונן": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base כונן conservée."
+   },
+   "להתקדם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להשתנות": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "Les racines terminées par ה"
+    ],
+    "note": "Inversion et alternance ישתנה / ישתנו."
+   },
+   "להשתפר": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Le ת suit le ש."
+   },
+   "להתגעגע": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine quadrilitère געגע."
+   },
+   "להתקבל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להשתגע": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Le ת suit le ש."
+   },
+   "להתייחס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère יחס."
+   },
+   "להתעלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתאכזב": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine quadrilitère אכזב."
+   },
+   "להתייעץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère יעץ."
+   },
+   "להתייאש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère יאש."
+   },
+   "להתגבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתפתח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Structure régulière ; ח final."
+   },
+   "להסתפק": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Le ת suit le ס."
+   },
+   "להתרסק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתרוצץ": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base רוצץ conservée."
+   },
+   "להתמוטט": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base מוטט conservée."
+   },
+   "להתבגר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להתפנק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Base régulière."
+   },
+   "להסתובב": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Inversion et base סובב."
+   }
+  }
+ },
+ "conjugaison:hitpael:passe": {
+  "moules": [
+   "Le moule régulier",
+   "L'inversion du ת après ס, ש, צ ou ז",
+   "La base en ו avec consonne finale répétée",
+   "Les racines terminées par ה"
+  ],
+  "verbes": {
+   "להסתובב": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Inversion après ס et base ובב."
+   },
+   "להתעורר": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base en ו, avec ר répété."
+   },
+   "להתלבש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להתקשר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתנצל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Pas d'inversion : racine commençant par נ."
+   },
+   "להתרגש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להצטרף": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après צ ; ת devient ט."
+   },
+   "להתעניין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Même alternance et mêmes terminaisons."
+   },
+   "להשתדל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ש."
+   },
+   "להתכונן": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base en ו, avec נ répété."
+   },
+   "להתחתן": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתקלח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Mêmes terminaisons ; ח final conservé."
+   },
+   "להתגלח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Mêmes terminaisons ; ח final conservé."
+   },
+   "להתאפר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להסתכל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ס."
+   },
+   "להשתולל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Inversion après ש et base ולל."
+   },
+   "להתכוון": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ו consonantique ; pas de finale répétée."
+   },
+   "להתעקש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתעכב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להסתדר": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ס."
+   },
+   "להתלבט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתארח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Mêmes terminaisons ; ח final conservé."
+   },
+   "להתאמץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להשתכנע": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ש."
+   },
+   "להתפלא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : צירי maintenu dans התפלאתי."
+   },
+   "להתחמק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתפנק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתקבל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתאכזב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להסתפר": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ס."
+   },
+   "להשתעמם": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ש ; pas de base en ו."
+   },
+   "להתקלקל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Même alternance et mêmes terminaisons."
+   },
+   "להשתמש": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ש."
+   },
+   "להתייאש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Même alternance et mêmes terminaisons."
+   },
+   "להתייעץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Même alternance et mêmes terminaisons."
+   },
+   "להתקדם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להשתנות": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "Les racines terminées par ה"
+    ],
+    "note": "Inversion après ש et finale ה variable."
+   },
+   "להתלהב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתגבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להתרסק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière."
+   },
+   "להשתגע": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "Inversion après ש."
+   }
+  }
+ },
+ "conjugaison:hitpael:present": {
+  "moules": [
+   "Le moule régulier",
+   "L'inversion du ת après ס, ש, צ ou ז",
+   "Les racines à quatre lettres",
+   "La base en ו avec consonne finale répétée",
+   "Les racines terminées par ה"
+  ],
+  "verbes": {
+   "להתרחץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להצטרך": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "צריך et צריכים ne sont pas des présents du התפעל."
+   },
+   "להתקשר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להתרגל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להתרגש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להצטלם": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת déplacé après צ et devenu ט."
+   },
+   "להתעורר": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base עורר : ו intérieur et ר répété."
+   },
+   "להשתזף": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת placé après ש."
+   },
+   "להצטער": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת déplacé après צ et devenu ט."
+   },
+   "להתכונן": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base כונן : ו intérieur et נ répété."
+   },
+   "להצטרף": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת déplacé après צ et devenu ט."
+   },
+   "להסתכל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת placé après ס."
+   },
+   "להשתדל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת placé après ש."
+   },
+   "להתעניין": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine quadrilitère עניין."
+   },
+   "להתחרט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להתנצל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להתראות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine ראה ; disparition du ה au pluriel."
+   },
+   "להתלהב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להסתובב": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Inversion après ס ; base סובב."
+   },
+   "להתלבש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להסתדר": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת placé après ס."
+   },
+   "להתחבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להשתמש": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת placé après ש."
+   },
+   "להתקלח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להתכוון": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ו consonantique ; aucune finale répétée."
+   },
+   "להתעקש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להשתולל": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Inversion après ש ; base שולל."
+   },
+   "להתלבט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להתלונן": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base לונן : ו intérieur et נ répété."
+   },
+   "להתגעגע": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine quadrilitère געגע."
+   },
+   "להתפלא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "א final conservé ; terminaisons régulières."
+   },
+   "להתקדם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להשתעמם": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז",
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine שעמם ; inversion après ש."
+   },
+   "להתחמק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine conservée après מת."
+   },
+   "להזדרז": {
+    "moules": [
+     "L'inversion du ת après ס, ש, צ ou ז"
+    ],
+    "note": "ת déplacé après ז et devenu ד."
+   },
+   "להתרוצץ": {
+    "moules": [
+     "La base en ו avec consonne finale répétée"
+    ],
+    "note": "Base רוצץ : ו intérieur et צ répété."
+   },
+   "להתייחס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine יחס ; י consonantique conservé."
+   },
+   "להתחייב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine חיב ; י consonantique conservé."
+   }
+  }
+ },
+ "conjugaison:houfal:futur": {
+  "moules": [
+   "Trois consonnes conservées",
+   "Base raccourcie",
+   "Finale ה"
+  ],
+  "verbes": {
+   "להציע": {
+    "moules": [
+     "Base raccourcie"
+    ],
+    "note": "Base courte צע."
+   },
+   "להדביק": {
+    "moules": [
+     "Trois consonnes conservées"
+    ],
+    "note": "Consonnes דבק conservées."
+   },
+   "להפסיק": {
+    "moules": [
+     "Trois consonnes conservées"
+    ],
+    "note": "Consonnes פסק conservées."
+   },
+   "להחליט": {
+    "moules": [
+     "Trois consonnes conservées"
+    ],
+    "note": "Consonnes חלט conservées."
+   },
+   "להגשים": {
+    "moules": [
+     "Trois consonnes conservées"
+    ],
+    "note": "Consonnes גשם conservées."
+   },
+   "להפתיע": {
+    "moules": [
+     "Trois consonnes conservées"
+    ],
+    "note": "Consonnes פתע conservées."
+   },
+   "להרשות": {
+    "moules": [
+     "Finale ה"
+    ],
+    "note": "Base רשה, finale ה."
+   }
+  }
+ },
+ "conjugaison:houfal:passe": {
+  "moules": [
+   "Base à trois consonnes",
+   "Base courte à deux consonnes"
+  ],
+  "verbes": {
+   "להפתיע": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : פ־ת־ע."
+   },
+   "להגיש": {
+    "moules": [
+     "Base courte à deux consonnes"
+    ],
+    "note": "Base courte : ג־ש."
+   },
+   "להזמין": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ז־מ־נ."
+   },
+   "להציע": {
+    "moules": [
+     "Base courte à deux consonnes"
+    ],
+    "note": "Base courte : צ־ע."
+   },
+   "להמציא": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : מ־צ־א."
+   },
+   "להבטיח": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ב־ט־ח."
+   },
+   "להעסיק": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ע־ס־ק."
+   },
+   "להחליט": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ח־ל־ט."
+   },
+   "להביך": {
+    "moules": [
+     "Base courte à deux consonnes"
+    ],
+    "note": "Base courte : ב־כ."
+   },
+   "להעליב": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ע־ל־ב."
+   },
+   "להקים": {
+    "moules": [
+     "Base courte à deux consonnes"
+    ],
+    "note": "Base courte : ק־מ."
+   },
+   "להשקיע": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ש־ק־ע."
+   },
+   "להקריב": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ק־ר־ב."
+   },
+   "להקיף": {
+    "moules": [
+     "Base courte à deux consonnes"
+    ],
+    "note": "Base courte : ק־פ."
+   },
+   "להשמיד": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : ש־מ־ד."
+   },
+   "להכריז": {
+    "moules": [
+     "Base à trois consonnes"
+    ],
+    "note": "Trois consonnes conservées : כ־ר־ז."
+   }
+  }
+ },
+ "conjugaison:houfal:present": {
+  "moules": [
+   "Le moule régulier"
+  ],
+  "verbes": {
+   "להמליץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois radicales conservées : מ־ל־צ."
+   },
+   "להגיש": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Assimilation du נ radical : מֻגָּשׁ."
+   },
+   "להזכיר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois radicales conservées : ז־כ־ר."
+   },
+   "להציג": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Chute du י radical : מֻצָּג."
+   }
+  }
+ },
+ "conjugaison:imperatif": {
+  "moules": [
+   "Base stable à l’écrit",
+   "Petites formes fréquentes",
+   "Le ו disparaît devant la terminaison",
+   "Finale en ה",
+   "הפעיל : début en ה"
+  ],
+  "verbes": {
+   "לסמוך": {
+    "moules": [
+     "Le ו disparaît devant la terminaison"
+    ],
+    "note": "סמוך, סמכי, סמכו."
+   },
+   "לבוא": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "בוא reste dans בואי, בואו."
+   },
+   "לשמוע": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "שמע, שמעי, שמעו."
+   },
+   "לשים": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "שים reste dans שימי, שימו."
+   },
+   "לתת": {
+    "moules": [
+     "Petites formes fréquentes"
+    ],
+    "note": "Base courte : תן, תני, תנו."
+   },
+   "לחכות": {
+    "moules": [
+     "Finale en ה"
+    ],
+    "note": "חכה, חכי, חכו."
+   },
+   "לקחת": {
+    "moules": [
+     "Petites formes fréquentes"
+    ],
+    "note": "Base courte : קח, קחי, קחו."
+   },
+   "לשבת": {
+    "moules": [
+     "Petites formes fréquentes"
+    ],
+    "note": "Base courte : שב, שבי, שבו."
+   },
+   "לפנות": {
+    "moules": [
+     "Finale en ה"
+    ],
+    "note": "פנה, פני, פנו."
+   },
+   "לספר": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "ספר, ספרי, ספרו."
+   },
+   "לדבר": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "Verbe de référence."
+   },
+   "ללכת": {
+    "moules": [
+     "Petites formes fréquentes"
+    ],
+    "note": "Base courte : לך, לכי, לכו."
+   },
+   "לרדת": {
+    "moules": [
+     "Petites formes fréquentes"
+    ],
+    "note": "Base courte : רד, רדי, רדו."
+   },
+   "להקפיד": {
+    "moules": [
+     "הפעיל : début en ה"
+    ],
+    "note": "הקפד, הקפידי, הקפידו."
+   },
+   "לחדול": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "חדל, חדלי, חדלו."
+   },
+   "לתאר": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "תאר, תארי, תארו."
+   },
+   "לקבל": {
+    "moules": [
+     "Base stable à l’écrit"
+    ],
+    "note": "קבל, קבלי, קבלו."
+   }
+  }
+ },
+ "conjugaison:nifal:futur": {
+  "moules": [
+   "Le moule régulier"
+  ],
+  "verbes": {
+   "ליהנות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale ה gutturale et finale faible."
+   },
+   "להיפגש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להיפרד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להיסגר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להירגע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ר initial non redoublé ; ע final."
+   },
+   "להיכנס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להישאר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "א médian : cheva composé au pluriel."
+   },
+   "להילחץ": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ח médian : cheva composé au pluriel."
+   },
+   "להירשם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ר initial non redoublé ; voyelle modifiée."
+   },
+   "להישבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להיבדק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להיאלץ": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "א initial non redoublé ; voyelle modifiée."
+   },
+   "להיזהר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ה médian : cheva composé devant terminaison."
+   },
+   "להישקל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להיתקל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להירדם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ר initial non redoublé ; voyelle modifiée."
+   },
+   "להימנע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע final : pataḥ au singulier."
+   },
+   "להיערך": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע initial non redoublé ; voyelle modifiée."
+   },
+   "להיכשל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "להיפצע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע final : pataḥ au singulier."
+   },
+   "להיקלע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע final : pataḥ au singulier."
+   },
+   "להיתקע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע final : pataḥ au singulier."
+   },
+   "להישבע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע final : pataḥ au singulier."
+   },
+   "להיעלם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע initial non redoublé ; voyelle modifiée."
+   }
+  }
+ },
+ "conjugaison:nifal:passe": {
+  "moules": [
+   "Le moule régulier",
+   "Les racines commençant par י",
+   "Le moule de להיראות"
+  ],
+  "verbes": {
+   "להירגע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיכנס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להיזכר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיפגש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיבדק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להישאר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière, avec adaptation gutturale."
+   },
+   "להילחץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière, avec adaptation gutturale."
+   },
+   "להיסגר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להישבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיפרד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיראות": {
+    "moules": [
+     "Le moule de להיראות"
+    ],
+    "note": "Verbe de référence à finale ה."
+   },
+   "להירדם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להישקל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "ליהנות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale ה, mais initiale נֶהֱ־ non couverte."
+   },
+   "להירשם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיתקל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Le ת appartient à la racine."
+   },
+   "להידחות": {
+    "moules": [
+     "Le moule de להיראות"
+    ],
+    "note": "Finale ה : נדחיתי, נדחתה."
+   },
+   "להיכשל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיעלם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶעֱלַם."
+   },
+   "להיאשם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶאֱשַׁם."
+   },
+   "להיאלץ": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶאֱלַץ."
+   },
+   "להיחתך": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶחְתַּךְ."
+   },
+   "להיפצע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיבהל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière, avec adaptation gutturale."
+   },
+   "להיענש": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶעֱנַשׁ."
+   },
+   "להיזהר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière, avec adaptation gutturale."
+   },
+   "להיקלע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיווצר": {
+    "moules": [
+     "Les racines commençant par י"
+    ],
+    "note": "י initial devient ו : נוצרו."
+   },
+   "להיחשף": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶחְשַׂף."
+   },
+   "להיכבש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להיתקע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Le ת appartient à la racine."
+   },
+   "להישבע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Conjugaison régulière au passé."
+   },
+   "להינעל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Le נ radical est conservé."
+   }
+  }
+ },
+ "conjugaison:nifal:present": {
+  "moules": [
+   "Le moule régulier",
+   "Le moule de להיראות",
+   "Le moule de להיוולד"
+  ],
+  "verbes": {
+   "להימצא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : féminin נִמְצֵאת."
+   },
+   "להיפגש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Alternance régulière נפגש / נפגשת."
+   },
+   "להיכנס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "להישאר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נשאר / נשארת."
+   },
+   "להיזכר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נזכר / נזכרת."
+   },
+   "להיראות": {
+    "moules": [
+     "Le moule de להיראות"
+    ],
+    "note": "Finales ה au masculin, ית au féminin."
+   },
+   "להינעל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : ננעל / ננעלת."
+   },
+   "להיסגר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נסגר / נסגרת."
+   },
+   "להילחץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נלחץ / נלחצת."
+   },
+   "להיעזר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶעֱזָר, non נִ."
+   },
+   "להירגע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale ע : féminin נִרְגַּעַת."
+   },
+   "להירדם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נרדם / נרדמת."
+   },
+   "להיאלץ": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶאֱלָץ, non נִ."
+   },
+   "להיתקל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נתקל / נתקלת."
+   },
+   "ליהנות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נֶהֱנֶה : initiale gutturale non décrite."
+   },
+   "להיאשם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶאֱשָׁם, non נִ."
+   },
+   "להיחשף": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Initiale gutturale : נֶחְשָׂף, non נִ."
+   },
+   "להיפרד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נפרד / נפרדת."
+   },
+   "להימנע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale ע : féminin נִמְנַעַת."
+   }
+  }
+ },
+ "conjugaison:paal:futur": {
+  "moules": [
+   "Le moule régulier en o",
+   "Le moule en a",
+   "Les verbes à finale ה",
+   "La voyelle centrale conservée",
+   "Une gutturale au début",
+   "La première lettre disparaît",
+   "Les trois verbes à א muet"
+  ],
+  "verbes": {
+   "לדאוג": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Base du futur en a."
+   },
+   "לרקוד": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לשמוע": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לצחוק": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "למכור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לשכוח": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לכתוב": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לפגוש": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לסמוך": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "למשוך": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לשלוח": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "למדוד": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לכעוס": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "לגמור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "O absent devant une terminaison."
+   },
+   "לנעול": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "לשמור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "ללמוד": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Exception explicitement mentionnée."
+   },
+   "לנהוג": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "לרכוב": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Exception explicitement mentionnée."
+   },
+   "לרשום": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לסגור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לשמוח": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לזכור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לגור": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle ou conservée."
+   },
+   "לנוח": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle ou conservée."
+   },
+   "לטוס": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle ou conservée."
+   },
+   "לשיר": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle i conservée."
+   },
+   "לקום": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle ou conservée."
+   },
+   "לבוא": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle o conservée."
+   },
+   "לשים": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle i conservée."
+   },
+   "לכאוב": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "לשאול": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "למצוא": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Base en a ; א final muet."
+   },
+   "לטעום": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "לבחור": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "להיות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "יהיה, mais יהיו avec suffixe."
+   },
+   "לראות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Finale é ; ה absent devant suffixe."
+   },
+   "לשתות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Finale é ; ה absent devant suffixe."
+   },
+   "לרצות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Finale é ; ה absent devant suffixe."
+   },
+   "לקנות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לקרוא": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Base en a ; א final muet."
+   },
+   "לבדוק": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לעשות": {
+    "moules": [
+     "Les verbes à finale ה",
+     "Une gutturale au début"
+    ],
+    "note": "Finale ה et ע initial."
+   },
+   "לרדת": {
+    "moules": [
+     "La première lettre disparaît"
+    ],
+    "note": "Chute du י initial."
+   },
+   "לעלות": {
+    "moules": [
+     "Les verbes à finale ה",
+     "Une gutturale au début"
+    ],
+    "note": "Finale ה et ע initial."
+   },
+   "לחזור": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ח initial ; futur en o."
+   },
+   "לענות": {
+    "moules": [
+     "Les verbes à finale ה",
+     "Une gutturale au début"
+    ],
+    "note": "Finale ה et ע initial."
+   },
+   "לעבוד": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לאהוב": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "אֹהַב, mais תֶּאֱהַב : alternance particulière."
+   },
+   "לשבת": {
+    "moules": [
+     "La première lettre disparaît"
+    ],
+    "note": "Chute du י de ישב."
+   },
+   "לחשוב": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ח initial ; futur en o."
+   },
+   "לומר": {
+    "moules": [
+     "Les trois verbes à א muet"
+    ],
+    "note": "אֹמַר, תֹּאמַר ; א radical muet."
+   },
+   "לצאת": {
+    "moules": [
+     "La première lettre disparaît"
+    ],
+    "note": "Chute du י de יצא."
+   },
+   "לעזור": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ע initial ; futur en o."
+   },
+   "לדחות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Racine דחה ; finale é."
+   },
+   "לארוז": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "א initial ; préfixe vocalique modifié."
+   },
+   "למסור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לנחות": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "ח médian ; ת radical."
+   },
+   "ללכת": {
+    "moules": [
+     "La première lettre disparaît"
+    ],
+    "note": "ה radical absent ; אלך comme ארד."
+   },
+   "לפתוח": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לנסוע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ assimilé ; אֶסַּע, תִּסַּע."
+   },
+   "לשכור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "יִשְׂכֹּר ; o réduit avec suffixe."
+   },
+   "לרוץ": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle ou conservée."
+   },
+   "לתת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ assimilé ; אֶתֵּן, תִּתֵּן."
+   },
+   "ללחוש": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale médiane, base en a."
+   },
+   "ליפול": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Assimilation du נ : יִפּוֹל."
+   },
+   "לדעת": {
+    "moules": [
+     "La première lettre disparaît",
+     "Le moule en a"
+    ],
+    "note": "Chute du י ; base en a."
+   },
+   "לעצום": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ע initial ; futur en o."
+   },
+   "לישון": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Futur en i-a : אִישַׁן."
+   },
+   "לפתור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "למנוע": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לאכול": {
+    "moules": [
+     "Les trois verbes à א muet"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לקחת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ל assimilé ; אֶקַּח, תִּקַּח."
+   },
+   "לאפות": {
+    "moules": [
+     "Les trois verbes à א muet",
+     "Les verbes à finale ה"
+    ],
+    "note": "א muet ; finale é alternante."
+   },
+   "לשבור": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לקבוע": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לחטוף": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ח initial ; futur en o."
+   },
+   "לחגוג": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ח initial ; futur en o."
+   },
+   "לגרום": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לחתוך": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ח initial ; futur en o."
+   },
+   "לפלוט": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לרמוז": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "להפוך": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ה initial ; futur en o."
+   },
+   "לחלוק": {
+    "moules": [
+     "Une gutturale au début"
+    ],
+    "note": "ח initial ; futur en o."
+   },
+   "לפרוח": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לזכות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Racine זכה ; finale é."
+   },
+   "לצלול": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לקרוס": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לחלות": {
+    "moules": [
+     "Les verbes à finale ה",
+     "Une gutturale au début"
+    ],
+    "note": "Finale ה et ח initial."
+   },
+   "לנזוף": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "נ initial conservé ; futur en o."
+   },
+   "לריב": {
+    "moules": [
+     "La voyelle centrale conservée"
+    ],
+    "note": "Voyelle i conservée."
+   },
+   "לדפוק": {
+    "moules": [
+     "Le moule régulier en o"
+    ],
+    "note": "Futur régulier en o."
+   },
+   "לבלוע": {
+    "moules": [
+     "Le moule en a"
+    ],
+    "note": "Gutturale finale, base en a."
+   },
+   "לנשוך": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ assimilé ; futur יִשַּׁךְ."
+   },
+   "לקרות": {
+    "moules": [
+     "Les verbes à finale ה"
+    ],
+    "note": "Racine קרה ; finale é."
+   }
+  }
+ },
+ "conjugaison:paal:passe": {
+  "moules": [
+   "Le moule régulier",
+   "Les verbes en ות à racine terminée par ה",
+   "Les verbes creux : une base courte"
+  ],
+  "verbes": {
+   "לשבת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine ישב conservée."
+   },
+   "לנסוע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "ללמוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לקרוא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : vocalisation particulière."
+   },
+   "ללכת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine הלך conservée au passé."
+   },
+   "ללבוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לאכול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשמוע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לעבוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לקחת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine לקח conservée au passé."
+   },
+   "לומר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine אמר conservée au passé."
+   },
+   "לבחור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לדעת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine ידע conservée au passé."
+   },
+   "לצאת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : vocalisation particulière."
+   },
+   "לאהוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפתוח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפגוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לכתוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לחזור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשאול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "למכור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחגוג": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "לשלוח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשמוח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחשוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לאסוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לעזור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשכוח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לעזוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "להיות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Exception explicitement exclue."
+   },
+   "לתת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נ final assimilé devant ת."
+   },
+   "לשכור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לקרות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance קרה, קריתי, קרתה."
+   },
+   "לראות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance ראה, ראיתי, ראתה."
+   },
+   "לרצות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance רצה, רציתי, רצתה."
+   },
+   "לעשות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance עשה, עשיתי, עשתה."
+   },
+   "לשתות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance שתה, שתיתי, שתתה."
+   },
+   "לענות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance ענה, עניתי, ענתה."
+   },
+   "לקנות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לגור": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Base courte גר."
+   },
+   "למצוא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : vocalisation particulière."
+   },
+   "לערוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לרחוץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לעלות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance עלה, עליתי, עלתה."
+   },
+   "לרדת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine ירד conservée au passé."
+   },
+   "לרוץ": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Base courte רץ."
+   },
+   "לטוס": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Base courte טס."
+   },
+   "לישון": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé יָשַׁן, יָשַׁנְתִּי."
+   },
+   "לקום": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לרקוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחסוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחיות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Exception explicitement exclue."
+   },
+   "לכאוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé כָּאַב, כָּאֲבוּ."
+   },
+   "לבדוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לקבוע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשים": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Base courte שם ; י disparaît."
+   },
+   "לדאוג": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לבוא": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Base courte בא ; ו disparaît."
+   },
+   "לנעול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לסמוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לסחוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לדחוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "ליפול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine נפל conservée au passé."
+   },
+   "לכעוס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לעמוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "למשוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לגשת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ניגשה : passé du נפעל."
+   },
+   "לשבור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לרשום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לעצור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשיר": {
+    "moules": [
+     "Les verbes creux : une base courte"
+    ],
+    "note": "Base courte שר ; י disparaît."
+   },
+   "לזכור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לסגור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לצדוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "למסור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לדחות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance דחה, דחיתי, דחו."
+   },
+   "למנוע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "ללחוץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "להפוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ה appartient à la racine."
+   },
+   "לגרום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחתוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפצוע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחשוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "לנשום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשנוא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : vocalisation particulière."
+   },
+   "לעצום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לקרוס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לרמוז": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לרכוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחשוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפרוח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לכבוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לצלול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Trois consonnes conservées."
+   },
+   "לשמור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחלות": {
+    "moules": [
+     "Les verbes en ות à racine terminée par ה"
+    ],
+    "note": "Alternance חלה, חליתי, חלתה."
+   },
+   "לנזוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לצלוח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לזרוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחדול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לבלוע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   }
+  }
+ },
+ "conjugaison:paal:present": {
+  "moules": [
+   "Le moule régulier",
+   "Les verbes courts comme לגור",
+   "Les racines terminées par ה",
+   "Les finales gutturales ח et ע"
+  ],
+  "verbes": {
+   "לגור": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court en a."
+   },
+   "ללמוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לקרוא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : féminin קוֹרֵאת non décrit."
+   },
+   "לכתוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לשבת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : יושב."
+   },
+   "לטוס": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : טס."
+   },
+   "לנסוע": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ע : נוסע, נוסעת."
+   },
+   "לעשות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "עושה, עושים."
+   },
+   "לשמוע": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ע : שומע, שומעת."
+   },
+   "לראות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "רואה, רואים."
+   },
+   "לעבוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לנוח": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court ; ח sans a supplémentaire."
+   },
+   "לקום": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : קם."
+   },
+   "לאכול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : אוכל."
+   },
+   "לשתות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לבוא": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : בא, באה."
+   },
+   "ללכת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : הולך."
+   },
+   "לרצות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "רוצה, רוצים."
+   },
+   "לאהוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : אוהב."
+   },
+   "לפתוח": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Verbe de référence du moule."
+   },
+   "לחזור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לפגוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לתת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נותן."
+   },
+   "לקחת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ח non finale."
+   },
+   "לקנות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "קונה, קונים."
+   },
+   "לשאול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : שואל."
+   },
+   "לעלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "עולה, עולים."
+   },
+   "למכור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לענות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "עונה, עונים."
+   },
+   "לשיר": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : שר, שרה."
+   },
+   "ללבוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לדעת": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "יודע, יודעת : cas explicitement inclus."
+   },
+   "לומר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : אומר."
+   },
+   "לשלוח": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ח : שולח, שולחת."
+   },
+   "לעזור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לצאת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : féminin יוֹצֵאת non décrit."
+   },
+   "לבחור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ח non finale."
+   },
+   "לחגוג": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לאסוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : אוסף."
+   },
+   "לחשוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לקרות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "קורה, קורים."
+   },
+   "לזכור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לשכוח": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ח : שוכח, שוכחת."
+   },
+   "לנהוג": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לשכור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לרחוץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ח non finale."
+   },
+   "לחסוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לרוץ": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : רץ."
+   },
+   "למות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Radical court en é : מֵת, non en a."
+   },
+   "לרדת": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : יורד."
+   },
+   "לרקוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לישון": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "יָשֵׁן : vocalisation non décrite."
+   },
+   "לצחוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ח non finale."
+   },
+   "לכעוס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ע non finale."
+   },
+   "לחיות": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : חי, חיה."
+   },
+   "לכאוב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : כואב."
+   },
+   "לסבול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לבדוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "למצוא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : féminin מוֹצֵאת non décrit."
+   },
+   "לנעול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ע non finale."
+   },
+   "לגשת": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ניגש : présent du נפעל, non du פעל."
+   },
+   "למדוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לשים": {
+    "moules": [
+     "Les verbes courts comme לגור"
+    ],
+    "note": "Radical court : שָׂם, שָׂמָה."
+   },
+   "לרשום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לעצור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לגעת": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ע : נוגע, נוגעת."
+   },
+   "לדאוג": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : דואג."
+   },
+   "לסמוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "ללחוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ח non finale."
+   },
+   "לסגור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לנחות": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; racine terminée par ת."
+   },
+   "לחשוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לשנוא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : féminin שׂוֹנֵאת non décrit."
+   },
+   "למנוע": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ע : מונע, מונעת."
+   },
+   "לעמוד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לקרוס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לטעום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ע non finale."
+   },
+   "לשבור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לאפות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "אופה, אופים."
+   },
+   "לקלוט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להיות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "נהיה n’est pas le présent régulier de להיות."
+   },
+   "לגרום": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לרמוז": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לדחוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ח non finale."
+   },
+   "לחלוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לחשוף": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לפרוח": {
+    "moules": [
+     "Les finales gutturales ח et ע"
+    ],
+    "note": "Finale ח : פורח, פורחת."
+   },
+   "לפעול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier ; ע non finale."
+   },
+   "ליפול": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier : נופל."
+   },
+   "לצדוק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לדרוש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לנשוך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לקפוץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לשמור": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   }
+  }
+ },
+ "conjugaison:piel:futur": {
+  "moules": [
+   "Le moule régulier",
+   "Les racines à quatre lettres",
+   "Les racines terminées par ה"
+  ],
+  "verbes": {
+   "לפנות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Finale ה, effacée devant terminaison."
+   },
+   "לבקש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לטייל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ט־י־ל."
+   },
+   "לצלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לבטל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "ללמד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לסיים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ס־י־ם."
+   },
+   "לחמם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier malgré les מ répétés."
+   },
+   "לטפל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "למהר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ה médian : ḥataf devant terminaison."
+   },
+   "לתקן": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לחפש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ח initial sans particularité au futur."
+   },
+   "לשלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לכבס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לגהץ": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ה médian : ḥataf devant terminaison."
+   },
+   "לקפל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לאחר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ח médian : ḥataf devant terminaison."
+   },
+   "לסדר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לעכב": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "ע initial sans particularité au futur."
+   },
+   "לכבות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "יכבה, mais יכבו devant terminaison."
+   },
+   "לחכות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Verbe modèle de cette finale."
+   },
+   "לבלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "נבלה, mais יבלו devant terminaison."
+   },
+   "לגלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "יגלה, mais יגלו devant terminaison."
+   },
+   "לספר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לצפות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "ה disparaît dans תצפי et תצפו."
+   },
+   "לבקר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לנסות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "ה disparaît dans תנסי et תנסו."
+   },
+   "לנקות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Finale ה au futur sans terminaison."
+   },
+   "לבשל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לפספס": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פ־ס־פ־ס ; deuxième consonne au sheva."
+   },
+   "לפטפט": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פ־ט־פ־ט ; deuxième consonne au sheva."
+   },
+   "ללכלך": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ל־כ־ל־ך ; deuxième consonne au sheva."
+   },
+   "לטלפן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ט־ל־פ־ן ; deuxième consonne au sheva."
+   },
+   "לדבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לפרסם": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Verbe modèle des quadrilittères."
+   },
+   "לעדכן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ע־ד־כ־ן ; deuxième consonne au sheva."
+   },
+   "לאכזב": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine א־כ־ז־ב ; deuxième consonne au sheva."
+   },
+   "לארגן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine א־ר־ג־ן ; deuxième consonne au sheva."
+   },
+   "לעניין": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ע־נ־י־ן ; deuxième consonne au sheva."
+   },
+   "לשכנע": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Quadrilittère avec pataḥ furtif : יְשַׁכְנֵעַ."
+   },
+   "לצלצל": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine צ־ל־צ־ל ; deuxième consonne au sheva."
+   },
+   "לבזבז": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ב־ז־ב־ז ; deuxième consonne au sheva."
+   },
+   "לקבל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Futur régulier."
+   },
+   "לפחד": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ח médian : ḥataf devant terminaison."
+   },
+   "לארח": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Allongement devant ר et pataḥ furtif."
+   },
+   "לנצח": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ח final : pataḥ furtif dans יְנַצֵּחַ."
+   },
+   "לקשקש": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ק־ש־ק־ש ; deuxième consonne au sheva."
+   },
+   "לשעמם": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Deuxième consonne au ḥataf : יְשַׁעֲמֵם."
+   },
+   "לשחק": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ח médian : ḥataf devant terminaison."
+   },
+   "לקיים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ק־י־ם."
+   },
+   "לשגשג": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ש־ג־ש־ג ; deuxième consonne au sheva."
+   },
+   "למחזר": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine מ־ח־ז־ר ; deuxième consonne au sheva."
+   },
+   "לקרר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Allongement devant ר : יְקָרֵר."
+   },
+   "לנער": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ע médian : ḥataf dans תְּנַעֲרוּ."
+   }
+  }
+ },
+ "conjugaison:piel:passe": {
+  "moules": [
+   "Le moule régulier",
+   "Les racines à quatre lettres",
+   "Les racines terminées par ה"
+  ],
+  "verbes": {
+   "לפנות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine פנה."
+   },
+   "לספר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "ללמד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לצלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לקבל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לבקש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לטייל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère טייל."
+   },
+   "לבשל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפטפט": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פטפט."
+   },
+   "לסיים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère סים."
+   },
+   "לסדר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "ללכלך": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine לכלך."
+   },
+   "למהר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Voyelles régulières malgré ה médian."
+   },
+   "לדבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לאחר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Vocalisme particulier : אֵחֵר, אֵחַרְתִּי."
+   },
+   "לרהט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Voyelles régulières malgré ה médian."
+   },
+   "לעדכן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine עדכן."
+   },
+   "לעניין": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ענין."
+   },
+   "לטפל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לצלצל": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine צלצל."
+   },
+   "לטלפן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Verbe de référence quadrilittère."
+   },
+   "לפרסם": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פרסם."
+   },
+   "לבטל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחפש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לגלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine גלה."
+   },
+   "לבלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine בלה."
+   },
+   "לנסות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Verbe de référence en ה."
+   },
+   "לחכות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine חכה."
+   },
+   "לפספס": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פספס."
+   },
+   "לתקן": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לתאר": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Vocalisme particulier : תֵּאֵר, תֵּאַרְתִּי."
+   },
+   "לכבות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine כבה."
+   },
+   "לבקר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחייך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère חיך."
+   },
+   "לנצל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לשחק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Voyelles régulières malgré ח médian."
+   },
+   "לצייר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ציר."
+   },
+   "למלא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : מִלֵּאתִי, non décrite."
+   },
+   "לקלח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחמם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "להסס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère הסס."
+   },
+   "לסכם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפטר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לצפות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine צפה."
+   },
+   "לעצבן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine עצבן."
+   },
+   "לפחד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Voyelles régulières malgré ח médian."
+   },
+   "לוותר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ותר."
+   },
+   "לייעץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Voyelles régulières malgré ע médian."
+   },
+   "לארגן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ארגן."
+   },
+   "לאבד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לפנק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לטפס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לאפשר": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine אפשר."
+   },
+   "לשגשג": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine שגשג."
+   },
+   "לנצח": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לחלץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Passé régulier."
+   },
+   "לציין": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère צין."
+   },
+   "לחשמל": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine חשמל."
+   },
+   "לנער": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Voyelles régulières malgré ע médian."
+   },
+   "לוודא": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "Finale א : וִדֵּאתִי, non décrite."
+   }
+  }
+ },
+ "conjugaison:piel:present": {
+  "moules": [
+   "Le moule régulier",
+   "Les racines terminées par ה",
+   "Les racines à quatre lettres"
+  ],
+  "verbes": {
+   "לטייל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère טייל."
+   },
+   "לדבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Verbe de référence."
+   },
+   "ללמד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לספר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לבקר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לסדר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "למהר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier malgré la gutturale."
+   },
+   "לשלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לבקש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לגלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine גלה ; singulier en ה."
+   },
+   "לקוות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine קוה ; singulier en ה."
+   },
+   "לבלות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine בלה ; pluriel sans ה."
+   },
+   "לסיים": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère סים."
+   },
+   "לצלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לחכות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Verbe de référence de ce moule."
+   },
+   "לפטפט": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פטפט."
+   },
+   "לחמם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère חמם."
+   },
+   "ללכלך": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine לכלך."
+   },
+   "לבשל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לעשן": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לנסות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine נסה ; singulier en ה."
+   },
+   "לפנות": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "פונה et פונים relèvent du פעל, sans מ."
+   },
+   "לאחר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier malgré les gutturales."
+   },
+   "לטלפן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine טלפן."
+   },
+   "לרהט": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère רהט."
+   },
+   "לצלצל": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine צלצל."
+   },
+   "לעניין": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ענין."
+   },
+   "לפרסם": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פרסם."
+   },
+   "לעדכן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine עדכן."
+   },
+   "לטפל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לחפש": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לכוון": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère כון."
+   },
+   "לצייר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ציר."
+   },
+   "לשחק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier malgré la gutturale."
+   },
+   "לכבות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine כבה ; singulier en ה."
+   },
+   "לנגן": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לשגע": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ; variations vocaliques."
+   },
+   "לארגן": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine ארגן."
+   },
+   "לתקן": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "להסס": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère הסס ; פיעל."
+   },
+   "לצפות": {
+    "moules": [
+     "Les racines terminées par ה"
+    ],
+    "note": "Racine צפה ; singulier en ה."
+   },
+   "לנצל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לפחד": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier malgré la gutturale."
+   },
+   "לקבל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לאחל": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier malgré les gutturales."
+   },
+   "לתאר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ; variations vocaliques."
+   },
+   "לפספס": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine פספס."
+   },
+   "לשעמם": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine שעמם."
+   },
+   "לחייך": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère חיך."
+   },
+   "לאלץ": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לוותר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ותר."
+   },
+   "לאפשר": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine אפשר."
+   },
+   "לשגשג": {
+    "moules": [
+     "Les racines à quatre lettres"
+    ],
+    "note": "Racine שגשג."
+   },
+   "לספק": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לחבר": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier."
+   },
+   "לוודא": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Racine trilittère ודא, finale א."
+   },
+   "לנער": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "Présent régulier malgré la gutturale."
+   }
+  }
+ },
+ "conjugaison:pual:futur": {
+  "moules": [
+   "Radical à trois consonnes",
+   "Radical à quatre consonnes"
+  ],
+  "verbes": {
+   "לשלם": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Radical של״ם régulier."
+   },
+   "לבשל": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Radical בש״ל régulier."
+   },
+   "לפרסם": {
+    "moules": [
+     "Radical à quatre consonnes"
+    ],
+    "note": "Quatre consonnes : פרס״ם."
+   },
+   "לשדר": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Radical שד״ר régulier."
+   },
+   "לצרף": {
+    "moules": [
+     "hors moule"
+    ],
+    "note": "ר médian : יְצֹרְפוּ, son « o », non « ou »."
+   },
+   "לחדש": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Radical חד״ש régulier."
+   },
+   "לפטר": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לסדר": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Radical סד״ר régulier."
+   },
+   "לתקן": {
+    "moules": [
+     "Radical à trois consonnes"
+    ],
+    "note": "Radical תק״ן régulier."
+   },
+   "לצמצם": {
+    "moules": [
+     "Radical à quatre consonnes"
+    ],
+    "note": "Quatre consonnes : צמצ״ם."
+   }
+  }
+ },
+ "conjugaison:pual:passe": {
+  "moules": [
+   "Racines à trois consonnes",
+   "Racines à quatre consonnes"
+  ],
+  "verbes": {
+   "לבטל": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine בטל, conjugaison régulière."
+   },
+   "לסדר": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine סדר, conjugaison régulière."
+   },
+   "לצייר": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine ציר, conjugaison régulière."
+   },
+   "לשלם": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine שלם, conjugaison régulière."
+   },
+   "לקצר": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine קצר, conjugaison régulière."
+   },
+   "לסכם": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine סכם, conjugaison régulière."
+   },
+   "לטפל": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine טפל, conjugaison régulière."
+   },
+   "לפטר": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Verbe de référence."
+   },
+   "לשכנע": {
+    "moules": [
+     "Racines à quatre consonnes"
+    ],
+    "note": "Racine quadrilitère שכנע."
+   },
+   "לתקן": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine תקן, conjugaison régulière."
+   },
+   "לצמצם": {
+    "moules": [
+     "Racines à quatre consonnes"
+    ],
+    "note": "Racine quadrilitère צמצם."
+   },
+   "לשפר": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine שפר, conjugaison régulière."
+   },
+   "לציין": {
+    "moules": [
+     "Racines à trois consonnes"
+    ],
+    "note": "Racine צינ, conjugaison régulière."
+   },
+   "לחשמל": {
+    "moules": [
+     "Racines à quatre consonnes"
+    ],
+    "note": "Racine quadrilitère חשמל."
+   },
+   "לטשטש": {
+    "moules": [
+     "Racines à quatre consonnes"
+    ],
+    "note": "Racine quadrilitère טשטש."
+   }
+  }
+ },
+ "conjugaison:pual:present": {
+  "moules": [
+   "Le moule régulier"
+  ],
+  "verbes": {
+   "לצלם": {
+    "moules": [
+     "Le moule régulier"
+    ],
+    "note": "מצולם suit le modèle מְפוּטָּר."
+   }
+  }
+ }
+}
