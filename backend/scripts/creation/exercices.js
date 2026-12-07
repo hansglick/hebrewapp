@@ -95,7 +95,7 @@ function focusItems(s) {
 
 // Création (user, 2026-12-07). Expression libre guidée : toutes les contraintes concept retenues sont fixes ; on
 // complète jusqu'à 3 en tirant entre 0 et n = 3 - (nombre de contraintes concept) contraintes parmi les autres types
-// cochés. Construction : 1 à 3 contraintes parmi tous les types (concept compris). Tirage pondéré par la récence (plus le
+// cochés, au moins 1 s'il n'y a aucune contrainte concept. Construction : 1 à 3 contraintes parmi tous les types (concept compris). Tirage pondéré par la récence (plus le
 // niveau de l'élément est proche de la leçon de la phrase, plus il pèse) ; une contrainte par élément.
 function constraintGroups(s) {
   return constraintsOf(s).map(r => ({e: E[r.o.element], items: r.items.filter(x => x.ok)})).filter(g => g.items.length);
@@ -114,8 +114,9 @@ function weightedDraw(s, groups, n) {
 const others = gs => gs.filter(g => g.e.type !== "concept" && state.cats[catOf(g.e.type)]);
 function drawGuided(s) {
   const gs = constraintGroups(s), fixed = gs.filter(g => g.e.type === "concept").flatMap(g => g.items);
-  const n = 3 - fixed.length;
-  return {fixed, drawn: n < 1 ? [] : weightedDraw(s, others(gs), Math.floor(Math.random() * (n + 1)))};
+  // 1 à 3 contraintes en tout (user, 2026-12-07) : sans contrainte concept, on en tire au moins une.
+  const n = 3 - fixed.length, min = fixed.length ? 0 : 1;
+  return {fixed, drawn: n < 1 ? [] : weightedDraw(s, others(gs), min + Math.floor(Math.random() * (n - min + 1)))};
 }
 function drawConstruction(s) {
   const gs = constraintGroups(s);
