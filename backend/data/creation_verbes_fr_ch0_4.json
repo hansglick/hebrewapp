@@ -1,0 +1,3240 @@
+{
+ "0.44:22": {
+  "לשמוע": "entendre quelqu'un faire quelque chose",
+  "לדבר": "parler",
+  "לשאול": "demander à quelqu'un si…"
+ },
+ "0.42:17": {
+  "לנוח": "se reposer",
+  "לקרוא": "lire",
+  "לבקר": "visiter un lieu",
+  "ללכת": "aller quelque part",
+  "לפגוש": "rencontrer quelqu'un"
+ },
+ "0.33:25": {
+  "לקנות": "acheter quelque chose"
+ },
+ "0.41:28": {
+  "להצטער": "s'excuser",
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.41:23": {
+  "לשאול": "demander à quelqu'un si…"
+ },
+ "0.42:16": {
+  "לחשוב": "réfléchir à quelque chose",
+  "להבין": "comprendre",
+  "להחליט": "décider que…"
+ },
+ "0.22:0": {
+  "לקרוא": "lire quelque chose",
+  "להתקשר": "téléphoner à quelqu'un"
+ },
+ "0.47:20": {
+  "לומר": "dire que…",
+  "להתאים": "convenir à quelqu'un"
+ },
+ "0.30:19": {
+  "לחזור": "revenir quelque part",
+  "להיכנס": "entrer quelque part",
+  "לשיר": "chanter quelque chose à quelqu'un"
+ },
+ "0.48:40": {
+  "לשמוע": "entendre quelqu'un faire quelque chose",
+  "לדבר": "parler une langue"
+ },
+ "0.34:0-1": {
+  "להתעורר": "se réveiller",
+  "לשתות": "boire quelque chose"
+ },
+ "0.42:9": {
+  "לחשוב": "penser que…",
+  "ללכלך": "salir"
+ },
+ "0.40:21": {
+  "לראות": "voir quelqu'un",
+  "לשבת": "être assis"
+ },
+ "0.28:25": {
+  "לקוות": "espérer faire quelque chose"
+ },
+ "0.48:4": {
+  "לאסוף": "aller chercher quelqu'un",
+  "להיות": "être occupé"
+ },
+ "0.44:21": {
+  "לשאול": "demander à quelqu'un si…",
+  "לרצות": "vouloir faire quelque chose",
+  "להסכים": "être d'accord"
+ },
+ "0.41:20": {
+  "להגיע": "arriver quelque part"
+ },
+ "0.48:7": {
+  "ללבוש": "porter quelque chose",
+  "לתת": "donner quelque chose à quelqu'un"
+ },
+ "0.44:25": {
+  "להיפגש": "se rencontrer",
+  "ללמוד": "étudier",
+  "להתכונן": "se préparer à quelque chose"
+ },
+ "0.48:34": {
+  "לזכור": "se souvenir que…",
+  "לומר": "dire quelque chose à quelqu'un à propos de quelque chose"
+ },
+ "0.42:15": {
+  "לדעת": "savoir si…",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "0.41:27": {
+  "להגיש": "servir quelque chose à quelqu'un",
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.33:33": {
+  "ללכת": "aller faire quelque chose",
+  "לחזור": "revenir"
+ },
+ "0.30:35": {
+  "לחזור": "revenir quelque part",
+  "להיכנס": "entrer dans quelque part",
+  "לשיר": "chanter quelque chose à quelqu'un",
+  "לאהוב": "aimer quelque chose"
+ },
+ "0.37:10-2": {
+  "לשאול": "demander à quelqu'un comment…"
+ },
+ "0.38:12": {
+  "לעשות": "faire des courses",
+  "לקנות": "acheter quelque chose"
+ },
+ "0.22:5-2": {
+  "להזמין": "inviter quelqu'un",
+  "למהר": "se dépêcher"
+ },
+ "0.28:7": {
+  "להימצא": "se trouver à côté de quelque chose"
+ },
+ "0.11:5": {
+  "לקום": "se lever",
+  "להתרחץ": "se laver"
+ },
+ "0.37:31": {
+  "להצטער": "être désolé",
+  "לראות": "voir quelqu'un"
+ },
+ "0.37:6-2": {
+  "לבחור": "choisir quelqu'un ou quelque chose"
+ },
+ "0.48:23": {
+  "לשאול": "demander à quelqu'un",
+  "לומר": "dire à quelqu'un que…",
+  "לנסוע": "aller quelque part"
+ },
+ "0.41:25": {
+  "לבקש": "demander quelque chose à quelqu'un"
+ },
+ "0.44:0": {
+  "לשמוע": "entendre quelqu'un faire quelque chose",
+  "לשיר": "chanter"
+ },
+ "0.48:42": {
+  "לאכול": "manger quelque chose"
+ },
+ "0.46:3": {
+  "לפתוח": "ouvrir quelque chose",
+  "לקרוא": "lire quelque chose"
+ },
+ "0.44:20": {
+  "להעדיף": "préférer faire quelque chose"
+ },
+ "0.32:19": {
+  "לסיים": "terminer de faire quelque chose"
+ },
+ "0.30:26": {
+  "להתרחץ": "se laver",
+  "להעיר": "réveiller quelqu'un"
+ },
+ "0.40:14": {
+  "לשאול": "demander à quelqu'un quel…"
+ },
+ "0.33:21": {
+  "לרצות": "vouloir faire quelque chose",
+  "ללבוש": "porter quelque chose"
+ },
+ "0.42:2": {
+  "לאכול": "manger",
+  "ללכלך": "salir quelque chose"
+ },
+ "0.37:3": {
+  "לחכות": "attendre quelqu'un"
+ },
+ "0.40:18": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.43:15": {
+  "לגור": "habiter avec quelqu'un"
+ },
+ "0.40:27": {
+  "לשאול": "demander à quelqu'un comment…",
+  "לקרוא": "appeler quelqu'un"
+ },
+ "0.37:10-1": {
+  "לשאול": "demander à quelqu'un comment…"
+ },
+ "0.34:1": {
+  "להיכנס": "entrer dans quelque chose",
+  "לעלות": "monter quelque part"
+ },
+ "0.48:29": {
+  "לדעת": "savoir",
+  "לספר": "raconter quelque chose à quelqu'un"
+ },
+ "0.39:17": {
+  "להכיר": "connaître quelqu'un"
+ },
+ "0.48:27": {
+  "ללבוש": "mettre quelque chose",
+  "לתת": "donner quelque chose à quelqu'un"
+ },
+ "0.42:28": {
+  "לדעת": "savoir si…",
+  "לרצות": "vouloir quelque chose"
+ },
+ "0.28:24": {
+  "להתרגש": "s'émouvoir"
+ },
+ "0.44:10": {
+  "להצטרף": "se joindre à quelqu'un"
+ },
+ "0.33:30": {
+  "לשלוח": "envoyer quelque chose quelque part"
+ },
+ "0.11:19": {
+  "לאכול": "manger quelque chose",
+  "לקרוא": "lire quelque chose"
+ },
+ "0.39:22": {
+  "לגור": "habiter quelque part"
+ },
+ "0.38:2": {
+  "לפגוש": "rencontrer quelqu'un"
+ },
+ "0.44:19": {
+  "לענות": "répondre à quelqu'un que…"
+ },
+ "0.39:2": {
+  "לפטפט": "bavarder"
+ },
+ "0.46:23": {
+  "לפתוח": "ouvrir quelque chose",
+  "לקרוא": "lire",
+  "לכתוב": "écrire dans quelque chose",
+  "לשמוע": "écouter quelque chose"
+ },
+ "0.30:32": {
+  "לנסוע": "aller quelque part",
+  "לשלם": "payer à quelqu'un",
+  "לשבת": "s'asseoir"
+ },
+ "0.43:12": {
+  "להגיע": "arriver quelque part"
+ },
+ "0.41:17": {
+  "לשאול": "demander à quelqu'un si…",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "0.47:13": {
+  "ללכת": "aller faire quelque chose",
+  "לחזור": "revenir"
+ },
+ "0.36:3": {
+  "להעדיף": "préférer quelqu'un",
+  "ללמד": "enseigner à quelqu'un"
+ },
+ "0.39:11": {
+  "לחגוג": "fêter quelque chose pour quelqu'un"
+ },
+ "0.11:6": {
+  "ללכת": "aller quelque part",
+  "לנוח": "se reposer"
+ },
+ "0.31:8": {
+  "לעשות": "faire quelque chose",
+  "לקנות": "acheter quelque chose"
+ },
+ "0.43:9": {
+  "לחכות": "attendre quelqu'un"
+ },
+ "0.48:26": {
+  "לומר": "dire quelque chose à quelqu'un"
+ },
+ "0.38:10-2": {
+  "לאכול": "manger"
+ },
+ "0.05:5": {
+  "ללמוד": "étudier",
+  "לקרוא": "lire quelque chose",
+  "לשמוע": "écouter quelque chose"
+ },
+ "0.32:17": {
+  "לקום": "se lever",
+  "לאכול": "manger quelque chose",
+  "למהר": "se dépêcher d'aller quelque part"
+ },
+ "0.33:12": {
+  "לקנות": "acheter quelque chose"
+ },
+ "0.43:8": {
+  "להיפגש": "se retrouver avec quelqu'un"
+ },
+ "0.31:10": {
+  "לנסוע": "aller quelque part"
+ },
+ "0.41:7": {
+  "להזמין": "réserver quelque chose"
+ },
+ "0.37:1": {
+  "להצטער": "être désolé"
+ },
+ "0.44:1": {
+  "להתכונן": "se préparer à quelque chose"
+ },
+ "0.41:26": {
+  "להגיע": "arriver",
+  "להגיש": "servir quelque chose"
+ },
+ "0.40:17": {
+  "לשאול": "demander à quelqu'un quand…",
+  "לבוא": "venir faire quelque chose"
+ },
+ "0.40:0-2": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.48:20": {
+  "לעזוב": "quitter quelque chose"
+ },
+ "0.34:30": {
+  "לשתות": "boire quelque chose"
+ },
+ "0.44:23": {
+  "לענות": "répondre à quelqu'un que…"
+ },
+ "0.39:6": {
+  "לקרוא": "appeler quelqu'un"
+ },
+ "0.48:16": {
+  "לצאת": "sortir de quelque part"
+ },
+ "0.30:1": {
+  "להתרחץ": "se laver",
+  "לאכול": "manger quelque chose"
+ },
+ "0.28:0": {
+  "לגלות": "découvrir quelque chose"
+ },
+ "0.42:1": {
+  "להישאר": "rester quelque part"
+ },
+ "0.41:22": {
+  "לבקש": "demander quelque chose à quelqu'un"
+ },
+ "0.20:19": {
+  "לבוא": "venir quelque part"
+ },
+ "0.34:0-5": {
+  "לחזור": "revenir quelque part",
+  "לשבת": "s'asseoir quelque part",
+  "לדבר": "parler de quelque chose"
+ },
+ "0.11:11": {
+  "ללמוד": "étudier",
+  "לפתוח": "ouvrir quelque chose",
+  "לקרוא": "lire"
+ },
+ "0.32:6": {
+  "להתחיל": "commencer quelque chose"
+ },
+ "0.48:21": {
+  "להצטער": "être désolé"
+ },
+ "0.34:3": {
+  "לשיר": "chanter"
+ },
+ "0.48:36": {
+  "לשכוח": "oublier"
+ },
+ "0.32:0": {
+  "להתחיל": "commencer à faire quelque chose"
+ },
+ "0.42:6": {
+  "לקרוא": "appeler quelqu'un"
+ },
+ "0.32:5": {
+  "להתעורר": "se réveiller"
+ },
+ "0.30:3": {
+  "להיכנס": "entrer dans quelque part"
+ },
+ "0.12:5": {
+  "לקום": "se lever",
+  "להתרחץ": "se laver"
+ },
+ "0.40:2-2": {
+  "לדעת": "savoir que…",
+  "לרצות": "vouloir quelque chose de quelqu'un"
+ },
+ "0.35:1": {
+  "לחכות": "attendre quelqu'un"
+ },
+ "0.32:25": {
+  "לבקש": "demander quelque chose"
+ },
+ "0.48:39": {
+  "לקחת": "prendre quelqu'un avec soi"
+ },
+ "0.41:4": {
+  "להגיע": "arriver"
+ },
+ "0.37:6-1": {
+  "לבחור": "choisir quelque chose"
+ },
+ "0.44:7": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.41:19": {
+  "להזמין": "réserver quelque chose"
+ },
+ "0.42:32": {
+  "לדעת": "savoir"
+ },
+ "0.31:4": {
+  "לקרוא": "lire quelque chose"
+ },
+ "0.44:9": {
+  "להעדיף": "préférer faire quelque chose"
+ },
+ "0.46:24": {
+  "ללכת": "aller quelque part"
+ },
+ "0.40:28": {
+  "לשאול": "demander à quelqu'un si…"
+ },
+ "0.30:2": {
+  "להיפגש": "se rencontrer"
+ },
+ "0.28:2": {
+  "לבלות": "passer du temps avec quelqu'un"
+ },
+ "0.47:10": {
+  "לקרוא": "lire quelque chose"
+ },
+ "0.32:1": {
+  "להצטלם": "se faire photographier"
+ },
+ "0.40:3-2": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.38:13": {
+  "לאהוב": "aimer quelque chose"
+ },
+ "0.33:13": {
+  "ללכת": "aller faire quelque chose"
+ },
+ "0.46:7": {
+  "ללכת": "aller quelque part"
+ },
+ "0.32:20": {
+  "לנוח": "se reposer",
+  "לבקר": "rendre visite à quelqu'un"
+ },
+ "0.32:16": {
+  "להתחיל": "commencer quelque chose"
+ },
+ "0.40:19": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.24:20": {
+  "לענות": "répondre à quelqu'un que…"
+ },
+ "0.41:8": {
+  "להגיע": "arriver quelque part"
+ },
+ "0.11:21": {
+  "לקרוא": "lire"
+ },
+ "0.28:5": {
+  "להתרגש": "s'émouvoir de faire quelque chose"
+ },
+ "0.44:17": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.37:16": {
+  "לדעת": "savoir",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "0.35:13": {
+  "ללכת": "aller quelque part"
+ },
+ "0.48:1": {
+  "לעזוב": "quitter un lieu"
+ },
+ "0.43:11": {
+  "לבקש": "demander quelque chose à quelqu'un"
+ },
+ "0.11:14": {
+  "לאכול": "manger",
+  "לנוח": "se reposer"
+ },
+ "0.35:4": {
+  "להביא": "apporter quelque chose à quelqu'un"
+ },
+ "0.11:12": {
+  "לקרוא": "lire"
+ },
+ "0.31:9": {
+  "לסדר": "ranger quelque chose"
+ },
+ "0.28:8": {
+  "להתרגל": "s'habituer à quelque chose"
+ },
+ "0.43:16": {
+  "להחליט": "décider de faire quelque chose"
+ },
+ "0.46:11": {
+  "לפגוש": "rencontrer quelqu'un"
+ },
+ "0.40:9-2": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.42:18": {
+  "להיפגש": "se rencontrer"
+ },
+ "0.37:17-2": {
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "0.21:0": {
+  "לנוח": "se reposer",
+  "לאכול": "manger quelque chose"
+ },
+ "0.44:18": {
+  "לשאול": "demander à quelqu'un quel…"
+ },
+ "0.48:8": {
+  "לקחת": "prendre quelque chose avec soi"
+ },
+ "0.42:0": {
+  "להוציא": "sortir quelque chose"
+ },
+ "0.40:25": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.33:36": {
+  "להזמין": "commander quelque chose"
+ },
+ "0.46:28": {
+  "לנסוע": "voyager en quelque chose vers quelque part"
+ },
+ "0.44:4": {
+  "להיפגש": "se rencontrer"
+ },
+ "0.27:14": {
+  "לקרוא": "appeler quelqu'un par un nom"
+ },
+ "0.16:34-1": {
+  "לאהוב": "aimer quelque chose"
+ },
+ "0.45:3": {
+  "לקרוא": "lire quelque chose"
+ },
+ "0.28:1": {
+  "לקוות": "espérer faire quelque chose"
+ },
+ "0.34:14": {
+  "להשתזף": "bronzer"
+ },
+ "0.40:30": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "0.46:30": {
+  "לפגוש": "rencontrer quelqu'un",
+  "ללכת": "aller faire quelque chose"
+ },
+ "0.44:3": {
+  "להסכים": "être d'accord avec quelqu'un"
+ },
+ "0.33:2": {
+  "להעיר": "réveiller quelqu'un"
+ },
+ "0.34:17": {
+  "לקרוא": "appeler quelqu'un",
+  "לבוא": "venir"
+ },
+ "0.13:6": {
+  "לאכול": "manger quelque chose",
+  "להתרחץ": "se laver"
+ },
+ "0.40:16": {
+  "לשאול": "demander à quelqu'un ce que…"
+ },
+ "0.34:0-4": {
+  "לאכול": "manger",
+  "לשתות": "boire quelque chose"
+ },
+ "0.39:16": {
+  "לאהוב": "aimer quelqu'un"
+ },
+ "0.43:2-2": {
+  "להעדיף": "préférer faire quelque chose"
+ },
+ "1.11:36": {
+  "לרצות": "vouloir faire quelque chose",
+  "להיות": "avoir quelque chose",
+  "ללכת": "aller quelque part",
+  "לראות": "voir que…"
+ },
+ "1.31:30": {
+  "לסדר": "ranger quelque chose quelque part",
+  "לומר": "dire à quelqu'un que…",
+  "לגור": "habiter à côté de quelqu'un"
+ },
+ "1.45:17": {
+  "להתחיל": "draguer quelqu'un",
+  "להיפרד": "se séparer"
+ },
+ "1.31:26": {
+  "לכעוס": "se fâcher",
+  "לפנות": "s'adresser à quelqu'un",
+  "לעמוד": "se tenir debout derrière quelqu'un",
+  "לומר": "dire à quelqu'un que…",
+  "ליפול": "tomber sur quelque chose"
+ },
+ "1.25:37": {
+  "לאכול": "manger",
+  "לבוא": "venir",
+  "לפנות": "débarrasser quelque chose",
+  "לשלם": "payer",
+  "לחזור": "revenir quelque part"
+ },
+ "1.23:27": {
+  "להיות": "être occupé"
+ },
+ "1.27:31": {
+  "להרגיע": "rassurer quelqu'un",
+  "לומר": "dire à quelqu'un que…",
+  "להגיע": "arriver"
+ },
+ "1.20:10": {
+  "לכאוב": "faire mal à quelqu'un",
+  "לקום": "se lever de quelque chose"
+ },
+ "1.19:10": {
+  "לצלצל": "sonner",
+  "להגיע": "arriver à quelque part"
+ },
+ "1.31:36": {
+  "לדעת": "savoir ce que…",
+  "להיות": "être (auxiliaire du conditionnel)",
+  "לעשות": "faire quelque chose"
+ },
+ "1.38:0": {
+  "להעיר": "réveiller quelqu'un"
+ },
+ "1.24:1": {
+  "להסתובב": "se promener quelque part"
+ },
+ "1.09:25": {
+  "להיות": "devoir faire quelque chose",
+  "למכור": "vendre quelque chose",
+  "לרצות": "vouloir quelque chose"
+ },
+ "1.28:12": {
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.45:18": {
+  "להחליט": "décider que…",
+  "להגיע": "arriver"
+ },
+ "1.41:31": {
+  "לראות": "voir quelque chose",
+  "לעצור": "s'arrêter"
+ },
+ "1.33:25": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "1.45:19": {
+  "להגיע": "arriver chez quelqu'un",
+  "להתרגש": "être ému"
+ },
+ "1.35:9": {
+  "להוציא": "retirer quelque chose de quelque chose"
+ },
+ "1.26:9": {
+  "לראות": "voir quelqu'un",
+  "להיזכר": "se souvenir que…",
+  "לשכוח": "oublier quelque chose quelque part"
+ },
+ "1.37:6": {
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.18:14": {
+  "ללכת": "aller quelque part",
+  "לשלם": "payer pour quelqu'un"
+ },
+ "1.34:18": {
+  "לתאר": "décrire quelque chose à quelqu'un",
+  "לראות": "voir quelque chose"
+ },
+ "1.28:14": {
+  "לקבל": "recevoir quelque chose"
+ },
+ "1.29:11": {
+  "לקרות": "se passer entre quelqu'un et quelqu'un"
+ },
+ "1.29:8-2": {
+  "לעלות": "immigrer"
+ },
+ "1.43:4": {
+  "להיכנס": "entrer quelque part",
+  "לומר": "dire à quelqu'un que…",
+  "לחזור": "rentrer quelque part"
+ },
+ "1.31:27": {
+  "להצטער": "être désolé",
+  "לומר": "dire que…",
+  "להיות": "être fait exprès",
+  "לעמוד": "se tenir debout devant quelqu'un",
+  "לדחוף": "pousser quelqu'un"
+ },
+ "1.32:0": {
+  "להיות": "être censé faire quelque chose",
+  "לאהוב": "aimer quelque chose"
+ },
+ "1.23:10": {
+  "לשמוע": "entendre que…",
+  "לנסוע": "aller quelque part",
+  "ליהנות": "profiter"
+ },
+ "1.34:44": {
+  "לעלות": "coûter quelque chose à quelqu'un"
+ },
+ "1.43:20": {
+  "לצאת": "sortir quelque part"
+ },
+ "1.21:0": {
+  "לסבול": "supporter quelque chose"
+ },
+ "1.22:22": {
+  "לקחת": "prendre quelque chose",
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.24:25": {
+  "להחליט": "décider de faire quelque chose"
+ },
+ "1.18:8": {
+  "לפטפט": "bavarder"
+ },
+ "1.38:4": {
+  "להבין": "comprendre ce que…",
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "1.15:0": {
+  "להתעניין": "s'intéresser à quelque chose"
+ },
+ "1.39:12-1": {
+  "להיראות": "sembler fatigué"
+ },
+ "1.45:4": {
+  "להיראות": "sembler fatigué"
+ },
+ "1.23:1": {
+  "להתראות": "se voir"
+ },
+ "1.09:6": {
+  "להיות": "devoir faire quelque chose",
+  "למכור": "vendre quelque chose"
+ },
+ "1.45:9": {
+  "להתחתן": "se marier"
+ },
+ "1.31:37": {
+  "להיות": "avoir quelque chose",
+  "לקנות": "acheter quelque chose"
+ },
+ "1.37:34": {
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.45:23": {
+  "להשתדל": "s'efforcer de faire quelque chose",
+  "להיות": "être facile"
+ },
+ "1.30:4": {
+  "לבקש": "demander quelque chose à quelqu'un",
+  "להיות": "pouvoir faire quelque chose"
+ },
+ "1.25:9": {
+  "לבוא": "venir",
+  "לפנות": "débarrasser quelque chose"
+ },
+ "1.39:24": {
+  "להיפגש": "se rencontrer",
+  "להזמין": "inviter quelqu'un à quelque chose"
+ },
+ "1.41:7": {
+  "לעצור": "s'arrêter quelque part"
+ },
+ "1.14:6": {
+  "לראות": "voir quelqu'un",
+  "לשאול": "demander des nouvelles de quelqu'un"
+ },
+ "1.29:10": {
+  "לעשות": "faire quelque chose"
+ },
+ "1.28:5": {
+  "לקנות": "acheter quelque chose pour quelqu'un"
+ },
+ "1.38:9": {
+  "להגיע": "arriver quelque part",
+  "לפספס": "rater quelque chose"
+ },
+ "1.28:4-2": {
+  "לגור": "habiter chez quelqu'un"
+ },
+ "1.28:13": {
+  "להיזכר": "se souvenir de quelqu'un"
+ },
+ "1.44:3-2": {
+  "להגיע": "arriver",
+  "להתנצל": "s'excuser"
+ },
+ "1.43:34": {
+  "להיכנס": "entrer dans quelque part",
+  "לומר": "dire à quelqu'un que…",
+  "לחזור": "revenir quelque part"
+ },
+ "1.43:17": {
+  "להחליט": "décider que…"
+ },
+ "1.29:13": {
+  "לשאול": "demander à quelqu'un si…",
+  "להגיע": "arriver"
+ },
+ "1.27:25": {
+  "לנסות": "essayer",
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.28:1": {
+  "לראות": "voir quelque chose",
+  "להימצא": "se trouver en face de quelqu'un"
+ },
+ "1.27:46": {
+  "לנסוע": "voyager"
+ },
+ "1.27:0": {
+  "לפספס": "rater quelque chose",
+  "לקום": "se lever"
+ },
+ "1.41:4": {
+  "להודיע": "annoncer à quelqu'un que…",
+  "לבוא": "venir"
+ },
+ "1.30:29": {
+  "לגור": "habiter à côté de quelqu'un"
+ },
+ "1.29:12-1": {
+  "לשבת": "être assis derrière quelqu'un"
+ },
+ "1.33:26": {
+  "ללכת": "suivre quelqu'un"
+ },
+ "1.45:3": {
+  "להתכונן": "se préparer à quelque chose"
+ },
+ "1.18:19": {
+  "לאחר": "arriver en retard à quelque chose"
+ },
+ "1.37:2": {
+  "להיראות": "sembler fatigué"
+ },
+ "1.23:32-2": {
+  "להתראות": "se voir"
+ },
+ "1.35:8": {
+  "לקנות": "acheter quelque chose pour quelqu'un"
+ },
+ "1.42:5": {
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "1.31:10": {
+  "להיות": "être bondé",
+  "לחכות": "attendre"
+ },
+ "1.32:5": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.19:41": {
+  "לבשל": "cuisiner",
+  "לסדר": "ranger quelque chose",
+  "להיות": "être en ordre"
+ },
+ "1.26:1": {
+  "להיזכר": "se souvenir que…"
+ },
+ "1.36:10": {
+  "לקנות": "acheter quelque chose",
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.39:6": {
+  "להיפגש": "se rencontrer"
+ },
+ "1.32:1": {
+  "לעשות": "faire quelque chose"
+ },
+ "1.27:39": {
+  "להיות": "avoir de la chance que…",
+  "לגור": "habiter quelque part",
+  "לפספס": "rater quelque chose"
+ },
+ "1.17:35": {
+  "לגור": "habiter quelque part"
+ },
+ "1.26:8": {
+  "לחכות": "attendre",
+  "להיבדק": "être examiné"
+ },
+ "1.45:16": {
+  "להכיר": "faire connaissance"
+ },
+ "1.44:1": {
+  "לטייל": "se promener quelque part",
+  "להתלבש": "s'habiller",
+  "להיות": "faire froid"
+ },
+ "1.21:36": {
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.41:35": {
+  "להודיע": "annoncer à quelqu'un que…"
+ },
+ "1.29:16": {
+  "להגיע": "arriver à quelque part"
+ },
+ "1.14:15": {
+  "לצלם": "photographier quelqu'un"
+ },
+ "1.38:8": {
+  "להסביר": "expliquer à quelqu'un",
+  "להבין": "comprendre"
+ },
+ "1.27:41": {
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.39:31": {
+  "להרגיש": "se sentir bien",
+  "להחליט": "décider que…"
+ },
+ "1.37:40": {
+  "לשלם": "payer en quelque chose"
+ },
+ "1.33:20": {
+  "להמליץ": "recommander quelque chose à quelqu'un"
+ },
+ "1.28:0-2": {
+  "לאחר": "être en retard"
+ },
+ "1.44:5": {
+  "להצטרף": "se joindre à quelqu'un"
+ },
+ "1.27:44": {
+  "להגיע": "arriver"
+ },
+ "1.29:6": {
+  "למצוא": "trouver quelque chose"
+ },
+ "1.29:17": {
+  "להיות": "être derrière quelqu'un"
+ },
+ "1.45:36": {
+  "להודיע": "annoncer que…",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "1.19:13": {
+  "לקום": "se lever",
+  "לצלצל": "sonner"
+ },
+ "1.44:7-1": {
+  "לאחר": "arriver en retard à quelque part"
+ },
+ "1.37:35": {
+  "להיראות": "sembler beau"
+ },
+ "1.44:0": {
+  "להתעורר": "se réveiller"
+ },
+ "1.27:6": {
+  "להיזכר": "se souvenir que…",
+  "להיסגר": "se fermer",
+  "להיכנס": "entrer"
+ },
+ "1.11:24": {
+  "לרצות": "vouloir faire quelque chose",
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.45:5": {
+  "להכיר": "faire connaissance"
+ },
+ "1.35:0-2": {
+  "לספר": "raconter quelque chose à quelqu'un"
+ },
+ "1.25:0": {
+  "לסדר": "ranger quelque chose",
+  "לפנות": "débarrasser quelque chose"
+ },
+ "1.31:25": {
+  "לדחוף": "pousser quelqu'un",
+  "להיות": "avoir quelque chose",
+  "ליפול": "tomber sur quelque chose",
+  "להישבר": "se casser"
+ },
+ "1.45:24": {
+  "להגיע": "arriver",
+  "לצלצל": "sonner à quelque chose",
+  "לפתוח": "ouvrir quelque chose"
+ },
+ "1.45:1": {
+  "להיפרד": "se séparer"
+ },
+ "1.41:37": {
+  "לנסוע": "rouler"
+ },
+ "1.22:20": {
+  "לחגוג": "célébrer quelque chose"
+ },
+ "1.31:39": {
+  "להיות": "être",
+  "לקנות": "acheter quelque chose"
+ },
+ "1.20:2": {
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.36:43": {
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.43:6": {
+  "לקחת": "prendre quelque chose"
+ },
+ "1.27:43": {
+  "לנסות": "essayer de faire quelque chose",
+  "להצליח": "réussir"
+ },
+ "1.43:1": {
+  "להחליט": "décider que…"
+ },
+ "1.15:34": {
+  "לכעוס": "être en colère contre quelqu'un",
+  "לומר": "dire à quelqu'un que…"
+ },
+ "1.12:11-2": {
+  "לשכוח": "oublier quelque chose chez quelqu'un"
+ },
+ "1.28:18": {
+  "לשכור": "louer quelque chose"
+ },
+ "1.30:28-1": {
+  "להיות": "être",
+  "להסתדר": "se débrouiller"
+ },
+ "1.28:2-2": {
+  "לגור": "habiter à côté de quelqu'un"
+ },
+ "1.27:45": {
+  "להגיע": "arriver"
+ },
+ "1.28:15": {
+  "להרגיש": "se sentir à l'aise"
+ },
+ "1.39:3-1": {
+  "להכין": "préparer quelque chose"
+ },
+ "1.45:41": {
+  "להצטרף": "se joindre à quelqu'un"
+ },
+ "1.39:23": {
+  "להיראות": "sembler"
+ },
+ "1.44:3-1": {
+  "לאחר": "arriver en retard à quelque chose"
+ },
+ "1.45:20": {
+  "להתכונן": "se préparer à quelque chose"
+ },
+ "1.26:10": {
+  "להיכנס": "entrer par quelque part",
+  "לשים": "prêter attention à quelqu'un"
+ },
+ "1.07:4": {
+  "לראות": "voir quelque chose",
+  "לקנות": "acheter quelque chose",
+  "להיזכר": "se souvenir de quelque part"
+ },
+ "1.25:22": {
+  "לדאוג": "s'inquiéter",
+  "לנסות": "essayer de faire quelque chose",
+  "לענות": "répondre"
+ },
+ "1.19:31": {
+  "להיות": "avoir quelque chose",
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "1.19:37": {
+  "לטייל": "se promener quelque part",
+  "לאהוב": "aimer quelque chose"
+ },
+ "1.07:29": {
+  "לחזור": "revenir quelque part",
+  "לאהוב": "aimer faire quelque chose",
+  "לקנות": "acheter quelque chose"
+ },
+ "1.45:21": {
+  "להתקלח": "se doucher",
+  "להתלבש": "s'habiller",
+  "ללבוש": "porter quelque chose"
+ },
+ "1.43:18": {
+  "לקחת": "emmener quelqu'un quelque part",
+  "לומר": "dire que… à quelqu'un"
+ },
+ "1.09:14": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.31:38": {
+  "להיות": "être",
+  "לרצות": "vouloir faire quelque chose",
+  "לדעת": "savoir que…"
+ },
+ "1.21:21": {
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.36:44": {
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.33:24": {
+  "להודות": "remercier quelqu'un",
+  "לומר": "dire que… à quelqu'un"
+ },
+ "1.14:11-2": {
+  "לחשוב": "penser à quelqu'un"
+ },
+ "1.19:0": {
+  "להחזיר": "rendre quelque chose quelque part"
+ },
+ "1.29:15": {
+  "לבוא": "avoir envie de faire quelque chose"
+ },
+ "1.27:13": {
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.12:7": {
+  "להיות": "être chez quelqu'un"
+ },
+ "1.22:23": {
+  "לענות": "répondre à quelque chose"
+ },
+ "1.29:0-3": {
+  "לנסוע": "voyager"
+ },
+ "1.40:9": {
+  "לנסוע": "voyager vers quelque part"
+ },
+ "1.30:12": {
+  "לגור": "habiter à côté de quelqu'un"
+ },
+ "1.44:9": {
+  "להשתדל": "s'efforcer de faire quelque chose"
+ },
+ "1.28:3": {
+  "לבוא": "venir chez quelqu'un",
+  "לבקש": "demander à quelqu'un de faire quelque chose"
+ },
+ "1.18:22": {
+  "לספר": "raconter quelque chose à quelqu'un",
+  "לעניין": "intéresser quelqu'un"
+ },
+ "1.19:17": {
+  "לטייל": "se promener quelque part"
+ },
+ "1.08:6": {
+  "להיות": "avoir quelque chose",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "1.07:10": {
+  "לקנות": "acheter quelque chose"
+ },
+ "1.35:2": {
+  "להבין": "comprendre que…",
+  "לקנות": "acheter quelque chose"
+ },
+ "1.10:38": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.44:4": {
+  "לנסוע": "aller quelque part",
+  "להתרגש": "s'émouvoir"
+ },
+ "1.20:3": {
+  "לאכול": "manger",
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.42:9-1": {
+  "לרצות": "vouloir"
+ },
+ "1.31:40": {
+  "להיות": "être",
+  "לדעת": "savoir que…",
+  "לשלם": "payer"
+ },
+ "1.37:3": {
+  "להחליף": "échanger quelque chose",
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.14:1-2": {
+  "לחשוב": "penser à quelqu'un"
+ },
+ "1.27:40": {
+  "ללמוד": "étudier quelque chose",
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.29:9": {
+  "להעדיף": "préférer ne pas faire quelque chose"
+ },
+ "1.43:5": {
+  "להחליט": "décider de faire quelque chose"
+ },
+ "1.12:1": {
+  "להיות": "être chez quelqu'un"
+ },
+ "1.41:29": {
+  "לנסוע": "voyager quelque part"
+ },
+ "1.33:18": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.25:6": {
+  "לענות": "répondre à quelque chose",
+  "להיות": "avoir quelque chose"
+ },
+ "1.17:21": {
+  "לגור": "habiter quelque part",
+  "לפגוש": "rencontrer quelqu'un",
+  "לעלות": "immigrer quelque part depuis quelque part"
+ },
+ "1.25:33": {
+  "לנסות": "essayer quelque chose",
+  "לבוא": "avoir envie"
+ },
+ "1.17:12": {
+  "להיות": "être de quelque chose"
+ },
+ "1.09:3": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.44:2": {
+  "להתקשר": "téléphoner à quelqu'un",
+  "לומר": "dire à quelqu'un que…",
+  "לרדת": "pleuvoir"
+ },
+ "1.35:6": {
+  "לעשות": "faire quelque chose"
+ },
+ "1.34:39": {
+  "לפתוח": "ouvrir quelque chose",
+  "להתחיל": "commencer à faire quelque chose"
+ },
+ "1.41:27": {
+  "להשתמש": "se servir de quelque chose",
+  "להיעזר": "s'aider de quelque chose"
+ },
+ "1.21:34": {
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.36:42": {
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.14:16": {
+  "לדבר": "parler de quelqu'un"
+ },
+ "1.27:42": {
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.12:16": {
+  "להישאר": "rester chez quelqu'un"
+ },
+ "1.41:0": {
+  "להחליט": "décider de faire quelque chose"
+ },
+ "1.45:25": {
+  "להיכנס": "entrer",
+  "לחייך": "sourire à quelqu'un"
+ },
+ "1.17:29": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.04:18": {
+  "לומר": "dire à quelqu'un que…",
+  "להתקשר": "téléphoner à quelqu'un"
+ },
+ "1.17:25": {
+  "להיות": "être de quelque chose"
+ },
+ "1.17:0": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.09:11": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.33:22": {
+  "להגיע": "arriver quelque part",
+  "לדעת": "savoir à qui s'adresser"
+ },
+ "1.25:7": {
+  "לרצות": "vouloir faire quelque chose",
+  "לבלות": "passer du temps quelque part",
+  "לבוא": "avoir envie de faire quelque chose"
+ },
+ "1.36:28": {
+  "לעשות": "faire quelque chose",
+  "לאהוב": "aimer faire quelque chose"
+ },
+ "1.20:7-2": {
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.29:5-2": {
+  "לחשוב": "penser à quelqu'un"
+ },
+ "1.36:45": {
+  "להתאים": "convenir à quelqu'un"
+ },
+ "1.41:3": {
+  "להמשיך": "continuer",
+  "לעצור": "s'arrêter quelque part"
+ },
+ "1.44:6": {
+  "להתעניין": "s'intéresser à quelque chose",
+  "להמליץ": "recommander à quelqu'un de faire quelque chose"
+ },
+ "1.12:4": {
+  "לדבר": "parler dans une langue"
+ },
+ "1.39:10": {
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "1.22:14": {
+  "לקבוע": "prendre rendez-vous chez quelqu'un"
+ },
+ "1.38:7": {
+  "להחליט": "décider de faire quelque chose"
+ },
+ "1.25:24": {
+  "לראות": "voir quelqu'un faire quelque chose",
+  "להגיע": "arriver",
+  "להירגע": "se calmer"
+ },
+ "1.33:4": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.11:37": {
+  "לראות": "voir que…",
+  "להיות": "être fermé"
+ },
+ "1.30:20": {
+  "לטלפן": "téléphoner à quelqu'un",
+  "לשאול": "demander à quelqu'un si…"
+ },
+ "1.43:19": {
+  "לומר": "dire à quelqu'un que…",
+  "להגיע": "arriver"
+ },
+ "1.07:5": {
+  "להזכיר": "rappeler quelqu'un à quelqu'un"
+ },
+ "1.01:25": {
+  "לענות": "répondre au téléphone",
+  "לומר": "dire à quelqu'un que…"
+ },
+ "1.40:3": {
+  "לשים": "mettre quelque chose dans quelque chose"
+ },
+ "1.30:27": {
+  "לדעת": "savoir que…"
+ },
+ "1.19:14": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.37:22": {
+  "לנעול": "faire une certaine pointure"
+ },
+ "1.41:5": {
+  "לכבות": "éteindre quelque chose",
+  "ללכת": "aller faire quelque chose"
+ },
+ "1.20:1": {
+  "לכאוב": "faire mal à quelqu'un"
+ },
+ "1.33:9": {
+  "להיות": "être confus",
+  "לדעת": "savoir faire quelque chose"
+ },
+ "1.45:26": {
+  "להתרגש": "s'émouvoir",
+  "לשמוח": "se réjouir de faire quelque chose"
+ },
+ "1.22:19": {
+  "לחזור": "revenir",
+  "לישון": "dormir"
+ },
+ "1.27:2": {
+  "להירגע": "se calmer",
+  "לראות": "voir quelqu'un faire quelque chose",
+  "להגיע": "arriver"
+ },
+ "1.17:9": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.08:11": {
+  "להיות": "avoir quelqu'un",
+  "לאהוב": "aimer quelqu'un"
+ },
+ "1.07:1": {
+  "לראות": "voir quelqu'un",
+  "להיזכר": "se souvenir de quelque chose"
+ },
+ "1.43:3": {
+  "להגיע": "arriver quelque part"
+ },
+ "1.38:5": {
+  "להיות": "avoir un certain âge",
+  "להכיר": "faire la connaissance de quelqu'un"
+ },
+ "1.04:17": {
+  "להתקשר": "téléphoner à quelqu'un"
+ },
+ "1.17:19": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.13:20": {
+  "לטוס": "prendre l'avion pour aller chez quelqu'un",
+  "להיות": "faire froid",
+  "לרדת": "pleuvoir"
+ },
+ "1.18:18": {
+  "לאכול": "manger",
+  "ללכלך": "salir quelque chose"
+ },
+ "1.15:25": {
+  "לרצות": "vouloir quelque chose pour quelque chose"
+ },
+ "1.25:3": {
+  "לגלות": "découvrir que…",
+  "לשכוח": "oublier quelque chose quelque part"
+ },
+ "1.41:11": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.20:0": {
+  "לכאוב": "faire mal à quelqu'un",
+  "ללכת": "aller faire quelque chose"
+ },
+ "1.37:42": {
+  "לחזור": "revenir quelque part"
+ },
+ "1.35:5": {
+  "לגור": "habiter quelque part"
+ },
+ "1.13:21": {
+  "להיות": "être chez quelqu'un"
+ },
+ "1.45:40": {
+  "להתרגש": "s'émouvoir",
+  "לומר": "dire que…"
+ },
+ "1.26:2": {
+  "להירגע": "se calmer",
+  "לראות": "voir quelqu'un"
+ },
+ "1.17:32": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.09:2": {
+  "להיות": "avoir quelque chose",
+  "לערוך": "dresser quelque chose"
+ },
+ "1.21:5": {
+  "להזכיר": "rappeler à quelqu'un que…"
+ },
+ "1.37:37": {
+  "לאהוב": "aimer quelque chose"
+ },
+ "1.01:27": {
+  "לענות": "répondre",
+  "לומר": "dire à quelqu'un que…"
+ },
+ "1.39:29": {
+  "לשים": "remarquer que…",
+  "להשמין": "grossir",
+  "להדאיג": "inquiéter quelqu'un",
+  "להכעיס": "fâcher quelqu'un"
+ },
+ "1.25:10": {
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "1.45:7": {
+  "לפתוח": "ouvrir quelque chose",
+  "לצלצל": "sonner à quelque chose"
+ },
+ "1.31:15": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "1.45:27": {
+  "להציג": "présenter quelqu'un à quelqu'un"
+ },
+ "1.44:7-2": {
+  "להתנצל": "s'excuser"
+ },
+ "1.39:27": {
+  "לעלות": "immigrer quelque part"
+ },
+ "1.19:28": {
+  "למהר": "se dépêcher d'aller quelque part",
+  "לאכול": "manger",
+  "לשתות": "boire"
+ },
+ "1.08:12": {
+  "להיות": "avoir quelque chose",
+  "ללמוד": "étudier"
+ },
+ "1.07:3": {
+  "להזכיר": "rappeler quelque chose à quelqu'un"
+ },
+ "2.33:19": {
+  "להקשיב": "écouter",
+  "לבשל": "cuisiner",
+  "לאפות": "faire de la pâtisserie",
+  "להשתפר": "s'améliorer"
+ },
+ "2.11:18": {
+  "לבדוק": "vérifier avec quelqu'un",
+  "לצאת": "sortir",
+  "לחזור": "rentrer",
+  "לשאול": "demander"
+ },
+ "2.38:15": {
+  "להיות": "y avoir quelque chose",
+  "לצאת": "sortir dans quelque chose"
+ },
+ "2.43:11": {
+  "להיות": "être quelqu'un",
+  "להתקלקל": "tomber en panne",
+  "להיעלם": "disparaître",
+  "להאשים": "accuser quelqu'un",
+  "לעצבן": "énerver quelqu'un",
+  "לגרום": "amener quelqu'un à faire quelque chose"
+ },
+ "2.29:11": {
+  "להתפלא": "s'étonner de faire quelque chose",
+  "להיות": "avoir quelque chose"
+ },
+ "2.17:25": {
+  "לטפל": "s'occuper de quelque chose",
+  "לצפות": "s'attendre à ce que…",
+  "לבוא": "venir",
+  "להכיר": "connaître quelqu'un"
+ },
+ "2.50:152": {
+  "לנשום": "respirer de soulagement",
+  "לומר": "dire à quelqu'un que…",
+  "להגיע": "arriver"
+ },
+ "2.42:30": {
+  "לקחת": "emmener quelqu'un",
+  "ללכת": "aller faire quelque chose",
+  "לקשקש": "bavarder"
+ },
+ "2.36:17": {
+  "לצרף": "être joint à quelque chose",
+  "לסכם": "être convenu"
+ },
+ "2.12:7": {
+  "להיות": "être disponible",
+  "לבדוק": "ausculter quelqu'un"
+ },
+ "2.34:14": {
+  "לבשל": "cuisiner",
+  "לאפות": "pâtisser"
+ },
+ "2.29:7": {
+  "להודות": "remercier quelqu'un",
+  "לקבל": "obtenir quelque chose"
+ },
+ "2.50:94": {
+  "לצפות": "s'attendre à quelqu'un",
+  "להגיע": "arriver"
+ },
+ "2.40:27": {
+  "להזמין": "être invité à quelque chose",
+  "להיות": "avoir lieu quelque part"
+ },
+ "2.50:6": {
+  "לומר": "dire que…",
+  "להשתנות": "changer"
+ },
+ "2.21:22": {
+  "לרצות": "vouloir que…",
+  "לבוא": "venir",
+  "לפספס": "rater quelque chose"
+ },
+ "2.36:18": {
+  "לחדש": "être renouvelé",
+  "לשמוע": "entendre dire que…",
+  "לפטר": "être licencié"
+ },
+ "2.42:25": {
+  "להיות": "être agréable"
+ },
+ "2.28:3": {
+  "להתעניין": "s'intéresser à quelque chose",
+  "לומר": "dire quelque chose à quelqu'un"
+ },
+ "2.15:24": {
+  "לחזור": "rentrer quelque part",
+  "לכבס": "laver quelque chose",
+  "לגהץ": "repasser",
+  "לקפל": "plier",
+  "לארוז": "préparer quelque chose",
+  "לסדר": "ranger quelque chose",
+  "לטייל": "se promener avec un animal"
+ },
+ "2.34:22": {
+  "להיפגש": "se rencontrer",
+  "ללמד": "enseigner quelque chose à quelqu'un",
+  "לאהוב": "aimer quelque chose"
+ },
+ "2.36:15": {
+  "להיות": "être censé faire quelque chose",
+  "לקצר": "être raccourci à quelque chose"
+ },
+ "2.08:6": {
+  "לרדת": "descendre",
+  "לעלות": "monter",
+  "לשים": "mettre quelque chose dans quelque chose"
+ },
+ "2.23:34": {
+  "לקנות": "acheter quelque chose pour quelqu'un",
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.34:23": {
+  "להתקשר": "téléphoner à quelqu'un",
+  "לקבוע": "fixer quelque chose"
+ },
+ "2.28:0": {
+  "להתעורר": "se réveiller",
+  "להיות": "avoir quelque chose"
+ },
+ "2.23:26": {
+  "לנסוע": "aller quelque part",
+  "לגלות": "découvrir quelque chose"
+ },
+ "2.39:9": {
+  "להפסיק": "être interrompu",
+  "להיות": "avoir quelque chose"
+ },
+ "2.40:14": {
+  "להירשם": "s'inscrire à quelque chose",
+  "להציע": "être proposé à quelqu'un"
+ },
+ "2.49:18": {
+  "להספיק": "avoir le temps de faire quelque chose"
+ },
+ "2.19:26": {
+  "לרצות": "vouloir faire quelque chose",
+  "לשכור": "louer quelque chose",
+  "לבחור": "choisir quelque chose"
+ },
+ "2.31:1": {
+  "לקבל": "prendre une décision",
+  "להשתנות": "changer"
+ },
+ "2.38:2": {
+  "לשכנע": "être convaincu",
+  "לדבר": "parler avec quelqu'un"
+ },
+ "2.32:7": {
+  "לאהוב": "aimer quelqu'un",
+  "להסתדר": "s'entendre avec quelqu'un"
+ },
+ "2.05:4": {
+  "לאהוב": "aimer quelqu'un"
+ },
+ "2.50:80": {
+  "לרוץ": "courir",
+  "לרדת": "perdre du poids"
+ },
+ "2.47:20": {
+  "ללכת": "se perdre",
+  "לוותר": "renoncer",
+  "להתייאש": "se décourager"
+ },
+ "2.50:62": {
+  "להיות": "être quelqu'un",
+  "להשתנות": "changer"
+ },
+ "2.36:14": {
+  "להופיע": "apparaître quelque part"
+ },
+ "2.35:1": {
+  "לצלם": "être tourné"
+ },
+ "2.35:5": {
+  "לפרסם": "être publié"
+ },
+ "2.50:32": {
+  "להסתכל": "regarder quelqu'un"
+ },
+ "2.33:3": {
+  "להתפלא": "s'étonner de faire quelque chose",
+  "לעשות": "faire quelque chose"
+ },
+ "2.39:2": {
+  "להציע": "proposer quelque chose à quelqu'un"
+ },
+ "2.39:25": {
+  "להגיש": "servir quelque chose"
+ },
+ "2.47:25": {
+  "להיות": "être",
+  "להיפגש": "se rencontrer",
+  "לחשוש": "craindre que…",
+  "לפלוט": "lâcher quelque chose",
+  "לרמוז": "faire allusion à quelque chose",
+  "לגלות": "découvrir quelque chose"
+ },
+ "2.13:28": {
+  "לדאוג": "s'inquiéter",
+  "לעשות": "faire quelque chose"
+ },
+ "2.42:32": {
+  "להיות": "s'ennuyer",
+  "להמליץ": "recommander à quelqu'un de faire quelque chose"
+ },
+ "2.47:18": {
+  "לייעץ": "conseiller de faire quelque chose",
+  "להחליט": "décider de faire quelque chose",
+  "לאהוב": "aimer quelque chose"
+ },
+ "2.33:1": {
+  "לבקר": "visiter un lieu"
+ },
+ "2.46:1": {
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.39:15": {
+  "להחליט": "décider si…",
+  "להתקבל": "être accepté pour quelque chose"
+ },
+ "2.15:22": {
+  "להיות": "être quelque part",
+  "לומר": "vouloir dire quelque chose",
+  "לקוות": "espérer que…",
+  "לאחר": "être en retard"
+ },
+ "2.32:2": {
+  "לומר": "se dire que…",
+  "ללכת": "aller quelque part"
+ },
+ "2.27:3": {
+  "להיתקל": "être confronté à quelqu'un",
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "2.21:27": {
+  "לרקוד": "danser",
+  "לשיר": "chanter",
+  "לפטפט": "bavarder",
+  "לשמוח": "se réjouir"
+ },
+ "2.43:18": {
+  "לומר": "dire à quelqu'un que…",
+  "לעשות": "faire quelque chose"
+ },
+ "2.34:28": {
+  "להיראות": "sembler à quelqu'un que…",
+  "לקנות": "acheter quelque chose"
+ },
+ "2.40:31": {
+  "להגשים": "réaliser quelque chose",
+  "לנסוע": "aller quelque part"
+ },
+ "2.44:5": {
+  "לעדכן": "tenir quelqu'un au courant",
+  "להגיע": "arriver quelque part"
+ },
+ "2.38:22": {
+  "להיות": "être de faire quelque chose",
+  "לסדר": "s'arranger"
+ },
+ "2.19:25": {
+  "לנסוע": "voyager",
+  "לגור": "habiter chez quelqu'un",
+  "להיות": "être avec quelqu'un"
+ },
+ "2.23:11": {
+  "לעלות": "immigrer quelque part"
+ },
+ "2.41:0": {
+  "לדבר": "parler"
+ },
+ "2.39:17": {
+  "להציע": "être proposé à quelqu'un"
+ },
+ "2.19:29": {
+  "להיות": "être quelque part",
+  "לפגוש": "rencontrer quelqu'un",
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "2.31:11": {
+  "להאמין": "croire quelqu'un",
+  "להעמיס": "faire peser quelque chose sur quelqu'un",
+  "להשתנות": "changer",
+  "להמשיך": "continuer à faire quelque chose"
+ },
+ "2.50:120": {
+  "להיות": "devenir trop petit"
+ },
+ "2.36:6": {
+  "לנצח": "gagner à quelque chose",
+  "להתפלא": "s'étonner"
+ },
+ "2.21:25": {
+  "לעשות": "faire quelque chose",
+  "לפרסם": "publier quelque chose"
+ },
+ "2.26:0": {
+  "לשבת": "être assis à côté de quelqu'un",
+  "להיות": "être beau"
+ },
+ "2.43:17": {
+  "להתקלקל": "se casser",
+  "להאשים": "accuser quelqu'un de faire quelque chose",
+  "להשתמש": "se servir de quelque chose",
+  "להראות": "montrer à quelqu'un"
+ },
+ "2.45:11": {
+  "לראות": "voir quelqu'un faire quelque chose",
+  "לשחק": "jouer",
+  "להיות": "avoir envie de faire quelque chose"
+ },
+ "2.31:2": {
+  "להגיע": "arriver",
+  "להזכיר": "rappeler à quelqu'un de faire quelque chose"
+ },
+ "2.38:20": {
+  "לשכנע": "être convaincu",
+  "לדבר": "parler de quelque chose avec quelqu'un"
+ },
+ "2.37:1": {
+  "להירדם": "s'endormir",
+  "לומר": "dire quelque chose à quelqu'un"
+ },
+ "2.19:13": {
+  "להיות": "être court",
+  "להספיק": "avoir le temps de faire quelque chose",
+  "לרצות": "vouloir quelque chose"
+ },
+ "2.50:79": {
+  "ללמוד": "étudier",
+  "לדעת": "savoir"
+ },
+ "2.25:4": {
+  "להמתין": "attendre"
+ },
+ "2.50:22": {
+  "ללכת": "se perdre"
+ },
+ "2.42:33": {
+  "להתאכזב": "être déçu",
+  "להבטיח": "promettre à quelqu'un"
+ },
+ "2.33:11": {
+  "לדעת": "savoir faire quelque chose",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "2.47:30": {
+  "לנשום": "pousser un soupir de soulagement"
+ },
+ "2.24:8": {
+  "ליפול": "tomber",
+  "להישבר": "se casser"
+ },
+ "2.50:58": {
+  "להתקבל": "être accepté pour quelque chose"
+ },
+ "2.23:38-2": {
+  "לחשוב": "penser que…"
+ },
+ "2.50:33": {
+  "לדאוג": "s'inquiéter pour quelqu'un"
+ },
+ "2.29:23": {
+  "להציע": "proposer que…",
+  "להתכונן": "se préparer"
+ },
+ "2.19:17": {
+  "לחפש": "chercher quelque chose",
+  "לקנות": "acheter quelque chose",
+  "לשלם": "payer en quelque chose"
+ },
+ "2.50:88": {
+  "לשמוע": "écouter"
+ },
+ "2.21:8": {
+  "לחשוש": "craindre que…",
+  "לבוא": "venir quelque part"
+ },
+ "2.11:22": {
+  "לרשום": "inscrire quelqu'un à quelque chose"
+ },
+ "2.43:0": {
+  "לומר": "dire à quelqu'un que…"
+ },
+ "2.23:41": {
+  "לבוא": "venir",
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "2.28:6": {
+  "להתקשר": "téléphoner à quelqu'un",
+  "לענות": "répondre"
+ },
+ "2.32:9": {
+  "להצליח": "réussir à faire quelque chose",
+  "להיות": "être"
+ },
+ "2.26:8": {
+  "לטייל": "se promener quelque part"
+ },
+ "2.42:34": {
+  "להיות": "avoir faim",
+  "ללכת": "aller faire quelque chose"
+ },
+ "2.27:0": {
+  "לרצות": "vouloir que…",
+  "לארח": "accueillir quelqu'un",
+  "להיות": "être obligé de faire quelque chose"
+ },
+ "2.50:11": {
+  "לשלם": "être payé à quelqu'un"
+ },
+ "2.44:7": {
+  "לפטר": "licencier quelqu'un"
+ },
+ "2.21:0": {
+  "להזדרז": "se dépêcher",
+  "לפספס": "rater quelque chose"
+ },
+ "2.25:23": {
+  "להיבדק": "être examiné",
+  "לדעת": "savoir que…"
+ },
+ "2.27:21": {
+  "לשיר": "chanter",
+  "לדבר": "parler",
+  "לרקוד": "danser",
+  "לצחוק": "rire"
+ },
+ "2.42:0": {
+  "להיות": "devenir insupportable"
+ },
+ "2.50:128": {
+  "לגרום": "causer quelque chose à quelqu'un"
+ },
+ "2.08:20": {
+  "לעשות": "faire quelque chose",
+  "לעלות": "monter dans quelque chose",
+  "לרדת": "descendre quelque part",
+  "לקנות": "acheter quelque chose pour quelqu'un"
+ },
+ "2.15:32": {
+  "להגיע": "arriver quelque part",
+  "למסור": "remettre quelque chose",
+  "להישקל": "être pesé",
+  "להראות": "montrer quelque chose à quelqu'un",
+  "לקבל": "recevoir quelque chose"
+ },
+ "2.31:17": {
+  "להיות": "être le premier",
+  "להתקשר": "téléphoner à quelqu'un",
+  "להחליט": "décider"
+ },
+ "2.45:5": {
+  "להיראות": "sembler à quelqu'un que…",
+  "להיות": "avoir envie de faire quelque chose"
+ },
+ "2.40:29": {
+  "לספר": "raconter à quelqu'un que…",
+  "להעסיק": "être employé quelque part"
+ },
+ "2.39:21": {
+  "לקוות": "espérer que…",
+  "להגשים": "se réaliser"
+ },
+ "2.34:2": {
+  "להיות": "être au chômage",
+  "למצוא": "trouver quelque chose"
+ },
+ "2.31:0": {
+  "להעמיס": "faire peser une charge sur quelqu'un"
+ },
+ "2.36:0": {
+  "לחשוב": "penser que…",
+  "לבטל": "être annulé"
+ },
+ "2.38:7": {
+  "להמליץ": "recommander à quelqu'un de ne pas faire quelque chose",
+  "לשכנע": "être convaincu"
+ },
+ "2.50:82": {
+  "להתגעגע": "ressentir le manque de quelqu'un"
+ },
+ "2.40:22": {
+  "להציע": "être proposé à quelqu'un de faire quelque chose"
+ },
+ "2.48:14": {
+  "לנשום": "pousser un soupir de soulagement"
+ },
+ "2.31:6": {
+  "להציל": "sauver quelqu'un"
+ },
+ "2.25:5": {
+  "להמתין": "attendre quelqu'un"
+ },
+ "2.50:151": {
+  "ללכת": "se perdre"
+ },
+ "2.34:20": {
+  "לדאוג": "s'inquiéter",
+  "להיות": "avoir le temps de faire quelque chose"
+ },
+ "2.49:14": {
+  "להתעכב": "s'attarder"
+ },
+ "2.50:111": {
+  "לסדר": "ranger quelque chose",
+  "לבשל": "cuisiner"
+ },
+ "2.29:29": {
+  "להסתדר": "se débrouiller",
+  "להיות": "aller bien"
+ },
+ "2.50:27-3": {
+  "לומר": "dire à quelqu'un que…",
+  "לתת": "donner quelque chose à quelqu'un"
+ },
+ "2.19:20": {
+  "להמליץ": "recommander à quelqu'un de faire quelque chose",
+  "להבטיח": "promettre à quelqu'un que…",
+  "לאהוב": "aimer"
+ },
+ "2.08:17": {
+  "לקנות": "acheter quelque chose pour quelqu'un",
+  "לעשות": "faire quelque chose pour quelqu'un",
+  "לשמוח": "se réjouir",
+  "לרקוד": "danser"
+ },
+ "2.49:7": {
+  "לומר": "se dire que…"
+ },
+ "2.20:8": {
+  "לתת": "donner quelque chose à quelqu'un",
+  "לעניין": "intéresser quelqu'un"
+ },
+ "2.28:7": {
+  "להצטרף": "se joindre à quelqu'un",
+  "לבלות": "passer du temps"
+ },
+ "2.13:12": {
+  "לשמוע": "écouter",
+  "לארגן": "organiser quelque chose",
+  "להיות": "être occupé"
+ },
+ "2.29:1": {
+  "לקבל": "recevoir quelque chose"
+ },
+ "2.17:14": {
+  "לגלות": "découvrir quelque chose et quelqu'un"
+ },
+ "2.50:121": {
+  "להפוך": "devenir quelqu'un"
+ },
+ "2.12:9": {
+  "להיות": "y avoir quelqu'un"
+ },
+ "2.27:17": {
+  "לעבוד": "travailler quelque part",
+  "להיתקל": "être confronté à quelque chose",
+  "לפנות": "s'adresser à quelqu'un"
+ },
+ "2.15:6": {
+  "להראות": "montrer quelque chose",
+  "לתת": "laisser quelqu'un faire quelque chose"
+ },
+ "2.36:27": {
+  "לשדר": "être diffusé",
+  "להזמין": "inviter quelqu'un à faire quelque chose"
+ },
+ "2.47:17": {
+  "להיות": "être sûr que…",
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.40:11": {
+  "להפתיע": "être surpris",
+  "לשמוע": "entendre quelque chose",
+  "לקרות": "arriver à quelqu'un"
+ },
+ "2.36:22": {
+  "לפטר": "être licencié"
+ },
+ "2.50:140": {
+  "לבוא": "avoir envie de quelque chose"
+ },
+ "2.19:37": {
+  "להצטער": "être désolé",
+  "להספיק": "avoir le temps"
+ },
+ "2.11:26": {
+  "לומר": "dire à quelqu'un si…",
+  "לצדוק": "avoir raison"
+ },
+ "2.39:7": {
+  "להפתיע": "être surpris par quelque chose"
+ },
+ "2.30:3": {
+  "להגיש": "servir quelque chose à quelqu'un"
+ },
+ "2.34:9": {
+  "להתגעגע": "ressentir le manque de quelqu'un"
+ },
+ "2.25:26": {
+  "לדבר": "parler avec quelqu'un"
+ },
+ "2.39:1": {
+  "להגיש": "être servi"
+ },
+ "2.20:2": {
+  "לבשל": "cuisiner",
+  "ללכלך": "salir quelque chose"
+ },
+ "2.50:51": {
+  "להתפלא": "s'étonner",
+  "לבוא": "venir"
+ },
+ "2.38:16": {
+  "לעשות": "faire quelque chose"
+ },
+ "2.48:29": {
+  "לומר": "dire que…",
+  "להעריך": "apprécier",
+  "ליהנות": "s'amuser",
+  "להזהיר": "avertir quelqu'un que…"
+ },
+ "2.41:4": {
+  "לדעת": "savoir que…",
+  "להגיע": "arriver",
+  "לבוא": "venir"
+ },
+ "2.16:2": {
+  "לבלות": "passer du temps quelque part",
+  "להיות": "s'amuser"
+ },
+ "2.15:29": {
+  "לנחות": "atterrir",
+  "לצאת": "partir",
+  "להיות": "y avoir quelque chose"
+ },
+ "2.19:19": {
+  "לבקר": "visiter un lieu",
+  "להכיר": "connaître quelque chose",
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "2.20:0": {
+  "לקום": "se lever",
+  "לפספס": "rater quelque chose"
+ },
+ "2.38:12": {
+  "לחגוג": "faire la fête"
+ },
+ "2.16:1": {
+  "לחכות": "attendre",
+  "להיות": "y avoir quelque chose"
+ },
+ "2.42:20": {
+  "להיות": "être débordé de quelque chose",
+  "להפוך": "devenir stressé, énervant et insupportable"
+ },
+ "2.12:4": {
+  "לפגוש": "rencontrer quelqu'un"
+ },
+ "2.48:28": {
+  "ליהנות": "s'amuser",
+  "להיות": "être tendu",
+  "להירגע": "se calmer",
+  "להרגיש": "se sentir bien",
+  "להתחיל": "commencer à faire quelque chose"
+ },
+ "2.31:7": {
+  "לדאוג": "s'inquiéter",
+  "להזכיר": "rappeler quelque chose à quelqu'un"
+ },
+ "2.43:10": {
+  "לבוא": "avoir envie de faire quelque chose",
+  "לקוות": "espérer que…",
+  "לשעמם": "ennuyer quelqu'un"
+ },
+ "2.43:20": {
+  "לגרום": "causer quelque chose à quelqu'un"
+ },
+ "2.29:4": {
+  "להודות": "remercier quelqu'un de faire quelque chose",
+  "להציע": "proposer quelque chose à quelqu'un"
+ },
+ "2.22:7": {
+  "להיראות": "sembler à quelqu'un que…",
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.50:52": {
+  "לנסות": "essayer de faire quelque chose",
+  "להשתכנע": "être convaincu"
+ },
+ "2.36:19": {
+  "לחדש": "être renouvelé",
+  "לשלם": "être payé à quelqu'un"
+ },
+ "2.36:8": {
+  "לשלם": "être payé"
+ },
+ "2.50:143": {
+  "לבוא": "avoir envie de faire quelque chose"
+ },
+ "2.19:38": {
+  "להספיק": "avoir le temps de faire quelque chose"
+ },
+ "2.34:8": {
+  "לקבוע": "fixer quelque chose"
+ },
+ "2.40:6": {
+  "ללמוד": "étudier",
+  "להיכשל": "échouer à quelque chose"
+ },
+ "2.39:19": {
+  "להמציא": "être inventé"
+ },
+ "2.50:57": {
+  "להגיע": "arriver"
+ },
+ "2.28:8": {
+  "לאכול": "manger"
+ },
+ "2.39:4": {
+  "להדביק": "être collé sur quelque chose"
+ },
+ "2.50:42": {
+  "להיתקל": "être confronté à quelque chose",
+  "לבקש": "demander quelque chose"
+ },
+ "2.17:5": {
+  "לבקר": "visiter un lieu",
+  "להכיר": "connaître quelque chose"
+ },
+ "2.27:10": {
+  "לישון": "dormir",
+  "לקום": "se lever"
+ },
+ "2.17:16": {
+  "לבלות": "passer du temps quelque part",
+  "ללכת": "aller quelque part"
+ },
+ "2.20:3": {
+  "לטלפן": "téléphoner à quelqu'un",
+  "לדבר": "parler"
+ },
+ "2.27:12": {
+  "לעצום": "fermer quelque chose",
+  "להימנע": "éviter de faire quelque chose",
+  "להיות": "être facile pour quelqu'un de faire quelque chose"
+ },
+ "2.41:3": {
+  "לגלות": "découvrir quelque chose"
+ },
+ "2.44:4": {
+  "לחשוב": "penser que…",
+  "להסתדר": "s'entendre"
+ },
+ "2.09:4": {
+  "לנוח": "se reposer",
+  "להיות": "avoir quelque chose"
+ },
+ "2.19:0": {
+  "לבקר": "visiter quelque part"
+ },
+ "2.21:30": {
+  "לעזור": "aider quelqu'un",
+  "לארגן": "organiser quelque chose"
+ },
+ "2.13:11": {
+  "לומר": "dire que…",
+  "לרדת": "pleuvoir"
+ },
+ "2.32:19": {
+  "לקחת": "se prendre en main"
+ },
+ "2.21:17": {
+  "לשכנע": "convaincre quelqu'un de faire quelque chose"
+ },
+ "2.22:6": {
+  "לאחר": "être en retard",
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.48:30": {
+  "להודות": "avouer que…",
+  "להיות": "s'amuser"
+ },
+ "2.45:23": {
+  "להיבהל": "paniquer",
+  "להיות": "être quelque chose",
+  "לדאוג": "s'inquiéter"
+ },
+ "2.36:7": {
+  "לשדר": "être diffusé"
+ },
+ "2.43:8": {
+  "לשמוע": "entendre quelque chose",
+  "לגרום": "amener quelqu'un à faire quelque chose"
+ },
+ "2.19:34": {
+  "לבשל": "cuisiner",
+  "להספיק": "suffire à quelqu'un"
+ },
+ "2.36:20": {
+  "לטפל": "être traité",
+  "לסדר": "être réglé avec quelqu'un"
+ },
+ "2.44:3": {
+  "להיות": "être facile"
+ },
+ "2.34:27": {
+  "לרצות": "vouloir faire quelque chose"
+ },
+ "2.25:32": {
+  "להיפגש": "rencontrer quelqu'un",
+  "להיאלץ": "être forcé de faire quelque chose"
+ },
+ "2.40:23": {
+  "להפתיע": "être surpris",
+  "לצפות": "s'attendre à quelque chose"
+ },
+ "2.30:4": {
+  "להציל": "sauver quelqu'un"
+ },
+ "2.40:0": {
+  "להפתיע": "être surpris de faire quelque chose"
+ },
+ "2.49:5": {
+  "להיות": "avoir quelque chose",
+  "לפנות": "s'adresser à quelqu'un"
+ },
+ "2.13:0": {
+  "לבוא": "venir quelque part",
+  "להיות": "être triste"
+ },
+ "2.48:23": {
+  "להגיע": "arriver"
+ },
+ "2.50:109": {
+  "לבוא": "venir"
+ },
+ "2.23:23": {
+  "לקוות": "espérer que…",
+  "לסיים": "terminer quelque chose",
+  "להיות": "être quelque part"
+ },
+ "2.11:20": {
+  "לשבת": "être assis avec quelqu'un",
+  "לשאול": "demander à quelqu'un",
+  "לראות": "voir"
+ },
+ "2.23:2": {
+  "להיות": "être heureux",
+  "לבוא": "venir"
+ },
+ "2.17:2": {
+  "לדעת": "savoir que…",
+  "לסדר": "ranger quelque chose",
+  "לפנות": "débarrasser quelque chose"
+ },
+ "2.50:110": {
+  "לדבר": "parler au téléphone"
+ },
+ "2.26:2": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "2.50:7": {
+  "לשאול": "s'interroger"
+ },
+ "2.36:29": {
+  "לנצח": "gagner"
+ },
+ "2.22:1-2": {
+  "לראות": "voir quelque chose",
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.43:22": {
+  "לגרום": "amener quelqu'un à faire quelque chose"
+ },
+ "2.35:0": {
+  "לבטל": "être annulé"
+ },
+ "2.35:2": {
+  "לשלם": "être payé"
+ },
+ "2.05:28": {
+  "לדאוג": "s'inquiéter",
+  "לשכוח": "oublier"
+ },
+ "2.19:7": {
+  "להספיק": "avoir le temps de faire quelque chose"
+ },
+ "2.27:27": {
+  "להראות": "montrer quelque chose à quelqu'un"
+ },
+ "2.40:26": {
+  "להבטיח": "être promis à quelqu'un"
+ },
+ "2.24:0": {
+  "להיפגש": "se rencontrer"
+ },
+ "2.06:6": {
+  "לקנות": "acheter quelque chose",
+  "להיות": "être quelque part"
+ },
+ "2.17:3-1": {
+  "לומר": "dire à quelqu'un que…",
+  "לעזור": "aider quelqu'un"
+ },
+ "2.07:2": {
+  "להיות": "être fatigué",
+  "לבוא": "venir"
+ },
+ "2.16:3": {
+  "לגלות": "découvrir que…",
+  "לספר": "raconter quelque chose à quelqu'un"
+ },
+ "2.15:28": {
+  "לראות": "écouter",
+  "להיות": "y avoir quelque chose"
+ },
+ "2.17:20-1": {
+  "לחשוב": "penser que…",
+  "לפנות": "débarrasser",
+  "לנקות": "nettoyer",
+  "לבשל": "cuisiner",
+  "לסדר": "ranger"
+ },
+ "2.07:7-1": {
+  "לשתות": "boire",
+  "להיות": "y avoir quelque chose"
+ },
+ "2.47:29": {
+  "לקחת": "prendre l'initiative",
+  "לקום": "se lever",
+  "לומר": "dire que…",
+  "לבוא": "venir"
+ },
+ "2.33:24": {
+  "לשמוע": "écouter",
+  "להתפלא": "s'étonner",
+  "להמציא": "inventer quelque chose",
+  "להודות": "avouer que…",
+  "לפספס": "rater quelque chose"
+ },
+ "2.43:19": {
+  "להיות": "être (auxiliaire du passé habituel)",
+  "לעשות": "faire quelque chose",
+  "להיאלץ": "être forcé de faire quelque chose"
+ },
+ "2.48:11": {
+  "לקרוא": "appeler quelqu'un",
+  "להציע": "proposer à quelqu'un de faire quelque chose",
+  "לאהוב": "aimer quelque chose"
+ },
+ "2.32:21": {
+  "לתאר": "s'imaginer que…",
+  "להיות": "être difficile pour quelqu'un"
+ },
+ "2.22:4-2": {
+  "לקוות": "espérer que…",
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.50:90": {
+  "לשחק": "jouer",
+  "לנצח": "gagner",
+  "להאמין": "croire en quelqu'un"
+ },
+ "2.35:3": {
+  "לסדר": "être rangé"
+ },
+ "2.35:4": {
+  "לבשל": "être cuisiné"
+ },
+ "2.34:25": {
+  "לקבוע": "fixer quelque chose"
+ },
+ "2.50:122": {
+  "להפוך": "devenir quelqu'un"
+ },
+ "2.43:9": {
+  "להתקלקל": "tomber en panne"
+ },
+ "2.05:26": {
+  "למצוא": "trouver quelque chose",
+  "לדאוג": "s'inquiéter"
+ },
+ "2.24:2": {
+  "להיסגר": "se fermer"
+ },
+ "2.39:0": {
+  "להפתיע": "être surpris"
+ },
+ "2.14:2": {
+  "לצלם": "photographier quelqu'un",
+  "להיות": "être quelque part"
+ },
+ "2.27:13": {
+  "לראות": "voir",
+  "לנסות": "essayer"
+ },
+ "2.44:0": {
+  "להעמיס": "faire peser quelque chose sur quelqu'un",
+  "לבקש": "demander à quelqu'un de faire quelque chose",
+  "לצאת": "sortir"
+ },
+ "2.06:4": {
+  "לראות": "voir quelqu'un",
+  "להיות": "être avec quelqu'un"
+ },
+ "2.15:0": {
+  "להצליח": "réussir à faire quelque chose",
+  "לבקש": "demander que…",
+  "לארוז": "emballer quelque chose pour quelqu'un"
+ },
+ "2.50:46": {
+  "לרדת": "pleuvoir"
+ },
+ "2.07:9": {
+  "להיות": "être quelque part",
+  "לראות": "voir quelqu'un"
+ },
+ "2.26:7": {
+  "לבקר": "visiter quelque part",
+  "להיות": "être bondé"
+ },
+ "2.28:5": {
+  "להתרגש": "s'émouvoir",
+  "לשמוע": "entendre quelqu'un faire quelque chose",
+  "לשיר": "chanter"
+ },
+ "2.33:18": {
+  "להיראות": "sembler à quelqu'un que…",
+  "להצטרף": "se joindre à quelqu'un"
+ },
+ "2.43:1": {
+  "להיעלם": "disparaître"
+ },
+ "2.32:4": {
+  "לשמוע": "s'entendre",
+  "לשיר": "chanter"
+ },
+ "2.22:9-1": {
+  "למצוא": "plaire à quelqu'un"
+ },
+ "2.35:8": {
+  "לצייר": "être dessiné"
+ },
+ "2.50:10": {
+  "לתקן": "être réparé"
+ },
+ "2.42:11-2": {
+  "להיות": "devenir beau"
+ },
+ "2.39:5": {
+  "להזמין": "être invité à quelque chose"
+ },
+ "2.24:1": {
+  "להיפרד": "se séparer"
+ },
+ "2.19:21": {
+  "לבקש": "demander à quelqu'un de faire quelque chose",
+  "לבוא": "avoir envie de faire quelque chose",
+  "לומר": "dire quelque chose"
+ },
+ "2.08:21": {
+  "להיות": "être amusant",
+  "לראות": "voir"
+ },
+ "2.06:2": {
+  "להיות": "faire chaud",
+  "לשתות": "boire"
+ },
+ "2.16:9": {
+  "לכבס": "laver quelque chose",
+  "לשים": "mettre quelque chose dans quelque chose"
+ },
+ "2.49:8": {
+  "לכבות": "éteindre quelque chose"
+ },
+ "2.21:11": {
+  "לחשוב": "penser que…",
+  "לעשות": "faire quelque chose"
+ },
+ "2.31:19": {
+  "לקחת": "prendre quelque chose",
+  "לנסוע": "voyager",
+  "להאמין": "croire quelqu'un"
+ },
+ "2.26:1": {
+  "להימצא": "se trouver quelque part"
+ },
+ "2.17:0": {
+  "להצליח": "réussir à faire quelque chose"
+ },
+ "2.43:13": {
+  "להיעלם": "disparaître",
+  "להיות": "être coupable"
+ },
+ "2.42:8": {
+  "להשתגע": "devenir fou",
+  "לקחת": "prendre quelque chose"
+ },
+ "3.07:12": {
+  "להתעורר": "se réveiller",
+  "להזדרז": "se dépêcher d'aller quelque part",
+  "לחזור": "revenir quelque part"
+ },
+ "3.03:2-1": {
+  "לרצות": "vouloir que…",
+  "לחלוק": "partager quelque chose avec quelqu'un"
+ },
+ "3.05:14": {
+  "להרשות": "être permis à quelqu'un"
+ },
+ "3.05:18": {
+  "להתגבר": "surmonter",
+  "לנצח": "gagner à quelque chose"
+ },
+ "3.09:7-2": {
+  "להפנות": "orienter quelqu'un vers quelqu'un"
+ },
+ "3.07:14": {
+  "לאפשר": "permettre à quelqu'un de faire quelque chose"
+ },
+ "3.03:22": {
+  "לחלוק": "partager quelque chose"
+ },
+ "3.06:3-1": {
+  "לדבר": "parler quelque chose"
+ },
+ "3.07:9": {
+  "לחזור": "revenir quelque part"
+ },
+ "3.04:20": {
+  "לדעת": "savoir que…",
+  "להחליט": "décider de faire quelque chose"
+ },
+ "3.07:7": {
+  "להתפתח": "se développer",
+  "להרוויח": "gagner quelque chose"
+ },
+ "3.07:2": {
+  "לעבוד": "travailler dans quelque chose"
+ },
+ "3.07:11": {
+  "לעבוד": "travailler"
+ },
+ "3.09:20": {
+  "לנזוף": "gronder quelqu'un",
+  "לומר": "dire à quelqu'un que…"
+ },
+ "3.04:18": {
+  "להיות": "être frustré",
+  "לקחת": "prendre du temps à quelqu'un",
+  "לומר": "dire",
+  "להתרגל": "s'habituer à quelque chose"
+ },
+ "3.08:22": {
+  "להיות": "être coincé quelque part",
+  "לבוא": "venir faire quelque chose"
+ },
+ "3.09:8": {
+  "לנזוף": "gronder quelqu'un",
+  "לומר": "dire à quelqu'un que…"
+ },
+ "3.01:17": {
+  "לעבוד": "travailler quelque part",
+  "להיקלע": "se retrouver dans quelque chose",
+  "להחליט": "décider de faire quelque chose"
+ },
+ "3.01:18": {
+  "לקבל": "recevoir quelque chose",
+  "להיות": "être quelqu'un"
+ },
+ "3.02:10": {
+  "לומר": "dire quelque chose"
+ },
+ "3.08:11": {
+  "להיות": "devoir faire quelque chose"
+ },
+ "3.03:23": {
+  "לחשוף": "exposer quelque chose",
+  "לדעת": "savoir que…",
+  "להיחשף": "être exposé"
+ },
+ "3.05:20": {
+  "לכבוש": "conquérir quelque part",
+  "להיכבש": "être conquis par quelqu'un"
+ },
+ "3.01:20": {
+  "לפטר": "être licencié"
+ },
+ "3.02:11": {
+  "לומר": "dire à quelqu'un que…",
+  "להעליב": "vexer quelqu'un"
+ },
+ "3.02:12": {
+  "לרמוז": "insinuer quelque chose"
+ },
+ "3.04:14": {
+  "להקים": "établir quelque chose",
+  "לשגשג": "prospérer",
+  "לפרוח": "fleurir"
+ },
+ "3.02:15": {
+  "להעריך": "apprécier que…",
+  "לומר": "dire quelque chose à quelqu'un"
+ },
+ "3.04:23": {
+  "לפרוח": "fleurir",
+  "להרגיש": "ressentir quelque chose"
+ },
+ "3.09:14": {
+  "לקבל": "recevoir quelque chose de quelqu'un"
+ },
+ "3.04:16": {
+  "להיות": "avoir quelque chose",
+  "לקום": "se remettre sur pied"
+ },
+ "3.01:22": {
+  "לחפש": "chercher quelque chose",
+  "להתחיל": "commencer à faire quelque chose"
+ },
+ "3.02:16": {
+  "להרשות": "se permettre de faire quelque chose",
+  "לחשוב": "penser quelque chose"
+ },
+ "3.03:21": {
+  "לאפשר": "permettre à quelqu'un de faire quelque chose",
+  "לאבד": "perdre le contact avec quelqu'un"
+ },
+ "3.01:4": {
+  "לצמצם": "être réduit"
+ },
+ "3.03:4": {
+  "להרגיש": "se sentir perdu"
+ },
+ "3.04:4": {
+  "לעבוד": "fonctionner",
+  "להיפרד": "se séparer"
+ },
+ "3.08:23": {
+  "להישבע": "jurer de faire quelque chose",
+  "לעלות": "monter en quelque chose"
+ },
+ "3.07:4": {
+  "לספק": "fournir quelque chose à quelqu'un"
+ },
+ "3.08:15": {
+  "לחשוש": "craindre que…",
+  "לצלול": "plonger",
+  "להתרסק": "s'écraser"
+ },
+ "3.08:21": {
+  "לשמור": "veiller sur quelque chose",
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "3.01:11": {
+  "להתקבל": "être accepté pour quelque chose",
+  "לפטר": "être licencié"
+ },
+ "3.02:9": {
+  "לרמוז": "faire allusion auprès de quelqu'un au fait que…"
+ },
+ "3.03:16": {
+  "לבוא": "avoir envie de faire quelque chose"
+ },
+ "3.04:11": {
+  "לפרוח": "fleurir",
+  "לשגשג": "prospérer"
+ },
+ "3.05:11": {
+  "להכריז": "être déclaré",
+  "להתחיל": "commencer"
+ },
+ "3.04:10": {
+  "להשיג": "obtenir quelque chose",
+  "לרצות": "vouloir quelque chose",
+  "להרגיש": "se sentir frustré"
+ },
+ "3.05:16": {
+  "לבקש": "chercher à faire quelque chose"
+ },
+ "3.07:10": {
+  "להסתפק": "se contenter de quelque chose",
+  "להרוויח": "gagner"
+ },
+ "3.09:13": {
+  "להרגיש": "sentir que…",
+  "לעמוד": "être sur le point de faire quelque chose",
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "3.04:17": {
+  "להיות": "être difficile",
+  "להיאלץ": "être forcé de faire quelque chose"
+ },
+ "3.03:0": {
+  "לאהוב": "aimer quelque chose",
+  "לאפשר": "permettre à quelqu'un de faire quelque chose"
+ },
+ "3.05:17": {
+  "לפתוח": "déclencher quelque chose"
+ },
+ "3.09:6": {
+  "לקרוס": "s'effondrer",
+  "לחלות": "tomber malade"
+ },
+ "3.04:21": {
+  "לעבוד": "fonctionner"
+ },
+ "3.08:3": {
+  "לעצום": "fermer quelque chose",
+  "להירדם": "s'endormir"
+ },
+ "3.08:5": {
+  "לחלץ": "secourir quelqu'un"
+ },
+ "3.08:8-2": {
+  "להספיק": "avoir le temps de faire quelque chose"
+ },
+ "3.08:18": {
+  "להיכנס": "entrer dans quelque chose"
+ },
+ "3.04:7": {
+  "להקים": "être fondé"
+ },
+ "3.05:3": {
+  "להשמיד": "être exterminé"
+ },
+ "3.05:15": {
+  "להקים": "être fondé"
+ },
+ "3.08:19": {
+  "לעצום": "fermer quelque chose",
+  "לקרות": "arriver"
+ },
+ "3.01:9": {
+  "לפטר": "être licencié"
+ },
+ "3.01:16": {
+  "לעבוד": "travailler quelque part"
+ },
+ "3.02:3": {
+  "להחליט": "être décidé que…",
+  "לפטר": "être licencié"
+ },
+ "3.02:18": {
+  "לבוא": "avoir envie de faire quelque chose"
+ },
+ "3.05:9": {
+  "לקרות": "avoir lieu"
+ },
+ "3.06:0": {
+  "לרדת": "baisser"
+ },
+ "3.01:1": {
+  "לפטר": "être licencié",
+  "לחפש": "chercher quelque chose"
+ },
+ "3.01:15": {
+  "להחליט": "décider que…",
+  "לצמצם": "être réduit"
+ },
+ "3.02:1": {
+  "לומר": "dire quelque chose"
+ },
+ "3.02:19": {
+  "לרמוז": "insinuer",
+  "לומר": "dire"
+ },
+ "3.04:12": {
+  "להקריב": "être sacrifié"
+ },
+ "3.07:6": {
+  "לעבוד": "travailler",
+  "להרוויח": "gagner"
+ },
+ "3.09:9": {
+  "להתרוצץ": "courir dans tous les sens",
+  "להתמוטט": "s'effondrer"
+ },
+ "3.01:2": {
+  "להמשיך": "continuer",
+  "להיקלע": "se retrouver dans quelque chose"
+ },
+ "3.02:4": {
+  "לשכנע": "être convaincu de faire quelque chose",
+  "להעסיק": "être employé par quelqu'un"
+ },
+ "3.02:14": {
+  "להרשות": "permettre à quelqu'un de faire quelque chose"
+ },
+ "3.02:20": {
+  "להעריך": "estimer"
+ },
+ "3.03:13": {
+  "להיחשף": "s'exposer à quelque chose"
+ },
+ "3.02:13": {
+  "להביך": "embarrasser quelqu'un",
+  "לחשוב": "penser quelque chose"
+ },
+ "3.03:12": {
+  "לרכוש": "acquérir quelque chose"
+ },
+ "3.04:0": {
+  "להקים": "établir quelque chose",
+  "לאפשר": "permettre à quelqu'un de faire quelque chose"
+ },
+ "3.07:3": {
+  "לקוות": "espérer que…",
+  "לזכות": "obtenir quelque chose"
+ },
+ "3.08:24": {
+  "לעלות": "monter en quelque chose"
+ },
+ "3.02:8": {
+  "לומר": "dire que…",
+  "לחשוב": "penser quelque chose"
+ },
+ "3.04:9": {
+  "להשקיע": "être investi dans quelque chose",
+  "לעבוד": "fonctionner"
+ },
+ "4.09:43": {
+  "לסבול": "souffrir de quelque chose"
+ },
+ "4.05:21": {
+  "להבין": "comprendre quelque chose",
+  "להקפיד": "veiller à faire quelque chose"
+ },
+ "4.04:17-2": {
+  "לזרוק": "jeter quelque chose dans quelque chose",
+  "לחזור": "revenir faire quelque chose"
+ },
+ "4.08:14": {
+  "להתחייב": "s'engager à faire quelque chose"
+ },
+ "4.03:16-1": {
+  "לבוא": "tomber à pic"
+ },
+ "4.05:7": {
+  "לגרום": "amener quelqu'un à quelque chose"
+ },
+ "4.09:9": {
+  "להגיע": "arriver à quelque part",
+  "לבלוע": "avaler quelque chose"
+ },
+ "4.04:32-1": {
+  "לצאת": "se mettre en route"
+ },
+ "4.03:19-2": {
+  "לסיים": "terminer quelque chose"
+ },
+ "4.05:5": {
+  "להרגיש": "ressentir quelque chose",
+  "להימצא": "se trouver quelque part"
+ },
+ "4.09:31": {
+  "ליפול": "tomber dans quelque chose"
+ },
+ "4.05:38": {
+  "להרגיש": "ressentir quelque chose",
+  "להימצא": "se trouver quelque part"
+ },
+ "4.04:7": {
+  "לבוא": "venir faire quelque chose"
+ },
+ "4.05:39": {
+  "לדבר": "parler de quelque chose"
+ },
+ "4.05:23": {
+  "להתחיל": "commencer",
+  "לסיים": "terminer quelque chose"
+ },
+ "4.04:8": {
+  "לנסות": "essayer de faire quelque chose",
+  "להסביר": "expliquer que…",
+  "לקחת": "prendre du temps à quelque chose pour faire quelque chose",
+  "להשאיר": "laisser quelque chose à quelqu'un"
+ },
+ "4.05:0": {
+  "לשמוע": "entendre quelque chose",
+  "לגרום": "amener quelqu'un à faire quelque chose"
+ },
+ "4.08:12": {
+  "להשתגע": "devenir fou",
+  "להגיד": "dire à quelqu'un que…",
+  "לעלות": "coûter quelque chose à quelqu'un"
+ },
+ "4.09:29-2": {
+  "להסתובב": "se retourner",
+  "לגלות": "découvrir que…",
+  "לבלוע": "avaler quelque chose"
+ },
+ "4.06:27": {
+  "לעשות": "faire quelque chose",
+  "ליהנות": "prendre plaisir à quelque chose"
+ },
+ "4.08:13": {
+  "לטשטש": "être flouté",
+  "להיות": "être impossible de faire quelque chose"
+ },
+ "4.05:9": {
+  "להיות": "être"
+ },
+ "4.09:39": {
+  "להסתובב": "se retourner",
+  "לקרוא": "appeler quelqu'un"
+ },
+ "4.06:7": {
+  "ללמוד": "apprendre quelque chose"
+ },
+ "4.02:16": {
+  "לבוא": "avoir envie que…",
+  "להבין": "comprendre que…"
+ },
+ "4.06:13": {
+  "לעזוב": "quitter quelque part",
+  "לוודא": "vérifier que…"
+ },
+ "4.03:21-2": {
+  "לקחת": "prendre quelque chose",
+  "להתחיל": "commencer à faire quelque chose"
+ },
+ "4.05:26": {
+  "לסיים": "terminer quelque chose"
+ },
+ "4.01:9": {
+  "להשתמש": "se servir de quelque chose",
+  "להבין": "comprendre quelque chose"
+ },
+ "4.09:13": {
+  "לבוא": "venir faire quelque chose",
+  "להציל": "sauver quelqu'un",
+  "להיות": "s'ennuyer"
+ },
+ "4.05:16": {
+  "לשים": "remarquer que…",
+  "להימצא": "se trouver dans quelque chose"
+ },
+ "4.05:31": {
+  "להיות": "être"
+ },
+ "4.06:1": {
+  "להתחיל": "commencer quelque chose",
+  "לעשות": "faire quelque chose"
+ },
+ "4.09:21": {
+  "להקשיב": "écouter"
+ },
+ "4.06:2": {
+  "לוודא": "vérifier que…",
+  "לכתוב": "écrire quelque chose"
+ },
+ "4.08:31": {
+  "לדעת": "savoir que…"
+ },
+ "4.09:10": {
+  "לחכות": "attendre que…",
+  "לסגור": "souscrire quelque chose"
+ },
+ "4.08:2": {
+  "לפנות": "s'adresser à quelqu'un"
+ },
+ "4.08:4": {
+  "לחכות": "attendre",
+  "לענות": "répondre à quelque chose"
+ },
+ "4.09:1": {
+  "לטייל": "se promener quelque part"
+ },
+ "4.09:5": {
+  "לגלות": "découvrir que…"
+ },
+ "4.03:7": {
+  "להתחיל": "commencer à faire quelque chose"
+ },
+ "4.06:10": {
+  "להתייחס": "aborder quelque chose"
+ },
+ "4.08:3": {
+  "לנשוך": "mordre"
+ },
+ "4.08:7": {
+  "לדבר": "parler avec quelqu'un"
+ },
+ "4.08:15": {
+  "להיות": "avoir faim",
+  "לבלוע": "avaler quelque chose"
+ },
+ "4.02:10": {
+  "לתת": "donner quelque chose"
+ },
+ "4.02:4": {
+  "לקנות": "acheter quelque chose"
+ },
+ "4.02:7": {
+  "להחזיק": "tenir quelque chose"
+ },
+ "4.03:2": {
+  "לפתוח": "ouvrir quelque chose"
+ },
+ "4.09:45-1": {
+  "לשמוע": "avoir des nouvelles de quelqu'un"
+ },
+ "4.05:6": {
+  "לטפל": "s'occuper de quelque chose"
+ },
+ "4.05:8": {
+  "לחשמל": "être électrifié"
+ },
+ "4.09:41": {
+  "להסתובב": "circuler quelque part"
+ },
+ "4.02:6": {
+  "להימצא": "se trouver quelque part"
+ },
+ "4.02:30": {
+  "לפתוח": "ouvrir",
+  "לחבר": "connecter",
+  "להביא": "apporter quelque chose"
+ },
+ "4.06:11": {
+  "לנער": "secouer quelque chose",
+  "לשתות": "boire"
+ },
+ "4.08:8-2": {
+  "להתכוון": "vouloir dire que…",
+  "להאמין": "croire quelque chose"
+ },
+ "4.08:11-2": {
+  "לנשוך": "mordre quelqu'un"
+ },
+ "4.09:6": {
+  "לקפוץ": "sauter sur quelqu'un"
+ },
+ "4.04:21": {
+  "לקחת": "prendre du temps à quelque chose pour faire quelque chose"
+ },
+ "4.08:9": {
+  "להימצא": "se trouver sur quelque chose"
+ },
+ "4.08:10": {
+  "לרמוז": "insinuer que…"
+ },
+ "4.09:28": {
+  "להיתקע": "rester coincé dans quelque chose"
+ },
+ "4.09:4": {
+  "לעשות": "faire comme si…"
+ },
+ "4.05:22": {
+  "לפעול": "fonctionner",
+  "לסיים": "terminer de faire quelque chose"
+ },
+ "4.09:7": {
+  "להצטרף": "se joindre à quelque chose"
+ },
+ "4.09:14": {
+  "לשמור": "veiller sur quelque chose",
+  "להיעלם": "disparaître"
+ },
+ "4.01:7": {
+  "לעלות": "monter sur quelque chose",
+  "להבין": "comprendre quelque chose"
+ },
+ "4.01:21": {
+  "להינעל": "se bloquer pour quelqu'un"
+ },
+ "4.03:5": {
+  "לצלוח": "traverser quelque chose"
+ },
+ "4.05:28": {
+  "להיות": "être incroyable"
+ },
+ "4.09:3": {
+  "להיעלם": "disparaître"
+ },
+ "4.06:9": {
+  "לשבור": "casser quelque chose"
+ },
+ "4.06:28-2": {
+  "ללכת": "être fichu"
+ },
+ "4.09:45-2": {
+  "לבלוע": "avaler quelqu'un"
+ },
+ "4.05:40-1": {
+  "לקבוע": "se donner rendez-vous",
+  "להגיע": "arriver"
+ },
+ "4.01:8": {
+  "להחזיק": "tenir quelque chose"
+ },
+ "4.02:9": {
+  "להתכוון": "faire allusion à quelque chose"
+ },
+ "4.04:6": {
+  "ליפול": "tomber sur quelqu'un"
+ },
+ "4.02:14-1": {
+  "לעשות": "faire quelque chose avec quelque chose"
+ },
+ "4.05:18": {
+  "לחשמל": "électrifier quelque chose"
+ },
+ "4.06:6": {
+  "לנסות": "essayer de faire quelque chose"
+ },
+ "4.04:9": {
+  "לקבוע": "prendre rendez-vous avec quelqu'un"
+ },
+ "4.09:36": {
+  "לחכות": "attendre"
+ },
+ "4.04:23-1": {
+  "לרשום": "noter"
+ }
+}
