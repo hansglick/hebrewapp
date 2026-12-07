@@ -75,8 +75,12 @@ function focusItems(s) {
     const mine = new Set(occ.filter(o => type(o) === "concept").flatMap(o => [...tokSet(o)])), seen = new Set();
     const given = occ.filter(x => ["mot", "verbe", "conjugaison"].includes(type(x)) &&
       ![...tokSet(x)].some(t => mine.has(t))).map(x => {
-      const ex = E[x.element];
-      return ex.type === "conjugaison" ? `${heSpan(x.forme)} (${esc(x.traduction || x.infinitif)})` : `${heSpan(ex.he)} (${esc(ex.fr)})`;
+      // Aide (user, 2026-12-07) : verbe = forme conjuguée · infinitif (sens) · temps ; mot = forme fléchie · forme de base.
+      const ex = E[x.element], f = (x.forme || "").trim();
+      if (ex.type === "conjugaison")
+        return `${heSpan(f)} · ${heSpan(x.infinitif || "")} (${esc(x.traduction || "")}) · ${esc(TENSE[x.temps] || x.temps || "")}`;
+      const base = ex.type === "verbe" ? withPrep(ex.he) : ex.he;
+      return `${f && f !== ex.he ? heSpan(f) + " · " : ""}${heSpan(base)} (${esc(ex.fr)})`;
     }).filter(h => !seen.has(h) && seen.add(h));
     out.push({key: "conc", type: "concept", title: "Focus concept", build: () => ({
       body: `<p>Traduis la phrase :</p><p class="ex-fr">${esc(s.fr)}</p>`, hint: given.join("<br>")})});
