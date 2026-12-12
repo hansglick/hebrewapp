@@ -29219,7 +29219,7 @@
   "raisons_faites": true,
   "parties": [
    {
-    "titre": "Les mots interrogatifs (1/3) : איך, מתי, למה",
+    "titre": "Les mots interrogatifs (1/9) : qui ? — מי",
     "lecons": [
      "0.15"
     ],
@@ -29234,329 +29234,8 @@
         "exemple",
         "traduction"
        ],
+       "maj": "app",
        "personnes": [
-        {
-         "personne": "מתי",
-         "forme": "quand ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מתי",
-         "colonne": 0
-        },
-        {
-         "personne": "מתי",
-         "forme": "מתי אתה מגיע?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מתי",
-         "colonne": 1
-        },
-        {
-         "personne": "מתי",
-         "forme": "Quand arrives-tu ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מתי",
-         "colonne": 2
-        },
-        {
-         "personne": "למה",
-         "forme": "pourquoi ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "למה",
-         "colonne": 0
-        },
-        {
-         "personne": "למה",
-         "forme": "למה דוד ממהר?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "למה",
-         "colonne": 1
-        },
-        {
-         "personne": "למה",
-         "forme": "Pourquoi David est-il pressé ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "למה",
-         "colonne": 2
-        },
-        {
-         "personne": "איך",
-         "forme": "comment ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "איך",
-         "colonne": 0
-        },
-        {
-         "personne": "איך",
-         "forme": "איך הם משלמים?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "איך",
-         "colonne": 1
-        },
-        {
-         "personne": "איך",
-         "forme": "Comment paient-ils ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "איך",
-         "colonne": 2
-        }
-       ],
-       "maj": "app"
-      },
-      {
-       "titre": "Avec une préposition",
-       "colonnes": [
-        "sens",
-        "exemple",
-        "traduction"
-       ],
-       "personnes": [
-        {
-         "personne": "ממתי",
-         "forme": "depuis quand ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "ממתי",
-         "colonne": 0
-        },
-        {
-         "personne": "ממתי",
-         "forme": "ממתי כואב לה הגב?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "ממתי",
-         "colonne": 1
-        },
-        {
-         "personne": "ממתי",
-         "forme": "Depuis quand a-t-elle mal au dos ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "ממתי",
-         "colonne": 2
-        },
-        {
-         "personne": "עד מתי",
-         "forme": "jusqu'à quand ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד מתי",
-         "colonne": 0
-        },
-        {
-         "personne": "עד מתי",
-         "forme": "עד מתי תמשיכו ללמוד?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד מתי",
-         "colonne": 1
-        },
-        {
-         "personne": "עד מתי",
-         "forme": "Jusqu’à quand continuerez-vous à étudier ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד מתי",
-         "colonne": 2
-        },
-        {
-         "personne": "למתי",
-         "forme": "pour quand ? à quand ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "למתי",
-         "colonne": 0
-        },
-        {
-         "personne": "למתי",
-         "forme": "למתי הם דחו בסוף את המסיבה?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "למתי",
-         "colonne": 1
-        },
-        {
-         "personne": "למתי",
-         "forme": "À quand ont-ils finalement reporté la fête ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "למתי",
-         "colonne": 2
-        }
-       ],
-       "maj": "app"
-      }
-     ],
-     "puces": [
-      {
-       "intitule": "Construire la question",
-       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
-       "exemple": {
-        "he": "מי לומד עברית?",
-        "prononciation": "",
-        "fr": "Qui apprend l’hébreu ?",
-        "source": "vidéo",
-        "repliques": [
-         130
-        ],
-        "lecon": "0.15"
-       }
-      }
-     ]
-    },
-    "moules": [],
-    "exemples": [],
-    "remarques": [
-     {
-      "intitule": "Demander quand",
-      "explication": "Emploie מתי pour demander « quand ? ».",
-      "origines": [
-       {
-        "element": "V1-R2",
-        "lecon": "0.15",
-        "repliques": [
-         68,
-         74,
-         75,
-         78,
-         79,
-         84,
-         85,
-         86
-        ]
-       }
-      ],
-      "exemple": {
-       "he": "מתי אתה לומד? אני לומד כשיש לי זמן.",
-       "prononciation": "",
-       "fr": "Quand étudies-tu ? J’étudie quand j’ai le temps.",
-       "source": "vidéo",
-       "repliques": [
-        74,
-        75
-       ],
-       "lecon": "0.15"
-      }
-     },
-     {
-      "intitule": "Pourquoi et parce que",
-      "explication": "À une question avec למה, « pourquoi », réponds avec כי, « parce que ».",
-      "origines": [
-       {
-        "element": "V1-R3",
-        "lecon": "0.15",
-        "repliques": [
-         88,
-         90,
-         98,
-         99,
-         112
-        ]
-       }
-      ],
-      "exemple": {
-       "he": "למה אתה אוכל? אני אוכל כי אני רעב.",
-       "prononciation": "",
-       "fr": "Pourquoi manges-tu ? Je mange parce que j’ai faim.",
-       "source": "vidéo",
-       "repliques": [
-        98,
-        99
-       ],
-       "lecon": "0.15"
-      }
-     },
-     {
-      "intitule": "Depuis quand, jusqu’à quand, pour quand",
-      "explication": "Emploie ממתי pour demander le point de départ, עד מתי pour la limite et למתי pour une date visée. La réponse reprend la préposition correspondante.",
-      "origines": [],
-      "exemple": {
-       "he": "למתי הם דחו בסוף את המסיבה?",
-       "fr": "À quand ont-ils finalement reporté la fête ?",
-       "source": "ajouté",
-       "maj": "app"
-      },
-      "maj": "app"
-     }
-    ],
-    "exceptions": [],
-    "postits": [
-     {
-      "intitule": "Dire « quand, lorsque »",
-      "explication": "Pour dire « quand, lorsque » devant une proposition, emploie כש, même à l’intérieur d’une question. כש s’attache toujours au mot suivant.",
-      "origines": [
-       {
-        "element": "V1-R2",
-        "lecon": "0.15",
-        "repliques": [
-         68,
-         74,
-         75,
-         78,
-         79,
-         84,
-         85,
-         86
-        ]
-       }
-      ]
-     }
-    ],
-    "refus": [],
-    "serie": {
-     "rang": 1,
-     "total": 3
-    },
-    "schemas": []
-   },
-   {
-    "titre": "Les mots interrogatifs (2/3) : כמה, מה, מי, במה",
-    "lecons": [
-     "0.15"
-    ],
-    "regle": {
-     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
-     "cas": [],
-     "tables": [
-      {
-       "titre": "Les mots interrogatifs",
-       "colonnes": [
-        "sens",
-        "exemple",
-        "traduction"
-       ],
-       "personnes": [
-        {
-         "personne": "מה",
-         "forme": "quoi ? que ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מה",
-         "colonne": 0
-        },
-        {
-         "personne": "מה",
-         "forme": "מה אתה קורא?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מה",
-         "colonne": 1
-        },
-        {
-         "personne": "מה",
-         "forme": "Que lis-tu ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מה",
-         "colonne": 2
-        },
         {
          "personne": "מי",
          "forme": "qui ?",
@@ -29580,57 +29259,8 @@
          "decoupage": null,
          "ligne": "מי",
          "colonne": 2
-        },
-        {
-         "personne": "כמה",
-         "forme": "combien ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "כמה",
-         "forme": "כמה עולה האבטיח?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "כמה",
-         "forme": "Combien coûte la pastèque ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "כמה",
-         "colonne": 2
-        },
-        {
-         "personne": "מהו / מהי / מהם / מהן",
-         "forme": "quel est ? quels sont ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מהו / מהי / מהם / מהן",
-         "colonne": 0
-        },
-        {
-         "personne": "מהו / מהי / מהם / מהן",
-         "forme": "מהם ארבעת השלבים שעליהם צריך להקפיד לפני ששותים את המיץ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מהו / מהי / מהם / מהן",
-         "colonne": 1
-        },
-        {
-         "personne": "מהו / מהי / מהם / מהן",
-         "forme": "Quelles sont les quatre étapes à respecter avant de boire le jus ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "מהו / מהי / מהם / מהן",
-         "colonne": 2
         }
-       ],
-       "maj": "app"
+       ]
       },
       {
        "titre": "Avec une préposition",
@@ -29639,6 +29269,7 @@
         "exemple",
         "traduction"
        ],
+       "maj": "app",
        "personnes": [
         {
          "personne": "למי",
@@ -29785,6 +29416,278 @@
          "colonne": 2
         },
         {
+         "personne": "אצל מי",
+         "forme": "chez qui ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "אצל מי",
+         "colonne": 0
+        },
+        {
+         "personne": "אצל מי",
+         "forme": "אצל מי את אוכלת הערב?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "אצל מי",
+         "colonne": 1
+        },
+        {
+         "personne": "אצל מי",
+         "forme": "Chez qui manges-tu ce soir ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "אצל מי",
+         "colonne": 2
+        },
+        {
+         "personne": "על שם מי",
+         "forme": "au nom de qui ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "על שם מי",
+         "colonne": 0
+        },
+        {
+         "personne": "על שם מי",
+         "forme": "על שם מי ההזמנה?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "על שם מי",
+         "colonne": 1
+        },
+        {
+         "personne": "על שם מי",
+         "forme": "Au nom de qui est la réservation ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "על שם מי",
+         "colonne": 2
+        },
+        {
+         "personne": "על מי",
+         "forme": "sur qui ? de qui ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "על מי",
+         "colonne": 0
+        },
+        {
+         "personne": "על מי",
+         "forme": "על מי סמכתם?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "על מי",
+         "colonne": 1
+        },
+        {
+         "personne": "על מי",
+         "forme": "Sur qui avez-vous compté ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "על מי",
+         "colonne": 2
+        },
+        {
+         "personne": "במי",
+         "forme": "de qui ? contre qui ? en qui ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "במי",
+         "colonne": 0
+        },
+        {
+         "personne": "במי",
+         "forme": "במי טיפלת אתמול?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "במי",
+         "colonne": 1
+        },
+        {
+         "personne": "במי",
+         "forme": "De qui t’es-tu occupé hier ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "במי",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
+    },
+    "moules": [],
+    "remarques": [],
+    "exceptions": [
+     {
+      "intitule": "Identifier une chose ou des personnes",
+      "explication": "Pour identifier une chose, dis toujours מה זה, même si la réponse est féminine ou plurielle. Pour identifier des personnes, distingue מי זה, מי זאת et מי אלה.",
+      "origines": [
+       {
+        "element": "V1-X2",
+        "lecon": "0.15",
+        "repliques": [
+         150,
+         152,
+         153,
+         154,
+         156,
+         158,
+         159,
+         160,
+         162
+        ]
+       }
+      ],
+      "exemple": {
+       "he": "מה זה? זאת כיתה.",
+       "prononciation": "",
+       "fr": "Qu’est-ce que c’est ? C’est une salle de classe.",
+       "source": "vidéo",
+       "repliques": [
+        162
+       ],
+       "lecon": "0.15"
+      }
+     }
+    ],
+    "postits": [],
+    "exemples": [
+     {
+      "he": "מי לומד עברית?",
+      "prononciation": "",
+      "fr": "Qui apprend l’hébreu ?",
+      "source": "vidéo",
+      "repliques": [
+       130
+      ],
+      "lecon": "0.15"
+     }
+    ],
+    "schemas": [
+     {
+      "titre": "מי : interroger sur le sujet",
+      "segments": [
+       {
+        "he": "מִי",
+        "role": "pronom interrogatif sujet",
+        "cle": true,
+        "fr": "Qui",
+        "note": "interrogatif sujet"
+       },
+       {
+        "he": "לומד",
+        "role": "verbe lié à l’interrogatif",
+        "fr": "apprend"
+       },
+       {
+        "he": "עברית?",
+        "role": ""
+       }
+      ],
+      "traduction": "Qui apprend l’hébreu ?",
+      "raison": "personne sujet"
+     }
+    ],
+    "refus": [],
+    "serie": {
+     "rang": 1,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (2/9) : quoi ? — מה, מהו",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Les mots interrogatifs",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "מה",
+         "forme": "quoi ? que ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מה",
+         "colonne": 0
+        },
+        {
+         "personne": "מה",
+         "forme": "מה אתה קורא?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מה",
+         "colonne": 1
+        },
+        {
+         "personne": "מה",
+         "forme": "Que lis-tu ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מה",
+         "colonne": 2
+        },
+        {
+         "personne": "מהו / מהי / מהם / מהן",
+         "forme": "quel est ? quels sont ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מהו / מהי / מהם / מהן",
+         "colonne": 0
+        },
+        {
+         "personne": "מהו / מהי / מהם / מהן",
+         "forme": "מהם ארבעת השלבים שעליהם צריך להקפיד לפני ששותים את המיץ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מהו / מהי / מהם / מהן",
+         "colonne": 1
+        },
+        {
+         "personne": "מהו / מהי / מהם / מהן",
+         "forme": "Quelles sont les quatre étapes à respecter avant de boire le jus ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מהו / מהי / מהם / מהן",
+         "colonne": 2
+        }
+       ]
+      },
+      {
+       "titre": "Avec une préposition",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
          "personne": "על מה",
          "forme": "de quoi ? à quoi ?",
          "prononciation": "",
@@ -29879,377 +29782,29 @@
          "decoupage": null,
          "ligne": "ממה",
          "colonne": 2
-        },
-        {
-         "personne": "בן כמה / בת כמה / בני כמה",
-         "forme": "quel âge ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בן כמה / בת כמה / בני כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "בן כמה / בת כמה / בני כמה",
-         "forme": "בן כמה אתה?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בן כמה / בת כמה / בני כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "בן כמה / בת כמה / בני כמה",
-         "forme": "Quel âge as-tu ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בן כמה / בת כמה / בני כמה",
-         "colonne": 2
-        },
-        {
-         "personne": "אצל מי",
-         "forme": "chez qui ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "אצל מי",
-         "colonne": 0
-        },
-        {
-         "personne": "אצל מי",
-         "forme": "אצל מי את אוכלת הערב?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "אצל מי",
-         "colonne": 1
-        },
-        {
-         "personne": "אצל מי",
-         "forme": "Chez qui manges-tu ce soir ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "אצל מי",
-         "colonne": 2
-        },
-        {
-         "personne": "על שם מי",
-         "forme": "au nom de qui ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "על שם מי",
-         "colonne": 0
-        },
-        {
-         "personne": "על שם מי",
-         "forme": "על שם מי ההזמנה?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "על שם מי",
-         "colonne": 1
-        },
-        {
-         "personne": "על שם מי",
-         "forme": "Au nom de qui est la réservation ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "על שם מי",
-         "colonne": 2
-        },
-        {
-         "personne": "לפני כמה",
-         "forme": "il y a combien (de temps) ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "לפני כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "לפני כמה",
-         "forme": "לפני כמה זמן פגשת אותו?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "לפני כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "לפני כמה",
-         "forme": "Il y a combien de temps que tu l'as rencontré ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "לפני כמה",
-         "colonne": 2
-        },
-        {
-         "personne": "אחרי כמה",
-         "forme": "au bout de combien (de temps) ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "אחרי כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "אחרי כמה",
-         "forme": "אחרי כמה זמן הוא ראה אותה מגיעה?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "אחרי כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "אחרי כמה",
-         "forme": "Après combien de temps l'a-t-il vue arriver ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "אחרי כמה",
-         "colonne": 2
-        },
-        {
-         "personne": "בעוד כמה",
-         "forme": "dans combien de temps ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בעוד כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "בעוד כמה",
-         "forme": "בעוד כמה זמן יהיה למיטל יום הולדת?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בעוד כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "בעוד כמה",
-         "forme": "Dans combien de temps sera l'anniversaire de Meital ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בעוד כמה",
-         "colonne": 2
-        },
-        {
-         "personne": "בתוך כמה",
-         "forme": "en combien de temps ? (délai)",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בתוך כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "בתוך כמה",
-         "forme": "בתוך כמה זמן אני אקבל תשובה?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בתוך כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "בתוך כמה",
-         "forme": "Dans combien de temps recevrai-je une réponse ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בתוך כמה",
-         "colonne": 2
-        },
-        {
-         "personne": "על מי",
-         "forme": "sur qui ? de qui ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "על מי",
-         "colonne": 0
-        },
-        {
-         "personne": "על מי",
-         "forme": "על מי סמכתם?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "על מי",
-         "colonne": 1
-        },
-        {
-         "personne": "על מי",
-         "forme": "Sur qui avez-vous compté ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "על מי",
-         "colonne": 2
-        },
-        {
-         "personne": "במי",
-         "forme": "de qui ? contre qui ? en qui ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "במי",
-         "colonne": 0
-        },
-        {
-         "personne": "במי",
-         "forme": "במי טיפלת אתמול?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "במי",
-         "colonne": 1
-        },
-        {
-         "personne": "במי",
-         "forme": "De qui t’es-tu occupé hier ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "במי",
-         "colonne": 2
-        },
-        {
-         "personne": "בכמה",
-         "forme": "pour combien ? (prix) de combien ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בכמה",
-         "colonne": 0
-        },
-        {
-         "personne": "בכמה",
-         "forme": "בכמה רן רוצה למכור את המכונית שלו?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בכמה",
-         "colonne": 1
-        },
-        {
-         "personne": "בכמה",
-         "forme": "Pour combien Ran veut-il vendre sa voiture ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "בכמה",
-         "colonne": 2
-        },
-        {
-         "personne": "לכמה",
-         "forme": "pour combien (de personnes, de temps) ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "לכמה",
-         "colonne": 0
-        },
-        {
-         "personne": "לכמה",
-         "forme": "לכמה אנשים תזמין שולחן?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "לכמה",
-         "colonne": 1
-        },
-        {
-         "personne": "לכמה",
-         "forme": "Pour combien de personnes réserveras-tu une table ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "לכמה",
-         "colonne": 2
-        },
-        {
-         "personne": "עד כמה",
-         "forme": "à quel point ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד כמה",
-         "colonne": 0
-        },
-        {
-         "personne": "עד כמה",
-         "forme": "עד כמה הוא עסוק?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד כמה",
-         "colonne": 1
-        },
-        {
-         "personne": "עד כמה",
-         "forme": "À quel point est-il occupé ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד כמה",
-         "colonne": 2
         }
-       ],
-       "maj": "app"
+       ]
       }
      ],
      "puces": [
       {
-       "intitule": "Interroger sur une personne",
-       "explication": "Tu emploies מי pour demander qui fait l’action et את מי pour demander sur qui elle porte directement lorsque la réponse contient את devant la personne.",
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
        "exemple": {
-        "he": "את מי אתה שומע? אני שומע את שרה.",
+        "he": "מי לומד עברית?",
         "prononciation": "",
-        "fr": "Qui entends-tu ? J’entends Sarah.",
+        "fr": "Qui apprend l’hébreu ?",
         "source": "vidéo",
         "repliques": [
-         138
+         130
         ],
         "lecon": "0.15"
-       }
-      },
-      {
-       "intitule": "Demander ce qu’on mange",
-       "explication": "Pour demander ce que quelqu’un mange, tu emploies מה, jamais את מה, même si la réponse contient את devant une chose définie.",
-       "exemple": {
-        "he": "מה אתה אוכל? אני אוכל את העוגה הזאת.",
-        "prononciation": "",
-        "fr": "Que manges-tu ? Je mange ce gâteau.",
-        "source": "vidéo",
-        "repliques": [
-         144
-        ],
-        "lecon": "0.15"
-       }
-      },
-      {
-       "intitule": "Garder la préposition",
-       "explication": "Tu gardes la préposition demandée par le verbe devant le mot interrogatif, jamais en fin de question, et tu colles ב, ל et מ au mot interrogatif.",
-       "exemple": {
-        "he": "עם מי הוא מדבר? — הוא מדבר עם המנהל שלו.",
-        "fr": "Avec qui parle-t-il ? — Il parle avec son chef.",
-        "source": "ajouté"
        }
       }
      ]
     },
     "moules": [],
-    "exemples": [
-     {
-      "he": "מי לומד עברית?",
-      "prononciation": "",
-      "fr": "Qui apprend l’hébreu ?",
-      "source": "vidéo",
-      "repliques": [
-       130
-      ],
-      "lecon": "0.15"
-     }
-    ],
     "remarques": [
-     {
-      "intitule": "Demander l’âge",
-      "explication": "Pour demander l’âge, emploie בן כמה pour un garçon, בת כמה pour une fille, בני כמה pour un groupe masculin et בנות כמה pour un groupe féminin.",
-      "origines": [],
-      "exemple": {
-       "he": "בן כמה אתה? — אני בן עשרים.",
-       "fr": "Quel âge as-tu ? — J'ai vingt ans.",
-       "source": "ajouté",
-       "maj": "app"
-      },
-      "maj": "app"
-     },
-     {
-      "intitule": "Demander une durée",
-      "explication": "Place la préposition de temps devant כמה, puis ajoute le nom de durée : לפני כמה pour « il y a combien », אחרי כמה pour « au bout de combien », בעוד כמה pour « dans combien » et בתוך כמה pour un délai. Tu peux faire suivre כמה de זמן, חודשים ou שנים. La réponse reprend la même préposition.",
-      "origines": [],
-      "exemple": {
-       "he": "לפני כמה זמן פגשת אותו?",
-       "fr": "Il y a combien de temps que tu l'as rencontré ?",
-       "source": "ajouté",
-       "maj": "app"
-      },
-      "maj": "app"
-     },
      {
       "intitule": "Les formes écrites de « quel est ? »",
       "explication": "Surtout à l’écrit, tu peux rencontrer מהו, מהי, מהם et מהן devant un nom défini. Ces formes réunissent מה et un pronom : choisis la forme selon le genre et le nombre du nom qui suit.",
@@ -30293,18 +29848,6 @@
        ],
        "lecon": "0.15"
       }
-     },
-     {
-      "intitule": "Préciser « combien »",
-      "explication": "Avec בכמה, tu demandes un prix ou un écart, notamment un écart en années. Avec לכמה, tu demandes pour combien de personnes ou pour combien de temps. Avec עד כמה, tu demandes « à quel point ».",
-      "origines": [],
-      "exemple": {
-       "he": "בכמה רן רוצה למכור את המכונית שלו?",
-       "fr": "Pour combien Ran veut-il vendre sa voiture ?",
-       "source": "ajouté",
-       "maj": "app"
-      },
-      "maj": "app"
      }
     ],
     "exceptions": [
@@ -30341,35 +29884,8 @@
      }
     ],
     "postits": [],
-    "refus": [],
-    "serie": {
-     "rang": 2,
-     "total": 3
-    },
+    "exemples": [],
     "schemas": [
-     {
-      "titre": "מי : interroger sur le sujet",
-      "segments": [
-       {
-        "he": "מִי",
-        "role": "pronom interrogatif sujet",
-        "cle": true,
-        "fr": "Qui",
-        "note": "interrogatif sujet"
-       },
-       {
-        "he": "לומד",
-        "role": "verbe lié à l’interrogatif",
-        "fr": "apprend"
-       },
-       {
-        "he": "עברית?",
-        "role": ""
-       }
-      ],
-      "traduction": "Qui apprend l’hébreu ?",
-      "raison": "personne sujet"
-     },
      {
       "titre": "מה : demander ce qu’on mange",
       "segments": [
@@ -30393,10 +29909,15 @@
       "traduction": "Que manges-tu ?",
       "raison": "chose objet"
      }
-    ]
+    ],
+    "refus": [],
+    "serie": {
+     "rang": 2,
+     "total": 9
+    }
    },
    {
-    "titre": "Les mots interrogatifs (3/3) : איפה, מאיפה, לאן, איזה",
+    "titre": "Les mots interrogatifs (3/9) : où ? — איפה, לאן, מאיפה",
     "lecons": [
      "0.15"
     ],
@@ -30411,6 +29932,7 @@
         "exemple",
         "traduction"
        ],
+       "maj": "app",
        "personnes": [
         {
          "personne": "איפה",
@@ -30483,7 +30005,196 @@
          "decoupage": null,
          "ligne": "מאיפה",
          "colonne": 2
+        }
+       ]
+      },
+      {
+       "titre": "Avec une préposition",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "עד לאן",
+         "forme": "jusqu'où ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד לאן",
+         "colonne": 0
         },
+        {
+         "personne": "עד לאן",
+         "forme": "עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד לאן",
+         "colonne": 1
+        },
+        {
+         "personne": "עד לאן",
+         "forme": "Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד לאן",
+         "colonne": 2
+        },
+        {
+         "personne": "עד איפה",
+         "forme": "jusqu'où ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד איפה",
+         "colonne": 0
+        },
+        {
+         "personne": "עד איפה",
+         "forme": "עד איפה המשכתם ישר?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד איפה",
+         "colonne": 1
+        },
+        {
+         "personne": "עד איפה",
+         "forme": "Jusqu’où avez-vous continué tout droit ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד איפה",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
+    },
+    "moules": [],
+    "remarques": [],
+    "exceptions": [],
+    "postits": [],
+    "exemples": [
+     {
+      "he": "איפה אתה יושב? אני יושב בכיתה.",
+      "prononciation": "",
+      "fr": "Où es-tu assis ? Je suis assis dans la classe.",
+      "source": "vidéo",
+      "repliques": [
+       178,
+       179
+      ],
+      "lecon": "0.15"
+     },
+     {
+      "he": "מאיפה אתה בא עכשיו? אני בא מהבנק.",
+      "prononciation": "",
+      "fr": "D’où viens-tu maintenant ? Je viens de la banque.",
+      "source": "vidéo",
+      "repliques": [
+       184,
+       185
+      ],
+      "lecon": "0.15"
+     },
+     {
+      "he": "לאן אנחנו נוסעים? אנחנו נוסעים לחיפה.",
+      "prononciation": "",
+      "fr": "Où allons-nous ? Nous allons à Haïfa.",
+      "source": "vidéo",
+      "repliques": [
+       188
+      ],
+      "lecon": "0.15"
+     }
+    ],
+    "schemas": [
+     {
+      "titre": "איפה : demander où l’on est",
+      "segments": [
+       {
+        "he": "אֵיפֹה",
+        "role": "adverbe interrogatif de lieu",
+        "cle": true,
+        "fr": "Où",
+        "note": "lieu, sans mouvement"
+       },
+       {
+        "he": "אתה",
+        "role": ""
+       },
+       {
+        "he": "יושב?",
+        "role": "verbe de position",
+        "fr": "assis"
+       }
+      ],
+      "traduction": "Où es-tu assis ?",
+      "raison": "lieu de présence"
+     },
+     {
+      "titre": "לאן : demander la destination",
+      "segments": [
+       {
+        "he": "לְאָן",
+        "role": "adverbe interrogatif de destination",
+        "cle": true,
+        "fr": "Où",
+        "note": "destination, avec mouvement"
+       },
+       {
+        "he": "אנחנו",
+        "role": ""
+       },
+       {
+        "he": "נוסעים?",
+        "role": "verbe de déplacement",
+        "fr": "allons"
+       }
+      ],
+      "traduction": "Où allons-nous ?",
+      "raison": "lieu de destination"
+     }
+    ],
+    "refus": [],
+    "serie": {
+     "rang": 3,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (4/9) : quel ? — איזה",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Les mots interrogatifs",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
         {
          "personne": "איזה / איזו / אילו",
          "forme": "quel ? quelle ? quels ?",
@@ -30508,8 +30219,7 @@
          "ligne": "איזה / איזו / אילו",
          "colonne": 2
         }
-       ],
-       "maj": "app"
+       ]
       },
       {
        "titre": "Avec une préposition",
@@ -30518,6 +30228,7 @@
         "exemple",
         "traduction"
        ],
+       "maj": "app",
        "personnes": [
         {
          "personne": "באיזה / באיזו / באילו",
@@ -30664,54 +30375,6 @@
          "colonne": 2
         },
         {
-         "personne": "עד לאן",
-         "forme": "jusqu'où ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד לאן",
-         "colonne": 0
-        },
-        {
-         "personne": "עד לאן",
-         "forme": "עד לאן את צריכה לנסוע באוטובוס כדי להגיע למשרד שלך?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד לאן",
-         "colonne": 1
-        },
-        {
-         "personne": "עד לאן",
-         "forme": "Jusqu'où dois-tu aller en bus pour arriver à ton bureau ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד לאן",
-         "colonne": 2
-        },
-        {
-         "personne": "עד איפה",
-         "forme": "jusqu'où ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד איפה",
-         "colonne": 0
-        },
-        {
-         "personne": "עד איפה",
-         "forme": "עד איפה המשכתם ישר?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד איפה",
-         "colonne": 1
-        },
-        {
-         "personne": "עד איפה",
-         "forme": "Jusqu’où avez-vous continué tout droit ?",
-         "prononciation": "",
-         "decoupage": null,
-         "ligne": "עד איפה",
-         "colonne": 2
-        },
-        {
          "personne": "אחרי איזה",
          "forme": "après quel(le)(s) ?",
          "prononciation": "",
@@ -30735,36 +30398,20 @@
          "ligne": "אחרי איזה",
          "colonne": 2
         }
-       ],
-       "maj": "app"
+       ]
       }
      ],
      "puces": [
       {
-       "intitule": "Distinguer les lieux",
-       "explication": "Tu choisis איפה pour le lieu où l’on se trouve, מאיפה pour l’origine et לאן pour la destination, avec respectivement ב, מ et ל devant le lieu dans la réponse.",
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
        "exemple": {
-        "he": "איפה אתה יושב? אני יושב בכיתה.",
+        "he": "מי לומד עברית?",
         "prononciation": "",
-        "fr": "Où es-tu assis ? Je suis assis dans la classe.",
+        "fr": "Qui apprend l’hébreu ?",
         "source": "vidéo",
         "repliques": [
-         178,
-         179
-        ],
-        "lecon": "0.15"
-       }
-      },
-      {
-       "intitule": "Accorder « quel »",
-       "explication": "Tu choisis איזה devant un nom masculin singulier et איזו devant un nom féminin singulier, tandis qu’au pluriel tu emploies couramment איזה à l’oral pour les deux genres et peux rencontrer אילו à l’écrit.",
-       "exemple": {
-        "he": "איזו עיר אתם אוהבים?",
-        "prononciation": "",
-        "fr": "Quelle ville aimez-vous ?",
-        "source": "vidéo",
-        "repliques": [
-         228
+         130
         ],
         "lecon": "0.15"
        }
@@ -30772,96 +30419,780 @@
      ]
     },
     "moules": [],
-    "exemples": [
-     {
-      "he": "איפה אתה יושב? אני יושב בכיתה.",
-      "prononciation": "",
-      "fr": "Où es-tu assis ? Je suis assis dans la classe.",
-      "source": "vidéo",
-      "repliques": [
-       178,
-       179
-      ],
-      "lecon": "0.15"
-     },
-     {
-      "he": "מאיפה אתה בא עכשיו? אני בא מהבנק.",
-      "prononciation": "",
-      "fr": "D’où viens-tu maintenant ? Je viens de la banque.",
-      "source": "vidéo",
-      "repliques": [
-       184,
-       185
-      ],
-      "lecon": "0.15"
-     },
-     {
-      "he": "לאן אנחנו נוסעים? אנחנו נוסעים לחיפה.",
-      "prononciation": "",
-      "fr": "Où allons-nous ? Nous allons à Haïfa.",
-      "source": "vidéo",
-      "repliques": [
-       188
-      ],
-      "lecon": "0.15"
-     }
-    ],
     "remarques": [],
     "exceptions": [],
     "postits": [],
+    "exemples": [],
+    "schemas": [],
     "refus": [],
     "serie": {
-     "rang": 3,
-     "total": 3
+     "rang": 4,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (5/9) : comment ? — איך",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Les mots interrogatifs",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "איך",
+         "forme": "comment ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "איך",
+         "colonne": 0
+        },
+        {
+         "personne": "איך",
+         "forme": "איך הם משלמים?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "איך",
+         "colonne": 1
+        },
+        {
+         "personne": "איך",
+         "forme": "Comment paient-ils ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "איך",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
     },
-    "schemas": [
+    "moules": [],
+    "remarques": [],
+    "exceptions": [],
+    "postits": [],
+    "exemples": [],
+    "schemas": [],
+    "refus": [],
+    "serie": {
+     "rang": 5,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (6/9) : quand ? — מתי",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Les mots interrogatifs",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "מתי",
+         "forme": "quand ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מתי",
+         "colonne": 0
+        },
+        {
+         "personne": "מתי",
+         "forme": "מתי אתה מגיע?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מתי",
+         "colonne": 1
+        },
+        {
+         "personne": "מתי",
+         "forme": "Quand arrives-tu ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "מתי",
+         "colonne": 2
+        }
+       ]
+      },
+      {
+       "titre": "Avec une préposition",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "ממתי",
+         "forme": "depuis quand ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "ממתי",
+         "colonne": 0
+        },
+        {
+         "personne": "ממתי",
+         "forme": "ממתי כואב לה הגב?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "ממתי",
+         "colonne": 1
+        },
+        {
+         "personne": "ממתי",
+         "forme": "Depuis quand a-t-elle mal au dos ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "ממתי",
+         "colonne": 2
+        },
+        {
+         "personne": "עד מתי",
+         "forme": "jusqu'à quand ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד מתי",
+         "colonne": 0
+        },
+        {
+         "personne": "עד מתי",
+         "forme": "עד מתי תמשיכו ללמוד?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד מתי",
+         "colonne": 1
+        },
+        {
+         "personne": "עד מתי",
+         "forme": "Jusqu’à quand continuerez-vous à étudier ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד מתי",
+         "colonne": 2
+        },
+        {
+         "personne": "למתי",
+         "forme": "pour quand ? à quand ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "למתי",
+         "colonne": 0
+        },
+        {
+         "personne": "למתי",
+         "forme": "למתי הם דחו בסוף את המסיבה?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "למתי",
+         "colonne": 1
+        },
+        {
+         "personne": "למתי",
+         "forme": "À quand ont-ils finalement reporté la fête ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "למתי",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
+    },
+    "moules": [],
+    "remarques": [
      {
-      "titre": "איפה : demander où l’on est",
-      "segments": [
+      "intitule": "Demander quand",
+      "explication": "Emploie מתי pour demander « quand ? ».",
+      "origines": [
        {
-        "he": "אֵיפֹה",
-        "role": "adverbe interrogatif de lieu",
-        "cle": true,
-        "fr": "Où",
-        "note": "lieu, sans mouvement"
-       },
-       {
-        "he": "אתה",
-        "role": ""
-       },
-       {
-        "he": "יושב?",
-        "role": "verbe de position",
-        "fr": "assis"
+        "element": "V1-R2",
+        "lecon": "0.15",
+        "repliques": [
+         68,
+         74,
+         75,
+         78,
+         79,
+         84,
+         85,
+         86
+        ]
        }
       ],
-      "traduction": "Où es-tu assis ?",
-      "raison": "lieu de présence"
+      "exemple": {
+       "he": "מתי אתה לומד? אני לומד כשיש לי זמן.",
+       "prononciation": "",
+       "fr": "Quand étudies-tu ? J’étudie quand j’ai le temps.",
+       "source": "vidéo",
+       "repliques": [
+        74,
+        75
+       ],
+       "lecon": "0.15"
+      }
      },
      {
-      "titre": "לאן : demander la destination",
-      "segments": [
+      "intitule": "Depuis quand, jusqu’à quand, pour quand",
+      "explication": "Emploie ממתי pour demander le point de départ, עד מתי pour la limite et למתי pour une date visée. La réponse reprend la préposition correspondante.",
+      "origines": [],
+      "exemple": {
+       "he": "למתי הם דחו בסוף את המסיבה?",
+       "fr": "À quand ont-ils finalement reporté la fête ?",
+       "source": "ajouté",
+       "maj": "app"
+      },
+      "maj": "app"
+     }
+    ],
+    "exceptions": [],
+    "postits": [
+     {
+      "intitule": "Dire « quand, lorsque »",
+      "explication": "Pour dire « quand, lorsque » devant une proposition, emploie כש, même à l’intérieur d’une question. כש s’attache toujours au mot suivant.",
+      "origines": [
        {
-        "he": "לְאָן",
-        "role": "adverbe interrogatif de destination",
-        "cle": true,
-        "fr": "Où",
-        "note": "destination, avec mouvement"
-       },
+        "element": "V1-R2",
+        "lecon": "0.15",
+        "repliques": [
+         68,
+         74,
+         75,
+         78,
+         79,
+         84,
+         85,
+         86
+        ]
+       }
+      ]
+     }
+    ],
+    "exemples": [],
+    "schemas": [],
+    "refus": [],
+    "serie": {
+     "rang": 6,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (7/9) : pourquoi ? — למה",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Les mots interrogatifs",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "למה",
+         "forme": "pourquoi ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "למה",
+         "colonne": 0
+        },
+        {
+         "personne": "למה",
+         "forme": "למה דוד ממהר?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "למה",
+         "colonne": 1
+        },
+        {
+         "personne": "למה",
+         "forme": "Pourquoi David est-il pressé ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "למה",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
+    },
+    "moules": [],
+    "remarques": [
+     {
+      "intitule": "Pourquoi et parce que",
+      "explication": "À une question avec למה, « pourquoi », réponds avec כי, « parce que ».",
+      "origines": [
        {
-        "he": "אנחנו",
-        "role": ""
-       },
-       {
-        "he": "נוסעים?",
-        "role": "verbe de déplacement",
-        "fr": "allons"
+        "element": "V1-R3",
+        "lecon": "0.15",
+        "repliques": [
+         88,
+         90,
+         98,
+         99,
+         112
+        ]
        }
       ],
-      "traduction": "Où allons-nous ?",
-      "raison": "lieu de destination"
+      "exemple": {
+       "he": "למה אתה אוכל? אני אוכל כי אני רעב.",
+       "prononciation": "",
+       "fr": "Pourquoi manges-tu ? Je mange parce que j’ai faim.",
+       "source": "vidéo",
+       "repliques": [
+        98,
+        99
+       ],
+       "lecon": "0.15"
+      }
      }
-    ]
+    ],
+    "exceptions": [],
+    "postits": [],
+    "exemples": [],
+    "schemas": [],
+    "refus": [],
+    "serie": {
+     "rang": 7,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (8/9) : combien ? — כמה",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Les mots interrogatifs",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "כמה",
+         "forme": "combien ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "כמה",
+         "forme": "כמה עולה האבטיח?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "כמה",
+         "forme": "Combien coûte la pastèque ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "כמה",
+         "colonne": 2
+        }
+       ]
+      },
+      {
+       "titre": "Avec une préposition",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "בן כמה / בת כמה / בני כמה",
+         "forme": "quel âge ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בן כמה / בת כמה / בני כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "בן כמה / בת כמה / בני כמה",
+         "forme": "בן כמה אתה?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בן כמה / בת כמה / בני כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "בן כמה / בת כמה / בני כמה",
+         "forme": "Quel âge as-tu ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בן כמה / בת כמה / בני כמה",
+         "colonne": 2
+        },
+        {
+         "personne": "בכמה",
+         "forme": "pour combien ? (prix) de combien ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בכמה",
+         "colonne": 0
+        },
+        {
+         "personne": "בכמה",
+         "forme": "בכמה רן רוצה למכור את המכונית שלו?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בכמה",
+         "colonne": 1
+        },
+        {
+         "personne": "בכמה",
+         "forme": "Pour combien Ran veut-il vendre sa voiture ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בכמה",
+         "colonne": 2
+        },
+        {
+         "personne": "לכמה",
+         "forme": "pour combien (de personnes, de temps) ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "לכמה",
+         "colonne": 0
+        },
+        {
+         "personne": "לכמה",
+         "forme": "לכמה אנשים תזמין שולחן?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "לכמה",
+         "colonne": 1
+        },
+        {
+         "personne": "לכמה",
+         "forme": "Pour combien de personnes réserveras-tu une table ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "לכמה",
+         "colonne": 2
+        },
+        {
+         "personne": "עד כמה",
+         "forme": "à quel point ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "עד כמה",
+         "forme": "עד כמה הוא עסוק?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "עד כמה",
+         "forme": "À quel point est-il occupé ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "עד כמה",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
+    },
+    "moules": [],
+    "remarques": [
+     {
+      "intitule": "Demander l’âge",
+      "explication": "Pour demander l’âge, emploie בן כמה pour un garçon, בת כמה pour une fille, בני כמה pour un groupe masculin et בנות כמה pour un groupe féminin.",
+      "origines": [],
+      "exemple": {
+       "he": "בן כמה אתה? — אני בן עשרים.",
+       "fr": "Quel âge as-tu ? — J'ai vingt ans.",
+       "source": "ajouté",
+       "maj": "app"
+      },
+      "maj": "app"
+     },
+     {
+      "intitule": "Préciser « combien »",
+      "explication": "Avec בכמה, tu demandes un prix ou un écart, notamment un écart en années. Avec לכמה, tu demandes pour combien de personnes ou pour combien de temps. Avec עד כמה, tu demandes « à quel point ».",
+      "origines": [],
+      "exemple": {
+       "he": "בכמה רן רוצה למכור את המכונית שלו?",
+       "fr": "Pour combien Ran veut-il vendre sa voiture ?",
+       "source": "ajouté",
+       "maj": "app"
+      },
+      "maj": "app"
+     }
+    ],
+    "exceptions": [],
+    "postits": [],
+    "exemples": [],
+    "schemas": [],
+    "refus": [],
+    "serie": {
+     "rang": 8,
+     "total": 9
+    }
+   },
+   {
+    "titre": "Les mots interrogatifs (9/9) : combien de temps ? — לפני כמה, אחרי כמה, בעוד כמה, בתוך כמה",
+    "lecons": [
+     "0.15"
+    ],
+    "regle": {
+     "explication": "Les mots interrogatifs te permettent de poser une question sur une personne, une chose, un lieu, une origine ou une destination. La réponse t’aide souvent à choisir la bonne forme.",
+     "cas": [],
+     "tables": [
+      {
+       "titre": "Avec une préposition",
+       "colonnes": [
+        "sens",
+        "exemple",
+        "traduction"
+       ],
+       "maj": "app",
+       "personnes": [
+        {
+         "personne": "לפני כמה",
+         "forme": "il y a combien (de temps) ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "לפני כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "לפני כמה",
+         "forme": "לפני כמה זמן פגשת אותו?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "לפני כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "לפני כמה",
+         "forme": "Il y a combien de temps que tu l'as rencontré ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "לפני כמה",
+         "colonne": 2
+        },
+        {
+         "personne": "אחרי כמה",
+         "forme": "au bout de combien (de temps) ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "אחרי כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "אחרי כמה",
+         "forme": "אחרי כמה זמן הוא ראה אותה מגיעה?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "אחרי כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "אחרי כמה",
+         "forme": "Après combien de temps l'a-t-il vue arriver ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "אחרי כמה",
+         "colonne": 2
+        },
+        {
+         "personne": "בעוד כמה",
+         "forme": "dans combien de temps ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בעוד כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "בעוד כמה",
+         "forme": "בעוד כמה זמן יהיה למיטל יום הולדת?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בעוד כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "בעוד כמה",
+         "forme": "Dans combien de temps sera l'anniversaire de Meital ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בעוד כמה",
+         "colonne": 2
+        },
+        {
+         "personne": "בתוך כמה",
+         "forme": "en combien de temps ? (délai)",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בתוך כמה",
+         "colonne": 0
+        },
+        {
+         "personne": "בתוך כמה",
+         "forme": "בתוך כמה זמן אני אקבל תשובה?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בתוך כמה",
+         "colonne": 1
+        },
+        {
+         "personne": "בתוך כמה",
+         "forme": "Dans combien de temps recevrai-je une réponse ?",
+         "prononciation": "",
+         "decoupage": null,
+         "ligne": "בתוך כמה",
+         "colonne": 2
+        }
+       ]
+      }
+     ],
+     "puces": [
+      {
+       "intitule": "Construire la question",
+       "explication": "Tu remplaces l’information cherchée par le mot interrogatif adapté, placé en tête, puis tu gardes le reste de la phrase en adaptant la personne si nécessaire.",
+       "exemple": {
+        "he": "מי לומד עברית?",
+        "prononciation": "",
+        "fr": "Qui apprend l’hébreu ?",
+        "source": "vidéo",
+        "repliques": [
+         130
+        ],
+        "lecon": "0.15"
+       }
+      }
+     ]
+    },
+    "moules": [],
+    "remarques": [
+     {
+      "intitule": "Demander une durée",
+      "explication": "Place la préposition de temps devant כמה, puis ajoute le nom de durée : לפני כמה pour « il y a combien », אחרי כמה pour « au bout de combien », בעוד כמה pour « dans combien » et בתוך כמה pour un délai. Tu peux faire suivre כמה de זמן, חודשים ou שנים. La réponse reprend la même préposition.",
+      "origines": [],
+      "exemple": {
+       "he": "לפני כמה זמן פגשת אותו?",
+       "fr": "Il y a combien de temps que tu l'as rencontré ?",
+       "source": "ajouté",
+       "maj": "app"
+      },
+      "maj": "app"
+     }
+    ],
+    "exceptions": [],
+    "postits": [],
+    "exemples": [],
+    "schemas": [],
+    "refus": [],
+    "serie": {
+     "rang": 9,
+     "total": 9
+    }
    }
   ],
   "decoupee": true

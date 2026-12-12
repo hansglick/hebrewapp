@@ -123,7 +123,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 3
  },
  "interrogatif:מה": {
   "type": "interrogatif",
@@ -139,7 +140,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 2
  },
  "interrogatif:מי": {
   "type": "interrogatif",
@@ -155,7 +157,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:עברית": {
   "type": "mot",
@@ -243,7 +246,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:כיתה": {
   "type": "mot",
@@ -332,7 +336,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 3
  },
  "conjugaison:paal:present:2": {
   "type": "conjugaison",
@@ -467,7 +472,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 3
  },
  "mot:בית": {
   "type": "mot",
@@ -925,7 +931,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:ארוחתבוקר": {
   "type": "mot",
@@ -1303,7 +1310,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "verbe:לעשות ל": {
   "type": "verbe",
@@ -1451,7 +1459,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 2
  },
  "verbe:ללמוד מ": {
   "type": "verbe",
@@ -1538,7 +1547,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "interrogatif:איך": {
   "type": "interrogatif",
@@ -1554,7 +1564,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 5
  },
  "interrogatif:כמה": {
   "type": "interrogatif",
@@ -1570,7 +1581,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 8
  },
  "interrogatif:מתי": {
   "type": "interrogatif",
@@ -1586,7 +1598,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 6
  },
  "mot:חדש": {
   "type": "mot",
@@ -1866,7 +1879,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 7
  },
  "verbe:לבוא מ": {
   "type": "verbe",
@@ -2227,7 +2241,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "interrogatif:באיזה": {
   "type": "interrogatif",
@@ -2245,7 +2260,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "verbe:להתקשר אל": {
   "type": "verbe",
@@ -2296,7 +2312,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 8
  },
  "interrogatif:על יד איזה": {
   "type": "interrogatif",
@@ -2312,7 +2329,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "mot:אדמה": {
   "type": "mot",
@@ -2547,7 +2565,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 2
  },
  "mot:שתיה": {
   "type": "mot",
@@ -2595,7 +2614,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "interrogatif:מאיזה": {
   "type": "interrogatif",
@@ -2612,7 +2632,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "interrogatif:ממי": {
   "type": "interrogatif",
@@ -2628,7 +2649,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:ישראלי": {
   "type": "mot",
@@ -2768,7 +2790,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "mot:ארץ": {
   "type": "mot",
@@ -3329,7 +3352,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "mot:חביתה": {
   "type": "mot",
@@ -4150,7 +4174,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 3
  },
  "interrogatif:עם מה": {
   "type": "interrogatif",
@@ -4166,7 +4191,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 2
  },
  "mot:אח": {
   "type": "mot",
@@ -4824,7 +4850,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 2
  },
  "mot:מוזיאון": {
   "type": "mot",
@@ -5796,7 +5823,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:מחברת": {
   "type": "mot",
@@ -6094,7 +6122,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:אורח": {
   "type": "mot",
@@ -7402,7 +7431,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "verbe:לגור אצל": {
   "type": "verbe",
@@ -7486,7 +7516,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "mot:גשם": {
   "type": "mot",
@@ -7859,7 +7890,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 8
  },
  "mot:זול": {
   "type": "mot",
@@ -8095,7 +8127,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 9
  },
  "mot:היסטוריה": {
   "type": "mot",
@@ -8488,7 +8521,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 1
  },
  "interrogatif:ממתי": {
   "type": "interrogatif",
@@ -8504,7 +8538,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 6
  },
  "mot:חשבון": {
   "type": "mot",
@@ -8969,7 +9004,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 6
  },
  "concept:1.23": {
   "type": "concept",
@@ -9394,7 +9430,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 9
  },
  "mot:חשק": {
   "type": "mot",
@@ -9528,7 +9565,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 9
  },
  "mot:ארוחת בוקר": {
   "type": "mot",
@@ -10324,7 +10362,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 2
  },
  "mot:הר": {
   "type": "mot",
@@ -11422,7 +11461,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 3
  },
  "mot:אור": {
   "type": "mot",
@@ -12304,7 +12344,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 9
  },
  "mot:אופניים": {
   "type": "mot",
@@ -13793,7 +13834,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 4
  },
  "concept:2.19": {
   "type": "concept",
@@ -14141,7 +14183,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 6
  },
  "verbe:לדחות ל": {
   "type": "verbe",
@@ -14864,7 +14907,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 8
  },
  "conjugaison:hitpael:futur:4": {
   "type": "conjugaison",
@@ -16842,7 +16886,8 @@
     "id": "cible",
     "libelle": "cible de la question"
    }
-  ]
+  ],
+  "partie": 8
  },
  "concept:2.47a": {
   "type": "concept",
